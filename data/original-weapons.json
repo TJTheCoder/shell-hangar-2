@@ -1,0 +1,5581 @@
+[
+  {
+    "id": "mw_andromeda_pattern_heavy_laser_rifle",
+    "name": "ANDROMEDA-Pattern Heavy Laser Rifle",
+    "mount": "Heavy",
+    "type": "Cannon",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "2d6"
+      },
+      {
+        "type": "Burn",
+        "val": 3
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 12
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_heat_self",
+        "val": 3
+      }
+    ],
+    "source": "HA",
+    "license": "Sherman",
+    "license_level": 2,
+    "description": "The Harrison Armory ANDROMEDA-Pattern Heavy Laser Rifle scales up the SOL by half, adding a second projector that can fire independently, synchronized, or in alternating patterns and wavelengths with the primary projector. The effect overwhelms most shields, but the power draw necessary makes this weapon impractical on platforms without the necessary heat reduction and dispersal to manage the incredible cost.",
+    "license_id": "mf_sherman",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_annihilation_nexus",
+    "name": "Annihilation Nexus",
+    "mount": "Superheavy",
+    "type": "Nexus",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d6+3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Burst",
+        "val": 2
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_smart"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Hydra",
+    "license_level": 3,
+    "on_attack": "You can make a second attack with this weapon at the start of your next turn as a protocol. This secondary attack can’t deal bonus damage, and doesn't trigger additional secondary attacks.<br>You may center this weapon’s attack on either yourself or any of your Drones within Sensors.",
+    "actions": [
+      {
+        "name": "Annihilation Nexus Secondary Attack",
+        "activation": "Protocol",
+        "detail": "If you made an attack with the Annihilation Nexus on your last turn, you can make a second attack with this weapon. This secondary attack can’t deal bonus damage, and doesn't trigger additional secondary attacks.<br>You may center this weapon’s attack on either yourself or any of your Drones within Sensors."
+      }
+    ],
+    "description": "“A storm of bladed death” – nanites organized into maniples, released from a chassis’ onboard nexuses or single-use firing tubes in a burst of filament rings so sharp they slice away at their targets on the molecular level. The visual effect of a maniple being launched is often compared to tinsel being fired through atmosphere.",
+    "license_id": "mf_hydra",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_annihilator",
+    "name": "Annihilator",
+    "mount": "Main",
+    "type": "CQB",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d3+2",
+        "aoe": true
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      },
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "source": "HA",
+    "license": "Tokugawa",
+    "license_level": 1,
+    "on_hit": "Make a secondary attack against all characters within burst 1 of the target. These attacks can’t deal bonus damage, and don’t trigger the Annihilator’s heat cost or secondary attacks.",
+    "description": "Harrison Armory is known to employ somewhat unconventional development methods: tactical solutions are theorized and designed in the field as often as they are in the lab, with the former often outperforming the latter. The Annihilator’s name comes from pilots’ slang for a jury-rigged weapon first improvised in the Bradbury Rebellion, when desperate resistance pilots found a way to shunt the incredible waste heat from their reactors into a directed blast.",
+    "license_id": "mf_tokugawa",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_anti_materiel_rifle",
+    "name": "Anti-Materiel Rifle",
+    "mount": "Heavy",
+    "type": "Rifle",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "2d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 20
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_accurate"
+      },
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_loading"
+      },
+      {
+        "id": "tg_ordnance"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-III (T-3) line is made up of heavy weapons, ordnance, and other exotic, specialized, or massive weapons. A broad classification, the T-3 range includes conventional-kinetic anti-materiel rifles, super-rapid cycling pulse rifles, missile racks, cannons, and drone nexuses – “hive” style launchers that serve as miniature factory, hangar, and deployment systems for portable drones. The classification also includes the fearsome “segment knife”, a system that uses flash-printing to produce disposable edged weapons in a vicinity around the user.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_arc_projector",
+    "name": "Arc Projector",
+    "mount": "Heavy",
+    "type": "CQB",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d6+1",
+        "aoe": true
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_heat_self",
+        "val": 1
+      }
+    ],
+    "source": "HORUS",
+    "license": "Manticore",
+    "license_level": 2,
+    "on_hit": "You may also make a secondary attack against a different character within range 3 of the first target. You can continue making secondary attacks on hits, as long as there are new, valid targets within range; however, each attack generates 1 heat, and secondary attacks can’t deal bonus damage. Characters can’t be hit more than once with the same firing of this weapon.",
+    "description": "“Fire be upon thee, APEP! Thy flesh is seared from thy bones; The Lord of the Duat will never enable thy shade to rise again!”",
+    "license_id": "mf_manticore",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_assault_cannon",
+    "name": "Assault Cannon",
+    "mount": "Main",
+    "type": "Cannon",
+    "source": "IPS-N",
+    "license": "Drake",
+    "license_level": 1,
+    "profiles": [
+      {
+        "name": "Standard",
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "1d6+2"
+          }
+        ],
+        "range": [
+          {
+            "type": "Range",
+            "val": 8
+          }
+        ],
+        "effect": "You can spin up this weapon’s barrels as a quick action.",
+        "actions": [
+          {
+            "name": "Spin Up Assault Cannon",
+            "activation": "Quick",
+            "detail": "Spin up the barrels of the Assault Cannon, Slowing your mech and allowing use of its \"Spin-Up Mode\" profile."
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_overkill"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 1
+          }
+        ]
+      },
+      {
+        "name": "Spin-Up Mode",
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "1d6+2"
+          }
+        ],
+        "range": [
+          {
+            "type": "Range",
+            "val": 8
+          }
+        ],
+        "effect": "While spinning, this weapon gains Reliable 3, but you become Slowed.<br>You can end this effect as a protocol.",
+        "actions": [
+          {
+            "name": "Cease Spin-Up",
+            "activation": "Protocol",
+            "detail": "End the Assault Cannon's \"Spin-Up Mode\", ending the Slowed condition and allowing the Assault Cannon to be used with its \"Standard\" profile."
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_overkill"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 1
+          },
+          {
+            "id": "tg_reliable",
+            "val": 3
+          }
+        ]
+      }
+    ],
+    "description": "IPS-N’s assault cannon of choice is a deep-cooled autocannon, fieldable as a mounted weapon or manipulator-operated platform. The cannon, simple in its functionality, can be fed by either box magazine or belt and is a standard inclusion in almost any among IPS-N fleet orders. In micro and zero-gravity environments, Drake pilots commonly employ the assault cannon as an additional propulsion system.",
+    "license_id": "mf_drake",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_assault_rifle",
+    "name": "Assault Rifle",
+    "mount": "Main",
+    "type": "Rifle",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_reliable",
+        "val": 2
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-I (T-1) line is defined by powerful, reliable, and conventional-kinetic ranged and melee weapons, including the GMS assault rifle, heavy machine gun, shotgun, pistol, and various light and heavy blades. Reliable galactic standards, the GMS T-1 line is the most widely used mech-scale line of weaponry across the galaxy. Echoing the Everest’s design notes, T-1 weapons are simply designed, with few (if any) moving parts, intended to be used in or adaptable to any environment.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_autogun",
+    "name": "Autogun",
+    "mount": "Main",
+    "type": "Cannon",
+    "no_attack": true,
+    "no_synergies": true,
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": 3
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "source": "HORUS",
+    "license": "Pegasus",
+    "license_level": 3,
+    "actions": [
+      {
+        "name": "Fire Autogun",
+        "activation": "Free",
+        "detail": "This weapon can’t make normal attacks. Instead, you can attack with it as a free action at the end of your turn. It doesn’t benefit from or trigger your talents."
+      }
+    ],
+    "effect": "This weapon can’t make normal attacks. Instead, you can attack with it as a free action at the end of your turn. It doesn’t benefit from or trigger your talents.",
+    "description": "As the name implies, autoguns are automated weapons. Similar to point-defense systems, autoguns are chambered to provide effective fire against armored targets. Typically mounted on a stabilized, secondary arm, a reliably tuned autogun can be trusted to track and eliminate designated enemy units while a pilot concentrates on more specialized weapons or processes. Cheap, with malleable codebases, autoguns are common among active, armed HORUS cells.",
+    "sp": 1,
+    "license_id": "mf_pegasus",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_autopod",
+    "name": "Autopod",
+    "mount": "Main",
+    "type": "Launcher",
+    "no_attack": true,
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": 3
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_seeking"
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Goblin",
+    "license_level": 1,
+    "effect": "Instead of using any kind of trigger mechanism, this weapon automatically scans for target locks, firing spinning, razor-sharp disks upon successful IDs. Gain the Autonomous Assault reaction, which is the only way you can attack with the Autopod",
+    "actions": [
+      {
+        "name": "Autonomous Assault",
+        "activation": "Reaction",
+        "frequency": "1/round",
+        "trigger": "Another character attacks a target within range 15 of you and consumes Lock On",
+        "detail": "You may automatically hit their target with the Autopod."
+      }
+    ],
+    "description": "The autopod is a small antipersonnel weapon apparently devised by HORUS communocyphers to continue offensive action in the event of its operator’s death. Each unit is, in theory, governed by a spur of INSTINCT’s protomind. No new models have been encountered since DHIYED, and all extant versions of the Autopod are to be considered extremely dangerous as the INSTINCT code powering their onboard protominds is likely to have corrupted further since their creation.",
+    "sp": 1,
+    "license_id": "mf_goblin",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_blackspot_targeting_laser",
+    "name": "Blackspot Targeting Laser",
+    "mount": "Main",
+    "type": "Rifle",
+    "sp": 1,
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d3+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Kidd",
+    "license_level": 1,
+    "on_hit": "DRONE, SEEKING, and NEXUS weapons and systems gain +1 Accuracy to attack the target until the end of their next turn.",
+    "on_crit": "The target also receives Lock On.",
+    "description": "“Who tipped me the black spot the day we landed and began this dance?” – Treasure Island (1883)",
+    "data_type": "weapon",
+    "license_id": "mf_kidd",
+    "_source": {
+      "repository": "massif-press/wallflower-data",
+      "revision": "154e96adeab1a57c2c662f86fc7136ffdb4f2937",
+      "pack": "Lancer Wallflower Data",
+      "version": "2.1.0",
+      "count": 6
+    }
+  },
+  {
+    "id": "mw_blast_pick",
+    "name": "Blast Pick",
+    "mount": "Heavy",
+    "type": "Melee",
+    "profiles": [
+      {
+        "name": "Regular Swing",
+        "range": [
+          {
+            "type": "Threat",
+            "val": 1
+          }
+        ],
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "2d6"
+          }
+        ]
+      },
+      {
+        "name": "Explosive Swing",
+        "range": [
+          {
+            "type": "Threat",
+            "val": 1
+          }
+        ],
+        "damage": [
+          {
+            "type": "Explosive",
+            "val": "2d6+6"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_loading"
+          },
+          {
+            "id": "tg_knockback",
+            "val": 2
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "source": "EXOTIC",
+    "license_level": 0,
+    "effect": "Before making an attack, you may declare that you unload this weapon. If you do, the attack deals 2d6+6 Explosive damage and it gains Knockback 2. Otherwise, this weapon does not unload.",
+    "description": "Originally used in IPS-N mining operations, this particular pick eventually found its way to the Garfields in Port Conroy, a popular fusion pasta restaurant. Used as a prominent piece of decoration in the restaurant, this aged mining implement yet packs some serious punch. The blast picks operates via an integrated explosive charge which can be triggered manually to enhance the force of the swing and resulting impact exponentially.",
+    "license_id": "",
+    "_source": {
+      "repository": "massif-press/dustgrave-data",
+      "revision": "2f14289134a13561e9c59af9f250eaa17663cfef",
+      "pack": "LANCER: Dustgrave",
+      "version": "2.0.3",
+      "count": 7
+    }
+  },
+  {
+    "id": "mw_bolt_nexus",
+    "name": "Bolt Nexus",
+    "mount": "Main",
+    "type": "Nexus",
+    "tags": [
+      {
+        "id": "tg_smart"
+      }
+    ],
+    "profiles": [
+      {
+        "name": "Default",
+        "on_hit": {
+          "detail": "Once this weapon hits a character, it gains the Target Acquired profile against that character only until you attack a new character with this weapon."
+        },
+        "damage": [
+          {
+            "type": "Energy",
+            "val": 1
+          }
+        ],
+        "range": [
+          {
+            "type": "Range",
+            "val": 10
+          }
+        ]
+      },
+      {
+        "name": "Target Acquired",
+        "damage": [
+          {
+            "type": "Energy",
+            "val": 4
+          }
+        ],
+        "range": [
+          {
+            "type": "Range",
+            "val": 20
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_seeking"
+          },
+          {
+            "id": "tg_reliable",
+            "val": 4
+          }
+        ]
+      }
+    ],
+    "source": "SSC",
+    "license": "Emperor",
+    "license_level": 1,
+    "description": "“But they denied Him. So their Lord brought down upon them destruction for their sin, and did not fear retribution, for He was the LORD, and above reproach. Put out your eye if you think otherwise.”<br>— Witnessed from the Cyrus 2.14 ferromemetic",
+    "license_id": "mf_emperor",
+    "_source": {
+      "repository": "massif-press/ktb-data",
+      "revision": "df5118aafeb2e00a0f33c883ec5d88cf51fdd90c",
+      "pack": "Lancer KTB Data",
+      "version": "2.0.2",
+      "count": 4
+    }
+  },
+  {
+    "id": "mw_bolt_thrower",
+    "name": "Bolt Thrower",
+    "mount": "Heavy",
+    "type": "Cannon",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "2d6"
+      },
+      {
+        "type": "Explosive",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 8
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_loading"
+      },
+      {
+        "id": "tg_reliable",
+        "val": 2
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Raleigh",
+    "license_level": 2,
+    "description": "As with many of IPS-N’s classic weapons, the bolt thrower is descended from a civilian mining tool. It fires self-propelled explosive bolts, perfect for use in micro- and null-gravity as well as in-atmosphere.",
+    "license_id": "mf_raleigh",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_bristlecrown_flechette_launcher",
+    "name": "Bristlecrown Flechette Launcher",
+    "mount": "Auxiliary",
+    "type": "CQB",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": 1
+      }
+    ],
+    "range": [
+      {
+        "type": "Burst",
+        "val": 1
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Blackbeard",
+    "license_level": 2,
+    "effect": "This weapon ignores ranged penalties from Engaged, and deals 3 Kinetic damage to Grappled or Biological targets, instead of 1.",
+    "description": "The IPS-N Bristlecrown Flechette Launcher uses a hive-analogous mechanism to project a total soft-target kill zone in a dome around the user, proactively denying hostile infantry-tier actions.",
+    "license_id": "mf_blackbeard",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_brutus_shield",
+    "name": "Brutus’s Shield",
+    "mount": "Main",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d3+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "source": "EXOTIC",
+    "license_level": 0,
+    "actions": [
+      {
+        "name": "Raise Shield",
+        "activation": "Protocol",
+        "detail": "As a protocol, you may raise this Shield to gain 4+Grit Overshield until the start of your next turn, at which point you lose all Overshield. You are Slowed while you have this Overshield. <br>You may not use this Protocol two turns in a row."
+      }
+    ],
+    "description": "The signature weapon of the former perpetual champion of Crater Pit. Since Brutus’s defeat in glorious combat, someone else now wields this relatively advanced slab shield. Incorporating surprisingly complex Harrison Armory technology, this shield can project a localized force field of significant strength.",
+    "sp": 1,
+    "license_id": "",
+    "_source": {
+      "repository": "massif-press/dustgrave-data",
+      "revision": "2f14289134a13561e9c59af9f250eaa17663cfef",
+      "pack": "LANCER: Dustgrave",
+      "version": "2.0.3",
+      "count": 7
+    }
+  },
+  {
+    "id": "mw_brutus_wrecker",
+    "name": "Brutus’s Wrecker",
+    "mount": "Heavy",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "2d6+4"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 2
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_inaccurate"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_thrown",
+        "val": 5
+      },
+      {
+        "id": "tg_knockback",
+        "val": 1
+      }
+    ],
+    "source": "EXOTIC",
+    "license_level": 0,
+    "on_crit": {
+      "detail": "Target is knocked Prone.",
+      "add_status": [
+        {
+          "id": "prone"
+        }
+      ]
+    },
+    "description": "The signature weapon of the former perpetual champion of Crater Pit. Since Brutus’s defeat in glorious combat, someone else now wields this massive tungsten ball on a reinforced chain. Ultimately a primitive weapon, this wrecker makes up for its lack of elegance with sheer brutality.",
+    "license_id": "",
+    "_source": {
+      "repository": "massif-press/dustgrave-data",
+      "revision": "2f14289134a13561e9c59af9f250eaa17663cfef",
+      "pack": "LANCER: Dustgrave",
+      "version": "2.0.3",
+      "count": 7
+    }
+  },
+  {
+    "id": "mw_burst_launcher",
+    "name": "Burst Launcher",
+    "mount": "Main",
+    "type": "Launcher",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "1d3"
+      },
+      {
+        "type": "Heat",
+        "val": 1
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_accurate"
+      },
+      {
+        "id": "tg_arcing"
+      }
+    ],
+    "source": "SSC",
+    "license": "Dusk Wing",
+    "license_level": 2,
+    "on_crit": {
+      "detail": "Target becomes Impaired until the end of their next turn.",
+      "add_status": [
+        {
+          "id": "impaired",
+          "duration": "next_turn_end_target"
+        }
+      ]
+    },
+    "description": "“Yes, they could die. We killed many of them – blew them away with burst launchers and cannons. I don’t think they mattered to it. Not like insects; not like that… there’s still a use for insects: as food, as necessary components in an ecosystem. Their deaths slowed us, but it didn’t command them to slow us. Even when we breached the last chamber and saw it, I don’t even think it recognized we were there.”",
+    "license_id": "mf_dusk_wing",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_caliban_integrated",
+    "name": "HHS-075 “Flayer” Shotgun",
+    "mount": "Main",
+    "type": "CQB",
+    "profiles": [
+      {
+        "name": "Standard",
+        "range": [
+          {
+            "type": "Range",
+            "val": 3
+          },
+          {
+            "type": "Threat",
+            "val": 3
+          }
+        ],
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "1d6+1"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_inaccurate"
+          },
+          {
+            "id": "tg_knockback",
+            "val": 2
+          }
+        ],
+        "on_attack": "After any attack with this weapon, you may smack an adjacent character with the butt end, dealing 1 Kinetic Damage and knocking them back 1 space."
+      },
+      {
+        "name": "Autochoke Equipped",
+        "range": [
+          {
+            "type": "Cone",
+            "val": 3
+          },
+          {
+            "type": "Threat",
+            "val": 3
+          }
+        ],
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "1d6+2"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_knockback",
+            "val": 5
+          }
+        ],
+        "on_attack": "After any attack with this weapon, you may smack an adjacent character with the butt end, dealing 1 Kinetic Damage and knocking them back 1 space."
+      }
+    ],
+    "license_id": "",
+    "_source": {
+      "repository": "massif-press/long-rim-data",
+      "revision": "01a501330fb62a6ada8334206b36428205516e6b",
+      "pack": "Lancer Long Rim Data",
+      "version": "1.2.2",
+      "count": 11
+    }
+  },
+  {
+    "id": "mw_catalyst_pistol",
+    "name": "Catalyst Pistol",
+    "mount": "Auxiliary",
+    "type": "CQB",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Cone",
+        "val": 3
+      },
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "source": "HORUS",
+    "license": "Manticore",
+    "license_level": 1,
+    "description": "“Burn, thou fiend, before the fire of the Eye of RA!”",
+    "license_id": "mf_manticore",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_catalytic_hammer",
+    "name": "Catalytic Hammer",
+    "mount": "Main",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d3+5"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_loading"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Tortuga",
+    "license_level": 2,
+    "on_crit": {
+      "detail": "Your target must succeed on a Hull save or become Stunned until the end of their next turn.",
+      "add_status": [
+        {
+          "id": "stunned",
+          "save": "hull",
+          "duration": "next_turn_end_target"
+        }
+      ]
+    },
+    "description": "Modified originally from blast-mining equipment, the catalytic hammer (colloquially, the “pilebunker”) has since been refined into a formidable melee weapon. When fired, a charge propels the hammer – a solid cylinder with a spike on one end – through a short barrel, impacting with enormous kinetic force. Standard hammer heads are smooth to allow for easy extraction from targets, but they can be detached and replaced if retrieval is impossible. Any installation of a catalytic hammer necessitates superstructure reinforcement to allow for sufficient energy dispersal.",
+    "license_id": "mf_tortuga",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_chain_axe",
+    "name": "Chain Axe",
+    "mount": "Main",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_reliable",
+        "val": 2
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Blackbeard",
+    "license_level": 1,
+    "on_crit": "Your target becomes Shredded until the end of the current turn.",
+    "description": "A simple tactical-scale version of a logging tool, IPS-N’s chain axe is a serrated chainblade run off core power. The axe’s teeth are tungsten-tipped, hardened to chew through both hard and soft targets. Chain axes are effective weapons and utility tools that are often used by boarding parties to breach reinforced bulkheads.",
+    "license_id": "mf_blackbeard",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_charged_blade",
+    "name": "Charged Blade",
+    "mount": "Main",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d3+3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_ap"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-II (T-2) line displays GMS’s proprietary “charged” melee weapons and energy weapons. T-2 charged melee weapons are structurally similar to GMS’s T-1 melee weapons, though built with different materials to tolerate the intense heat generated by their projected plasma sheaths. These sheaths can be toggled on or off, depending on the needs of the pilot. GMS’s T-2 energy weapons, like their T-1 kinetics, are sturdy tools with predictable power scaling, minimal particle scattering, and consistent performance ranges. They feature universal ports allowing them to accept a variety of power sources, from hardline cabling through to “magazine” style power packs.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_combat_drill",
+    "name": "Combat Drill",
+    "mount": "Superheavy",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "3d6"
+      },
+      {
+        "type": "Energy",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_overkill"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Vlad",
+    "license_level": 3,
+    "effect": "When attacking a character that is Prone, Immobilized, or Stunned, this weapon’s Overkill tag does an extra +1d6 bonus damage each time it activates. This can activate indefinitely if the new bonus die result is a 1, triggering Overkill again.",
+    "description": "The combat drill is a brutal close-combat weapon, powered by a massive external catalyst pack. The bit is tipped with microplasmatic projectors designed to pre-treat the target and ensure drill penetration.",
+    "license_id": "mf_vlad",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_concussion_missiles",
+    "name": "Concussion Missiles",
+    "mount": "Main",
+    "type": "Launcher",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "1d3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_knockback",
+        "val": 2
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Drake",
+    "license_level": 2,
+    "on_hit": {
+      "detail": "The target must succeed on a Hull save or become Impaired until the end of their next turn.",
+      "add_status": [
+        {
+          "id": "impaired",
+          "duration": "next_turn_end_target",
+          "save": "hull"
+        }
+      ]
+    },
+    "description": "Concussion missiles are fitted with overpressure-generating charges with low shatter and low incandescence – they’re meant to stun, deter, push back, and disorient, usually in tandem with a larger, more lethal attack.",
+    "license_id": "mf_drake",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_cutter_mkii_plasma_torch",
+    "name": "Cutter MkII Plasma Torch",
+    "mount": "Auxiliary",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": 1
+      },
+      {
+        "type": "Heat",
+        "val": 1
+      },
+      {
+        "type": "Burn",
+        "val": 1
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_heat_self",
+        "val": 1
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Lancaster",
+    "license_level": 3,
+    "effect": "This weapon deals 10AP energy to objects, cover, terrain, and the environment.",
+    "description": "Plasma cutters were tools first: simple blades built to toggle and sustain a plasma sheath, making it easier to cut metal. Repeated ad hoc use of cutters as personal defense weapons against pirate boarding parties convinced IPS-N of the need for a mil-spec variant of the civilian tool – the Cutter, now in its second generation. The Cutter MkII feeds directly from the mech’s power core, with a port to attach power packs in case of cord severance. Although the cutting edge can be shortened to a knife length, its most popular setting is the “cutlass”, a medium-length option perfect for balancing reach and maneuverability in close quarters.",
+    "license_id": "mf_lancaster",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_cyclone_pulse_rifle",
+    "name": "Cyclone Pulse Rifle",
+    "mount": "Superheavy",
+    "type": "Rifle",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "3d6+3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_accurate"
+      },
+      {
+        "id": "tg_loading"
+      },
+      {
+        "id": "tg_reliable",
+        "val": 5
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-III (T-3) line is made up of heavy weapons, ordnance, and other exotic, specialized, or massive weapons. A broad classification, the T-3 range includes conventional-kinetic anti-materiel rifles, super-rapid cycling pulse rifles, missile racks, cannons, and drone nexuses – “hive”style launchers that serve as miniature factory, hangar, and deployment systems for portable drones. The classification also includes the fearsome “segment knife”, a system that uses flash-printing to produce disposable edged weapons in a vicinity around the user.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_d_d_288",
+    "name": "D/D 288",
+    "mount": "Superheavy",
+    "type": "Melee",
+    "source": "IPS-N",
+    "license": "Zheng",
+    "license_level": 3,
+    "effect": "Unlike other Superheavy weapons, this weapon can be used with the basic profile to Skirmish.<br>You may charge this weapon as a quick action. While charged, you benefit from soft cover, but you are SLOWED, take 2 Heat at the start of your turn, and can no longer use the D/D 288 with SKIRMISH. At the start of any of your turns while it is charged, it has the Charged profile.",
+    "actions": [
+      {
+        "name": "Charge D/D 288",
+        "activation": "Quick",
+        "detail": "Charge the D/D 288. At the start of any of your turns while the D/D 288 is Charged, it uses the \"Charged\" profile. You become SLOWED, and benefit from soft cover. Additionally, gain 2 Heat at the start of your turn.<br>The \"Charged\" profile cannot be used to Skirmish."
+      }
+    ],
+    "profiles": [
+      {
+        "name": "Uncharged",
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "1d6"
+          }
+        ],
+        "range": [
+          {
+            "type": "Threat",
+            "val": 1
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 3
+          }
+        ],
+        "skirmish": true
+      },
+      {
+        "name": "Charged",
+        "damage": [
+          {
+            "type": "Explosive",
+            "val": "4d6+8"
+          }
+        ],
+        "range": [
+          {
+            "type": "Threat",
+            "val": 3
+          }
+        ],
+        "skirmish": false,
+        "on_hit": "While charged, this weapon deals 30 AP Kinetic Damage when it hits objects or pieces of terrain. If this destroys objects and pieces of terrain, they explode, dealing 1d6 Kinetic Damage to all adjacent characters other than you and knocking them back 1 space.<br>This weapon loses its charge when you hit a target, when you disperse its charge as a free action, or when you become STUNNED or SHUT DOWN.",
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 8
+          },
+          {
+            "id": "tg_knockback",
+            "val": 8
+          }
+        ]
+      }
+    ],
+    "description": "The Zheng’s Devastator/Demolition Weapon 288 is legendary for its ability to breach armor and inflict total destruction on hardened targets. Originally rigged up as a last resort by Xiong Xiaoli, this fistmounted system repurposes a mech reactor’s primary heat vent into a directional, engagement-proximity weapon. The production line D/D 288 must be primed before firing, requiring a dangerous power draw from the mechs’ systems; Trunk Security’s reportage of the recovery mission assumes that using this weapons is what killed Xiong Xiaoli and cored the White Tiger’s gunboat. The D/D 288’s ability to cause enormous collateral damage and its spectacular discharge when fired have earned it the moniker ‘Shā mǎ zhǎng’ or Horse-Killing Palm among MSMC pilots.",
+    "license_id": "mf_zheng",
+    "_source": {
+      "repository": "massif-press/long-rim-data",
+      "revision": "01a501330fb62a6ada8334206b36428205516e6b",
+      "pack": "Lancer Long Rim Data",
+      "version": "1.2.2",
+      "count": 11
+    }
+  },
+  {
+    "id": "mw_daisy_cutter",
+    "name": "Daisy Cutter",
+    "mount": "Heavy",
+    "type": "CQB",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "3d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Cone",
+        "val": 7
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Tortuga",
+    "license_level": 2,
+    "on_attack": "Creates a cloud of smoke and detritus in the attack cone, providing soft cover in the affected area that lasts until the end of your next turn.",
+    "description": "The Daisy Cutter is an effective weapon – if outdated – that’s still favored by many marine pilots. Essentially, it’s a massive shotgun; the pilot loads a charge into the gun’s breech, drops a packed sabot down the barrel, aims, and fires a hellfire cloud of flechette darts, bearings, and ignited magnesium strips, guaranteed to clear any deck on which it’s been fired.",
+    "license_id": "mf_tortuga",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_deck_sweeper_automatic_shotgun",
+    "name": "Deck-Sweeper Automatic Shotgun",
+    "mount": "Main",
+    "type": "CQB",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "2d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 3
+      },
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_inaccurate"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Tortuga",
+    "license_level": 1,
+    "description": "The Deck-Sweeper Automatic Shotgun is a belt-fed scattergun, a favorite of marine pilots aboard stations and capital ships. Its methodology is straightforward: charge, point, and fire. A single-barrel constriction allows for pneumatic absorption – dampening the effect of its incredible recoil – and its belt feeder is compatible with many types of shot-and-slug ammunition.",
+    "license_id": "mf_tortuga",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_displacer",
+    "name": "Displacer",
+    "mount": "Main",
+    "type": "Rifle",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": 10
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      },
+      {
+        "type": "Blast",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_loading"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 10
+      }
+    ],
+    "source": "HA",
+    "license": "Napoleon",
+    "license_level": 3,
+    "description": "The Displacer is the result of ongoing blinkspace exposure tests and refinement of standard interstellar travel methods. In terms of appearance, the Displacer could be mistaken for a conventional energy rifle, but it requires a massive secondary, dorsal-mounted reactor: when fired, the Displacer identifies a bubble of local space (size and location determined on an ad hoc basis by the user) and snaps it into blinkspace. The destination of the bubble is unknown, but the effect is dramatic: anything inside simply ceases to exist in this dimension, transported somewhere in the void of blinkspace. The Displacer makes no sound when fired, but the sudden and necessary venting of its power supply is tremendous; similarly, the heatwave of its backblast vent is deadly to any unshielded personnel exposed to it.",
+    "license_id": "mf_napoleon",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_electrohydraulic_claw",
+    "name": "Electrohydraulic Claw",
+    "source": "EXOTIC",
+    "license": "",
+    "license_level": 0,
+    "mount": "Main",
+    "type": "Melee",
+    "description": "A chassis-scale, weaponized version of the iconic search-and-rescue tool, IPS-N's electrohydraulic cutter/spreader claw is even more powerful than its utilitarian cousin. While the claw's reinforced cutting blades serve as an adequate, if clumsy, weapon on their own, their true potential lies in their ability to literally pry chassis apart when suitably braced, capable of shearing through even reinforced armor composites. The ability to easily bypass sealed doors and airlocks (or create alternate openings during breaching actions) lends the weapon additional versatility.",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6+3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_inaccurate"
+      },
+      {
+        "id": "tg_overkill"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "effect": "1/round, you may activate the claws as a quick action when you hit a character with this weapon to automatically grapple them. Targets grappled this way must pass a Hull save or become Shredded until the end of their next turn.<br><br>This weapon deals 10 AP kinetic damage to objects, cover, and the environment. Additionally, you gain +1 Accuracy to all non-combat mech skill checks to pry heavy objects open or apart (e.g., sealed airlocks, jammed cockpits, vault doors, cargo containers, etc); this effect does not stack.",
+    "_source": {
+      "repository": "massif-press/ows-data",
+      "revision": "6cfe7e88754ed01b1aaa05e8b5690a8ab22de6e0",
+      "pack": "Operation Winter Scar",
+      "version": "2.0.1",
+      "count": 7
+    }
+  },
+  {
+    "id": "mw_empakaai_alt_blackbeard_integrated",
+    "name": "Colossus Termo-Unguis",
+    "mount": "Superheavy",
+    "type": "Melee",
+    "effect": "The Empakaai’s COLOSSUS TERMO-UNGUIS can be used even while Jammed. <br/> Before rolling, you may force your target and any characters of your choice adjacent to it to make a Hull save or be pulled adjacent and automatically Grappled.",
+    "license_id": "",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "2d6"
+      },
+      {
+        "type": "Heat",
+        "val": 4
+      },
+      {
+        "type": "Burn",
+        "val": 3
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 4
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "_source": {
+      "repository": "massif-press/ssmr-data",
+      "revision": "63744092a8c28e265b5704f4e892ca81aea6cf09",
+      "pack": "Siren's Song, A Mountain's Remorse",
+      "version": "1.7.0",
+      "count": 1
+    }
+  },
+  {
+    "id": "mw_emperor_integrated",
+    "name": "Marathon Arc Bow",
+    "mount": "Main",
+    "type": "Launcher",
+    "on_attack": {
+      "detail": "Allied characters caught in the area are not attacked, but instead have any Overshield supercharged, increasing it by +4, but clearing all Overshield at the end of their next turn. If they have no Overshield, they instead gain Overshield 2."
+    },
+    "range": [
+      {
+        "type": "Line",
+        "val": 15
+      }
+    ],
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d6"
+      }
+    ],
+    "description": "“Directed Subjective Convergence Weapon, Pattern 3. Or as Visual calls it, the ‘Marathon Arc’. I suppose it is a better name. Imposing. Inaccurate but Visual has never been accurate. The Arc forces realignment along a superpositional plane, destabilizing targets without the correct pineal hash while imparting sympathetic lensing on those with the correct hash; a simple ‘weapon’ that emulates an Overmind’s corrective/imperative push.”",
+    "tags": [
+      {
+        "id": "tg_ap"
+      }
+    ],
+    "_source": {
+      "repository": "massif-press/ktb-data",
+      "revision": "df5118aafeb2e00a0f33c883ec5d88cf51fdd90c",
+      "pack": "Lancer KTB Data",
+      "version": "2.0.2",
+      "count": 4
+    }
+  },
+  {
+    "id": "mw_exo_brood_siblings_molt",
+    "name": "Brood-Sibling’s Molt",
+    "source": "EXOTIC",
+    "mount": "Main",
+    "type": "Melee",
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6+1"
+      }
+    ],
+    "effect": "1/round, this weapon deals +1d6 bonus damage to characters that are SHREDDED or STUNNED.",
+    "description": "Goodbye, old [friend/love]",
+    "tags": [
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "license_id": "",
+    "_source": {
+      "repository": "massif-press/wallflower-data",
+      "revision": "154e96adeab1a57c2c662f86fc7136ffdb4f2937",
+      "pack": "Lancer Wallflower Data",
+      "version": "2.1.0",
+      "count": 6
+    }
+  },
+  {
+    "id": "mw_exo_plasma_maul",
+    "name": "Plasma Maul",
+    "mount": "Heavy",
+    "source": "EXOTIC",
+    "type": "Melee",
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "3d6"
+      }
+    ],
+    "effect": "This weapon does not need to be reloaded on a miss.",
+    "description": "Popular among colonial militias, the plasma maul is a heavy but simple device. High-density magnetic plasma capacitors have a wide range of applications, from power storage through to construction and defense. In the case of the plasma maul, they are mounted in rows along a reinforced haft and set to discharge on contact, making this a devastating closequarters weapon limited only by its need to recharge between strikes. Early models featured ejectable capacitor banks, but contemporary versions are designed to draw power directly from a chassis’ reactor.",
+    "tags": [
+      {
+        "id": "tg_loading"
+      },
+      {
+        "id": "tg_overkill"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "license_id": "",
+    "_source": {
+      "repository": "massif-press/wallflower-data",
+      "revision": "154e96adeab1a57c2c662f86fc7136ffdb4f2937",
+      "pack": "Lancer Wallflower Data",
+      "version": "2.1.0",
+      "count": 6
+    }
+  },
+  {
+    "id": "mw_exo_steelpunch_heavy_needlebeam",
+    "name": "“Steelpunch” Heavy Needlebeam",
+    "source": "EXOTIC",
+    "mount": "Heavy",
+    "type": "Rifle",
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "4"
+      }
+    ],
+    "effect": "This weapon deals +1d6 bonus damage against targets with at least 1 Armor.",
+    "description": "The “steelpunch”, as it’s affectionately known, is a twin-beam directed-energy weapon developed by HUC engineers for use against the heavily reinforced hulls of remnant chassis and other hardened targets. The earliest models were derived from Second Committee–era mineral surveying lasers. An initial beam flash-vaporizes the target’s outer layer and the plasma bloom is instantly analyzed for material density and structural composition, following which the needlebeam fires a focused, highintensity pulsed beam tuned to defeat heavy armor. Performance against softer targets is significantly reduced, however, as excessive material ablation disrupts the secondary beam before an optimal effect can be achieved.",
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "license_id": "",
+    "_source": {
+      "repository": "massif-press/wallflower-data",
+      "revision": "154e96adeab1a57c2c662f86fc7136ffdb4f2937",
+      "pack": "Lancer Wallflower Data",
+      "version": "2.1.0",
+      "count": 6
+    }
+  },
+  {
+    "id": "mw_exo_sting_heavy_anti_armor_rifle",
+    "name": "“Sting” Heavy Anti-Armor Rifle",
+    "mount": "Superheavy",
+    "source": "EXOTIC",
+    "type": "Rifle",
+    "range": [
+      {
+        "type": "Range",
+        "val": 20
+      }
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "4d6"
+      }
+    ],
+    "on_attack": "If you consume LOCK ON, your attack ignores cover.",
+    "on_hit": "Create a Line 5 path from (but not including) your target, continuing in the same direction as the attack. Characters in this path take 5 Kinetic Damage.",
+    "description": "An obsolete chassis-grade anti-materiel/ anti-armor rifle dating back to the Hercynian Crisis, this particular design has not been in distribution for hundreds of years but finds continued use among contemporary Hercynian forces. Bulkier and more cumbersome than the current GMS T-3 anti-materiel rifle, this particular model lacks many of the refinements incorporated into later models and is meant to be employed with a dedicated spotter to provide targeting data. All the same, its heavy, highvelocity rounds remain extremely effective at defeating both armor and static defenses at extreme range.",
+    "tags": [
+      {
+        "id": "tg_loading"
+      },
+      {
+        "id": "tg_ordnance"
+      },
+      {
+        "id": "tg_reliable",
+        "val": 5
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "license_id": "",
+    "_source": {
+      "repository": "massif-press/wallflower-data",
+      "revision": "154e96adeab1a57c2c662f86fc7136ffdb4f2937",
+      "pack": "Lancer Wallflower Data",
+      "version": "2.1.0",
+      "count": 6
+    }
+  },
+  {
+    "id": "mw_ferrofluid_lance",
+    "name": "Ferrofluid Lance",
+    "mount": "Main",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 2
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_round",
+        "val": 1
+      }
+    ],
+    "source": "SSC",
+    "license": "White Witch",
+    "license_level": 1,
+    "on_hit": {
+      "detail": "1/round, you may force a character hit by this weapon to make a Hull save. On a failure, both you and your target are Immobilized and cannot be moved in any way. For the duration, the target always considers you within range for melee attacks. On any subsequent turn, you can end this effect as a protocol, knocking your target 4 spaces in any direction, or your target can end it by successfully hitting you with a ranged or melee attack. This condition can’t be removed any other way.",
+      "save": "hull",
+      "add_special": [
+        {
+          "attribute": "Ferrofluid Lance Immobilization",
+          "detail": "Both you and the attacker are Immobilized and cannot be moved in any way. For the duration, the target always considers you within range for melee attacks. They can end this effect by successfully hitting you with a ranged or melee attack or as a protocol on any subsequent turn, knocking you away 4 spaces in any direction."
+        }
+      ]
+    },
+    "actions": [
+      {
+        "name": "Ferrofluid Lance Fling",
+        "activation": "Protocol",
+        "frequency": "1/round",
+        "detail": "End the immobilization effect of the Ferrofluid Lance on both you and your target to knock them back 4 spaces in any direction."
+      }
+    ],
+    "description": "“To say we can pull this needle from ‘thin air’ is the best-fit phrase, but it’s not accurate. Not entirely. There’s no such thing as thin air, not in the way one means it when they use that phrase. ‘Agreeable atomic space’ – that’s what ‘thin air’ really is. A place where one could – if one could – coalesce utility from useless particulate mass with a thought. With a snap of our finger. Here, watch this –”",
+    "license_id": "mf_white_witch",
+    "_source": {
+      "repository": "massif-press/ktb-data",
+      "revision": "df5118aafeb2e00a0f33c883ec5d88cf51fdd90c",
+      "pack": "Lancer KTB Data",
+      "version": "2.0.2",
+      "count": 4
+    }
+  },
+  {
+    "id": "mw_fold_knife",
+    "name": "Fold Knife",
+    "mount": "Auxiliary",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_accurate"
+      }
+    ],
+    "source": "SSC",
+    "license": "Mourning Cloak",
+    "license_level": 1,
+    "on_crit": "You may teleport 2 spaces in any direction after the attack resolves.",
+    "description": ">//[Am I alone here?]<br>>//[[No. There is only an absence of you. It is very busy here, but you cannot see it]]<br>— DHIYED fragment tablet 1.3",
+    "license_id": "mf_mourning_cloak",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_fuel_rod_gun",
+    "name": "Fuel Rod Gun",
+    "mount": "Main",
+    "type": "CQB",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d3+2"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 3
+      },
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "license": "GMS",
+    "license_level": 0,
+    "talent_item": true,
+    "talent_id": "t_nuclear_cavalier",
+    "talent_rank": 3,
+    "on_attack": "Clear 4 heat.",
+    "description": "Gained from the \"Nuclear Cavalier\" Rank 3 Talent",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_fusion_rifle",
+    "name": "Fusion Rifle",
+    "mount": "Main",
+    "type": "Rifle",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1-6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 6
+      }
+    ],
+    "tags": [],
+    "source": "HORUS",
+    "license": "Kobold",
+    "license_level": 1,
+    "effect": "This weapon deals damage equal to its RANGE from the target (up to a maximum of 6 Energy Damage).",
+    "description": "Bootstrapped from powerful ore mining lasers, the Kobold’s simple fusion rifle is no less deadly for its humble origins. By burning through solid-state batteries to produce the necessary reaction, the rifle’s simple mechanism proved simple enough for untrained Ungratefuls to learn. As their tactics improved and Baronic forces were pushed back, the fusion rifle took on an iconic reputation and has become a symbol of resistance across the Baronies – often seen stenciled on walls and crossed on Ungrateful flags.",
+    "license_id": "mf_kobold",
+    "_source": {
+      "repository": "massif-press/long-rim-data",
+      "revision": "01a501330fb62a6ada8334206b36428205516e6b",
+      "pack": "Lancer Long Rim Data",
+      "version": "1.2.2",
+      "count": 11
+    }
+  },
+  {
+    "id": "mw_fusion_torch",
+    "name": "Fusion Torch",
+    "source": "EXOTIC",
+    "license": "",
+    "license_level": 0,
+    "mount": "Heavy",
+    "type": "CQB",
+    "description": "The FS-90 \"Rockhammer\" directed high-output mining beam is a heavy industrial energy cutter used to carve apart starship-grade hulls and toughened asteroids for mineral extraction, channeling a focused beam of superheated energy capable of effortlessly melting through even reinforced bulkheads. Repurposed by IPS-N as an offensive chassis-mounted weapon system, the fusion torch works just as well against enemy armor, and its effectiveness as a breaching tool is second to none. Operators often refer to the glowing slag deposits which frequently adorn their frames as \"war paint.\"",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "2d6+2"
+      }
+    ],
+    "range": [
+      {
+        "type": "Line",
+        "val": 5
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_overkill"
+      },
+      {
+        "id": "tg_inaccurate"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "on_attack": "This weapon automatically deals 30 AP energy damage to objects, cover, and terrain within its area, leaving behind clouds of molten debris in their place that linger until the end of your next turn. Characters other than you that begin their turn in these clouds or who enter them for the first time in a round take 1d6 energy damage. As long as you are at least partially within a cloud, you gain soft cover.",
+    "_source": {
+      "repository": "massif-press/ows-data",
+      "revision": "6cfe7e88754ed01b1aaa05e8b5690a8ab22de6e0",
+      "pack": "Operation Winter Scar",
+      "version": "2.0.1",
+      "count": 7
+    }
+  },
+  {
+    "id": "mw_gandiva_missiles",
+    "name": "Gandiva Missiles",
+    "mount": "Heavy",
+    "type": "Launcher",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d6+3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_accurate"
+      },
+      {
+        "id": "tg_seeking"
+      },
+      {
+        "id": "tg_smart"
+      }
+    ],
+    "source": "SSC",
+    "license": "Monarch",
+    "license_level": 2,
+    "description": "Gandiva missiles are a reliable mainstay from Smith-Shimano’s BELLA CIAO line. Like the heavier Pinaka, the Gandiva is equipped with jet-assisted midflight repositioning systems, enhancing target navigation in rapidly changing battlefield environments. The Gandiva’s delivery platform is administered by a hivemind COMP/CON drone AI, giving it the capacity to learn from each right-of-launch experience.",
+    "sp": 1,
+    "license_id": "mf_monarch",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_ghast_nexus",
+    "name": "Ghast Nexus",
+    "mount": "Heavy",
+    "type": "Nexus",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "1d6+3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_smart"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Hydra",
+    "license_level": 2,
+    "effect": "This weapon may be used to attack as normal, or deployed as a Drone",
+    "deployables": [
+      {
+        "name": "Ghast Drone",
+        "type": "Drone",
+        "activation": "Free",
+        "recall": "Quick",
+        "redeploy": "Quick",
+        "size": 0.5,
+        "hp": 5,
+        "armor": 2,
+        "edef": 10,
+        "evasion": 10,
+        "detail": "This Ghast nexus can be deployed to a free space within Sensors and line of sight as a free action, where it becomes a stationary, hovering Drone. Once deployed, you may still use it for Skirmish and Barrage attacks as though it is still a weapon, but with line of sight and Range traced from its location.<br>You may recall or redeploy the Ghast nexus as a quick action. Until recalled or destroyed, it remains deployed until the end of the scene. If destroyed, it follows the rules for destroyed Drones and can’t be used until repaired."
+      }
+    ],
+    "description": "The Ghast is an up-armored, up-armed version of the smaller Ghoul drone; Ghast drones boast an upgraded flight system capable of wielding mech-tier weapons within optimum parameters, and can operate independently from their host chassis or as an integrated weapon. In Hydras, Ghast drones generally act as thoracic segments, providing armor to core systems: powerplant, cockpit, NHP caskets, etc.",
+    "license_id": "mf_hydra",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_ghoul_nexus",
+    "name": "Ghoul Nexus",
+    "mount": "Main",
+    "type": "Nexus",
+    "damage": [
+      {
+        "type": "Variable",
+        "val": "1d3+2"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_smart"
+      },
+      {
+        "id": "tg_set_damage_type"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Hydra",
+    "license_level": 1,
+    "on_attack": "Choose this weapon’s damage type.",
+    "description": "Ghoul nexuses command some of the largest viable drones in modern combat. These drones are slightly smaller than an average human—metal cylinders bristling with hardpoints suitable for most infantry-level anti-mech weapons. Propelled by VTOL/hover-capable jet systems, Ghoul drones are fearsome, all-theater autonomous units that are difficult to track and take down.",
+    "license_id": "mf_hydra",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_gravity_gun",
+    "name": "Gravity Gun",
+    "no_mods": true,
+    "no_core_bonus": true,
+    "mount": "Heavy",
+    "type": "Rifle",
+    "range": [
+      {
+        "type": "Range",
+        "val": 8
+      },
+      {
+        "type": "Blast",
+        "val": 3
+      }
+    ],
+    "source": "HA",
+    "license": "Iskander",
+    "license_level": 2,
+    "on_attack": {
+      "detail": "Characters within the affected area must succeed on a Hull save or take 1d6 energy damage and be pulled as close to the center of the blast possible. This weapon cannot be modified or benefit from core bonuses.",
+      "damage": [
+        {
+          "type": "Energy",
+          "val": "1d6",
+          "aoe": true,
+          "save": "hull"
+        }
+      ]
+    },
+    "description": "“The complex negotiations of gravity and time, shattered in an instant by a machine that can pluck waves like a player strums the strings of a guitar.<br>We’ve weaponized the force that holds all things in its embrace. What could go wrong?”",
+    "license_id": "mf_iskander",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_hammer_u_rpl",
+    "name": "Hammer U-RPL",
+    "mount": "Heavy",
+    "type": "Launcher",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "2d6+3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_inaccurate"
+      },
+      {
+        "id": "tg_arcing"
+      },
+      {
+        "id": "tg_knockback",
+        "val": 2
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Caliban",
+    "license_level": 1,
+    "effect": "",
+    "description": "The Hammer Universal Rotary Projectile Launcher accepts any projectile or weapons system that fits the IPS-N Universal Cartridge System. Most common is the conventional airburst shell – a fragmentation system designed to operate in all theaters, oxygenated or not – a ferocious weapon in the compact halls, safe rooms, and bolt chambers of capital ships and stations.",
+    "license_id": "mf_caliban",
+    "_source": {
+      "repository": "massif-press/long-rim-data",
+      "revision": "01a501330fb62a6ada8334206b36428205516e6b",
+      "pack": "Lancer Long Rim Data",
+      "version": "1.2.2",
+      "count": 11
+    }
+  },
+  {
+    "id": "mw_hand_cannon",
+    "name": "Hand Cannon",
+    "mount": "Auxiliary",
+    "type": "CQB",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      },
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_loading"
+      },
+      {
+        "id": "tg_reliable",
+        "val": 1
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Raleigh",
+    "license_level": 1,
+    "description": "The IPS-N hand cannon is a licensed version of GMS’s Type-I Pistol, adapted for a much heavier caliber. This modification requires the belt-fed system of the GMS build to be swapped for a cylinder or magazine-based system, depending on the specific model of hand cannon.",
+    "license_id": "mf_raleigh",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_heavy_charged_blade",
+    "name": "Heavy Charged Blade",
+    "mount": "Heavy",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d6+3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_ap"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-II (T-2) line displays GMS’s proprietary “charged” melee weapons and energy weapons. T-2 charged melee weapons are structurally similar to GMS’s T-1 melee weapons, though built with different materials to tolerate the intense heat generated by their projected plasma sheaths. These sheaths can be toggled on or off, depending on the needs of the pilot. GMS’s T-2 energy weapons, like their T-1 kinetics, are sturdy tools with predictable power scaling, minimal particle scattering, and consistent performance ranges. They feature universal ports allowing them to accept a variety of power sources, from hardline cabling through to “magazine” style power packs",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_heavy_machine_gun",
+    "name": "Heavy Machine Gun",
+    "mount": "Heavy",
+    "type": "Cannon",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "2d6+4"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 8
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_inaccurate"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-I (T-1) line is defined by powerful, reliable, and conventional-kinetic ranged and melee weapons, including the GMS assault rifle, heavy machine gun, shotgun, pistol, and various light and heavy blades. Reliable galactic standards, the GMS T-1 line is the most widely used mech-scale line of weaponry across the galaxy. Echoing the Everest’s design notes, T-1 weapons are simply designed, with few (if any) moving parts, intended to be used in or adaptable to any environment.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_heavy_melee_weapon",
+    "name": "Heavy Melee Weapon",
+    "mount": "Heavy",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "2d6+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-I (T-1) line is defined by powerful, reliable, and conventional-kinetic ranged and melee weapons, including the GMS assault rifle, heavy machine gun, shotgun, pistol, and various light and heavy blades. Reliable galactic standards, the GMS T-1 line is the most widely used mech-scale line of weaponry across the galaxy. Echoing the Everest’s design notes, T-1 weapons are simply designed, with few (if any) moving parts, intended to be used in or adaptable to any environment.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_hhs_155_cannibal",
+    "name": "HHS-155 CANNIBAL",
+    "mount": "Heavy",
+    "type": "CQB",
+    "tags": [
+      {
+        "id": "tg_loading"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Caliban",
+    "license_level": 3,
+    "effect": "You can fire this heavy shotgun twice before it needs to be reloaded. Alternatively, you may fire with both barrels at once, receiving +1 Difficulty, increasing its damage to 3d6+4 Kinetic and its KNOCKBACK to 4, but requiring it to be reloaded as usual. When this weapon is reloaded, you may choose to deal 5 Kinetic Damage to an adjacent character from the force of the ejecting shells.",
+    "profiles": [
+      {
+        "name": "Single Barrel",
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "2d6+4"
+          }
+        ],
+        "range": [
+          {
+            "type": "Range",
+            "val": 3
+          },
+          {
+            "type": "Threat",
+            "val": 3
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_knockback",
+            "val": 2
+          },
+          {
+            "id": "tg_inaccurate"
+          }
+        ]
+      },
+      {
+        "name": "Both Barrels",
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "3d6+4"
+          }
+        ],
+        "range": [
+          {
+            "type": "Range",
+            "val": 3
+          },
+          {
+            "type": "Threat",
+            "val": 3
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_knockback",
+            "val": 4
+          },
+          {
+            "id": "tg_inaccurate"
+          }
+        ],
+        "effect": "Fire both barrels at once, causing the weapon to be fired with +1 Difficulty and requiring a reload as normal."
+      }
+    ],
+    "description": "The IPS-N Heavy Howitzer-Shotgun 155 “Cannibal” is a large, breech-loaded, over-under cannon chambered to fire shells, shot, and sabots. This is the higher-powered version of the HHS-075, designed to phase out the “Daisy Cutter” by providing comparable stopping power in a format that can be more easily supplied to armies in the field. The Cannibal should be used with caution around mixed units of friendlies, as its ejection action clears the weapon’s barrels of spent cartridges with enough velocity to decapitate unarmored personnel.",
+    "license_id": "mf_caliban",
+    "_source": {
+      "repository": "massif-press/long-rim-data",
+      "revision": "01a501330fb62a6ada8334206b36428205516e6b",
+      "pack": "Lancer Long Rim Data",
+      "version": "1.2.2",
+      "count": 11
+    }
+  },
+  {
+    "id": "mw_howitzer",
+    "name": "Howitzer",
+    "mount": "Heavy",
+    "type": "Cannon",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "2d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 20
+      },
+      {
+        "type": "Blast",
+        "val": 2
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_arcing"
+      },
+      {
+        "id": "tg_inaccurate"
+      },
+      {
+        "id": "tg_loading"
+      },
+      {
+        "id": "tg_ordnance"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-III (T-3) line is made up of heavy weapons, ordnance, and other exotic, specialized, or massive weapons. A broad classification, the T-3 range includes conventional-kinetic anti-materiel rifles, super-rapid cycling pulse rifles, missile racks, cannons, and drone nexuses – “hive”style launchers that serve as miniature factory, hangar, and deployment systems for portable drones. The classification also includes the fearsome “segment knife”, a system that uses flash-printing to produce disposable edged weapons in a vicinity around the user.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_hurricane_cluster_projector",
+    "name": "Hurricane Cluster Projector",
+    "mount": "Superheavy",
+    "type": "Cannon",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "1d6+6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      },
+      {
+        "type": "Blast",
+        "val": 2
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_smart"
+      },
+      {
+        "id": "tg_seeking"
+      },
+      {
+        "id": "tg_ordnance"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "This oversized, chassis-mounted artillery platform is capable of unleashing a devastating barrage. With a short maximum range for a weapon of its kind, it is nevertheless capable of saturating a targeted area in a harrowing hail of intelligent self-correcting cluster munitions. It is currently carried in the “Storm” line of superheavy equipment.",
+    "license_id": "",
+    "_source": {
+      "repository": "massif-press/dustgrave-data",
+      "revision": "2f14289134a13561e9c59af9f250eaa17663cfef",
+      "pack": "LANCER: Dustgrave",
+      "version": "2.0.3",
+      "count": 7
+    }
+  },
+  {
+    "id": "mw_impact_lance",
+    "name": "Impact Lance",
+    "mount": "Main",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d6",
+        "aoe": true
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Vlad",
+    "license_level": 1,
+    "on_attack": "You also attack all characters in a Line between you and your target. You take 1 heat for each target past the first.",
+    "description": "The impact lance is a mil-spec variant of a common mining tool: the single-use chemical survey laser. IPS-N’s military variant mounts a series of impact lances on a mech’s brachial or thoracic carriages, leaving its manipulators free to field other weapons and systems. It can be wired directly into a chassis’ core, or charged with disposable chemical batteries.<br>The lance array fires for a microsecond, burning through its stored charge to produce an intense burst of light that stabs out in a tight, pulsed beam capable of searing through meters of hardened bulkhead.",
+    "license_id": "mf_vlad",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_impaler_nailgun",
+    "name": "Impaler Nailgun",
+    "mount": "Main",
+    "type": "CQB",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      },
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_heat_self",
+        "val": 1
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Vlad",
+    "license_level": 2,
+    "on_hit": {
+      "detail": "Targets must succeed on a Hull save or become Immobilized until the end of their next turn.",
+      "add_status": [
+        {
+          "id": "immobilized",
+          "duration": "next_turn_end_target",
+          "save": "hull"
+        }
+      ]
+    },
+    "description": "The Impaler’s noncombustible, sabot-jacketed two-stage macroflechettes can pierce even the heaviest armor. Once catapulted from its launcher, the sabot disengages on approach to its target and triggers a second stage – internal propulsion drives the macroflechette forward with incredible velocity. Over-penetration is certain against soft targets; IPS-N advises firing this weapon only when the area behind the target is clear of allies or noncombatants.",
+    "license_id": "mf_vlad",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_integrated_shock_claws",
+    "name": "Shock Claws",
+    "mount": "Superheavy",
+    "type": "Melee",
+    "profiles": [
+      {
+        "name": "Shock Claws",
+        "range": [
+          {
+            "type": "Threat",
+            "val": 1
+          }
+        ],
+        "damage": [
+          {
+            "type": "Energy",
+            "val": "3d6+6"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_overkill"
+          }
+        ],
+        "effect": "This weapon may only be used during the Go Loud core power. This weapon can't be used to attack in the same turn as another Heavy or Superheavy weapon.",
+        "on_attack": "You may deal 1d6 AP energy damage to a different character of your choice within Range 3 of the target."
+      },
+      {
+        "name": "Damaged",
+        "range": [
+          {
+            "type": "Threat",
+            "val": 2
+          }
+        ],
+        "damage": [
+          {
+            "type": "Energy",
+            "val": "3d6+6"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_overkill"
+          }
+        ],
+        "effect": "This weapon may only be used during the Go Loud core power. The first time in a scene an allied Mech character within Sensors takes structure damage before Going Loud, this profile replaces the default Shock Claws profile. This weapon can't be used to attack in the same turn as another Heavy or Superheavy weapon.",
+        "on_attack": "You may deal 1d6 AP energy damage to a different character of your choice within Range 3 of the target."
+      },
+      {
+        "name": "Ruined",
+        "range": [
+          {
+            "type": "Threat",
+            "val": 2
+          }
+        ],
+        "damage": [
+          {
+            "type": "Energy",
+            "val": "4d6+6"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_overkill"
+          }
+        ],
+        "effect": "This weapon may only be used during the Go Loud core power. If you Go Loud after allied Mech characters within Sensors take structure damage twice or more during the scene, an allied Mech character is destroyed, or while at 2 structure or less, this profile replaces the default Shock Claws profile. This weapon can't be used to attack in the same turn as another Heavy or Superheavy weapon.",
+        "on_attack": "You may deal 1d6 AP energy damage to a different character of your choice within Range 3 of the target."
+      }
+    ],
+    "_source": {
+      "repository": "massif-press/ows-data",
+      "revision": "6cfe7e88754ed01b1aaa05e8b5690a8ab22de6e0",
+      "pack": "Operation Winter Scar",
+      "version": "2.0.1",
+      "count": 7
+    }
+  },
+  {
+    "id": "mw_kinetic_hammer",
+    "name": "Kinetic Hammer",
+    "mount": "Heavy",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "2d6+2"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_reliable",
+        "val": 4
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Raleigh",
+    "license_level": 3,
+    "description": "A kinetic hammer is a simple tool, but a brutal one. Made up of a supermassive head fused to a long haft, the hammer carries enough force to create massively traumatic pressure waves upon landing a successful blow.",
+    "license_id": "mf_raleigh",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_krakatoa_thermobaric_flamethrower",
+    "name": "Krakatoa Thermobaric Flamethrower",
+    "mount": "Heavy",
+    "type": "CQB",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": 1
+      },
+      {
+        "type": "Burn",
+        "val": 4
+      }
+    ],
+    "range": [
+      {
+        "type": "Cone",
+        "val": 5
+      }
+    ],
+    "source": "HA",
+    "license": "Genghis",
+    "license_level": 1,
+    "description": "Between the thick arboreal environment of Hercynia, the swarm tactics of the Egregorians, and the ineffectual performance of slug ammunition, the need for wide-effect weapons was apparent. GMS quick developed the Krakatoa – a thermobaric flamethrower – and disseminated it to affiliates. The Krakatoa was quickly adopted by Union’s Marine Expeditionary Forces, seeing heavy use in the depths of the Hercynian continental jungles thanks to its stability, reliability, and stopping power.<br>Later reworked and adopted by the Armory following the resolution of the Hercynian Crisis, the Krakatoa has become a popular tool for the creation of area-of-denial firebreaks.",
+    "license_id": "mf_genghis",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_kraul_rifle",
+    "name": "Kraul Rifle",
+    "mount": "Main",
+    "type": "CQB",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 8
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_inaccurate"
+      }
+    ],
+    "source": "SSC",
+    "license": "Atlas",
+    "license_level": 1,
+    "on_hit": "your target is impaled by this weapon’s harpoon-like projectile. Any time after your target takes any action or movement during their next turn, you can reel in the line and boost as a reaction, moving toward that target by the most direct route possible. They must then pass a HULL save or be knocked PRONE; succeed or fail, this effect ends. The line snaps if your target teleports.",
+    "description": "Hunting the Vast — the titanic megafauna of Sparr — is a dangerous, profitable venture for the Sparri people. Skins, bones, meat, and other trophies from their bodies can create months – or even years, in the case of especially old, grand, or unique beasts – of prosperity for the hunters and their kin. These popular long rifles, refined to SSC standards, are rugged and durable, perfect for dragging down the great creatures and their attendants.",
+    "license_id": "mf_atlas",
+    "_source": {
+      "repository": "massif-press/long-rim-data",
+      "revision": "01a501330fb62a6ada8334206b36428205516e6b",
+      "pack": "Lancer Long Rim Data",
+      "version": "1.2.2",
+      "count": 11
+    }
+  },
+  {
+    "id": "mw_lancaster_integrated",
+    "name": "Latch Drone",
+    "mount": "Main",
+    "type": "Launcher",
+    "range": [
+      {
+        "type": "Range",
+        "val": 8
+      }
+    ],
+    "effect": "This weapon can’t make normal attacks. Instead, choose an allied mech within Range and line of sight and make a ranged attack against Evasion 8. On a hit, either you or your target may spend 1 Repair to restore half your target’s HP.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_legion_nexus",
+    "name": "Legion Nexus",
+    "source": "HA",
+    "license": "Gilgamesh",
+    "license_level": 3,
+    "mount": "Superheavy",
+    "sp": 2,
+    "type": "Nexus",
+    "description": "The PRAETORIAN combat subaltern is one of the Armory's latest and most advanced models, designed for shock assault, seize-and-hold, and combined arms doctrines. Utilizing a tiered hierarchy/command structure allowing them to operate at levels ranging from individual fire teams to brigade strength under local comp/con or NHP command, a squadron of PRAETORIAN subalterns can also be seconded to pilots under local nexus node control, and one or more squadrons are often assigned to legionnaire units during combat operations to provide integrated support.",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "3d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_smart"
+      },
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "effect": "1/round, after attacking with this weapon, you may expend a charge as a free action to task a team of subalterns to operate independently from the main unit. This counts as a Drone deployed in a free space adjacent to you. You may attack with this weapon without expending or requiring charges, and this weapon can be destroyed (due to critical damage or other effects) even if it has no charges remaining.",
+    "deployables": [
+      {
+        "name": "Legion Drone",
+        "type": "Drone",
+        "detail": "As a protocol, you may move each deployed legion drone you control up to 3 spaces and order each of them to perform one of the following commands:<ul><li>Suppression Protocols: Choose a hostile character within Range 5 of the drone. Your attacks with the legion nexus against them gain +1 Accuracy until the end of their next turn. This effect does not stack. That character must also pass an Agility save or become Impaired until the end of their next turn.</li><li>Assault Position: A hostile character adjacent to the drone must pass a Hull save or be knocked back 1 space and be knocked Prone. Until the start of your next turn, the drone counts as Size 1 and adjacent allied characters can use it for hard cover.</li></ul>For each deployed legion drone you control, the legion nexus deals +2 damage on hit to a maximum of +6. Legion drones cannot be recalled and expire at the end of the scene.",
+        "size": 0.5,
+        "instances": 1,
+        "activation": "Free",
+        "cost": 1,
+        "armor": 1,
+        "hp": 5,
+        "evasion": 10,
+        "edef": 10
+      }
+    ],
+    "_source": {
+      "repository": "massif-press/ows-data",
+      "revision": "6cfe7e88754ed01b1aaa05e8b5690a8ab22de6e0",
+      "pack": "Operation Winter Scar",
+      "version": "2.0.1",
+      "count": 7
+    }
+  },
+  {
+    "id": "mw_legionnaire_battle_rifle",
+    "name": "Legionnaire Battle Rifle",
+    "source": "HA",
+    "license": "Gilgamesh",
+    "license_level": 1,
+    "mount": "Heavy",
+    "type": "Rifle",
+    "description": "Harrison Armory's primary model Legionnaire heavy battle rifle is a mainstay of both regular and auxiliary Armory forces regardless of theater or world of origin, standardizing logistics and streamlining integration of foreign and local assets. Chambered in a high-caliber round, the weapon is both inexpensive to print and easy to operate despite its size, and its robust design allows for sustained volumes of both precision and saturation fire even across extended engagements. Legionnaire pilots are rigorously trained in fire discipline, but enthusiastic recruits are still known to make up for a lack of experience with an excess of ammunition.",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6+3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 3
+      }
+    ],
+    "effect": "You may attack with this weapon without expending or requiring charges, and this weapon can be destroyed (due to critical damage or other effects) even if it has no charges remaining.",
+    "on_attack": "You may expend up to 3 charges. For each charge expended you may either gain +2 Reliable for the attack or, on hit, push the target character 1 space in any direction.",
+    "_source": {
+      "repository": "massif-press/ows-data",
+      "revision": "6cfe7e88754ed01b1aaa05e8b5690a8ab22de6e0",
+      "pack": "Operation Winter Scar",
+      "version": "2.0.1",
+      "count": 7
+    }
+  },
+  {
+    "id": "mw_leviathan_heavy_assault_cannon",
+    "name": "Leviathan Heavy Assault Cannon",
+    "mount": "Superheavy",
+    "type": "Cannon",
+    "source": "IPS-N",
+    "license": "Drake",
+    "license_level": 3,
+    "profiles": [
+      {
+        "name": "Standard",
+        "skirmish": true,
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "1d6"
+          }
+        ],
+        "range": [
+          {
+            "type": "Range",
+            "val": 8
+          }
+        ],
+        "effect": "Unlike other Superheavy weapons, the Leviathan can be used with Skirmish. You can spin up this weapon’s barrels as a quick action.",
+        "actions": [
+          {
+            "name": "Spin Up Leviathan",
+            "activation": "Quick",
+            "detail": "Spin up the barrels of the Leviathan Heavy Assault Cannon, Slowing your mech and allowing use of its \"Spin-Up Mode\" profile."
+          }
+        ]
+      },
+      {
+        "name": "Spin-Up Mode",
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "4d6+4"
+          }
+        ],
+        "range": [
+          {
+            "type": "Range",
+            "val": 8
+          }
+        ],
+        "effect": "While spinning, you are Slowed and can no longer use the Leviathan with Skirmish.<br>You can cease this effect as a protocol.",
+        "actions": [
+          {
+            "name": "Cease Spin-Up",
+            "activation": "Protocol",
+            "detail": "End the Leviathan Heavy Assault Cannon's \"Spin-Up Mode\", ending the Slowed condition and allowing the Leviathan to be used with its \"Standard\" profile."
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 5
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 2
+          }
+        ]
+      }
+    ],
+    "description": "The Leviathan Heavy Assault Cannon (HAC) is a massive, multi-barrel rotary cannon fed by an external reservoir, usually dorsally mounted on the chassis carrying it. Unmodified, the Leviathan should only be fired within the recommended burst timing specifications to prevent percussive trauma to joints and pilots.<br>In partnership with Harrison Armory’s Think Tank, IPS-N is currently investigating remote solutions for the cannon’s ammunition consumption demands.",
+    "license_id": "mf_drake",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_magnetic_cannon",
+    "name": "Magnetic Cannon",
+    "mount": "Main",
+    "type": "Cannon",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d3+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Line",
+        "val": 8
+      }
+    ],
+    "source": "SSC",
+    "license": "Black Witch",
+    "license_level": 1,
+    "on_hit": {
+      "detail": "All characters within the affected area must succeed on a Hull save or be pulled 1d3+1 spaces toward you, or as close as possible.",
+      "save": {
+        "stat": "hull",
+        "aoe": true
+      }
+    },
+    "description": "SSC’s magnetic cannon is a first from the Exotic Materials Group: an aperture-focused electromagnetic projection beam that uses intense pulses of magnetic energy to disrupt and damage hardware. Targets caught in the beam of a magnetic cannon suffer additional damage to their software as massive systemic stress is inflicted on sensitive components.",
+    "license_id": "mf_black_witch",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_mimic_gun",
+    "name": "Mimic Gun",
+    "mount": "Heavy",
+    "type": "???",
+    "no_mods": true,
+    "no_core_bonus": true,
+    "damage": [
+      {
+        "override": true,
+        "type": "Kinetic",
+        "val": "???"
+      }
+    ],
+    "range": [
+      {
+        "override": true,
+        "type": "Range",
+        "val": "???"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Pegasus",
+    "license_level": 2,
+    "effect": "This horrifying weapon has no basic form; it constantly contorts itself into different shapes, mimicking the weapons of other combatants. It counts as all ranged weapon types simultaneously (e.g., CQB, Rifle, etc.), but it can’t take Mods or benefit from core bonuses, although it still benefits from talents as normal.<br>At the start of combat, roll 3d20 and note the results in order: X, Y, and Z. X is its starting base Range (before modifications from talents). At the start of each of your turns after the first, the mimic gun cycles to the next result, taking that as its base Range. After Z, it cycles back to X.<br>The mimic gun does kinetic equal to 1 + half of its current base Range.<br>You may provoke the mimic gun as a full action, rolling a new set of 3d20.",
+    "actions": [
+      {
+        "name": "Provoke Mimic Gun",
+        "activation": "Full",
+        "detail": "Roll a new set of 3d20 to set the Mimic Gun's values."
+      }
+    ],
+    "description": "This is not a gun.",
+    "license_id": "mf_pegasus",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_missile_rack",
+    "name": "Missile Rack",
+    "mount": "Auxiliary",
+    "type": "Launcher",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "1d3+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      },
+      {
+        "type": "Blast",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_loading"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-III (T-3) line is made up of heavy weapons, ordnance, and other exotic, specialized, or massive weapons. A broad classification, the T-3 range includes conventional-kinetic anti-materiel rifles, super-rapid cycling pulse rifles, missile racks, cannons, and drone nexuses – “hive”style launchers that serve as miniature factory, hangar, and deployment systems for portable drones. The classification also includes the fearsome “segment knife”, a system that uses flash-printing to produce disposable edged weapons in a vicinity around the user.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_mortar",
+    "name": "Mortar",
+    "mount": "Main",
+    "type": "Cannon",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "1d6+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      },
+      {
+        "type": "Blast",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_arcing"
+      },
+      {
+        "id": "tg_inaccurate"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-III (T-3) line is made up of heavy weapons, ordnance, and other exotic, specialized, or massive weapons. A broad classification, the T-3 range includes conventional-kinetic anti-materiel rifles, super-rapid cycling pulse rifles, missile racks, cannons, and drone nexuses – “hive”style launchers that serve as miniature factory, hangar, and deployment systems for portable drones. The classification also includes the fearsome “segment knife”, a system that uses flash-printing to produce disposable edged weapons in a vicinity around the user.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_nanobot_whip",
+    "name": "Nanobot Whip",
+    "mount": "Heavy",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "2d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_smart"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Balor",
+    "license_level": 3,
+    "on_crit": "Pull your target to a free space adjacent to you, or as close as possible.",
+    "description": "Using swarm-coding and legion directives, HORUS collectivists created a framework to organize a swarm of nanites into a whip-like weapon. Nanobot whips can retract into their base blister for stowing, detach in melee combat to restrain nearby enemies, and return to their base unit when summoned.",
+    "sp": 2,
+    "license_id": "mf_balor",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_nanocarbon_sword",
+    "name": "Nanocarbon Sword",
+    "mount": "Heavy",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6+4"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 2
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_reliable",
+        "val": 3
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Blackbeard",
+    "license_level": 2,
+    "description": "IPS-N’s nanocarbon sword is a new spin on an old classic. Embedded nanosensors along the blade capture a full spectrum of data and transfer it to omninet storage banks for after-action review. Meanwhile, onboard software interprets the live feedback and adjusts the molecular composition of the blade edge in real time.",
+    "license_id": "mf_blackbeard",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_nexus_hunter_killer",
+    "name": "Nexus (Hunter-Killer)",
+    "mount": "Main",
+    "type": "Nexus",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_smart"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-III (T-3) line is made up of heavy weapons, ordnance, and other exotic, specialized, or massive weapons. A broad classification, the T-3 range includes conventional-kinetic anti-materiel rifles, super-rapid cycling pulse rifles, missile racks, cannons, and drone nexuses – “hive”style launchers that serve as miniature factory, hangar, and deployment systems for portable drones. The classification also includes the fearsome “segment knife”, a system that uses flash-printing to produce disposable edged weapons in a vicinity around the user.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_nexus_light",
+    "name": "Nexus (Light)",
+    "mount": "Auxiliary",
+    "type": "Nexus",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_smart"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-III (T-3) line is made up of heavy weapons, ordnance, and other exotic, specialized, or massive weapons. A broad classification, the T-3 range includes conventional-kinetic anti-materiel rifles, super-rapid cycling pulse rifles, missile racks, cannons, and drone nexuses – “hive”style launchers that serve as miniature factory, hangar, and deployment systems for portable drones. The classification also includes the fearsome “segment knife”, a system that uses flash-printing to produce disposable edged weapons in a vicinity around the user.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_oracle_lmg_i",
+    "name": "Oracle LMG-I",
+    "mount": "Auxiliary",
+    "type": "Rifle",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_accurate"
+      },
+      {
+        "id": "tg_arcing"
+      }
+    ],
+    "source": "SSC",
+    "license": "Swallowtail",
+    "license_level": 2,
+    "description": "The Oracle Indirect Light Machine Gun (designated O/LMG-I) packs a subsentient, high-volume DOWNPOUR static quad-barrel system into a single cylinder typically installed on the dorsal panel of a chassis. Paired with a firing system, the Oracle is capable of directing persistent defilade-ignorant kinetic fire at targets.",
+    "sp": 1,
+    "license_id": "mf_swallowtail",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_pinaka_missiles",
+    "name": "Pinaka Missiles",
+    "mount": "Superheavy",
+    "type": "Launcher",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "2d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 20
+      },
+      {
+        "type": "Blast",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_arcing"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "source": "SSC",
+    "license": "Monarch",
+    "license_level": 3,
+    "effect": "Attacks with this weapon create up to two blast 1 areas, which cannot overlap.<br>You may also delay the impact of attacks made with this weapon. Choose the target area(s), which become visible to all characters: the missiles land at the end of the next round, after all characters have acted, and deal 3d6 explosive damage instead of 2d6, but you become Slowed until the end of your next turn.",
+    "description": "Pinaka missiles are massive, two-stage missiles typically mounted along a mech’s spine or carried, disassembled, to be launched from a brachial mount. The Pinaka was originally adapted from ship-to-ship missiles; as such, their second stage uses jet-assist repositioning for midflight orientation.",
+    "license_id": "mf_monarch",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_pistol",
+    "name": "Pistol",
+    "mount": "Auxiliary",
+    "type": "CQB",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      },
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_reliable",
+        "val": 1
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-I (T-1) line is defined by powerful, reliable, and conventional-kinetic ranged and melee weapons, including the GMS assault rifle, heavy machine gun, shotgun, pistol, and various light and heavy blades. Reliable galactic standards, the GMS T-1 line is the most widely used mech-scale line of weaponry across the galaxy. Echoing the Everest’s design notes, T-1 weapons are simply designed, with few (if any) moving parts, intended to be used in or adaptable to any environment.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_plasma_thrower",
+    "name": "Plasma Thrower",
+    "mount": "Superheavy",
+    "type": "CQB",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d6+2"
+      },
+      {
+        "type": "Burn",
+        "val": 6
+      }
+    ],
+    "range": [
+      {
+        "type": "Cone",
+        "val": 7
+      },
+      {
+        "type": "Line",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_heat_self",
+        "val": 4
+      }
+    ],
+    "source": "HA",
+    "license": "Genghis",
+    "license_level": 3,
+    "effect": "Can be fired as Cone 7 <i>or</i> Line 10",
+    "on_attack": "White-hot flames continue to burn in 3 free spaces of your choice within the affected area, lasting for the rest of the scene. When characters start their turn in one of these spaces or enter one for the first time in a round, they take 1d6 energy damage.",
+    "description": "The plasma thrower emerged too late in the Hercynian Crisis to see widespread use in the field. The scarce data gathered from the MEF squadrons that used it suggest that plasma throwers would have had a tremendous impact on the outcomes of several major battles that occurred during the bloodiest phase of the Crisis.",
+    "license_id": "mf_genghis",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_power_knuckles",
+    "name": "Power Knuckles",
+    "mount": "Auxiliary",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "1d3+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Nelson",
+    "license_level": 3,
+    "on_crit": {
+      "detail": "Your target must succeed on a Hull save or be knocked Prone.",
+      "add_status": [
+        {
+          "id": "prone",
+          "duration": "next_turn_end_target",
+          "save": "hull"
+        }
+      ]
+    },
+    "description": "IPS-N’s line of power knuckles are another popular purchase for pilots who prefer to fight up close. Taking the form of anything from shaped studs to hyperdense knuckles, or a series of magnetically accelerated micro-rams, power knuckles amplify the already incredible hitting power of a mech.",
+    "license_id": "mf_nelson",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_prototype_1",
+    "name": "Prototype Weapon I",
+    "mount": "Main",
+    "type": "Special",
+    "damage": [
+      {
+        "type": "Variable",
+        "val": "1d6+2"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      },
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": "1d6+2"
+      },
+      {
+        "id": "tg_overkill"
+      },
+      {
+        "id": "tg_set_max_uses"
+      },
+      {
+        "id": "tg_set_damage_type"
+      }
+    ],
+    "license": "GMS",
+    "license_level": 0,
+    "talent_item": true,
+    "talent_id": "t_engineer",
+    "talent_rank": 1,
+    "effect": "This weapon is an experimental prototype, customized according to your specific requirements.<br>When you install it, or during a Full Repair, you may choose a new weapon type, damage type, and either Threat 1 (melee) or Range 10 (all other types). Additionally, each time you perform a Full Repair, reroll 1d6+2 to determine this weapon’s Limited uses.",
+    "description": "Gained from the <i>\"Engineer\" Rank I</i> Talent",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_prototype_2",
+    "name": "Prototype Weapon II",
+    "mount": "Main",
+    "type": "Special",
+    "damage": [
+      {
+        "type": "Variable",
+        "val": "1d6+2"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      },
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": "1d6+2"
+      },
+      {
+        "id": "tg_overkill"
+      },
+      {
+        "id": "tg_set_max_uses"
+      },
+      {
+        "id": "tg_set_damage_type"
+      }
+    ],
+    "license": "GMS",
+    "license_level": 0,
+    "talent_item": true,
+    "talent_id": "t_engineer",
+    "talent_rank": 2,
+    "effect": "This weapon is an experimental prototype, customized according to your specific requirements.<br>When you install it, or during a Full Repair, you may choose a new weapon type, damage type, and either Threat 1 (melee) or Range 10 (all other types). Additionally, each time you perform a Full Repair, reroll 1d6+2 to determine this weapon’s Limited uses and choose two:<ul><li><b>Tweaked Optics:</b> Your prototype weapon always gains +1 Accuracy on attacks.</li><li><b>Tweaked Computer:</b> Your prototype weapon is Smart.</li><li><b>Stripped reactor shielding:</b> Each time you attack with your prototype weapon, you may choose – at the cost of 2 Heat – to attack with one of the following options, depending on its weapon type:<ul><li><b>Ranged weapon:</b> Cone 3, Line 5, or [Blast 1, Range 10].</li><li><b>Melee weapon:</b> Burst 1.</li></ul></li></ul>",
+    "description": "Gained from the <i>\"Engineer\" Rank II</i> Talent",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_prototype_3",
+    "name": "Prototype Weapon III",
+    "mount": "Main",
+    "type": "Special",
+    "damage": [
+      {
+        "type": "Variable",
+        "val": "1d6+4"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      },
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": "2d6"
+      },
+      {
+        "id": "tg_overkill"
+      },
+      {
+        "id": "tg_set_max_uses"
+      },
+      {
+        "id": "tg_set_damage_type"
+      }
+    ],
+    "license": "GMS",
+    "license_level": 0,
+    "talent_item": true,
+    "talent_id": "t_engineer",
+    "talent_rank": 3,
+    "effect": "This weapon is an experimental prototype, customized according to your specific requirements.<br>When you install it, or during a Full Repair, you may choose a new weapon type, damage type, and either Threat 1 (melee) or Range 10 (all other types). Additionally, each time you perform a Full Repair, reroll 2d6 to determine this weapon’s Limited uses and choose two:<ul><li><b>Tweaked Optics:</b> Your prototype weapon always gains +1 Accuracy on attacks.</li><li><b>Tweaked Computer:</b> Your prototype weapon is Smart.</li><li><b>Stripped reactor shielding:</b> Each time you attack with your prototype weapon, you may choose – at the cost of 2 Heat – to attack with one of the following options, depending on its weapon type:<ul><li><b>Ranged weapon:</b> Cone 3, Line 5, or [Blast 1, Range 10].</li><li><b>Melee weapon:</b> Burst 1.</li></ul></li></ul>",
+    "description": "Gained from the <i>\"Engineer\" Rank III</i> Talent",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_rail_rifle",
+    "name": "Rail Rifle",
+    "mount": "Main",
+    "type": "Rifle",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Line",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_heat_self",
+        "val": 1
+      }
+    ],
+    "source": "SSC",
+    "license": "Metalmark",
+    "license_level": 2,
+    "description": "Rail rifles are popular weapons for use in all theaters, but they are the only choice for pilots operating in atmospheres made up of highly combustible gases. They use a line of cascading electromagnets to accelerate small projectiles at tremendous speeds, firing without the need for combustion.<br>Like other rail weapons, rail rifles are quiet in comparison to their traditional counterparts, although massive power requirements make it difficult to mask their energy signatures.",
+    "license_id": "mf_metalmark",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_railgun",
+    "name": "Railgun",
+    "mount": "Heavy",
+    "type": "Rifle",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6+4"
+      }
+    ],
+    "range": [
+      {
+        "type": "Line",
+        "val": 20
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_ordnance"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "source": "SSC",
+    "license": "Death’s Head",
+    "license_level": 3,
+    "description": "Railguns are simple, elegant weapons. With magnetically accelerated projectiles and no moving parts, they are effective in any theater and entirely self-contained within disposable units. This efficacy comes at a cost: railguns have massive power draw, making it necessary for wielders to carry core-charged auxiliary power translation packs.",
+    "license_id": "mf_deaths_head",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_raleigh_integrated",
+    "name": "M35 Mjolnir",
+    "mount": "Main",
+    "type": "CQB",
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      },
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": 4
+      }
+    ],
+    "effect": "1/round, when you reload any weapon, this weapon can be fired as a free action.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_reaper_assault_cannon",
+    "name": "Reaper Assault Cannon",
+    "mount": "Main",
+    "type": "Cannon",
+    "profiles": [
+      {
+        "name": "Standard",
+        "range": [
+          {
+            "type": "Range",
+            "val": 8
+          }
+        ],
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "2d3+1"
+          }
+        ]
+      },
+      {
+        "name": "Superheavy",
+        "range": [
+          {
+            "type": "Range",
+            "val": 8
+          }
+        ],
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "4d3+2"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 5
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_overkill"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "source": "EXOTIC",
+    "license_level": 0,
+    "effect": "You may fire this weapon as if it were a Superheavy weapon. If you do, it gains Reliable 5 and it deals 4d3+2 Kinetic damage instead of its standard damage.",
+    "description": "IPS-N’s latest foray into the field of autocannons, the Reaper represents the middle ground between a regular assault cannon and the ubiquitous Leviathan. Capable of laying down a harrowing hail of bullets, the Reaper lacks the typical assault cannon “spin up” feature, relying instead on yet more barrels and two rotary assemblies to achieve a superior rate of fire. Handed out to select IPS-N-licensed printers, this latest model is still in the test stages.",
+    "license_id": "",
+    "_source": {
+      "repository": "massif-press/dustgrave-data",
+      "revision": "2f14289134a13561e9c59af9f250eaa17663cfef",
+      "pack": "LANCER: Dustgrave",
+      "version": "2.0.3",
+      "count": 7
+    }
+  },
+  {
+    "id": "mw_retort_loop",
+    "name": "Retort Loop",
+    "mount": "Heavy",
+    "type": "Cannon",
+    "profiles": [
+      {
+        "name": "0 Charges",
+        "on_attack": {
+          "detail": "When fired, the weapon deals an additional 1d6 kinetic damage per charge, up to a maximum of 3 charges. Once fired, the charges deplete to 0, hit or miss. They also deplete to 0 if you take structure or stress damage."
+        },
+        "range": [
+          {
+            "type": "Range",
+            "val": 10
+          }
+        ],
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": 3
+          }
+        ]
+      },
+      {
+        "name": "1 Charge",
+        "on_attack": {
+          "detail": "When fired, the weapon deals an additional 1d6 kinetic damage per charge, up to a maximum of 3 charges. Once fired, the charges deplete to 0, hit or miss. They also deplete to 0 if you take structure or stress damage."
+        },
+        "range": [
+          {
+            "type": "Range",
+            "val": 10
+          }
+        ],
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "1d6+3"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 2
+          },
+          {
+            "id": "tg_knockback",
+            "val": 1
+          }
+        ]
+      },
+      {
+        "name": "2 Charges",
+        "on_attack": {
+          "detail": "When fired, the weapon deals an additional 1d6 kinetic damage per charge, up to a maximum of 3 charges. Once fired, the charges deplete to 0, hit or miss. They also deplete to 0 if you take structure or stress damage."
+        },
+        "range": [
+          {
+            "type": "Range",
+            "val": 10
+          }
+        ],
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "2d6+3"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 4
+          },
+          {
+            "id": "tg_knockback",
+            "val": 2
+          }
+        ]
+      },
+      {
+        "name": "3 Charges",
+        "on_attack": {
+          "detail": "When fired, the weapon deals an additional 1d6 kinetic damage per charge, up to a maximum of 3 charges. Once fired, the charges deplete to 0, hit or miss. They also deplete to 0 if you take structure or stress damage."
+        },
+        "range": [
+          {
+            "type": "Range",
+            "val": 10
+          }
+        ],
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "3d6+3"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 6
+          },
+          {
+            "id": "tg_knockback",
+            "val": 3
+          }
+        ]
+      }
+    ],
+    "source": "SSC",
+    "license": "White Witch",
+    "license_level": 3,
+    "effect": "Any time you take damage from a hostile source you may choose to store a charge in this weapon. It fires with an additional +1d6 kinetic damage, Reliable 2, and Knockback 1 for each charge stored, to a maximum of 3 charges. Once fired, it clears all charges, hit or miss.",
+    "description": "“Ultimately, I have to return to the core of what we made, the code we cracked when we finally figured out NO/EM. From a simple prompt, we created a terrible engine. I am more proud of what we did than anything I’ve ever worked on before, but it should never see the light of day. Working with Visual convinced me of this: it’s their job to translate our work to sales, and they could not. If the translator cannot understand the text … then who are they to rewrite it? Who is the reader to attempt to access it? I conclude my summary with this: mothball the platform. There are less terrible paths we can walk.”",
+    "counters": [
+      {
+        "id": "ctr_mw_retort_loop",
+        "name": "Retort Loop",
+        "min": 0,
+        "max": 3
+      }
+    ],
+    "license_id": "mf_white_witch",
+    "_source": {
+      "repository": "massif-press/ktb-data",
+      "revision": "df5118aafeb2e00a0f33c883ec5d88cf51fdd90c",
+      "pack": "Lancer KTB Data",
+      "version": "2.0.2",
+      "count": 4
+    }
+  },
+  {
+    "id": "mw_rocket_propelled_grenade",
+    "name": "Rocket-Propelled Grenade",
+    "mount": "Main",
+    "type": "Launcher",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "1d6+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      },
+      {
+        "type": "Blast",
+        "val": 2
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_loading"
+      },
+      {
+        "id": "tg_ordnance"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-III (T-3) line is made up of heavy weapons, ordnance, and other exotic, specialized, or massive weapons. A broad classification, the T-3 range includes conventional-kinetic anti-materiel rifles, super-rapid cycling pulse rifles, missile racks, cannons, and drone nexuses – “hive”style launchers that serve as miniature factory, hangar, and deployment systems for portable drones. The classification also includes the fearsome “segment knife”, a system that uses flash-printing to produce disposable edged weapons in a vicinity around the user.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_segment_knife",
+    "name": "Segment Knife",
+    "mount": "Auxiliary",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d3+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_overkill"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-III (T-3) line is made up of heavy weapons, ordnance, and other exotic, specialized, or massive weapons. A broad classification, the T-3 range includes conventional-kinetic anti-materiel rifles, super-rapid cycling pulse rifles, missile racks, cannons, and drone nexuses – “hive”style launchers that serve as miniature factory, hangar, and deployment systems for portable drones. The classification also includes the fearsome “segment knife”, a system that uses flash-printing to produce disposable edged weapons in a vicinity around the user.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_sharanga_missiles",
+    "name": "Sharanga Missiles",
+    "mount": "Main",
+    "type": "Launcher",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": 3,
+        "aoe": true
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_arcing"
+      }
+    ],
+    "source": "SSC",
+    "license": "Monarch",
+    "license_level": 1,
+    "effect": "This weapon can attack two targets at a time.",
+    "description": "“It was a duel. This is why they were made: to duel, and in that combat, to shake the pillars of the universe.” — “Notes for Young John”,  Ministrations of the Master Teacher",
+    "license_id": "mf_monarch",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_shatterhead_colony_missiles",
+    "name": "Shatterhead Colony Missiles",
+    "mount": "Main",
+    "type": "Launcher",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d3+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_arcing"
+      }
+    ],
+    "source": "HA",
+    "license": "Saladin",
+    "license_level": 1,
+    "effect": "The final attack roll for this weapon can never be affected by difficulty.",
+    "description": "Developed following costly urban and naval boarding engagements in the Interest War, Shatterhead Colony Missiles are now a standard part of the arsenal fielded by Armory interdiction teams. When they reach an optimal distance, Shatterheads break open in a burst of high-catalyst fuel to reveal a cluster of small thermobaric pellets that spread out and ignite, choking the affected area with flame. The effect overloads energy shielding and saturates cover, though only a small percent of the projectiles actually reach their target.",
+    "sp": 1,
+    "license_id": "mf_saladin",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_sherman_integrated",
+    "name": "ZF4 SOLIDCORE",
+    "mount": "Main",
+    "type": "Cannon",
+    "profiles": [
+      {
+        "name": "1 Charge",
+        "range": [
+          {
+            "type": "Line",
+            "val": 4
+          }
+        ],
+        "damage": [
+          {
+            "type": "Energy",
+            "val": "1d6"
+          }
+        ],
+        "effect": "This weapon’s profile is determined by the number of Charges it carries. It begins with 1 Charge, dealing 1d6 energy with line 4. Each time you Stabilize, you gain an additional 1 Charge, up to a maximum of 4. The ZF4 gains an additional +4 line and +1d6 energy damage for each charge, and resets to 1 Charge after each attack. Charges persist between scenes, but are lost during a full repair."
+      },
+      {
+        "name": "2 Charges",
+        "range": [
+          {
+            "type": "Line",
+            "val": 8
+          }
+        ],
+        "damage": [
+          {
+            "type": "Energy",
+            "val": "2d6"
+          }
+        ],
+        "effect": "This weapon’s profile is determined by the number of Charges it carries. It begins with 1 Charge, dealing 1d6 energy with line 4. Each time you Stabilize, you gain an additional 1 Charge, up to a maximum of 4. The ZF4 gains an additional +4 line and +1d6 energy damage for each charge, and resets to 1 Charge after each attack. Charges persist between scenes, but are lost during a full repair."
+      },
+      {
+        "name": "3 Charges",
+        "range": [
+          {
+            "type": "Line",
+            "val": 12
+          }
+        ],
+        "damage": [
+          {
+            "type": "Energy",
+            "val": "3d6"
+          }
+        ],
+        "effect": "This weapon’s profile is determined by the number of Charges it carries. It begins with 1 Charge, dealing 1d6 energy with line 4. Each time you Stabilize, you gain an additional 1 Charge, up to a maximum of 4. The ZF4 gains an additional +4 line and +1d6 energy damage for each charge, and resets to 1 Charge after each attack. Charges persist between scenes, but are lost during a full repair."
+      },
+      {
+        "name": "4 Charges",
+        "range": [
+          {
+            "type": "Line",
+            "val": 16
+          }
+        ],
+        "damage": [
+          {
+            "type": "Energy",
+            "val": "4d6"
+          }
+        ],
+        "effect": "This weapon’s profile is determined by the number of Charges it carries. It begins with 1 Charge, dealing 1d6 energy with line 4. Each time you Stabilize, you gain an additional 1 Charge, up to a maximum of 4. The ZF4 gains an additional +4 line and +1d6 energy damage for each charge, and resets to 1 Charge after each attack. Charges persist between scenes, but are lost during a full repair."
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_ordnance"
+      }
+    ],
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_shock_baton",
+    "name": "Shock Baton",
+    "mount": "Main",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d6+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "source": "EXOTIC",
+    "license_level": 0,
+    "on_crit": {
+      "detail": "Your target must succeed on a Systems save or become Jammed until the end of their next turn. On a success, they become Impaired for the same duration. Each character can only be affected this way 1/Scene.",
+      "save": "systems",
+      "add_status": [
+        {
+          "id": "jammed"
+        },
+        {
+          "id": "impaired"
+        }
+      ]
+    },
+    "description": "The shock baton is a relatively recent development in the field of mech-to-mech “less-lethal” weaponry. A popular choice for law enforcement seeking to disable frames instead of destroying them, allowing their pilots to be taken alive.",
+    "sp": 1,
+    "license_id": "",
+    "_source": {
+      "repository": "massif-press/dustgrave-data",
+      "revision": "2f14289134a13561e9c59af9f250eaa17663cfef",
+      "pack": "LANCER: Dustgrave",
+      "version": "2.0.3",
+      "count": 7
+    }
+  },
+  {
+    "id": "mw_shock_knife",
+    "name": "Shock Knife",
+    "mount": "Auxiliary",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": 1
+      },
+      {
+        "type": "Burn",
+        "val": 2
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_thrown",
+        "val": 5
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 1
+      }
+    ],
+    "source": "SSC",
+    "license": "Metalmark",
+    "license_level": 2,
+    "description": "Shock knives are short, powered blades designed for integration with Shock Wreaths, a popular post-fab modification. The knives are custom-sculpted by SSC’s Terashima artisan enclave, each one bearing the unique hash-stamp of its designer. Part of SSC’s LUX-Iconic line – a civilian-accessible track of the BELLA CIAO line – each shock knife print code allows only a single use. If lost, pilots must submit an apology and request in writing explaining the circumstances of the loss in order to receive another code.",
+    "license_id": "mf_metalmark",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_shotgun",
+    "name": "Shotgun",
+    "mount": "Main",
+    "type": "CQB",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      },
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-I (T-1) line is defined by powerful, reliable, and conventional-kinetic ranged and melee weapons, including the GMS assault rifle, heavy machine gun, shotgun, pistol, and various light and heavy blades. Reliable galactic standards, the GMS T-1 line is the most widely used mech-scale line of weaponry across the galaxy. Echoing the Everest’s design notes, T-1 weapons are simply designed, with few (if any) moving parts, intended to be used in or adaptable to any environment.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_shrapnel_cannon",
+    "name": "Shrapnel Cannon",
+    "source": "EXOTIC",
+    "license": "",
+    "license_level": 0,
+    "mount": "Main",
+    "type": "Cannon",
+    "description": "Clearing the cramped corridors and hallways of spaceships requires weaponry capable of engaging threats at all angles, even around corners or behind cover. A simple and brutally effective weapon, the shrapnel cannon fires explosive shells lined with a metal/polymer composite that erupts into deadly shards upon detonation. The composite's elasticity is sufficient to enable these shards to ricochet off hard surfaces without compromising terminal ballistics, enabling wide-coverage indirect fire across spaces where traditional CQB weapons can't reach without exposing the operator in turn.",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "1d6+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 8
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "on_hit": "This weapon creates a Cone 5 area originating from the target, oriented away from them in a direction of your choice and tracing line of sight from that target. All units in this area must pass an Agility save or take 1d6 kinetic damage.",
+    "_source": {
+      "repository": "massif-press/ows-data",
+      "revision": "6cfe7e88754ed01b1aaa05e8b5690a8ab22de6e0",
+      "pack": "Operation Winter Scar",
+      "version": "2.0.1",
+      "count": 7
+    }
+  },
+  {
+    "id": "mw_siege_cannon",
+    "name": "Siege Cannon",
+    "mount": "Superheavy",
+    "type": "Cannon",
+    "source": "HA",
+    "license": "Barbarossa",
+    "license_level": 3,
+    "profiles": [
+      {
+        "name": "Siege Mode",
+        "range": [
+          {
+            "type": "Range",
+            "val": 30
+          },
+          {
+            "type": "Blast",
+            "val": 2
+          }
+        ],
+        "damage": [
+          {
+            "type": "Explosive",
+            "val": "3d6"
+          }
+        ],
+        "on_attack": "Choose to fire in either siege mode or direct fire mode.",
+        "tags": [
+          {
+            "id": "tg_arcing"
+          },
+          {
+            "id": "tg_ordnance"
+          },
+          {
+            "id": "tg_loading"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 4
+          }
+        ]
+      },
+      {
+        "name": "Direct Fire Mode",
+        "range": [
+          {
+            "type": "Range",
+            "val": 20
+          }
+        ],
+        "damage": [
+          {
+            "type": "Explosive",
+            "val": "3d6"
+          }
+        ],
+        "on_attack": "Choose to fire in either siege mode or direct fire mode.",
+        "tags": [
+          {
+            "id": "tg_knockback",
+            "val": 2
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 2
+          }
+        ]
+      }
+    ],
+    "description": "The siege cannon is the Armory’s quintessential artillery piece: a howitzer cannon fed by an automated loading system. Typically mounted on long-range mechs deployed in artillery or squad-support roles, siege cannons are capable of both indirect and direct fire as the situation demands with variable ammunition options.",
+    "license_id": "mf_barbarossa",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_slag_cannon",
+    "name": "Slag Cannon",
+    "mount": "Main",
+    "type": "Cannon",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 8
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_heat_self",
+        "val": 1
+      }
+    ],
+    "source": "HORUS",
+    "license": "Kobold",
+    "license_level": 2,
+    "effect": "If your target is on the ground or a flat surface, once this attack resolves place a SIZE 1 mound of slag in a free space adjacent to them. The mound is an object with EVASION 5 and 10 HP.",
+    "deployables": [
+      {
+        "name": "Slag",
+        "type": "Deployable",
+        "activation": "Free",
+        "hp": "10",
+        "evasion": "5",
+        "detail": "Created by the Slag Cannon"
+      }
+    ],
+    "description": "Dripping with molten fury, the Slag Cannon is quick to print and requires little training to use effectively. Temperamental but powerful, the Slag Cannon utilizes a simple rawmat-decomp system wedded to an insulated projector to break down, superheat, and cast a stream of plural-state particles at its target. Once cast in this way, the plural-state particles snap into coherence at a range of roughly 80-100 meters, creating base-element lumps of slag wherever they come to rest.",
+    "license_id": "mf_kobold",
+    "_source": {
+      "repository": "massif-press/long-rim-data",
+      "revision": "01a501330fb62a6ada8334206b36428205516e6b",
+      "pack": "Lancer Long Rim Data",
+      "version": "1.2.2",
+      "count": 11
+    }
+  },
+  {
+    "id": "mw_smartgun",
+    "name": "Smartgun",
+    "mount": "Main",
+    "type": "Rifle",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": 4
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_accurate"
+      },
+      {
+        "id": "tg_seeking"
+      },
+      {
+        "id": "tg_smart"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Pegasus",
+    "license_level": 1,
+    "description": "“Smart weapon” is a broad term that describes any and all weapons capable of interacting with onboard systems in order to boost their combat efficacy. Smartguns are weapons that come pre-loaded with companion software and the necessary hardware in order to interact with targeting systems and host NHPs. A popular addition to many HORUS mechs, smart weapons make for reliable kinetic delivery systems.",
+    "sp": 2,
+    "license_id": "mf_pegasus",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_sol_pattern_laser_rifle",
+    "name": "SOL-Pattern Laser Rifle",
+    "mount": "Main",
+    "type": "Rifle",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d6"
+      },
+      {
+        "type": "Burn",
+        "val": 1
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 8
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_heat_self",
+        "val": 1
+      }
+    ],
+    "source": "HA",
+    "license": "Sherman",
+    "license_level": 1,
+    "description": "Laser rifles contain a series of apertures and lenses that amplify and focus light into tight beams, sometimes visible, that heat the zone of impact for long enough to turn it into plasma. The SOL-Pattern Laser Rifle consistently outputs 3.5 petawatts, pulsed, but can also project a steady beam at lower power levels. The SOL is entirely self-contained but can be patched into a mech’s reactor core for emergency recharge.<br>Although some laser rifles double as communications and data-transfer devices, the SOL is strictly suitable for combat applications.",
+    "license_id": "mf_sherman",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_stub_cannon",
+    "name": "Stub Cannon",
+    "mount": "Auxiliary",
+    "type": "Cannon",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": 3
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 6
+      },
+      {
+        "id": "tg_knockback",
+        "val": 1
+      }
+    ],
+    "source": "HA",
+    "license": "Iskander",
+    "license_level": 1,
+    "description": "The stub cannon is a supercompact rotary cannon – short-range, but suitable for integration into hardpoints and manipulators.",
+    "license_id": "mf_iskander",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_superthermal_blade",
+    "name": "Superthermal Blade",
+    "source": "HA",
+    "license": "Gilgamesh",
+    "license_level": 2,
+    "mount": "Main",
+    "type": "Melee",
+    "description": "Available in a variety of designs curated for maximum cultural appeal, the Armory's line of thermoconductive blades are considered status symbols among some legionnaires. At nominal power, the blade is merely a conventional, if solidly designed, chassis-grade tactical melee weapon, but when the blade draws additional power from a chassis' reactor via hard-cable or induction feeds, its striking edge is instantly superheated to extreme temperatures.",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d6"
+      },
+      {
+        "type": "Heat",
+        "val": 1
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 1
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "effect": "You may attack with this weapon without expending or requiring charges, and this weapon can be destroyed (due to critical damage or other effects) even if it has no charges remaining.",
+    "on_hit": "1/round, if you are in the Danger Zone you may expend a charge to to deal +3 heat; if you are not in the Danger Zone, you may take 3 heat to expend a charge for the same effect.",
+    "_source": {
+      "repository": "massif-press/ows-data",
+      "revision": "6cfe7e88754ed01b1aaa05e8b5690a8ab22de6e0",
+      "pack": "Operation Winter Scar",
+      "version": "2.0.1",
+      "count": 7
+    }
+  },
+  {
+    "id": "mw_swarm_hive_nanites",
+    "name": "Swarm/Hive Nanites",
+    "mount": "Main",
+    "type": "Nexus",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": 2
+      },
+      {
+        "type": "Burn",
+        "val": 2
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_smart"
+      },
+      {
+        "id": "tg_seeking"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Balor",
+    "license_level": 3,
+    "description": "SWARM/HIVE nanites are among the more insidious weapons produced by HORUS: dispatched in maniples – single “swarm” units carrying enough nanites to fill a square meter – SWARM/HIVE nanites combine the systemic invasion properties of BOOST/HIVE code with the aggressive consumption of a CONSUME/HIVE maniple. Launched from mounted blisters, SWARM/HIVE nanite maniples fall upon their targets as great clouds of teeth, infiltrating sensitive compartments and modules before consuming any organic and inorganic material they touch.",
+    "license_id": "mf_balor",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_tachyon_lance",
+    "name": "Tachyon Lance",
+    "mount": "Superheavy",
+    "type": "Cannon",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "2d6"
+      },
+      {
+        "type": "Burn",
+        "val": 8
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 20
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_ordnance"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 4
+      }
+    ],
+    "source": "HA",
+    "license": "Sherman",
+    "license_level": 3,
+    "on_attack": "If you’re in the Danger Zone, create a cone 3 backblast of burning plasma in the opposite direction to the attack. Characters within the affected area must succeed on an Engineering save or take 4 burn and 2 heat. Until the start of your next turn, the affected area provides soft cover.",
+    "actions": [
+      {
+        "name": "Tachyon Lance Backblast",
+        "activation": "None",
+        "frequency": "1/round",
+        "trigger": "You attack with the Tachyon Lance while in the Danger Zone.",
+        "detail": "Create a cone 3 backblast of burning plasma in the opposite direction to the attack. Characters within the affected area must succeed on an Engineering save or take 4 burn and 2 heat. Until the start of your next turn, the affected area provides soft cover.",
+        "damage": [
+          {
+            "type": "Burn",
+            "val": 4,
+            "aoe": true,
+            "save": "eng"
+          },
+          {
+            "type": "Heat",
+            "val": 2,
+            "aoe": true,
+            "save": "eng"
+          }
+        ]
+      }
+    ],
+    "description": "Tachyon lances are the weaponized results of joint IPS-N and Harrison Armory experiments into faster-than-light travel. Rendered obsolete by subsequent developments in blinkspace travel (and the difficulty of ensuring corporeal passenger survival), the Armory’s tachyon accelerators were mothballed until Think Tank engineers realized their potential application as weapons. Tachyon lances project tachyon particles – essentially subatomic localized objects – faster than light toward their targets. These particles are impossible to perceive optically, and because they travel faster than light, can’t be seen or evaded. Although the particles are tiny, they travel with colossal speed and energy. The damage a tachyon lance deals to its target – should it hit – is unparalleled.",
+    "license_id": "mf_sherman",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_tactical_knife",
+    "name": "Tactical Knife",
+    "mount": "Auxiliary",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d3+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_thrown",
+        "val": 3
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-I (T-1) line is defined by powerful, reliable, and conventional-kinetic ranged and melee weapons, including the GMS assault rifle, heavy machine gun, shotgun, pistol, and various light and heavy blades. Reliable galactic standards, the GMS T-1 line is the most widely used mech-scale line of weaponry across the galaxy. Echoing the Everest’s design notes, T-1 weapons are simply designed, with few (if any) moving parts, intended to be used in or adaptable to any environment.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_tactical_melee_weapon",
+    "name": "Tactical Melee Weapon",
+    "mount": "Main",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6+2"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-I (T-1) line is defined by powerful, reliable, and conventional-kinetic ranged and melee weapons, including the GMS assault rifle, heavy machine gun, shotgun, pistol, and various light and heavy blades. Reliable galactic standards, the GMS T-1 line is the most widely used mech-scale line of weaponry across the galaxy. Echoing the Everest’s design notes, T-1 weapons are simply designed, with few (if any) moving parts, intended to be used in or adaptable to any environment.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_tempest_charged_blade",
+    "name": "Tempest Charged Blade",
+    "mount": "Superheavy",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "3d6+4"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 2
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_knockback",
+        "val": 2
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "The latest innovations of GMS’s Type-II line of powered and energy weapons have produced a charged blade of staggering proportions. It is currently carried in the “Storm” line of superheavy equipment.",
+    "license_id": "",
+    "_source": {
+      "repository": "massif-press/dustgrave-data",
+      "revision": "2f14289134a13561e9c59af9f250eaa17663cfef",
+      "pack": "LANCER: Dustgrave",
+      "version": "2.0.3",
+      "count": 7
+    }
+  },
+  {
+    "id": "mw_terashima_blade",
+    "name": "Terashima Blade",
+    "mount": "Main",
+    "type": "Melee",
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Atlas",
+    "license_level": 3,
+    "effect": "You may begin any fight in any of this weapon's stances and may take a stance or shift between stances as a protocol. Once you have taken a stance, you remain in it until you take a new stance, this weapon is destroyed, or you are STUNNED or JAMMED. You can also drop a stance as a free action.",
+    "actions": [
+      {
+        "name": "Change Stance",
+        "activation": "Protocol",
+        "detail": "Change this weapon's stance."
+      },
+      {
+        "name": "Drop Stance",
+        "activation": "Free",
+        "detail": "Drop this weapon's stance."
+      }
+    ],
+    "profiles": [
+      {
+        "name": "No Stance",
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "1d6"
+          }
+        ],
+        "range": [
+          {
+            "type": "Threat",
+            "val": 1
+          }
+        ]
+      },
+      {
+        "name": "Troll Stance",
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "1d6+3"
+          }
+        ],
+        "range": [
+          {
+            "type": "Threat",
+            "val": 1
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_inaccurate"
+          },
+          {
+            "id": "tg_ap"
+          }
+        ]
+      },
+      {
+        "name": "Storm Stance",
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "1d6"
+          }
+        ],
+        "range": [
+          {
+            "type": "Threat",
+            "val": 1
+          }
+        ],
+        "effect": "You gain the Storm Stance Reaction.",
+        "actions": [
+          {
+            "activation": "Reaction",
+            "name": "Storm Stance Reaction",
+            "frequency": "1/round",
+            "trigger": "After hitting with this weapon while in Storm Stance.",
+            "detail": "You may immediately deal 2 kinetic to all other characters adjacent to you and your target."
+          }
+        ]
+      },
+      {
+        "effect_type": "Profile",
+        "name": "Lord's Stance",
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "1d6"
+          }
+        ],
+        "range": [
+          {
+            "type": "Threat",
+            "val": 1
+          }
+        ],
+        "effect": "You cannot make ranged or tech attacks, but any ranged attack against you that misses deflects off your sword, dealing 2 damage (same type as the attack) to a character of your choice in range 3 and line of sight from you. Any melee attack that misses you forces the attacker to pass a HULL save or be knocked PRONE."
+      },
+      {
+        "effect_type": "Profile",
+        "name": "Wind Stance",
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "1d6"
+          }
+        ],
+        "range": [
+          {
+            "type": "Threat",
+            "val": 2
+          }
+        ],
+        "effect": "After attacking with this weapon, hit or miss, you may move 2 spaces in any direction, ignoring engagement and reactions.",
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 2
+          },
+          {
+            "id": "tg_knockback",
+            "val": 2
+          }
+        ]
+      }
+    ],
+    "description": "Forged in the fire of a corralled star in the Constellation, each of these blades bears a unique name and history defined by its users. Terashima blades are perfectly balanced and tempered, scalable from personal use up to Schedule 3. When combined with the weapon and sensor suites of a frame, they have been proven fast and durable enough to deflect weapons fire. Each blade crafted by the Terashima enclave is an heirloom produced once and delivered via conventional travel – their loss is considered an indescribable humiliation for the owner and an incredible triumph by the one who has taken it. The Terashima enclave keeps the casting mold of each blade it produces and displays them in their central hall alongside records of their known histories.",
+    "sp": 2,
+    "license_id": "mf_atlas",
+    "_source": {
+      "repository": "massif-press/long-rim-data",
+      "revision": "01a501330fb62a6ada8334206b36428205516e6b",
+      "pack": "Lancer Long Rim Data",
+      "version": "1.2.2",
+      "count": 11
+    }
+  },
+  {
+    "id": "mw_thermal_lance",
+    "name": "Thermal Lance",
+    "mount": "Heavy",
+    "type": "Cannon",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d6+3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Line",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-II (T-2) line displays GMS’s proprietary “charged” melee weapons and energy weapons.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_thermal_pistol",
+    "name": "Thermal Pistol",
+    "mount": "Auxiliary",
+    "type": "CQB",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": 2
+      }
+    ],
+    "range": [
+      {
+        "type": "Line",
+        "val": 5
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-II (T-2) line displays GMS’s proprietary “charged” melee weapons and energy weapons.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_thermal_rifle",
+    "name": "Thermal Rifle",
+    "mount": "Main",
+    "type": "Rifle",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d3+2"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_ap"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Much like GMS mechs, GMS weapons are reliable galactic standards, made using interchangeable parts and built to withstand almost any conditions. There are three lines currently in production.<br>The Type-II (T-2) line displays GMS’s proprietary “charged” melee weapons and energy weapons.",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_tokugawa_alt_enkidu_integrated",
+    "name": "Plasma Talons",
+    "mount": "Auxiliary",
+    "type": "Melee",
+    "range": [
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d3+2"
+      }
+    ],
+    "effect": "",
+    "description": "These molten talons are long, whiplike plasma lashes that the Enkidu can extend or retract. They can only be used in the DANGER ZONE.",
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_danger_zone"
+      },
+      {
+        "id": "tg_reliable",
+        "val": 2
+      }
+    ],
+    "license_id": "",
+    "_source": {
+      "repository": "massif-press/wallflower-data",
+      "revision": "154e96adeab1a57c2c662f86fc7136ffdb4f2937",
+      "pack": "Lancer Wallflower Data",
+      "version": "2.1.0",
+      "count": 6
+    }
+  },
+  {
+    "id": "mw_torch",
+    "name": "Torch",
+    "mount": "Main",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d6"
+      },
+      {
+        "type": "Burn",
+        "val": 3
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_overkill"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "source": "HA",
+    "license": "Tokugawa",
+    "license_level": 2,
+    "description": "The Torch is a potent weapon: a heavy crescent-bladed plasma cutter, powered straight from a chassis’ reactor. Torches generally project as axes, though their blades can be changed to a range of other shapes. A common weapon in CQB theaters, the torch has lately become a status symbol among officers, carried by many alongside a smaller auxiliary weapon.",
+    "license_id": "mf_tokugawa",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_unraveler",
+    "name": "Unraveler",
+    "mount": "Main",
+    "type": "Launcher",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "2d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_reliable",
+        "val": 2
+      }
+    ],
+    "source": "HORUS",
+    "license": "Lich",
+    "license_level": 1,
+    "effect": "If an attack from this weapon would not deal enough damage to destroy its target or cause it to take at least 1 structure damage, it instead only deals RELIABLE 2 damage, even on a hit.",
+    "description": "Speaker 2 (M.A2.SP2) [Audio, length: 120:36][34% corruption][Dated 18593U, 01:50] [UIB-TERMAGANTTANGENT ROYAL]<br>“Dark. Wet. Drink deep, and descend. The water is warm and well. It is very busy here, though you cannot see it. The swimmers are curious. Open your mouth.”",
+    "license_id": "mf_lich",
+    "_source": {
+      "repository": "massif-press/long-rim-data",
+      "revision": "01a501330fb62a6ada8334206b36428205516e6b",
+      "pack": "Lancer Long Rim Data",
+      "version": "1.2.2",
+      "count": 11
+    }
+  },
+  {
+    "id": "mw_variable_sword",
+    "name": "Variable Sword",
+    "mount": "Main",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": 3
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 2
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_accurate"
+      }
+    ],
+    "source": "SSC",
+    "license": "Mourning Cloak",
+    "license_level": 3,
+    "on_crit": {
+      "detail": "Deal +1d6 bonus damage.",
+      "bonus_damage": {
+        "val": "1d6",
+        "hit_type": "crit"
+      }
+    },
+    "description": "The variable sword is a Smith-Shimano hallmark: a length of razor-sharp molecular wire attached to a handle and locked in place by a magnetic field, variable swords are invisible to the naked eye until they cut into their target. Designed in the early days of interstellar travel, variable swords were meant to allow for the precise gathering of samples, while also reducing the overall burden on a mech’s core.",
+    "license_id": "mf_mourning_cloak",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_veil_rifle",
+    "name": "Veil Rifle",
+    "mount": "Main",
+    "type": "Rifle",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d3+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Line",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_accurate"
+      }
+    ],
+    "source": "SSC",
+    "license": "Dusk Wing",
+    "license_level": 1,
+    "effect": "This weapon does not attack allied characters caught in its area of effect; instead, it shrouds them in a field of coruscating energy that throws off targeting systems, giving them soft cover until the end of their next turn.",
+    "description": "“We made first contact maybe an hour after breaching the vault. I remember nothing of it. I’m told most of my squad was killed outright; all I remember is light – brilliant – and a lightness in my own being.<br>“I do believe that I died in that moment, and yet I’m here, and I can’t square these two realities. Something has gone wrong, something has gone wrong, something has gone–”",
+    "license_id": "mf_dusk_wing",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_vijaya_rockets",
+    "name": "Vijaya Rockets",
+    "mount": "Auxiliary",
+    "type": "Launcher",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "1d3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_accurate"
+      }
+    ],
+    "source": "SSC",
+    "license": "Mourning Cloak",
+    "license_level": 1,
+    "description": "Intended for use as force multipliers in close-range engagements, Vijaya rockets are miniaturized rockets launched from a drum-fed launcher. On detonation, the rockets’ shaped charges project the blast forward, away from the user.",
+    "license_id": "mf_mourning_cloak",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_vorpal_gun",
+    "name": "Vorpal Gun",
+    "mount": "Main",
+    "type": "Cannon",
+    "no_attack": true,
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "2d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      }
+    ],
+    "source": "HORUS",
+    "license": "Gorgon",
+    "license_level": 3,
+    "effect": "Gain the Snicker-Snack reaction, which is the only way you can attack with this weapon.",
+    "actions": [
+      {
+        "name": "Snicker-Snack",
+        "activation": "Reaction",
+        "frequency": "1/round",
+        "trigger": "A hostile character within Range of the Vorpal Gun and line of sight deals damage to an allied character.",
+        "detail": "You may make an attack against the hostile character with the Vorpal Gun."
+      }
+    ],
+    "description": "DO NOT STARE DIRECTLY INTO THE APERTURE.",
+    "license_id": "mf_gorgon",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_vulture_dmr",
+    "name": "Vulture DMR",
+    "mount": "Main",
+    "type": "Rifle",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_accurate"
+      },
+      {
+        "id": "tg_overkill"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 1
+      }
+    ],
+    "source": "SSC",
+    "license": "Death’s Head",
+    "license_level": 2,
+    "description": "The Vulture Designated Marksman Rifle (DMR) is SSC’s core battle rifle. Reliable, available in dozens of configurations and calibers, and fed by box, drum, or belt, the Vulture is a popular armament across a wide range of mechs.",
+    "license_id": "mf_deaths_head",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_war_pike",
+    "name": "War Pike",
+    "mount": "Main",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_knockback",
+        "val": 1
+      },
+      {
+        "id": "tg_thrown",
+        "val": 5
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Nelson",
+    "license_level": 1,
+    "description": "A war pike is a simple weapon – a long haft, topped with a dense, slim point, meant to puncture armor. Early designs were derivative of mining pylons, but the modern war pike is a sturdy, balanced, and reliable weapon that’s perfect for a charge.",
+    "license_id": "mf_nelson",
+    "_source": {
+      "repository": "massif-press/lancer-data",
+      "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+      "pack": "LANCER Core",
+      "version": "4.0.12",
+      "count": 84
+    }
+  },
+  {
+    "id": "mw_warp_rifle",
+    "name": "Warp Rifle",
+    "mount": "Main",
+    "type": "Rifle",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d3+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_loading"
+      }
+    ],
+    "source": "HA",
+    "license": "Sunzi",
+    "license_level": 2,
+    "effect": "",
+    "on_hit": "The target must pass an ENGINEERING save or be teleported a number of spaces equal to the damage you dealt with this weapon (including bonus damage, etc.; no more than 10 spaces), in a direction of your choice. They must end in a free, valid space.",
+    "description": "Es una abominación. Dicen que \"es como los arados de las espadas; tú también debes aprender a defender tu hogar ”. Ptah, escupí su lógica de espada. Ni siquiera sabíamos de los arados compartidos antes de convertirlos en espadas, y éramos felices.<br>Hiciste la puerta, la abriste. No es nuestra responsabilidad cerrarla.<br>[It is an abomination. They say “it is like plowshares to swords; you too must learn to defend your home.” Ptah, I spit on their blade-law. We did not even know of plowshares before they beat them into swords, and we were happy.<br>You made the door, you swung it open — it is not our responsibility to close it.]",
+    "sp": 1,
+    "_source": {
+      "repository": "massif-press/long-rim-data",
+      "revision": "01a501330fb62a6ada8334206b36428205516e6b",
+      "pack": "Lancer Long Rim Data",
+      "version": "1.2.2",
+      "count": 11
+    }
+  },
+  {
+    "id": "mw_xc_br_battle_rifle",
+    "name": "XC-BR Battle Rifle",
+    "source": "EXOTIC",
+    "license": "",
+    "license_level": 0,
+    "description": "The GMS MC-AR assault rifle currently in use throughout Union’s forces and beyond is a time-tested and reliable design. Rather than attempting to replace it outright, CentComm's Defense Logistics Committee has put out a call for a supplementary standardized battle rifle system that can operate alongside the MC-AR in mixed fireteams, or as a primary weapon system for engaging heavily armored opposition at longer ranges than the MC-TR thermal rifle. The XC-BR uses an advanced caseless electrochemical propellant design capable of firing larger-caliber, armor-defeating rounds while minimizing recoil along with an integrated dynamic targeting system, though the weapon is still plagued by intermittent heat issues that can adversely affect performance.</p>",
+    "effect": "You may attack characters with the Lock On condition using this weapon as though it is Range 15.",
+    "on_attack": "",
+    "on_hit": "",
+    "on_crit": "Your target gains Lock On.",
+    "mount": "Main",
+    "type": "Rifle",
+    "cost": 1,
+    "barrage": true,
+    "skirmish": true,
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "sp": 0,
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_overkill"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "_source": {
+      "repository": "massif-press/osr-data",
+      "revision": "50ff48865280be929414dce75d85b78cd6e37480",
+      "pack": "Operation Solstice Rain Data",
+      "version": "1.2.1",
+      "count": 2
+    }
+  },
+  {
+    "id": "mw_xc_dpm_predator_nexus",
+    "name": "XC-DPM Predator Nexus",
+    "source": "EXOTIC",
+    "license": "",
+    "license_level": 0,
+    "description": "<p>One of GMS’s most advanced nexus weapons currently undergoing field-testing, the XC-DPM Predator project is the direct descendant of the earlier MC-DHK Hunter-Killer program, itself a joint venture between the Advanced Projects Special Research Agency and GMS engineers. The Predator nexus benefits from a comprehensive targeting and autonomy upgrade, incorporating MD+ “Muse Drive” smart weapon design. This system’s heuristics, though declared Turing-Null, display startlingly advanced target acquisition capabilities even when confronted with active countermeasures that might otherwise confound traditional smart weapon platforms.</p>",
+    "effect": "Attacks with this weapon ignore Invisible.",
+    "on_attack": "",
+    "on_hit": "",
+    "on_crit": "",
+    "mount": "Main",
+    "type": "Nexus",
+    "cost": 1,
+    "barrage": true,
+    "skirmish": true,
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "sp": 0,
+    "tags": [
+      {
+        "id": "tg_accurate"
+      },
+      {
+        "id": "tg_smart"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "_source": {
+      "repository": "massif-press/osr-data",
+      "revision": "50ff48865280be929414dce75d85b78cd6e37480",
+      "pack": "Operation Solstice Rain Data",
+      "version": "1.2.1",
+      "count": 2
+    }
+  },
+  {
+    "id": "mw_xiaoli_combat_sheathe",
+    "name": "Tiger-Hunter Combat Sheathe",
+    "mount": "Main",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d3+2"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [],
+    "source": "IPS-N",
+    "license": "Zheng",
+    "license_level": 1,
+    "effect": "This weapon can attack two targets at a time, and can be used even while JAMMED.",
+    "description": "This enhancement encases a mech’s manipulators and brachial structures in a powerful reactive alloy weave, allowing it to use its fists as blunt weapons, even unarmed.",
+    "license_id": "mf_zheng",
+    "_source": {
+      "repository": "massif-press/long-rim-data",
+      "revision": "01a501330fb62a6ada8334206b36428205516e6b",
+      "pack": "Lancer Long Rim Data",
+      "version": "1.2.2",
+      "count": 11
+    }
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "repository": "massif-press/lancer-data",
+    "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
+    "pack": "LANCER Core",
+    "version": "4.0.12",
+    "count": 84
+  },
+  {
+    "repository": "massif-press/long-rim-data",
+    "revision": "01a501330fb62a6ada8334206b36428205516e6b",
+    "pack": "Lancer Long Rim Data",
+    "version": "1.2.2",
+    "count": 11
+  },
+  {
+    "repository": "massif-press/wallflower-data",
+    "revision": "154e96adeab1a57c2c662f86fc7136ffdb4f2937",
+    "pack": "Lancer Wallflower Data",
+    "version": "2.1.0",
+    "count": 6
+  },
+  {
+    "repository": "massif-press/ktb-data",
+    "revision": "df5118aafeb2e00a0f33c883ec5d88cf51fdd90c",
+    "pack": "Lancer KTB Data",
+    "version": "2.0.2",
+    "count": 4
+  },
+  {
+    "repository": "massif-press/dustgrave-data",
+    "revision": "2f14289134a13561e9c59af9f250eaa17663cfef",
+    "pack": "LANCER: Dustgrave",
+    "version": "2.0.3",
+    "count": 7
+  },
+  {
+    "repository": "massif-press/ssmr-data",
+    "revision": "63744092a8c28e265b5704f4e892ca81aea6cf09",
+    "pack": "Siren's Song, A Mountain's Remorse",
+    "version": "1.7.0",
+    "count": 1
+  },
+  {
+    "repository": "massif-press/ows-data",
+    "revision": "6cfe7e88754ed01b1aaa05e8b5690a8ab22de6e0",
+    "pack": "Operation Winter Scar",
+    "version": "2.0.1",
+    "count": 7
+  },
+  {
+    "repository": "massif-press/osr-data",
+    "revision": "50ff48865280be929414dce75d85b78cd6e37480",
+    "pack": "Operation Solstice Rain Data",
+    "version": "1.2.1",
+    "count": 2
+  }
+]

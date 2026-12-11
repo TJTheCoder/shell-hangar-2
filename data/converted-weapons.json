@@ -1,0 +1,6529 @@
+[
+  {
+    "originalId": "mw_andromeda_pattern_heavy_laser_rifle",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Mindthorn Arbalest",
+    "description": "Mindthorn Arbalest is a siege engine reaching 120 feet for flexible battlefield use, dealing psychic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Psychic",
+            "damage": "4d6",
+            "unresolved": null,
+            "sourceValue": "2d6"
+          },
+          {
+            "originalType": "Burn",
+            "damageType": null,
+            "damage": "3d4",
+            "unresolved": "Pending conversion: Burn",
+            "sourceValue": "3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 12,
+            "feet": 120,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_heat_self",
+            "val": 3
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Psychic",
+      null
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_annihilation_nexus",
+    "weightClass": "Super",
+    "spCost": 5,
+    "name": "Morrow's Toll Repeater",
+    "description": "Morrow's Toll Repeater is a arcane swarm focus covering a 20-foot burst for sweeping attacks, dealing necrotic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Necrotic",
+            "damage": "2d6 + 3d4",
+            "unresolved": null,
+            "sourceValue": "1d6+3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Burst",
+            "sourceValue": 2,
+            "feet": 20,
+            "reachFeet": null,
+            "shape": "Burst"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_smart"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Necrotic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_annihilator",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Halo of Wrath Trebuchet",
+    "description": "Halo of Wrath Trebuchet is a repeating crossbow reaching 50 feet for decisive close fighting, dealing radiant harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Radiant",
+            "damage": "1d6 + 2d4",
+            "unresolved": null,
+            "sourceValue": "1d3+2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 5,
+            "feet": 50,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Radiant"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_anti_materiel_rifle",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Silver Verdict Scorpion",
+    "description": "Silver Verdict Scorpion is a mounted longbow reaching 200 feet for precision at a distance, dealing slashing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "4d6",
+            "unresolved": null,
+            "sourceValue": "2d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 20,
+            "feet": 200,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_loading"
+          },
+          {
+            "id": "tg_ordnance"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Slashing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_arc_projector",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Oracle's Rebuke Longbow",
+    "description": "Oracle's Rebuke Longbow is a repeating crossbow reaching 50 feet for flexible battlefield use, dealing psychic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Psychic",
+            "damage": "2d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d6+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 5,
+            "feet": 50,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_heat_self",
+            "val": 1
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Psychic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_assault_cannon",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Crownbreaker Ballista",
+    "description": "Crownbreaker Ballista is a siege engine reaching 80 feet for flexible battlefield use, dealing bludgeoning and piercing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "2d6 + 2d4",
+            "unresolved": null,
+            "sourceValue": "1d6+2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 8,
+            "feet": 80,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_overkill"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 1
+          }
+        ],
+        "specialMechanicsPending": true
+      },
+      {
+        "name": "Mode 2",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "2d6 + 2d4",
+            "unresolved": null,
+            "sourceValue": "1d6+2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 8,
+            "feet": 80,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_overkill"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 1
+          },
+          {
+            "id": "tg_reliable",
+            "val": 3
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Bludgeoning",
+      "Piercing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_assault_rifle",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Nightshade Mangonel",
+    "description": "Nightshade Mangonel is a mounted longbow reaching 100 feet for flexible battlefield use, dealing poison harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Poison",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Poison"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_autogun",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Vowbreaker Arbalest",
+    "description": "Vowbreaker Arbalest is a siege engine reaching 150 feet for precision at a distance, dealing slashing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "3d4",
+            "unresolved": null,
+            "sourceValue": "3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 15,
+            "feet": 150,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Slashing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_autopod",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Stonewake Chakram",
+    "description": "Stonewake Chakram is a alchemical mortar reaching 150 feet for precision at a distance, dealing bludgeoning harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "3d4",
+            "unresolved": null,
+            "sourceValue": "3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 15,
+            "feet": 150,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_seeking"
+          },
+          {
+            "id": "tg_unique"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Bludgeoning"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_blackspot_targeting_laser",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Morrow's Toll Trebuchet",
+    "description": "Morrow's Toll Trebuchet is a mounted longbow reaching 150 feet for precision at a distance, dealing necrotic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Necrotic",
+            "damage": "1d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d3+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 15,
+            "feet": 150,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_unique"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Necrotic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_blast_pick",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Kingspear Longbow",
+    "description": "Kingspear Longbow is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing piercing and fire harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "4d6",
+            "unresolved": null,
+            "sourceValue": "2d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_unique"
+          },
+          {
+            "id": "tg_exotic"
+          }
+        ],
+        "specialMechanicsPending": false
+      },
+      {
+        "name": "Mode 2",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Fire",
+            "damage": "4d6 + 6d4",
+            "unresolved": null,
+            "sourceValue": "2d6+6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_unique"
+          },
+          {
+            "id": "tg_exotic"
+          },
+          {
+            "id": "tg_loading"
+          },
+          {
+            "id": "tg_knockback",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Piercing",
+      "Fire"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_bolt_nexus",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Daybreak Oath Longbow",
+    "description": "Daybreak Oath Longbow is a arcane swarm focus reaching 100 feet for flexible battlefield use, dealing radiant and psychic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Radiant",
+            "damage": "1d4",
+            "unresolved": null,
+            "sourceValue": "1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_smart"
+          }
+        ],
+        "specialMechanicsPending": true
+      },
+      {
+        "name": "Mode 2",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Psychic",
+            "damage": "4d4",
+            "unresolved": null,
+            "sourceValue": "4"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 20,
+            "feet": 200,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_smart"
+          },
+          {
+            "id": "tg_seeking"
+          },
+          {
+            "id": "tg_reliable",
+            "val": 4
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Radiant",
+      "Psychic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_bolt_thrower",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Blackthorn Censer",
+    "description": "Blackthorn Censer is a siege engine reaching 80 feet for flexible battlefield use, dealing poison and cold harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Poison",
+            "damage": "4d6",
+            "unresolved": null,
+            "sourceValue": "2d6"
+          },
+          {
+            "originalType": "Explosive",
+            "damageType": "Cold",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 8,
+            "feet": 80,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_loading"
+          },
+          {
+            "id": "tg_reliable",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Poison",
+      "Cold"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_bristlecrown_flechette_launcher",
+    "weightClass": "Light",
+    "spCost": 1,
+    "name": "Red Harvest Mangonel",
+    "description": "Red Harvest Mangonel is a repeating crossbow covering a 10-foot burst for sweeping attacks, dealing slashing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "1d4",
+            "unresolved": null,
+            "sourceValue": "1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Burst",
+            "sourceValue": 1,
+            "feet": 10,
+            "reachFeet": null,
+            "shape": "Burst"
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Slashing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_brutus_shield",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Deep Bell Wand",
+    "description": "Deep Bell Wand is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing bludgeoning harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "1d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d3+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_unique"
+          },
+          {
+            "id": "tg_exotic"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Bludgeoning"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_brutus_wrecker",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Pale Lancer Flail",
+    "description": "Pale Lancer Flail is a mounted striking weapon with 20-foot reach for decisive close fighting, dealing piercing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "4d6 + 4d4",
+            "unresolved": null,
+            "sourceValue": "2d6+4"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 2,
+            "feet": null,
+            "reachFeet": 20,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_inaccurate"
+          },
+          {
+            "id": "tg_unique"
+          },
+          {
+            "id": "tg_exotic"
+          },
+          {
+            "id": "tg_thrown",
+            "val": 5
+          },
+          {
+            "id": "tg_knockback",
+            "val": 1
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Piercing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_burst_launcher",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Stormspindle Trebuchet",
+    "description": "Stormspindle Trebuchet is a alchemical mortar reaching 150 feet for precision at a distance, dealing lightning and force harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Lightning",
+            "damage": "1d6",
+            "unresolved": null,
+            "sourceValue": "1d3"
+          },
+          {
+            "originalType": "Heat",
+            "damageType": "Force",
+            "damage": "1d4",
+            "unresolved": null,
+            "sourceValue": "1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 15,
+            "feet": 150,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_arcing"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Lightning",
+      "Force"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_caliban_integrated",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Adderkiss Scorpion",
+    "description": "Adderkiss Scorpion is a repeating crossbow reaching 30 feet for decisive close fighting, dealing poison and slashing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Poison",
+            "damage": "2d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d6+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 3,
+            "feet": 30,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_inaccurate"
+          },
+          {
+            "id": "tg_knockback",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": true
+      },
+      {
+        "name": "Mode 2",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "2d6 + 2d4",
+            "unresolved": null,
+            "sourceValue": "1d6+2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Cone",
+            "sourceValue": 3,
+            "feet": 30,
+            "reachFeet": null,
+            "shape": "Cone"
+          },
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_knockback",
+            "val": 5
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Poison",
+      "Slashing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_catalyst_pistol",
+    "weightClass": "Light",
+    "spCost": 1,
+    "name": "Pallbearer Trebuchet",
+    "description": "Pallbearer Trebuchet is a repeating crossbow covering a 30-foot cone for decisive close fighting, dealing necrotic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Necrotic",
+            "damage": "1d6",
+            "unresolved": null,
+            "sourceValue": "1d3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Cone",
+            "sourceValue": 3,
+            "feet": 30,
+            "reachFeet": null,
+            "shape": "Cone"
+          },
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_heat_self",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Necrotic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_catalytic_hammer",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Gravemarch Maul",
+    "description": "Gravemarch Maul is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing bludgeoning harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "1d6 + 5d4",
+            "unresolved": null,
+            "sourceValue": "1d3+5"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_loading"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Bludgeoning"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_chain_axe",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Nightskein Lance",
+    "description": "Nightskein Lance is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing piercing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Piercing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_charged_blade",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "The First Light Chakram",
+    "description": "The First Light Chakram is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing radiant harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Radiant",
+            "damage": "1d6 + 3d4",
+            "unresolved": null,
+            "sourceValue": "1d3+3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Radiant"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_combat_drill",
+    "weightClass": "Super",
+    "spCost": 5,
+    "name": "Nightshade Pike",
+    "description": "Nightshade Pike is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing poison and psychic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Poison",
+            "damage": "6d6",
+            "unresolved": null,
+            "sourceValue": "3d6"
+          },
+          {
+            "originalType": "Energy",
+            "damageType": "Psychic",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_overkill"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Poison",
+      "Psychic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_concussion_missiles",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Shattercall Trebuchet",
+    "description": "Shattercall Trebuchet is a alchemical mortar reaching 50 feet for flexible battlefield use, dealing thunder harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Thunder",
+            "damage": "1d6",
+            "unresolved": null,
+            "sourceValue": "1d3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 5,
+            "feet": 50,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_knockback",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Thunder"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_cutter_mkii_plasma_torch",
+    "weightClass": "Light",
+    "spCost": 1,
+    "name": "Gravewhisper Chakram",
+    "description": "Gravewhisper Chakram is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing necrotic and force harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Necrotic",
+            "damage": "1d4",
+            "unresolved": null,
+            "sourceValue": "1"
+          },
+          {
+            "originalType": "Heat",
+            "damageType": "Force",
+            "damage": "1d4",
+            "unresolved": null,
+            "sourceValue": "1"
+          },
+          {
+            "originalType": "Burn",
+            "damageType": null,
+            "damage": "1d4",
+            "unresolved": "Pending conversion: Burn",
+            "sourceValue": "1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_heat_self",
+            "val": 1
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Necrotic",
+      "Force",
+      null
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_cyclone_pulse_rifle",
+    "weightClass": "Super",
+    "spCost": 5,
+    "name": "Razorwind Longbow",
+    "description": "Razorwind Longbow is a mounted longbow reaching 150 feet for precision at a distance, dealing slashing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "6d6 + 3d4",
+            "unresolved": null,
+            "sourceValue": "3d6+3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 15,
+            "feet": 150,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_loading"
+          },
+          {
+            "id": "tg_reliable",
+            "val": 5
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Slashing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_d_d_288",
+    "weightClass": "Super",
+    "spCost": 5,
+    "name": "Thunderhead Longbow",
+    "description": "Thunderhead Longbow is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing bludgeoning and acid harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 3
+          }
+        ],
+        "specialMechanicsPending": false
+      },
+      {
+        "name": "Mode 2",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Acid",
+            "damage": "8d6 + 8d4",
+            "unresolved": null,
+            "sourceValue": "4d6+8"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 8
+          },
+          {
+            "id": "tg_knockback",
+            "val": 8
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Bludgeoning",
+      "Acid"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_daisy_cutter",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Horizon Fang Pike",
+    "description": "Horizon Fang Pike is a repeating crossbow covering a 70-foot cone for sweeping attacks, dealing piercing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "6d6",
+            "unresolved": null,
+            "sourceValue": "3d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Cone",
+            "sourceValue": 7,
+            "feet": 70,
+            "reachFeet": null,
+            "shape": "Cone"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_limited",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": 2,
+    "complexityTarget": {
+      "W": 8,
+      "X": 8,
+      "Y": 7,
+      "Z": 6
+    },
+    "damageTypes": [
+      "Piercing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_deck_sweeper_automatic_shotgun",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Blackthorn Arbalest",
+    "description": "Blackthorn Arbalest is a repeating crossbow reaching 30 feet for decisive close fighting, dealing poison harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Poison",
+            "damage": "4d6",
+            "unresolved": null,
+            "sourceValue": "2d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 3,
+            "feet": 30,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_inaccurate"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Poison"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_displacer",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "The First Light Ballista",
+    "description": "The First Light Ballista is a mounted longbow reaching 100 feet for sweeping attacks, dealing radiant harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Radiant",
+            "damage": "10d4",
+            "unresolved": null,
+            "sourceValue": "10"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Blast",
+            "sourceValue": 1,
+            "feet": 10,
+            "reachFeet": null,
+            "shape": "Blast"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_loading"
+          },
+          {
+            "id": "tg_unique"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 10
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Radiant"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_electrohydraulic_claw",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Bright Edge Glaive",
+    "description": "Bright Edge Glaive is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing slashing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "2d6 + 3d4",
+            "unresolved": null,
+            "sourceValue": "1d6+3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_inaccurate"
+          },
+          {
+            "id": "tg_overkill"
+          },
+          {
+            "id": "tg_exotic"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Slashing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_empakaai_alt_blackbeard_integrated",
+    "weightClass": "Super",
+    "spCost": 5,
+    "name": "Giant's Due Flail",
+    "description": "Giant's Due Flail is a mounted striking weapon with 40-foot reach for decisive close fighting, dealing bludgeoning and force harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "4d6",
+            "unresolved": null,
+            "sourceValue": "2d6"
+          },
+          {
+            "originalType": "Heat",
+            "damageType": "Force",
+            "damage": "4d4",
+            "unresolved": null,
+            "sourceValue": "4"
+          },
+          {
+            "originalType": "Burn",
+            "damageType": null,
+            "damage": "3d4",
+            "unresolved": "Pending conversion: Burn",
+            "sourceValue": "3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 4,
+            "feet": null,
+            "reachFeet": 40,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_heat_self",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Bludgeoning",
+      "Force",
+      null
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_emperor_integrated",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Mindthorn Arbalest Arbalest",
+    "description": "Mindthorn Arbalest Arbalest is a alchemical mortar covering a 150-foot line for sweeping attacks, dealing psychic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Psychic",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Line",
+            "sourceValue": 15,
+            "feet": 150,
+            "reachFeet": null,
+            "shape": "Line"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Psychic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_exo_brood_siblings_molt",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Starflight Repeater",
+    "description": "Starflight Repeater is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing piercing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "2d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d6+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_exotic"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Piercing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_exo_plasma_maul",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Pallbearer Pike",
+    "description": "Pallbearer Pike is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing necrotic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Necrotic",
+            "damage": "6d6",
+            "unresolved": null,
+            "sourceValue": "3d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_loading"
+          },
+          {
+            "id": "tg_overkill"
+          },
+          {
+            "id": "tg_exotic"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Necrotic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_exo_steelpunch_heavy_needlebeam",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Daybreak Oath Arbalest",
+    "description": "Daybreak Oath Arbalest is a mounted longbow reaching 150 feet for precision at a distance, dealing radiant harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Radiant",
+            "damage": "4d4",
+            "unresolved": null,
+            "sourceValue": "4"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 15,
+            "feet": 150,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_exotic"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Radiant"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_exo_sting_heavy_anti_armor_rifle",
+    "weightClass": "Super",
+    "spCost": 5,
+    "name": "Blackthorn Repeater",
+    "description": "Blackthorn Repeater is a mounted longbow reaching 200 feet for precision at a distance, dealing poison harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Poison",
+            "damage": "8d6",
+            "unresolved": null,
+            "sourceValue": "4d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 20,
+            "feet": 200,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_loading"
+          },
+          {
+            "id": "tg_ordnance"
+          },
+          {
+            "id": "tg_reliable",
+            "val": 5
+          },
+          {
+            "id": "tg_exotic"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Poison"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_ferrofluid_lance",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Red Harvest Maul",
+    "description": "Red Harvest Maul is a mounted striking weapon with 20-foot reach for decisive close fighting, dealing slashing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 2,
+            "feet": null,
+            "reachFeet": 20,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_round",
+            "val": 1
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Slashing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_fold_knife",
+    "weightClass": "Light",
+    "spCost": 1,
+    "name": "Deep Bell Lance",
+    "description": "Deep Bell Lance is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing bludgeoning harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "1d6",
+            "unresolved": null,
+            "sourceValue": "1d3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_accurate"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Bludgeoning"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_fuel_rod_gun",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Glass Thought Longbow",
+    "description": "Glass Thought Longbow is a repeating crossbow reaching 30 feet for decisive close fighting, dealing psychic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Psychic",
+            "damage": "1d6 + 2d4",
+            "unresolved": null,
+            "sourceValue": "1d3+2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 3,
+            "feet": 30,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_limited",
+            "val": 3
+          },
+          {
+            "id": "tg_unique"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": 3,
+    "complexityTarget": {
+      "W": 7,
+      "X": 7,
+      "Y": 6,
+      "Z": 5
+    },
+    "damageTypes": [
+      "Psychic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_fusion_rifle",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Gravewhisper Ballista",
+    "description": "Gravewhisper Ballista is a mounted longbow reaching 60 feet for flexible battlefield use, dealing necrotic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Necrotic",
+            "damage": "1-6",
+            "unresolved": null,
+            "sourceValue": "1-6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 6,
+            "feet": 60,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Necrotic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_fusion_torch",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Sunlit Vow Mangonel",
+    "description": "Sunlit Vow Mangonel is a repeating crossbow covering a 50-foot line for sweeping attacks, dealing radiant harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Radiant",
+            "damage": "4d6 + 2d4",
+            "unresolved": null,
+            "sourceValue": "2d6+2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Line",
+            "sourceValue": 5,
+            "feet": 50,
+            "reachFeet": null,
+            "shape": "Line"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_overkill"
+          },
+          {
+            "id": "tg_inaccurate"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 2
+          },
+          {
+            "id": "tg_exotic"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Radiant"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_gandiva_missiles",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Dreampiercer Arbalest",
+    "description": "Dreampiercer Arbalest is a alchemical mortar reaching 150 feet for precision at a distance, dealing psychic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Psychic",
+            "damage": "2d6 + 3d4",
+            "unresolved": null,
+            "sourceValue": "1d6+3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 15,
+            "feet": 150,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_seeking"
+          },
+          {
+            "id": "tg_smart"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Psychic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_ghast_nexus",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Pyreheart Repeater",
+    "description": "Pyreheart Repeater is a arcane swarm focus reaching 100 feet for flexible battlefield use, dealing fire harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Fire",
+            "damage": "2d6 + 3d4",
+            "unresolved": null,
+            "sourceValue": "1d6+3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_smart"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Fire"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_ghoul_nexus",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Seventh Wall Trebuchet",
+    "description": "Seventh Wall Trebuchet is a arcane swarm focus reaching 100 feet for flexible battlefield use, with no direct damage profile recorded.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Variable",
+            "damageType": null,
+            "damage": "1d6 + 2d4",
+            "unresolved": "Pending conversion: Variable",
+            "sourceValue": "1d3+2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_smart"
+          },
+          {
+            "id": "tg_set_damage_type"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      null
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_gravity_gun",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Starfall Engine Scorpion",
+    "description": "Starfall Engine Scorpion is a mounted longbow reaching 80 feet for sweeping attacks, with no direct damage profile recorded.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 8,
+            "feet": 80,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Blast",
+            "sourceValue": 3,
+            "feet": 30,
+            "reachFeet": null,
+            "shape": "Blast"
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_hammer_u_rpl",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Icebound Pike",
+    "description": "Icebound Pike is a alchemical mortar reaching 50 feet for flexible battlefield use, dealing cold harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Cold",
+            "damage": "4d6 + 3d4",
+            "unresolved": null,
+            "sourceValue": "2d6+3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 5,
+            "feet": 50,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_inaccurate"
+          },
+          {
+            "id": "tg_arcing"
+          },
+          {
+            "id": "tg_knockback",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Cold"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_hand_cannon",
+    "weightClass": "Light",
+    "spCost": 1,
+    "name": "Pale Lancer Ballista",
+    "description": "Pale Lancer Ballista is a repeating crossbow reaching 50 feet for decisive close fighting, dealing piercing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 5,
+            "feet": 50,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_loading"
+          },
+          {
+            "id": "tg_reliable",
+            "val": 1
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Piercing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_heavy_charged_blade",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Gravewhisper Glaive",
+    "description": "Gravewhisper Glaive is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing necrotic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Necrotic",
+            "damage": "2d6 + 3d4",
+            "unresolved": null,
+            "sourceValue": "1d6+3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Necrotic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_heavy_machine_gun",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Adderkiss Arbalest",
+    "description": "Adderkiss Arbalest is a siege engine reaching 80 feet for flexible battlefield use, dealing poison harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Poison",
+            "damage": "4d6 + 4d4",
+            "unresolved": null,
+            "sourceValue": "2d6+4"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 8,
+            "feet": 80,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_inaccurate"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Poison"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_heavy_melee_weapon",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Oathcleaver Trebuchet",
+    "description": "Oathcleaver Trebuchet is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing slashing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "4d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "2d6+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Slashing"
+    ],
+    "pendingMechanics": false
+  },
+  {
+    "originalId": "mw_hhs_155_cannibal",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Gravemarch Scorpion",
+    "description": "Gravemarch Scorpion is a repeating crossbow reaching 30 feet for decisive close fighting, dealing bludgeoning and piercing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "4d6 + 4d4",
+            "unresolved": null,
+            "sourceValue": "2d6+4"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 3,
+            "feet": 30,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_loading"
+          },
+          {
+            "id": "tg_knockback",
+            "val": 2
+          },
+          {
+            "id": "tg_inaccurate"
+          }
+        ],
+        "specialMechanicsPending": false
+      },
+      {
+        "name": "Mode 2",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "6d6 + 4d4",
+            "unresolved": null,
+            "sourceValue": "3d6+4"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 3,
+            "feet": 30,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_loading"
+          },
+          {
+            "id": "tg_knockback",
+            "val": 4
+          },
+          {
+            "id": "tg_inaccurate"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Bludgeoning",
+      "Piercing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_howitzer",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Cloudsplitter Glaive",
+    "description": "Cloudsplitter Glaive is a siege engine reaching 200 feet for sweeping attacks, dealing lightning harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Lightning",
+            "damage": "4d6",
+            "unresolved": null,
+            "sourceValue": "2d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 20,
+            "feet": 200,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Blast",
+            "sourceValue": 2,
+            "feet": 20,
+            "reachFeet": null,
+            "shape": "Blast"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_arcing"
+          },
+          {
+            "id": "tg_inaccurate"
+          },
+          {
+            "id": "tg_loading"
+          },
+          {
+            "id": "tg_ordnance"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Lightning"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_hurricane_cluster_projector",
+    "weightClass": "Super",
+    "spCost": 5,
+    "name": "Crack of Dawn Longbow",
+    "description": "Crack of Dawn Longbow is a siege engine reaching 100 feet for sweeping attacks, dealing thunder harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Thunder",
+            "damage": "2d6 + 6d4",
+            "unresolved": null,
+            "sourceValue": "1d6+6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Blast",
+            "sourceValue": 2,
+            "feet": 20,
+            "reachFeet": null,
+            "shape": "Blast"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_smart"
+          },
+          {
+            "id": "tg_seeking"
+          },
+          {
+            "id": "tg_ordnance"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Thunder"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_impact_lance",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Saint's Answer Glaive",
+    "description": "Saint's Answer Glaive is a mounted striking weapon with 30-foot reach for decisive close fighting, dealing radiant harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Radiant",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Radiant"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_impaler_nailgun",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Quiet Fang Mangonel",
+    "description": "Quiet Fang Mangonel is a repeating crossbow reaching 50 feet for decisive close fighting, dealing poison harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Poison",
+            "damage": "2d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d6+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 5,
+            "feet": 50,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_heat_self",
+            "val": 1
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Poison"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_integrated_shock_claws",
+    "weightClass": "Super",
+    "spCost": 5,
+    "name": "Mindthorn Lance",
+    "description": "Mindthorn Lance is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing psychic and necrotic and radiant harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Psychic",
+            "damage": "6d6 + 6d4",
+            "unresolved": null,
+            "sourceValue": "3d6+6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_overkill"
+          }
+        ],
+        "specialMechanicsPending": true
+      },
+      {
+        "name": "Mode 2",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Necrotic",
+            "damage": "6d6 + 6d4",
+            "unresolved": null,
+            "sourceValue": "3d6+6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 2,
+            "feet": null,
+            "reachFeet": 20,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_overkill"
+          }
+        ],
+        "specialMechanicsPending": true
+      },
+      {
+        "name": "Mode 3",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Radiant",
+            "damage": "8d6 + 6d4",
+            "unresolved": null,
+            "sourceValue": "4d6+6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 2,
+            "feet": null,
+            "reachFeet": 20,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_overkill"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Psychic",
+      "Necrotic",
+      "Radiant"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_kinetic_hammer",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Razorwind Chakram",
+    "description": "Razorwind Chakram is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing slashing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "4d6 + 2d4",
+            "unresolved": null,
+            "sourceValue": "2d6+2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 4
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Slashing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_krakatoa_thermobaric_flamethrower",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Dreampiercer Longbow",
+    "description": "Dreampiercer Longbow is a repeating crossbow covering a 50-foot cone for sweeping attacks, dealing psychic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Psychic",
+            "damage": "1d4",
+            "unresolved": null,
+            "sourceValue": "1"
+          },
+          {
+            "originalType": "Burn",
+            "damageType": null,
+            "damage": "4d4",
+            "unresolved": "Pending conversion: Burn",
+            "sourceValue": "4"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Cone",
+            "sourceValue": 5,
+            "feet": 50,
+            "reachFeet": null,
+            "shape": "Cone"
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Psychic",
+      null
+    ],
+    "pendingMechanics": false
+  },
+  {
+    "originalId": "mw_kraul_rifle",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Gravemarch Scorpion Lance",
+    "description": "Gravemarch Scorpion Lance is a repeating crossbow reaching 80 feet for flexible battlefield use, dealing bludgeoning harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 8,
+            "feet": 80,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_inaccurate"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Bludgeoning"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_lancaster_integrated",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Seventh Wall Censer",
+    "description": "Seventh Wall Censer is a alchemical mortar reaching 80 feet for flexible battlefield use, with no direct damage profile recorded.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 8,
+            "feet": 80,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_legion_nexus",
+    "weightClass": "Super",
+    "spCost": 5,
+    "name": "Trueflight Ballista",
+    "description": "Trueflight Ballista is a arcane swarm focus reaching 100 feet for flexible battlefield use, dealing piercing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "6d6",
+            "unresolved": null,
+            "sourceValue": "3d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_smart"
+          },
+          {
+            "id": "tg_limited",
+            "val": 3
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": 3,
+    "complexityTarget": {
+      "W": 7,
+      "X": 7,
+      "Y": 6,
+      "Z": 5
+    },
+    "damageTypes": [
+      "Piercing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_legionnaire_battle_rifle",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Nightshade Mangonel Censer",
+    "description": "Nightshade Mangonel Censer is a mounted longbow reaching 150 feet for precision at a distance, dealing poison harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Poison",
+            "damage": "2d6 + 3d4",
+            "unresolved": null,
+            "sourceValue": "1d6+3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 15,
+            "feet": 150,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_limited",
+            "val": 3
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": 3,
+    "complexityTarget": {
+      "W": 7,
+      "X": 7,
+      "Y": 6,
+      "Z": 5
+    },
+    "damageTypes": [
+      "Poison"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_leviathan_heavy_assault_cannon",
+    "weightClass": "Super",
+    "spCost": 5,
+    "name": "Vowbreaker Arbalest Wand",
+    "description": "Vowbreaker Arbalest Wand is a siege engine reaching 80 feet for flexible battlefield use, dealing slashing and bludgeoning harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 8,
+            "feet": 80,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": true
+      },
+      {
+        "name": "Mode 2",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "8d6 + 4d4",
+            "unresolved": null,
+            "sourceValue": "4d6+4"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 8,
+            "feet": 80,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 5
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Slashing",
+      "Bludgeoning"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_magnetic_cannon",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Gravewhisper Repeater",
+    "description": "Gravewhisper Repeater is a siege engine covering a 80-foot line for sweeping attacks, dealing necrotic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Necrotic",
+            "damage": "1d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d3+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Line",
+            "sourceValue": 8,
+            "feet": 80,
+            "reachFeet": null,
+            "shape": "Line"
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Necrotic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_mimic_gun",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Starflight Trebuchet",
+    "description": "Starflight Trebuchet is a enchanted ranged arm for flexible battlefield use, dealing piercing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "???",
+            "unresolved": null,
+            "sourceValue": "???"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": "???",
+            "feet": null,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Piercing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_missile_rack",
+    "weightClass": "Light",
+    "spCost": 1,
+    "name": "Green Ruin Scorpion",
+    "description": "Green Ruin Scorpion is a alchemical mortar reaching 100 feet for sweeping attacks, dealing acid harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Acid",
+            "damage": "1d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d3+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Blast",
+            "sourceValue": 1,
+            "feet": 10,
+            "reachFeet": null,
+            "shape": "Blast"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_loading"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Acid"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_mortar",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Pyreheart Longbow",
+    "description": "Pyreheart Longbow is a siege engine reaching 150 feet for sweeping attacks, dealing fire harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Fire",
+            "damage": "2d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d6+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 15,
+            "feet": 150,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Blast",
+            "sourceValue": 1,
+            "feet": 10,
+            "reachFeet": null,
+            "shape": "Blast"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_arcing"
+          },
+          {
+            "id": "tg_inaccurate"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Fire"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_nanobot_whip",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Blackthorn Lance",
+    "description": "Blackthorn Lance is a mounted striking weapon with 30-foot reach for decisive close fighting, dealing poison harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Poison",
+            "damage": "4d6",
+            "unresolved": null,
+            "sourceValue": "2d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_smart"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Poison"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_nanocarbon_sword",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Red Harvest Chakram",
+    "description": "Red Harvest Chakram is a mounted striking weapon with 20-foot reach for decisive close fighting, dealing slashing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "2d6 + 4d4",
+            "unresolved": null,
+            "sourceValue": "1d6+4"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 2,
+            "feet": null,
+            "reachFeet": 20,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 3
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Slashing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_nexus_hunter_killer",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Deep Bell Arbalest",
+    "description": "Deep Bell Arbalest is a arcane swarm focus reaching 100 feet for flexible battlefield use, dealing bludgeoning harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_smart"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Bludgeoning"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_nexus_light",
+    "weightClass": "Light",
+    "spCost": 1,
+    "name": "Pale Lancer Repeater",
+    "description": "Pale Lancer Repeater is a arcane swarm focus reaching 100 feet for flexible battlefield use, dealing piercing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "1d6",
+            "unresolved": null,
+            "sourceValue": "1d3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_smart"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Piercing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_oracle_lmg_i",
+    "weightClass": "Light",
+    "spCost": 1,
+    "name": "Viper's Due Chakram",
+    "description": "Viper's Due Chakram is a mounted longbow reaching 150 feet for precision at a distance, dealing poison harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Poison",
+            "damage": "1d6",
+            "unresolved": null,
+            "sourceValue": "1d3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 15,
+            "feet": 150,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_arcing"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Poison"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_pinaka_missiles",
+    "weightClass": "Super",
+    "spCost": 5,
+    "name": "Frostvein Scorpion",
+    "description": "Frostvein Scorpion is a alchemical mortar reaching 200 feet for sweeping attacks, dealing cold harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Cold",
+            "damage": "4d6",
+            "unresolved": null,
+            "sourceValue": "2d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 20,
+            "feet": 200,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Blast",
+            "sourceValue": 1,
+            "feet": 10,
+            "reachFeet": null,
+            "shape": "Blast"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_arcing"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Cold"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_pistol",
+    "weightClass": "Light",
+    "spCost": 1,
+    "name": "Oathcleaver Longbow",
+    "description": "Oathcleaver Longbow is a repeating crossbow reaching 50 feet for decisive close fighting, dealing slashing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "1d6",
+            "unresolved": null,
+            "sourceValue": "1d3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 5,
+            "feet": 50,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 1
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Slashing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_plasma_thrower",
+    "weightClass": "Super",
+    "spCost": 5,
+    "name": "Daybreak Oath Pike",
+    "description": "Daybreak Oath Pike is a repeating crossbow covering a 70-foot cone for sweeping attacks, dealing radiant harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Radiant",
+            "damage": "2d6 + 2d4",
+            "unresolved": null,
+            "sourceValue": "1d6+2"
+          },
+          {
+            "originalType": "Burn",
+            "damageType": null,
+            "damage": "6d4",
+            "unresolved": "Pending conversion: Burn",
+            "sourceValue": "6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Cone",
+            "sourceValue": 7,
+            "feet": 70,
+            "reachFeet": null,
+            "shape": "Cone"
+          },
+          {
+            "sourceType": "Line",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": "Line"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_heat_self",
+            "val": 4
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Radiant",
+      null
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_power_knuckles",
+    "weightClass": "Light",
+    "spCost": 1,
+    "name": "Cloudsplitter Censer",
+    "description": "Cloudsplitter Censer is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing lightning harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Lightning",
+            "damage": "1d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d3+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Lightning"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_prototype_1",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Starfall Engine Ballista",
+    "description": "Starfall Engine Ballista is a mounted striking weapon with 10-foot reach for decisive close fighting, with no direct damage profile recorded.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Variable",
+            "damageType": null,
+            "damage": "2d6 + 2d4",
+            "unresolved": "Pending conversion: Variable",
+            "sourceValue": "1d6+2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          },
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_limited",
+            "val": "1d6+2"
+          },
+          {
+            "id": "tg_overkill"
+          },
+          {
+            "id": "tg_set_max_uses"
+          },
+          {
+            "id": "tg_set_damage_type"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      null
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_prototype_2",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "The Firmament Wand",
+    "description": "The Firmament Wand is a mounted striking weapon with 10-foot reach for decisive close fighting, with no direct damage profile recorded.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Variable",
+            "damageType": null,
+            "damage": "2d6 + 2d4",
+            "unresolved": "Pending conversion: Variable",
+            "sourceValue": "1d6+2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          },
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_limited",
+            "val": "1d6+2"
+          },
+          {
+            "id": "tg_overkill"
+          },
+          {
+            "id": "tg_set_max_uses"
+          },
+          {
+            "id": "tg_set_damage_type"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      null
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_prototype_3",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Weight of Heaven Flail",
+    "description": "Weight of Heaven Flail is a mounted striking weapon with 10-foot reach for decisive close fighting, with no direct damage profile recorded.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Variable",
+            "damageType": null,
+            "damage": "2d6 + 4d4",
+            "unresolved": "Pending conversion: Variable",
+            "sourceValue": "1d6+4"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          },
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_limited",
+            "val": "2d6"
+          },
+          {
+            "id": "tg_overkill"
+          },
+          {
+            "id": "tg_set_max_uses"
+          },
+          {
+            "id": "tg_set_damage_type"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      null
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_rail_rifle",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Stonewake Scorpion",
+    "description": "Stonewake Scorpion is a mounted longbow covering a 100-foot line for sweeping attacks, dealing bludgeoning harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "2d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d6+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Line",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": "Line"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_heat_self",
+            "val": 1
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Bludgeoning"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_railgun",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Starflight Longbow",
+    "description": "Starflight Longbow is a mounted longbow covering a 200-foot line for sweeping attacks, dealing piercing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "2d6 + 4d4",
+            "unresolved": null,
+            "sourceValue": "1d6+4"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Line",
+            "sourceValue": 20,
+            "feet": 200,
+            "reachFeet": null,
+            "shape": "Line"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_ordnance"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Piercing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_raleigh_integrated",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Widow's Promise Trebuchet",
+    "description": "Widow's Promise Trebuchet is a repeating crossbow reaching 50 feet for decisive close fighting, dealing poison harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Poison",
+            "damage": "4d4",
+            "unresolved": null,
+            "sourceValue": "4"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 5,
+            "feet": 50,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Poison"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_reaper_assault_cannon",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Silver Verdict Mangonel",
+    "description": "Silver Verdict Mangonel is a siege engine reaching 80 feet for flexible battlefield use, dealing slashing and bludgeoning harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "2d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "2d3+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 8,
+            "feet": 80,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_unique"
+          },
+          {
+            "id": "tg_overkill"
+          },
+          {
+            "id": "tg_exotic"
+          }
+        ],
+        "specialMechanicsPending": false
+      },
+      {
+        "name": "Mode 2",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "4d6 + 2d4",
+            "unresolved": null,
+            "sourceValue": "4d3+2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 8,
+            "feet": 80,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_unique"
+          },
+          {
+            "id": "tg_overkill"
+          },
+          {
+            "id": "tg_exotic"
+          },
+          {
+            "id": "tg_reliable",
+            "val": 5
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Slashing",
+      "Bludgeoning"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_retort_loop",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Nightskein Glaive",
+    "description": "Nightskein Glaive is a siege engine reaching 100 feet for flexible battlefield use, dealing piercing and poison and slashing and bludgeoning harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "3d4",
+            "unresolved": null,
+            "sourceValue": "3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": true
+      },
+      {
+        "name": "Mode 2",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Poison",
+            "damage": "2d6 + 3d4",
+            "unresolved": null,
+            "sourceValue": "1d6+3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 2
+          },
+          {
+            "id": "tg_knockback",
+            "val": 1
+          }
+        ],
+        "specialMechanicsPending": true
+      },
+      {
+        "name": "Mode 3",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "4d6 + 3d4",
+            "unresolved": null,
+            "sourceValue": "2d6+3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 4
+          },
+          {
+            "id": "tg_knockback",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": true
+      },
+      {
+        "name": "Mode 4",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "6d6 + 3d4",
+            "unresolved": null,
+            "sourceValue": "3d6+3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 6
+          },
+          {
+            "id": "tg_knockback",
+            "val": 3
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Piercing",
+      "Poison",
+      "Slashing",
+      "Bludgeoning"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_rocket_propelled_grenade",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Crack of Dawn Repeater",
+    "description": "Crack of Dawn Repeater is a alchemical mortar reaching 100 feet for sweeping attacks, dealing thunder harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Thunder",
+            "damage": "2d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d6+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Blast",
+            "sourceValue": 2,
+            "feet": 20,
+            "reachFeet": null,
+            "shape": "Blast"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_loading"
+          },
+          {
+            "id": "tg_ordnance"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Thunder"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_segment_knife",
+    "weightClass": "Light",
+    "spCost": 1,
+    "name": "The Unspoken Lance",
+    "description": "The Unspoken Lance is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing psychic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Psychic",
+            "damage": "1d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d3+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_overkill"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Psychic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_sharanga_missiles",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Corrode's Kiss Scorpion",
+    "description": "Corrode's Kiss Scorpion is a alchemical mortar reaching 150 feet for precision at a distance, dealing acid harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Acid",
+            "damage": "3d4",
+            "unresolved": null,
+            "sourceValue": "3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 15,
+            "feet": 150,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_arcing"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Acid"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_shatterhead_colony_missiles",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Gravewhisper Longbow",
+    "description": "Gravewhisper Longbow is a alchemical mortar reaching 150 feet for precision at a distance, dealing necrotic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Necrotic",
+            "damage": "1d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d3+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 15,
+            "feet": 150,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_arcing"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Necrotic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_sherman_integrated",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Sunlit Vow Mangonel Trebuchet",
+    "description": "Sunlit Vow Mangonel Trebuchet is a siege engine covering a 40-foot line for sweeping attacks, dealing radiant and psychic and necrotic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Radiant",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Line",
+            "sourceValue": 4,
+            "feet": 40,
+            "reachFeet": null,
+            "shape": "Line"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ordnance"
+          }
+        ],
+        "specialMechanicsPending": true
+      },
+      {
+        "name": "Mode 2",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Psychic",
+            "damage": "4d6",
+            "unresolved": null,
+            "sourceValue": "2d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Line",
+            "sourceValue": 8,
+            "feet": 80,
+            "reachFeet": null,
+            "shape": "Line"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ordnance"
+          }
+        ],
+        "specialMechanicsPending": true
+      },
+      {
+        "name": "Mode 3",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Necrotic",
+            "damage": "6d6",
+            "unresolved": null,
+            "sourceValue": "3d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Line",
+            "sourceValue": 12,
+            "feet": 120,
+            "reachFeet": null,
+            "shape": "Line"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ordnance"
+          }
+        ],
+        "specialMechanicsPending": true
+      },
+      {
+        "name": "Mode 4",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Radiant",
+            "damage": "8d6",
+            "unresolved": null,
+            "sourceValue": "4d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Line",
+            "sourceValue": 16,
+            "feet": 160,
+            "reachFeet": null,
+            "shape": "Line"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ordnance"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Radiant",
+      "Psychic",
+      "Necrotic",
+      "Radiant"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_shock_baton",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Dreampiercer Longbow Glaive",
+    "description": "Dreampiercer Longbow Glaive is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing psychic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Psychic",
+            "damage": "2d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d6+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_unique"
+          },
+          {
+            "id": "tg_exotic"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Psychic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_shock_knife",
+    "weightClass": "Light",
+    "spCost": 1,
+    "name": "Last Harvest Maul",
+    "description": "Last Harvest Maul is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing necrotic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Necrotic",
+            "damage": "1d4",
+            "unresolved": null,
+            "sourceValue": "1"
+          },
+          {
+            "originalType": "Burn",
+            "damageType": null,
+            "damage": "2d4",
+            "unresolved": "Pending conversion: Burn",
+            "sourceValue": "2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_thrown",
+            "val": 5
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 1
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Necrotic",
+      null
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_shotgun",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Nightskein Repeater",
+    "description": "Nightskein Repeater is a repeating crossbow reaching 50 feet for decisive close fighting, dealing piercing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 5,
+            "feet": 50,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Piercing"
+    ],
+    "pendingMechanics": false
+  },
+  {
+    "originalId": "mw_shrapnel_cannon",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Flameward Trebuchet",
+    "description": "Flameward Trebuchet is a siege engine reaching 80 feet for flexible battlefield use, dealing fire harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Fire",
+            "damage": "2d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d6+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 8,
+            "feet": 80,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_exotic"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Fire"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_siege_cannon",
+    "weightClass": "Super",
+    "spCost": 5,
+    "name": "Icebound Scorpion",
+    "description": "Icebound Scorpion is a siege engine reaching 300 feet for sweeping attacks, dealing cold and lightning harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Cold",
+            "damage": "6d6",
+            "unresolved": null,
+            "sourceValue": "3d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 30,
+            "feet": 300,
+            "reachFeet": null,
+            "shape": null
+          },
+          {
+            "sourceType": "Blast",
+            "sourceValue": 2,
+            "feet": 20,
+            "reachFeet": null,
+            "shape": "Blast"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_arcing"
+          },
+          {
+            "id": "tg_ordnance"
+          },
+          {
+            "id": "tg_loading"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 4
+          }
+        ],
+        "specialMechanicsPending": true
+      },
+      {
+        "name": "Mode 2",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Lightning",
+            "damage": "6d6",
+            "unresolved": null,
+            "sourceValue": "3d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 20,
+            "feet": 200,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_knockback",
+            "val": 2
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Cold",
+      "Lightning"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_slag_cannon",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Aurora Lance Longbow",
+    "description": "Aurora Lance Longbow is a siege engine reaching 80 feet for flexible battlefield use, dealing radiant harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Radiant",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 8,
+            "feet": 80,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_heat_self",
+            "val": 1
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Radiant"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_smartgun",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Viper's Due Ballista",
+    "description": "Viper's Due Ballista is a mounted longbow reaching 150 feet for precision at a distance, dealing poison harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Poison",
+            "damage": "4d4",
+            "unresolved": null,
+            "sourceValue": "4"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 15,
+            "feet": 150,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_seeking"
+          },
+          {
+            "id": "tg_smart"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Poison"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_sol_pattern_laser_rifle",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Whisper Crown Mangonel",
+    "description": "Whisper Crown Mangonel is a mounted longbow reaching 80 feet for flexible battlefield use, dealing psychic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Psychic",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          },
+          {
+            "originalType": "Burn",
+            "damageType": null,
+            "damage": "1d4",
+            "unresolved": "Pending conversion: Burn",
+            "sourceValue": "1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 8,
+            "feet": 80,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_heat_self",
+            "val": 1
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Psychic",
+      null
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_stub_cannon",
+    "weightClass": "Light",
+    "spCost": 1,
+    "name": "Drum of Ruin Arbalest",
+    "description": "Drum of Ruin Arbalest is a siege engine reaching 50 feet for flexible battlefield use, dealing thunder harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Thunder",
+            "damage": "3d4",
+            "unresolved": null,
+            "sourceValue": "3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 5,
+            "feet": 50,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_limited",
+            "val": 6
+          },
+          {
+            "id": "tg_knockback",
+            "val": 1
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": 6,
+    "complexityTarget": {
+      "W": 4,
+      "X": 4,
+      "Y": 3,
+      "Z": 2
+    },
+    "damageTypes": [
+      "Thunder"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_superthermal_blade",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Last Harvest Chakram",
+    "description": "Last Harvest Chakram is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing necrotic and force harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Necrotic",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          },
+          {
+            "originalType": "Heat",
+            "damageType": "Force",
+            "damage": "1d4",
+            "unresolved": null,
+            "sourceValue": "1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_limited",
+            "val": 2
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 1
+          },
+          {
+            "id": "tg_unique"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": 2,
+    "complexityTarget": {
+      "W": 8,
+      "X": 8,
+      "Y": 7,
+      "Z": 6
+    },
+    "damageTypes": [
+      "Necrotic",
+      "Force"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_swarm_hive_nanites",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Thornwake Glaive",
+    "description": "Thornwake Glaive is a arcane swarm focus reaching 50 feet for flexible battlefield use, dealing slashing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "2d4",
+            "unresolved": null,
+            "sourceValue": "2"
+          },
+          {
+            "originalType": "Burn",
+            "damageType": null,
+            "damage": "2d4",
+            "unresolved": "Pending conversion: Burn",
+            "sourceValue": "2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 5,
+            "feet": 50,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_smart"
+          },
+          {
+            "id": "tg_seeking"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Slashing",
+      null
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_tachyon_lance",
+    "weightClass": "Super",
+    "spCost": 5,
+    "name": "The First Light Flail",
+    "description": "The First Light Flail is a siege engine reaching 200 feet for precision at a distance, dealing radiant harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Radiant",
+            "damage": "4d6",
+            "unresolved": null,
+            "sourceValue": "2d6"
+          },
+          {
+            "originalType": "Burn",
+            "damageType": null,
+            "damage": "8d4",
+            "unresolved": "Pending conversion: Burn",
+            "sourceValue": "8"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 20,
+            "feet": 200,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ordnance"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 4
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Radiant",
+      null
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_tactical_knife",
+    "weightClass": "Light",
+    "spCost": 1,
+    "name": "Deep Bell Glaive",
+    "description": "Deep Bell Glaive is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing bludgeoning harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "1d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d3+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_thrown",
+            "val": 3
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Bludgeoning"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_tactical_melee_weapon",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Pale Lancer Scepter",
+    "description": "Pale Lancer Scepter is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing piercing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "2d6 + 2d4",
+            "unresolved": null,
+            "sourceValue": "1d6+2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Piercing"
+    ],
+    "pendingMechanics": false
+  },
+  {
+    "originalId": "mw_tempest_charged_blade",
+    "weightClass": "Super",
+    "spCost": 5,
+    "name": "Mindthorn Lance Arbalest",
+    "description": "Mindthorn Lance Arbalest is a mounted striking weapon with 20-foot reach for decisive close fighting, dealing psychic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Psychic",
+            "damage": "6d6 + 4d4",
+            "unresolved": null,
+            "sourceValue": "3d6+4"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 2,
+            "feet": null,
+            "reachFeet": 20,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_knockback",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Psychic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_terashima_blade",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Adderkiss Chakram",
+    "description": "Adderkiss Chakram is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing poison and slashing and bludgeoning and piercing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Poison",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_unique"
+          }
+        ],
+        "specialMechanicsPending": false
+      },
+      {
+        "name": "Mode 2",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "2d6 + 3d4",
+            "unresolved": null,
+            "sourceValue": "1d6+3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_unique"
+          },
+          {
+            "id": "tg_inaccurate"
+          },
+          {
+            "id": "tg_ap"
+          }
+        ],
+        "specialMechanicsPending": false
+      },
+      {
+        "name": "Mode 3",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_unique"
+          }
+        ],
+        "specialMechanicsPending": true
+      },
+      {
+        "name": "Mode 4",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_unique"
+          }
+        ],
+        "specialMechanicsPending": true
+      },
+      {
+        "name": "Mode 5",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Poison",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 2,
+            "feet": null,
+            "reachFeet": 20,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_unique"
+          },
+          {
+            "id": "tg_reliable",
+            "val": 2
+          },
+          {
+            "id": "tg_knockback",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Poison",
+      "Slashing",
+      "Bludgeoning",
+      "Piercing",
+      "Poison"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_thermal_lance",
+    "weightClass": "Heavy",
+    "spCost": 3,
+    "name": "Pallbearer Pike Glaive",
+    "description": "Pallbearer Pike Glaive is a siege engine covering a 100-foot line for sweeping attacks, dealing necrotic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Necrotic",
+            "damage": "2d6 + 3d4",
+            "unresolved": null,
+            "sourceValue": "1d6+3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Line",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": "Line"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_heat_self",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Necrotic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_thermal_pistol",
+    "weightClass": "Light",
+    "spCost": 1,
+    "name": "Daybreak Oath Pike Lance",
+    "description": "Daybreak Oath Pike Lance is a repeating crossbow covering a 50-foot line for sweeping attacks, dealing radiant harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Radiant",
+            "damage": "2d4",
+            "unresolved": null,
+            "sourceValue": "2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Line",
+            "sourceValue": 5,
+            "feet": 50,
+            "reachFeet": null,
+            "shape": "Line"
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Radiant"
+    ],
+    "pendingMechanics": false
+  },
+  {
+    "originalId": "mw_thermal_rifle",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Oracle's Rebuke Scorpion",
+    "description": "Oracle's Rebuke Scorpion is a mounted longbow reaching 50 feet for flexible battlefield use, dealing psychic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Psychic",
+            "damage": "1d6 + 2d4",
+            "unresolved": null,
+            "sourceValue": "1d3+2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 5,
+            "feet": 50,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Psychic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_tokugawa_alt_enkidu_integrated",
+    "weightClass": "Light",
+    "spCost": 1,
+    "name": "Black Requiem Ballista",
+    "description": "Black Requiem Ballista is a mounted striking weapon with 30-foot reach for decisive close fighting, dealing necrotic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Necrotic",
+            "damage": "1d6 + 2d4",
+            "unresolved": null,
+            "sourceValue": "1d3+2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_danger_zone"
+          },
+          {
+            "id": "tg_reliable",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Necrotic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_torch",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Saint's Answer Wand",
+    "description": "Saint's Answer Wand is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing radiant harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Radiant",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          },
+          {
+            "originalType": "Burn",
+            "damageType": null,
+            "damage": "3d4",
+            "unresolved": "Pending conversion: Burn",
+            "sourceValue": "3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_overkill"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Radiant",
+      null
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_unraveler",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Glass Thought Flail",
+    "description": "Glass Thought Flail is a alchemical mortar reaching 100 feet for flexible battlefield use, dealing psychic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Psychic",
+            "damage": "4d6",
+            "unresolved": null,
+            "sourceValue": "2d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 2
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Psychic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_variable_sword",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Kingsfall Pike",
+    "description": "Kingsfall Pike is a mounted striking weapon with 20-foot reach for decisive close fighting, dealing slashing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "3d4",
+            "unresolved": null,
+            "sourceValue": "3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 2,
+            "feet": null,
+            "reachFeet": 20,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_accurate"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Slashing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_veil_rifle",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Morrow's Toll Repeater Trebuchet",
+    "description": "Morrow's Toll Repeater Trebuchet is a mounted longbow covering a 100-foot line for sweeping attacks, dealing necrotic harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Necrotic",
+            "damage": "1d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d3+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Line",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": "Line"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_accurate"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Necrotic"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_vijaya_rockets",
+    "weightClass": "Light",
+    "spCost": 1,
+    "name": "Green Ruin Trebuchet",
+    "description": "Green Ruin Trebuchet is a alchemical mortar reaching 50 feet for flexible battlefield use, dealing acid harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Explosive",
+            "damageType": "Acid",
+            "damage": "1d6",
+            "unresolved": null,
+            "sourceValue": "1d3"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 5,
+            "feet": 50,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_accurate"
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Acid"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_vorpal_gun",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Gravemarch Scorpion Lance Lance",
+    "description": "Gravemarch Scorpion Lance Lance is a siege engine reaching 50 feet for flexible battlefield use, dealing bludgeoning harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "4d6",
+            "unresolved": null,
+            "sourceValue": "2d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 5,
+            "feet": 50,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Bludgeoning"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_vulture_dmr",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Nightskein Glaive Chakram",
+    "description": "Nightskein Glaive Chakram is a mounted longbow reaching 150 feet for precision at a distance, dealing piercing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "2d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d6+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 15,
+            "feet": 150,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_overkill"
+          },
+          {
+            "id": "tg_heat_self",
+            "val": 1
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Piercing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_war_pike",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Serpent's Grin Maul",
+    "description": "Serpent's Grin Maul is a mounted striking weapon with 30-foot reach for decisive close fighting, dealing poison harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Poison",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 3,
+            "feet": null,
+            "reachFeet": 30,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_knockback",
+            "val": 1
+          },
+          {
+            "id": "tg_thrown",
+            "val": 5
+          }
+        ],
+        "specialMechanicsPending": false
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Poison"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_warp_rifle",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Saint's Answer Mangonel",
+    "description": "Saint's Answer Mangonel is a mounted longbow reaching 100 feet for flexible battlefield use, dealing radiant harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Energy",
+            "damageType": "Radiant",
+            "damage": "1d6 + 1d4",
+            "unresolved": null,
+            "sourceValue": "1d3+1"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_unique"
+          },
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_loading"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Radiant"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_xc_br_battle_rifle",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Giant's Due Arbalest",
+    "description": "Giant's Due Arbalest is a mounted longbow reaching 100 feet for flexible battlefield use, dealing bludgeoning harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Bludgeoning",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_overkill"
+          },
+          {
+            "id": "tg_exotic"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": 1,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Bludgeoning"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_xc_dpm_predator_nexus",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Dawnneedle Repeater",
+    "description": "Dawnneedle Repeater is a arcane swarm focus reaching 100 feet for flexible battlefield use, dealing piercing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Piercing",
+            "damage": "2d6",
+            "unresolved": null,
+            "sourceValue": "1d6"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Range",
+            "sourceValue": 10,
+            "feet": 100,
+            "reachFeet": null,
+            "shape": null
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_smart"
+          },
+          {
+            "id": "tg_exotic"
+          }
+        ],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Piercing"
+    ],
+    "pendingMechanics": true
+  },
+  {
+    "originalId": "mw_xiaoli_combat_sheathe",
+    "weightClass": "Medium",
+    "spCost": 2,
+    "name": "Vowbreaker Scepter",
+    "description": "Vowbreaker Scepter is a mounted striking weapon with 10-foot reach for decisive close fighting, dealing slashing harm.",
+    "profiles": [
+      {
+        "name": "Mode 1",
+        "damage": [
+          {
+            "originalType": "Kinetic",
+            "damageType": "Slashing",
+            "damage": "1d6 + 2d4",
+            "unresolved": null,
+            "sourceValue": "1d3+2"
+          }
+        ],
+        "ranges": [
+          {
+            "sourceType": "Threat",
+            "sourceValue": 1,
+            "feet": null,
+            "reachFeet": 10,
+            "shape": null
+          }
+        ],
+        "tags": [],
+        "specialMechanicsPending": true
+      }
+    ],
+    "apBonus": null,
+    "complexityRating": null,
+    "complexityTarget": null,
+    "damageTypes": [
+      "Slashing"
+    ],
+    "pendingMechanics": true
+  }
+]
