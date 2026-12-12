@@ -79,14 +79,14 @@
           },
           "activation": "None",
           "trigger": "You or an allied character adjacent to you is missed by a tech attack or succeed on a save against a hostile tech action.",
-          "detail": "Choose one of the following:<ul><li>The attacker becomes Impaired until the end of their next turn and takes 2 heat.</li><li>The attacker becomes Jammed until the end of their next turn.</li></ul>",
+          "detail": "Choose one of the following:<ul><li>The attacker becomes disadvantage on attack rolls, ability checks, and saving throws until the end of their next turn and takes 2 heat.</li><li>The attacker becomes Suppressed until the end of their next turn.</li></ul>",
           "add_status": [
             {
-              "id": "impaired",
+              "id": "disadvantage on attack rolls, ability checks, and saving throws",
               "duration": "next_turn_end_target"
             },
             {
-              "id": "jammed",
+              "id": "Suppressed",
               "duration": "next_turn_end_target"
             }
           ],
@@ -292,7 +292,8 @@
         {
           "id": "tg_limited",
           "val": 3,
-          "converted": "Complexity 8"
+          "converted": "Complexity 8",
+          "playerFacing": true
         },
         {
           "id": "tg_overshield"
@@ -315,18 +316,18 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "Expend a charge to fire this small, self-arming system onto an allied mech within range 5. They gain Overshield equal to your GRIT + 4. While they have this Overshield they gain Immunity to Impaired and Jammed.",
+          "detail": "Expend a charge to fire this small, self-arming system onto an allied mech within range 5. They gain temporary HP equal to your GRIT + 4. While they have this temporary HP they gain Immunity to disadvantage on attack rolls, ability checks, and saving throws and Suppressed.",
           "add_resist": [
             {
-              "immunity": "impaired"
+              "immunity": "disadvantage on attack rolls, ability checks, and saving throws"
             },
             {
-              "immunity": "jammed"
+              "immunity": "Suppressed"
             }
           ],
           "add_other": [
             {
-              "type": "overshield",
+              "type": "temporary HP",
               "val": "{grit} + 4",
               "aoe": true
             }
@@ -355,7 +356,7 @@
   {
     "id": "ms_active_camouflage",
     "kind": "standard-system",
-    "name": null,
+    "name": "Gloam Mantle",
     "originalName": "Active Camouflage",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -413,7 +414,9 @@
         {
           "id": "tg_heat_self",
           "val": 2,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "SSC",
@@ -437,23 +440,46 @@
           ]
         }
       ],
-      "description": "Active camouflage is the pinnacle of counter-optic defense systems. Active camouflage systems continuously interpret incoming visible-light data, allowing them to project light-bending fields around their user and effectively hiding them in plain sight.",
+      "description": "First Action: Become Invisible until you take damage or the end of your next turn. When this system activates, it deals 2d4 Force damage to the structure where it is mounted (Instability 2).",
       "license_id": "mf_metalmark",
       "_source": {
         "repository": "massif-press/lancer-data",
         "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
         "pack": "LANCER Core",
         "version": "4.0.12"
-      }
+      },
+      "effect": "First Action: Become Invisible until you take damage or the end of your next turn. When this system activates, it deals 2d4 Force damage to the structure where it is mounted (Instability 2)."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 3,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "First Action: Become Invisible until you take damage or the end of your next turn. When this system activates, it deals 2d4 Force damage to the structure where it is mounted (Instability 2).",
+    "mechanics": {
+      "activation": "first_action",
+      "activationTiming": "start_of_turn",
+      "actionCost": {
+        "type": "first_action",
+        "ap": 0
+      },
+      "condition": "Invisible",
+      "endsOn": [
+        "takes_damage",
+        "end_of_next_turn"
+      ],
+      "instability": {
+        "value": 2,
+        "dice": "2d4",
+        "damageType": "Force",
+        "target": "mounted_structure",
+        "trigger": "activation",
+        "advancesWheel": false
+      },
+      "unique": true
+    },
+    "manualConversion": true
   },
   {
     "id": "ms_adjutant_class_compcon",
@@ -637,7 +663,8 @@
         {
           "id": "tg_limited",
           "val": 1,
-          "converted": "Complexity 10"
+          "converted": "Complexity 10",
+          "playerFacing": true
         }
       ],
       "source": "IPS-N",
@@ -675,7 +702,7 @@
           ]
         }
       ],
-      "description": "The Aegis is a portable electromagnetic shield generator: a powerful and reliable method – if crude by modern standards – for establishing kinetic and coherent-particle deterrence over a wide area.",
+      "description": "The Aegis is a portable electromagnetic shield generator: a powerful and Graze method – if crude by modern standards – for establishing kinetic and coherent-particle deterrence over a wide area.",
       "license_id": "mf_drake",
       "_source": {
         "repository": "massif-press/lancer-data",
@@ -915,7 +942,8 @@
         {
           "id": "tg_limited",
           "val": 1,
-          "converted": "Complexity 10"
+          "converted": "Complexity 10",
+          "playerFacing": true
         }
       ],
       "source": "HA",
@@ -1176,7 +1204,7 @@
   {
     "id": "ms_armor_lock_plating",
     "kind": "standard-system",
-    "name": null,
+    "name": "Ironbound Aegis",
     "originalName": "Armor-Lock Plating",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1236,13 +1264,15 @@
         {
           "id": "tg_heat_self",
           "val": 2,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "IPS-N",
       "license": "Nelson",
       "license_level": 2,
-      "effect": "You can Brace while Grappling. When you do so, any grapples currently affecting you end.<br>Additionally, when you Brace, you gain the following benefits until the end of your following turn:<ul><li>Attacks against you receive +1 difficulty.</li><li>You can’t fail Agility or Hull saves or contested checks.</li><li>You gain Immunity to Knockback, Grapple, being knocked Prone, and being moved by any external force smaller than Size 5.</li></ul>",
+      "effect": "When you use Guard while Grappled, end every Grapple affecting you. Until the end of your next turn, attacks against you have disadvantage; you automatically succeed on Strength and Dexterity saving throws and contested checks; and you are immune to knockback, Grappled, Prone, and forced movement caused by creatures smaller than Gargantuan. Whenever you use Guard, this system deals 2d4 Force damage to the structure where it is mounted (Instability 2).",
       "synergies": [
         {
           "locations": [
@@ -1257,7 +1287,7 @@
           "detail": "When you Brace, you gain the following benefits until the end of your following turn:<ul><li>Attacks against you receive +1 difficulty.</li><li>You can’t fail Agility or Hull saves or contested checks.</li><li>You gain Immunity to Knockback, Grapple, being knocked Prone, and being moved by any external force smaller than Size 5.</li></ul>"
         }
       ],
-      "description": "IPS-N’s Armor-Lock Plating is a total-body modification that provides additional chassis stability for any situation in which a pilot needs to put their mech through greater-than-anticipated stress.",
+      "description": "When you use Guard while Grappled, end every Grapple affecting you. Until the end of your next turn, attacks against you have disadvantage; you automatically succeed on Strength and Dexterity saving throws and contested checks; and you are immune to knockback, Grappled, Prone, and forced movement caused by creatures smaller than Gargantuan. Whenever you use Guard, this system deals 2d4 Force damage to the structure where it is mounted (Instability 2).",
       "license_id": "mf_nelson",
       "_source": {
         "repository": "massif-press/lancer-data",
@@ -1270,11 +1300,37 @@
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 1,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "source_terminology_or_resource_needs_contextual_conversion",
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "When you use Guard while Grappled, end every Grapple affecting you. Until the end of your next turn, attacks against you have disadvantage; you automatically succeed on Strength and Dexterity saving throws and contested checks; and you are immune to knockback, Grappled, Prone, and forced movement caused by creatures smaller than Gargantuan. Whenever you use Guard, this system deals 2d4 Force damage to the structure where it is mounted (Instability 2).",
+    "mechanics": {
+      "activation": "guard_trigger",
+      "trigger": "use_guard",
+      "endsGrapplesAffectingSelf": true,
+      "duration": "until_end_of_next_turn",
+      "attackRollsAgainstSelf": "disadvantage",
+      "savingThrowsAutomaticallySucceed": [
+        "Strength",
+        "Dexterity"
+      ],
+      "contestedChecksAutomaticallySucceed": true,
+      "immunities": [
+        "knockback",
+        "Grappled",
+        "Prone",
+        "forced_movement_by_creature_smaller_than_gargantuan"
+      ],
+      "instability": {
+        "value": 2,
+        "dice": "2d4",
+        "damageType": "Force",
+        "target": "mounted_structure",
+        "trigger": "use_guard",
+        "advancesWheel": false
+      },
+      "unique": true
+    },
+    "manualConversion": true
   },
   {
     "id": "ms_assassin_drone",
@@ -1482,12 +1538,15 @@
         {
           "id": "tg_limited",
           "val": 1,
-          "converted": "Complexity 10"
+          "converted": "Complexity 10",
+          "playerFacing": true
         },
         {
           "id": "tg_heat_self",
           "val": 3,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "HA",
@@ -1602,11 +1661,11 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "ATHENA constructs a perfect, real-time, and fully interactive 3D model of a blast 3 area within range 50, including moving characters, all rendered in lovingly extreme detail. The following effects apply:<ul><li>You have full visibility within the affected area, but it doesn’t count as line of sight.</li><li>You know all statistics, weapons, and systems of characters within the affected area.</li><li>Hostile characters within the affected area don’t benefit from cover and can’t Hide or become Invisible.</li><li>Hostile characters that end their turn in the affected area receive Lock On and cease to be Invisible or Hidden.</li></ul>ATHENA’s simulation lasts until the end of the scene, or about 30 minutes within the narrative. You may target a new area as a quick action.",
+          "detail": "ATHENA constructs a perfect, real-time, and fully interactive 3D model of a blast 3 area within range 50, including moving characters, all rendered in lovingly extreme detail. The following effects apply:<ul><li>You have full visibility within the affected area, but it doesn’t count as line of sight.</li><li>You know all statistics, weapons, and systems of characters within the affected area.</li><li>Hostile characters within the affected area don’t benefit from cover and can’t Hide or become Invisible.</li><li>Hostile characters that end their turn in the affected area receive advantage on its next applicable attack and cease to be Invisible or Hidden.</li></ul>ATHENA’s simulation lasts until the end of the scene, or about 30 minutes within the narrative. You may target a new area as a quick action.",
           "active_effects": [
             {
               "name": "ATHENA Simulacrum Active",
-              "detail": "You have full visibility within the affected area, but it doesn’t count as line of sight. You know all statistics, weapons, and systems of characters within the affected area. Hostile characters within the affected area don’t benefit from cover and can’t Hide or become Invisible. Hostile characters that end their turn in the affected area receive Lock On and cease to be Invisible or Hidden."
+              "detail": "You have full visibility within the affected area, but it doesn’t count as line of sight. You know all statistics, weapons, and systems of characters within the affected area. Hostile characters within the affected area don’t benefit from cover and can’t Hide or become Invisible. Hostile characters that end their turn in the affected area receive advantage on its next applicable attack and cease to be Invisible or Hidden."
             }
           ]
         }
@@ -1770,7 +1829,8 @@
         {
           "id": "tg_limited",
           "val": 1,
-          "converted": "Complexity 10"
+          "converted": "Complexity 10",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -2017,7 +2077,8 @@
         {
           "id": "tg_limited",
           "val": 3,
-          "converted": "Complexity 8"
+          "converted": "Complexity 8",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -2425,7 +2486,8 @@
         {
           "id": "tg_limited",
           "val": 3,
-          "converted": "Complexity 8"
+          "converted": "Complexity 8",
+          "playerFacing": true
         },
         {
           "id": "tg_grenade"
@@ -2438,7 +2500,7 @@
         {
           "name": "Blink Mine",
           "type": "Mine",
-          "detail": "Once detonated, the character that triggered it must pass an Engineering save or be teleported to a free, valid space of your choice within Range 5 of the mine and become JAMMED until the end of their next turn. If they pass, they still teleport but do not become Jammed."
+          "detail": "Once detonated, the character that triggered it must pass an Engineering save or be teleported to a free, valid space of your choice within Range 5 of the mine and become Suppressed until the end of their next turn. If they pass, they still teleport but do not become Suppressed."
         }
       ],
       "actions": [
@@ -2541,7 +2603,9 @@
         {
           "id": "tg_heat_self",
           "val": 4,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "HA",
@@ -2633,7 +2697,9 @@
         {
           "id": "tg_heat_self",
           "val": 1,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "HA",
@@ -2671,7 +2737,7 @@
   {
     "id": "ms_bulwark_mods",
     "kind": "standard-system",
-    "name": null,
+    "name": "Surefoot Mantle",
     "originalName": "Bulwark Mods",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2720,14 +2786,14 @@
       "source": "IPS-N",
       "license": "Nelson",
       "license_level": 1,
-      "effect": "Your mech’s extended limbs, additional armor, redundant motor systems, and other reinforcements allow you to ignore difficult terrain.",
+      "effect": "You ignore the movement cost of difficult terrain.",
       "active_effects": [
         {
           "name": "Bulwark Mods",
           "detail": "You ignore difficult terrain."
         }
       ],
-      "description": "All proprietary IPS-N mech cores feature their QuickMod system – a modular, legacy-compatible system of joints, hardpoints, and internal slots that makes installing upgrades simple. This proved to be a necessary feature for Albatross maktebas long out of synch with Union Realtime.",
+      "description": "You ignore the movement cost of difficult terrain.",
       "license_id": "mf_nelson",
       "_source": {
         "repository": "massif-press/lancer-data",
@@ -2740,10 +2806,17 @@
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 1,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You ignore the movement cost of difficult terrain.",
+    "mechanics": {
+      "activation": "passive",
+      "movement": {
+        "ignoreDifficultTerrain": true
+      },
+      "unique": true
+    },
+    "manualConversion": true
   },
   {
     "id": "ms_cable_winch_system",
@@ -2795,7 +2868,7 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "These cables can be attached to an adjacent character. If the target is Stunned or willing, you automatically succeed; otherwise, they can resist with a successful Hull save. Once attached, you and the target may not move more than 5 spaces away from each other. Either character can tow the other, obeying the normal rules for lifting and dragging, and becoming Slowed while doing so.<br>Any character can remove the cables on a hit with a melee attack or Improvised Attack against Evasion 10.<br>These cables can also be used to drag, pull, or otherwise interact with objects and the environment. They are 5 spaces long and can support a combined Size 6 before they break. Characters can use them to climb surfaces, allowing them to climb without a Speed penalty.",
+          "detail": "These cables can be attached to an adjacent character. If the target is Stunned or willing, you automatically succeed; otherwise, they can resist with a successful Hull save. Once attached, you and the target may not move more than 5 spaces away from each other. Either character can tow the other, obeying the normal rules for lifting and dragging, and becoming half movement speed while doing so.<br>Any character can remove the cables on a hit with a melee attack or Improvised Attack against Evasion 10.<br>These cables can also be used to drag, pull, or otherwise interact with objects and the environment. They are 5 spaces long and can support a combined Size 6 before they break. Characters can use them to climb surfaces, allowing them to climb without a Speed penalty.",
           "save": "hull"
         }
       ],
@@ -3148,7 +3221,7 @@
             "ap": 2
           },
           "activation": "Full",
-          "detail": "This system fires a charged stake at a character adjacent to you. Your target must succeed on a Hull save or be impaled by the stake, taking<br>1d6 AP energy damage and becoming Immobilized while impaled. At the end of each of their turns, an impaled character takes 1d6 AP energy damage. An impaled character can successfully repeat this save as a full action to remove the stake and free themselves, which is the only way to end the immobilization.<br>You can only affect one character with the stake at a time.",
+          "detail": "This system fires a charged stake at a character adjacent to you. Your target must succeed on a Hull save or be impaled by the stake, taking<br>1d6 AP energy damage and becoming movement speed 0 while impaled. At the end of each of their turns, an impaled character takes 1d6 AP energy damage. An impaled character can successfully repeat this save as a full action to remove the stake and free themselves, which is the only way to end the immobilization.<br>You can only affect one character with the stake at a time.",
           "damage": [
             {
               "type": "Energy",
@@ -3165,7 +3238,7 @@
           ],
           "add_status": [
             {
-              "id": "immobilized",
+              "id": "movement speed 0",
               "save": "hull"
             }
           ]
@@ -3264,7 +3337,8 @@
         {
           "id": "tg_limited",
           "val": 4,
-          "converted": "Complexity 7"
+          "converted": "Complexity 7",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -3387,7 +3461,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         }
       ],
       "source": "EXOTIC",
@@ -3402,7 +3477,7 @@
             "ap": 0
           },
           "activation": "Protocol",
-          "detail": "<ul><li>You become Impaired.</li><li>You gain Immunity to Shredded.</li><li>Your Melee attacks gain Knockback 1 and deal +2 bonus damage.</li></ul>"
+          "detail": "<ul><li>You become disadvantage on attack rolls, ability checks, and saving throws.</li><li>You gain Immunity to AC reduced by 2 and no damage resistances.</li><li>Your Melee attacks gain Knockback 1 and deal +2 bonus damage.</li></ul>"
         },
         {
           "name": "Enduritran",
@@ -3412,7 +3487,7 @@
             "ap": 0
           },
           "activation": "Protocol",
-          "detail": "<ul><li>You become Jammed.</li><li>You gain Immunity to Impaired.</li><li>You gain +2 Armor. This may bring you above 4 Armor.</li></ul>"
+          "detail": "<ul><li>You become Suppressed.</li><li>You gain Immunity to disadvantage on attack rolls, ability checks, and saving throws.</li><li>You gain +2 Armor. This may bring you above 4 Armor.</li></ul>"
         },
         {
           "name": "Edge",
@@ -3422,7 +3497,7 @@
             "ap": 0
           },
           "activation": "Protocol",
-          "detail": "<ul><li>You become Slowed.</li><li>You gain Immunity to Jammed.</li><li>Your next attack this turn gains +1 Accuracy.</li></ul>"
+          "detail": "<ul><li>You become half movement speed.</li><li>You gain Immunity to Suppressed.</li><li>Your next attack this turn gains +1 Accuracy.</li></ul>"
         },
         {
           "name": "Nerve Boosters",
@@ -3432,7 +3507,7 @@
             "ap": 0
           },
           "activation": "Protocol",
-          "detail": "<ul><li>You become Shredded.</li><li>You gain Immunity to Slowed.</li><li>You gain +1 Speed and ignore Engagement and your movements do not trigger Reactions.</li></ul>"
+          "detail": "<ul><li>You become AC reduced by 2 and no damage resistances.</li><li>You gain Immunity to half movement speed.</li><li>You gain +1 Speed and ignore Engagement and your movements do not trigger Reactions.</li></ul>"
         }
       ],
       "description": "Powerful stim pumps are directly wired into the cockpit and intravenously administer the pilot with a potent slew of drugs. While they can enhance a pilot’s combat ability to superhuman levels, users should be keenly aware of the substances’ various side effects. While the apparatus is theoretically capable of mixing and administering complex drug cocktails this should be done with extreme caution, as the wrong mixtures or doses may lead to sudden cardiac arrest, requiring resuscitation of the pilot via in-built defibrillators and an injection of “adrenadron” to purge their system.",
@@ -3787,7 +3862,7 @@
       "source": "HA",
       "license": "Tokugawa",
       "license_level": 2,
-      "effect": "When you start your turn in the Danger Zone, you gain Resistance to heat for the rest of the turn. This effect persists even if you leave the Danger Zone during your turn.",
+      "effect": "When you start your turn in the Failing (mounted structure at or below half AHP), you gain Resistance to heat for the rest of the turn. This effect persists even if you leave the Failing (mounted structure at or below half AHP) during your turn.",
       "add_resist": [
         {
           "resist": "Heat",
@@ -3878,7 +3953,8 @@
         {
           "id": "tg_limited",
           "val": 3,
-          "converted": "Complexity 8"
+          "converted": "Complexity 8",
+          "playerFacing": true
         }
       ],
       "source": "HORUS",
@@ -4102,10 +4178,10 @@
             "ap": 1
           },
           "activation": "Quick Tech",
-          "detail": "A mech character within Sensors and line of sight gains Overshield 1. When this Overshield is lost for any reason, that character releases a Burst 2 electric pulse. All hostile characters in the affected area (including the original character, if hostile), take 2 AP energy damage and must succeed on an Engineering save or become Impaired until the end of their next turn.",
+          "detail": "A mech character within Sensors and line of sight gains temporary HP 1. When this temporary HP is lost for any reason, that character releases a Burst 2 electric pulse. All hostile characters in the affected area (including the original character, if hostile), take 2 AP energy damage and must succeed on an Engineering save or become disadvantage on attack rolls, ability checks, and saving throws until the end of their next turn.",
           "add_other": [
             {
-              "id": "overshield",
+              "id": "temporary HP",
               "target": "ally",
               "val": 1
             }
@@ -4126,7 +4202,7 @@
           ],
           "add_status": [
             {
-              "id": "impaired",
+              "id": "disadvantage on attack rolls, ability checks, and saving throws",
               "duration": "end_next_turn_target",
               "save": "engineering"
             }
@@ -4240,7 +4316,8 @@
         {
           "id": "tg_limited",
           "val": 1,
-          "converted": "Complexity 10"
+          "converted": "Complexity 10",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -4462,10 +4539,10 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "This system generates a burst 3 dome that lasts until the end of your next turn. You become Immobilized for the duration, but any ranged or melee attacks made against characters within the affected area from outside the dome receive +1 difficulty.<br>Additionally, gain the Blinkfield Intervention reaction while the shield is active.",
+          "detail": "This system generates a burst 3 dome that lasts until the end of your next turn. You become movement speed 0 for the duration, but any ranged or melee attacks made against characters within the affected area from outside the dome receive +1 difficulty.<br>Additionally, gain the Blinkfield Intervention reaction while the shield is active.",
           "add_status": [
             {
-              "id": "immobilized",
+              "id": "movement speed 0",
               "target": "self"
             }
           ],
@@ -4537,7 +4614,7 @@
   {
     "id": "ms_eva_module",
     "kind": "standard-system",
-    "name": null,
+    "name": "Aetheric Traverse",
     "originalName": "EVA Module",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4587,12 +4664,12 @@
       "source": "GMS",
       "license": "GMS",
       "license_level": 0,
-      "effect": "Your mech has a propulsion system suitable for use in low or zero gravity and underwater environments. In those environments, you can fly and are not Slowed.",
+      "effect": "While underwater or in zero gravity, you can fly at your normal speed and are not Slowed by that environment.",
       "active_effects": [
         {
           "name": "EVA Module",
           "condition": "You are in a low or zero gravity or underwater environment.",
-          "detail": "You can fly and are not Slowed."
+          "detail": "You can fly and are not half movement speed."
         }
       ],
       "_source": {
@@ -4600,16 +4677,28 @@
         "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
         "pack": "LANCER Core",
         "version": "4.0.12"
-      }
+      },
+      "description": "While underwater or in zero gravity, you can fly at your normal speed and are not Slowed by that environment."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 1,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "While underwater or in zero gravity, you can fly at your normal speed and are not Slowed by that environment.",
+    "mechanics": {
+      "activation": "passive",
+      "environment": [
+        "underwater",
+        "zero_gravity"
+      ],
+      "movementMode": "fly",
+      "flySpeed": "normal_speed",
+      "environmentalSlowImmunity": true,
+      "unique": true
+    },
+    "manualConversion": true
   },
   {
     "id": "ms_exo_carapace_cladding",
@@ -4666,7 +4755,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -4863,12 +4953,15 @@
         {
           "id": "tg_limited",
           "val": 1,
-          "converted": "Complexity 10"
+          "converted": "Complexity 10",
+          "playerFacing": true
         },
         {
           "id": "tg_heat_self",
           "val": 4,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         },
         {
           "id": "tg_exotic",
@@ -4879,7 +4972,7 @@
         }
       ],
       "source": "EXOTIC",
-      "effect": "Choose a destroyed mech in line of sight. It is immediately restored as an allied Grunt NPC with 5 Overshield and afterwards takes all Heat as energy damage. The target loses any other templates it had previously but retains all other features, including regaining all destroyed weapons and systems. The target gains its own turn each round starting this round, and can otherwise perform all the actions available to a normal NPC. At the end of the scene, the target is destroyed and becomes a wreck.",
+      "effect": "Choose a destroyed mech in line of sight. It is immediately restored as an allied Grunt NPC with 5 temporary HP and afterwards takes all Heat as energy damage. The target loses any other templates it had previously but retains all other features, including regaining all destroyed weapons and systems. The target gains its own turn each round starting this round, and can otherwise perform all the actions available to a normal NPC. At the end of the scene, the target is destroyed and becomes a wreck.",
       "description": "<p><em>&ldquo;An army of the dead. Let H0RUS feed on this, leak the history across the omninet, see what bites &ndash; Oni will no longer selfishly covet their secrets.&rdquo;&nbsp;<br>&ndash; An Arushan Constellar Bureaucrat </em></p> <p>The &ldquo;spirit theater&rdquo;, as it is often referred to, was discovered in [REDACTED], as was the pilot called Oni, who was formerly thought to have vanished on deployment. After recovery, Oni was determined to be functionally defunct and was discarded. It was determined, however, that their mech components shared no identifiable ancestry with known Union technologies. Field tests implied the Emi Theater&rsquo;s purpose was to employ necromantic ambush tactics in mass warfare entanglements; however, discernible records of it&rsquo;s use from Oni&rsquo;s mech were [REDACTED]. First employed in the Asset Rebellion in Kibo&rsquo;s 14th operational chrono-chain, the system has proven most effective when used in sequence with adjunct orbital kinetic-kill bombardments. The system projects a wide area para-resonant subjectivity wave that can reanimate functionally destroyed non-biological masses, enabling them to be used and disposed of one last time. While not widely adopted across the Constellar, the Emi Theater has seen use in the more illicit operations undertaken by SSC&rsquo;s Constellar Midnights.</p>",
       "license_id": "",
       "_source": {
@@ -4972,7 +5065,7 @@
             "ap": 2
           },
           "activation": "Full Tech",
-          "detail": "Choose a hostile character within SENSORS. They must either immediately attack a different character or object of your choice within their RANGE and line of sight with a single weapon as a reaction, or become JAMMED until the end of their next turn."
+          "detail": "Choose a hostile character within SENSORS. They must either immediately attack a different character or object of your choice within their RANGE and line of sight with a single weapon as a reaction, or become Suppressed until the end of their next turn."
         },
         {
           "name": "A Razor Called Qualia",
@@ -5164,7 +5257,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -5455,7 +5549,7 @@
         }
       ],
       "source": "EXOTIC",
-      "effect": "<p>1/mission, the \"Snapdragon\" anti-chassis guided missile launcher can be used to make a ranged attack with the following profile:</p><p>Heavy Launcher, Reliable 4, Seeking <br> Range 15, 2d6 + 2 Explosive Damage</p>",
+      "effect": "<p>1/mission, the \"Snapdragon\" anti-chassis guided missile launcher can be used to make a ranged attack with the following profile:</p><p>Heavy Launcher, Graze 4, Seeking <br> Range 15, 2d6 + 2 Explosive Damage</p>",
       "description": "<ol> <li>Check all safety locks.</li> <li>Extend launch tube. Missile door should open automatically (if door fails to open, launcher will not fire).</li> <li>Activate rangefinder, acquire target. Wait for positive tone and visual confirmation that target has been acquired (TGT OK).</li> <li>Check backblast area. Minimum safe distance 100 meters. WARNING: backblast poses serious injury risk to unprotected personnel.</li> <li>Fire.</li> </ol>",
       "data_type": "system",
       "aptitude": {},
@@ -5549,7 +5643,7 @@
   {
     "id": "ms_expanded_compartment",
     "kind": "standard-system",
-    "name": null,
+    "name": "Hermit's Reliquary",
     "originalName": "Expanded Compartment",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -5607,7 +5701,7 @@
       "source": "GMS",
       "license": "GMS",
       "license_level": 0,
-      "effect": "Your mech has space for one additional non-Mech character or object of Size 1/2 to ride as a passenger in the cockpit. While inside the mech, they cannot suffer any effect from outside or be targeted by attacks, as if they were a pilot. You can hand over or take back control to or from them as a protocol (following the same rules as pilot and AIs), but if they take over the controls from you, the mech becomes Impaired and Slowed to reflect the lack of appropriate licenses and integration.",
+      "effect": "The cockpit can shelter one additional Small or smaller passenger or object. A sheltered passenger or object cannot be targeted or affected from outside the Shell. At the start of your turn, a capable passenger may take or return control as a First Action. While a passenger controls the Shell, you have disadvantage on attack rolls, ability checks, and saving throws, and your speed is halved.",
       "actions": [
         {
           "name": "Transfer Control",
@@ -5617,10 +5711,10 @@
             "ap": 0
           },
           "activation": "Protocol",
-          "detail": "You hand over or take back control to or from a non-Mech character or object of Size 1/2 riding as a passenger in the cockpit. If they take over the controls from you, the mech becomes Impaired and Slowed to reflect the lack of appropriate licenses and integration.",
+          "detail": "You hand over or take back control to or from a non-Mech character or object of Size 1/2 riding as a passenger in the cockpit. If they take over the controls from you, the mech becomes disadvantage on attack rolls, ability checks, and saving throws and half movement speed to reflect the lack of appropriate licenses and integration.",
           "add_status": [
             {
-              "id": "impaired",
+              "id": "disadvantage on attack rolls, ability checks, and saving throws",
               "target": "self"
             },
             {
@@ -5635,16 +5729,42 @@
         "revision": "a928f093fe268a9f54b183ce3089f440a7084b84",
         "pack": "LANCER Core",
         "version": "4.0.12"
-      }
+      },
+      "description": "The cockpit can shelter one additional Small or smaller passenger or object. A sheltered passenger or object cannot be targeted or affected from outside the Shell. At the start of your turn, a capable passenger may take or return control as a First Action. While a passenger controls the Shell, you have disadvantage on attack rolls, ability checks, and saving throws, and your speed is halved."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 1,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "The cockpit can shelter one additional Small or smaller passenger or object. A sheltered passenger or object cannot be targeted or affected from outside the Shell. At the start of your turn, a capable passenger may take or return control as a First Action. While a passenger controls the Shell, you have disadvantage on attack rolls, ability checks, and saving throws, and your speed is halved.",
+    "mechanics": {
+      "activation": "passive_and_first_action",
+      "passengerCapacity": 1,
+      "maxPassengerSize": "Small",
+      "passengerCanBeObject": true,
+      "protection": {
+        "untargetableFromOutside": true,
+        "unaffectedByEffectsFromOutside": true
+      },
+      "controlTransfer": {
+        "actionCost": {
+          "type": "first_action",
+          "ap": 0
+        },
+        "timing": "start_of_turn",
+        "requiresCapablePassenger": true
+      },
+      "penaltiesWhilePassengerControls": {
+        "attackRolls": "disadvantage",
+        "abilityChecks": "disadvantage",
+        "savingThrows": "disadvantage",
+        "speedMultiplier": 0.5
+      },
+      "unique": true
+    },
+    "manualConversion": true
   },
   {
     "id": "ms_explosive_vents",
@@ -5880,7 +6000,9 @@
         {
           "id": "tg_heat_self",
           "val": "1d3+1",
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "HA",
@@ -6206,10 +6328,10 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "When activated, you immediately move out of phase with realspace, becoming intangible. While intangible, you may move through obstructions, but not end your turn within them. You cannot interact with any other object or character or be interacted with in any way (e.g., taking or dealing damage).<br>Roll 1d6 at the start of each of your turns: on 3 or less, you return to realspace until the start of your next turn; on 4+, you remain intangible.<br>This system remains active for the rest of the scene, or until you deactivate it as a quick action.",
+          "detail": "When activated, you immediately move out of phase with realspace, becoming Ethereal. While Ethereal, you may move through obstructions, but not end your turn within them. You cannot interact with any other object or character or be interacted with in any way (e.g., taking or dealing damage).<br>Roll 1d6 at the start of each of your turns: on 3 or less, you return to realspace until the start of your next turn; on 4+, you remain Ethereal.<br>This system remains active for the rest of the scene, or until you deactivate it as a quick action.",
           "add_special": [
             {
-              "attribute": "FADE Cloak: Intangible",
+              "attribute": "FADE Cloak: Ethereal",
               "detail": "You may move through obstructions, but not end your turn within them. You cannot interact with any other object or character or be interacted with in any way (e.g., taking or dealing damage)."
             }
           ]
@@ -6592,7 +6714,7 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "Choose a flying character within range 15 and line of sight. They must succeed on an Agility save or immediately land (this counts as falling without any damage), and additionally become Slowed and can’t fly until the end of their next turn.",
+          "detail": "Choose a flying character within range 15 and line of sight. They must succeed on an Agility save or immediately land (this counts as falling without any damage), and additionally become half movement speed and can’t fly until the end of their next turn.",
           "save": "agi",
           "add_special": [
             {
@@ -6686,7 +6808,9 @@
         {
           "id": "tg_heat_self",
           "val": 2,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "HA",
@@ -6803,7 +6927,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -7085,7 +7210,8 @@
         {
           "id": "tg_limited",
           "val": 6,
-          "converted": "Complexity 5"
+          "converted": "Complexity 5",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -7229,7 +7355,7 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "You sink the jaws of your clamp into an adjacent object or piece of terrain of Size 1 or larger. You become Immobilized but gain Immunity to Knockback and Prone. This effect ends if the thing you’re clamped onto is destroyed or if you release the clamp as a protocol."
+          "detail": "You sink the jaws of your clamp into an adjacent object or piece of terrain of Size 1 or larger. You become movement speed 0 but gain Immunity to Knockback and Prone. This effect ends if the thing you’re clamped onto is destroyed or if you release the clamp as a protocol."
         }
       ],
       "description": "Repurposed from polycrete foundry tongs, these simple manipulators are incredibly resistant to heat and deformation. Using the KOBOLD protocols, previously inert forge clamps become the adherent surfaces for thin plasma sheaths; like blades, they can shear through armor, earth, or bulkhead with ease. One common tactic involves “flashing” plasma across the clamps, fusing them to their target until the Kobold pilot “flashes” them free.",
@@ -7345,7 +7471,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -7379,10 +7506,10 @@
           "add_special": [
             {
               "attribute": "Affected by Gravity Grenade",
-              "detail": "You are Slowed until you make no voluntary movements for a full turn on your own turn."
+              "detail": "You are half movement speed until you make no voluntary movements for a full turn on your own turn."
             }
           ],
-          "detail": "Throw a Gravity Grenade within Range 5. Your target must succeed on an Agility save or be Slowed until they make no voluntary movements for a full turn on their own turn."
+          "detail": "Throw a Gravity Grenade within Range 5. Your target must succeed on an Agility save or be half movement speed until they make no voluntary movements for a full turn on their own turn."
         }
       ],
       "deployables": [
@@ -7530,10 +7657,10 @@
             "ap": 1
           },
           "activation": "Invade",
-          "detail": "Your target becomes Jammed until the end of their next turn as you temporarily disrupt their systems, ejecting ammo magazines and cooling rods. Characters adjacent to your target take 2 energy damage. This can only be used 1/scene on each character.",
+          "detail": "Your target becomes Suppressed until the end of their next turn as you temporarily disrupt their systems, ejecting ammo magazines and cooling rods. Characters adjacent to your target take 2 energy damage. This can only be used 1/scene on each character.",
           "add_status": [
             {
-              "id": "jammed",
+              "id": "Suppressed",
               "target": "target",
               "duration": "next_turn_end_target"
             }
@@ -7979,7 +8106,9 @@
         {
           "id": "tg_heat_self",
           "val": 2,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "HA",
@@ -7993,10 +8122,10 @@
             "ap": 2
           },
           "activation": "Full",
-          "detail": "This system creates a burst 3 hardlight shield. While the shield is in place, you become Immobilized. It blocks line of sight in both directions, and no attacks or effects can pass through (even if they don’t require line of sight). Characters partially within the affected area ignore this effect and draw line of sight as usual.<br>Characters can pass through the shield, but when crossing the perimeter for the first time in a round or starting their turn overlapping the boundary, they take 2 Burn.<br>This shield lasts for the rest of the scene, or until deactivated as a protocol.",
+          "detail": "This system creates a burst 3 hardlight shield. While the shield is in place, you become movement speed 0. It blocks line of sight in both directions, and no attacks or effects can pass through (even if they don’t require line of sight). Characters partially within the affected area ignore this effect and draw line of sight as usual.<br>Characters can pass through the shield, but when crossing the perimeter for the first time in a round or starting their turn overlapping the boundary, they take 2 Burn.<br>This shield lasts for the rest of the scene, or until deactivated as a protocol.",
           "add_status": [
             {
-              "id": "immobilized",
+              "id": "movement speed 0",
               "target": "self"
             }
           ],
@@ -8039,7 +8168,7 @@
             "ap": 0
           },
           "activation": "Protocol",
-          "detail": "Deactivate the Hardlight Defense System, removing the Immobilized condition it inflicts.",
+          "detail": "Deactivate the Hardlight Defense System, removing the movement speed 0 condition it inflicts.",
           "remove_special": [
             {
               "attribute": "Hardlight Defense System Active",
@@ -8084,6 +8213,7 @@
     "spCost": 3,
     "conversionStatus": "needs_name_and_effect_review",
     "reviewFlags": [
+      "source_terminology_or_resource_needs_contextual_conversion",
       "fantasy_name_not_written"
     ]
   },
@@ -8135,7 +8265,7 @@
       "source": "IPS-N",
       "license": "Caliban",
       "license_level": 2,
-      "effect": "As long as you are not Slowed or Immobilized, you gain Resistance to all damage during your turn.",
+      "effect": "As long as you are not half movement speed or movement speed 0, you gain Resistance to all damage during your turn.",
       "description": "Also developed in IPS-N’s ongoing Titan–Enceladus Field Project, hardpoint reinforcement systems further strengthen frames, ensuring an across-the-board increase in Caliban chassis TTK.",
       "license_id": "mf_caliban",
       "_source": {
@@ -8250,7 +8380,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -8398,6 +8529,7 @@
     "spCost": 2,
     "conversionStatus": "needs_name_and_effect_review",
     "reviewFlags": [
+      "source_terminology_or_resource_needs_contextual_conversion",
       "fantasy_name_not_written"
     ]
   },
@@ -8460,7 +8592,7 @@
           "detail": "You treat all solid surfaces as flat ground for the purposes of movement; you can move across them normally instead of climbing, although you begin to fall if you are knocked Prone."
         }
       ],
-      "description": "A simple, reliable set of toggleable mag clamps built into a mech’s locomotive system can vastly increase the tactical possibilities open to its pilot. When switched on, these clamps allow a mech to cling to ferrous surfaces, which is especially useful in low- and zero-gravity environments.",
+      "description": "A simple, Graze set of toggleable mag clamps built into a mech’s locomotive system can vastly increase the tactical possibilities open to its pilot. When switched on, these clamps allow a mech to cling to ferrous surfaces, which is especially useful in low- and zero-gravity environments.",
       "license_id": "mf_deaths_head",
       "_source": {
         "repository": "massif-press/lancer-data",
@@ -8806,10 +8938,10 @@
             "ap": 1
           },
           "activation": "Invade",
-          "detail": "You infect the target with a viral logic that makes your mech appear horrifying. Until the end of their next turn, they become Impaired and cannot make any voluntary movements that bring them closer to you.",
+          "detail": "You infect the target with a viral logic that makes your mech appear horrifying. Until the end of their next turn, they become disadvantage on attack rolls, ability checks, and saving throws and cannot make any voluntary movements that bring them closer to you.",
           "add_status": [
             {
-              "id": "impaired",
+              "id": "disadvantage on attack rolls, ability checks, and saving throws",
               "duration": "next_turn_end_target"
             }
           ],
@@ -8935,7 +9067,7 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "When activated, the HyperDense Armor hardens into a shimmering, reflective surface that offers unparalleled protection. You gain Resistance to all damage, Heat and Burn from attacks that originate beyond Range 3; however, you become Slowed and deal half damage, Heat and Burn to characters beyond Range 3.",
+          "detail": "When activated, the HyperDense Armor hardens into a shimmering, reflective surface that offers unparalleled protection. You gain Resistance to all damage, Heat and Burn from attacks that originate beyond Range 3; however, you become half movement speed and deal half damage, Heat and Burn to characters beyond Range 3.",
           "add_resist": [
             {
               "resist": "all",
@@ -8963,7 +9095,7 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "Deactivate HyperDense Armor, losing Resistance to all damage, Heat and Burn from attacks that originate beyond Range 3; as well as clearing your Slowed status and dealing normal damage, Heat and Burn to characters beyond Range 3.",
+          "detail": "Deactivate HyperDense Armor, losing Resistance to all damage, Heat and Burn from attacks that originate beyond Range 3; as well as clearing your half movement speed status and dealing normal damage, Heat and Burn to characters beyond Range 3.",
           "remove_special": [
             {
               "attribute": "HyperDense Armor Active",
@@ -9058,7 +9190,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -9442,7 +9575,7 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "When activated, this system creates a burst 3 field around you that lasts until it is deactivated as a quick action, and you become Slowed for the duration. Hostile characters that start their turn within the affected area or that enter it for the first time in a round must succeed on a Systems save or become Slowed until the end of their next turn. Only characters of your choice within the field can teleport or consider the area of the field valid space for teleportation.",
+          "detail": "When activated, this system creates a burst 3 field around you that lasts until it is deactivated as a quick action, and you become half movement speed for the duration. Hostile characters that start their turn within the affected area or that enter it for the first time in a round must succeed on a Systems save or become half movement speed until the end of their next turn. Only characters of your choice within the field can teleport or consider the area of the field valid space for teleportation.",
           "add_status": [
             {
               "id": "slow",
@@ -9532,7 +9665,9 @@
         {
           "id": "tg_heat_self",
           "val": 1,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "SSC",
@@ -9623,7 +9758,8 @@
         {
           "id": "tg_limited",
           "val": 3,
-          "converted": "Complexity 8"
+          "converted": "Complexity 8",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -10100,7 +10236,9 @@
         {
           "id": "tg_heat_self",
           "val": 2,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "SSC",
@@ -10114,7 +10252,7 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "You become Slowed, but your Mech and all allied characters within a burst 2 area become Invisible as long as they remain completely inside the area. This effect lasts until the end of your next turn, or until you are Stunned, take damage, or deactivate it as a quick action.",
+          "detail": "You become half movement speed, but your Mech and all allied characters within a burst 2 area become Invisible as long as they remain completely inside the area. This effect lasts until the end of your next turn, or until you are Stunned, take damage, or deactivate it as a quick action.",
           "add_status": [
             {
               "id": "slow",
@@ -10240,7 +10378,9 @@
         {
           "id": "tg_heat_self",
           "val": 1,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "HORUS",
@@ -10254,7 +10394,7 @@
             "ap": 0
           },
           "activation": "Protocol",
-          "detail": "When you activate this protocol, take 1 heat and deal 2 energy to all characters and objects adjacent to you.<br>If you are in the Danger Zone at the start of your turn, this protocol activates automatically, but the damage increases to 4 AP energy.",
+          "detail": "When you activate this protocol, take 1 heat and deal 2 energy to all characters and objects adjacent to you.<br>If you are in the Failing (mounted structure at or below half AHP) at the start of your turn, this protocol activates automatically, but the damage increases to 4 AP energy.",
           "damage": [
             {
               "type": "Heat",
@@ -10518,12 +10658,15 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_heat_self",
           "val": "1d3+3",
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "HA",
@@ -10801,7 +10944,7 @@
             "ap": 2
           },
           "activation": "Full Tech",
-          "detail": "Make a tech attack against a character within Sensors and line of sight. On a success, they take 2 heat, Lock On, and cannot benefit from soft cover until the Lock On is cleared; additionally, once before the start of your next turn, when an allied character hits your target, you may declare as a reaction that they have hit a weak spot. If it wasn’t already, the attack becomes a critical hit.",
+          "detail": "Make a tech attack against a character within Sensors and line of sight. On a success, they take 2 heat, advantage on its next applicable attack, and cannot benefit from soft cover until the advantage on its next applicable attack is cleared; additionally, once before the start of your next turn, when an allied character hits your target, you may declare as a reaction that they have hit a weak spot. If it wasn’t already, the attack becomes a critical hit.",
           "attack": "tech",
           "damage": [
             {
@@ -10823,7 +10966,7 @@
           "add_special": [
             {
               "attribute": "Markerlight Target",
-              "detail": "Cannot benefit from soft cover until Lock On is cleared"
+              "detail": "Cannot benefit from soft cover until advantage on its next applicable attack is cleared"
             }
           ]
         }
@@ -10951,7 +11094,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -11007,10 +11151,10 @@
               "shape": "Burst"
             }
           ],
-          "detail": "Characters within the affected Burst 2 area must succeed on a Systems save or become Immobilized until the end of their next turn.",
+          "detail": "Characters within the affected Burst 2 area must succeed on a Systems save or become movement speed 0 until the end of their next turn.",
           "add_status": [
             {
-              "id": "immobilized",
+              "id": "movement speed 0",
               "duration": "next_turn_end_target",
               "save": "sys",
               "aoe": true
@@ -11764,7 +11908,7 @@
       "source": "IPS-N",
       "license": "Lancaster",
       "license_level": 2,
-      "effect": "Extra mounts, straps, and hard points allow other characters to climb and ride your mech. Adjacent, non-Immobilized characters can climb onto your mech as a quick action. While riding, they occupy the same space as you, move when you move (even if they’re Slowed), and benefit from soft cover. If you or a rider are knocked Prone, Stunned, Immobilized, or destroyed, they land Prone in adjacent spaces. Riders can climb down as part of any movement away, but can only climb onto your mech as a quick action.<br>You can carry riders of a combined Size equal to your Size, minus Size 1/2 (e.g., if your mech is Size 1 you can carry one Size 1/2 character; if it is Size 2, you can carry a Size 1 character and a Size 1/2 character).",
+      "effect": "Extra mounts, straps, and hard points allow other characters to climb and ride your mech. Adjacent, non-movement speed 0 characters can climb onto your mech as a quick action. While riding, they occupy the same space as you, move when you move (even if they’re half movement speed), and benefit from soft cover. If you or a rider are knocked Prone, Stunned, movement speed 0, or destroyed, they land Prone in adjacent spaces. Riders can climb down as part of any movement away, but can only climb onto your mech as a quick action.<br>You can carry riders of a combined Size equal to your Size, minus Size 1/2 (e.g., if your mech is Size 1 you can carry one Size 1/2 character; if it is Size 2, you can carry a Size 1 character and a Size 1/2 character).",
       "description": "The Multiple User, Light Entanglement (MULE) Harness is a mass-produced version of a common battlefield modification that allows friendly soldiers to ride along on a chassis. Some systems are large enough to allow smaller chassis to accompany larger chassis; typically, these variants are employed in high altitude, low orbit insertions where reduced radar presence is required.",
       "license_id": "mf_lancaster",
       "_source": {
@@ -12079,7 +12223,7 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "These effects apply until the end of your next turn:<ul><li>You become Slowed.</li><li>Each time you or an allied adjacent character are targeted by a ranged attack, you may take 1 heat as a reaction and roll 1d6 before the attacker rolls: on 4+, you take an additional 1 heat and the attack automatically misses you and any allies adjacent to you. This effect does not stack with Invisible.</li><li>Each time a ranged attack fails to hit you or an adjacent allied character, the attacker takes 4 kinetic damage.</li></ul>",
+          "detail": "These effects apply until the end of your next turn:<ul><li>You become half movement speed.</li><li>Each time you or an allied adjacent character are targeted by a ranged attack, you may take 1 heat as a reaction and roll 1d6 before the attacker rolls: on 4+, you take an additional 1 heat and the attack automatically misses you and any allies adjacent to you. This effect does not stack with Invisible.</li><li>Each time a ranged attack fails to hit you or an adjacent allied character, the attacker takes 4 kinetic damage.</li></ul>",
           "add_status": [
             {
               "id": "slow",
@@ -12182,7 +12326,9 @@
         {
           "id": "tg_heat_self",
           "val": 2,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "SSC",
@@ -12285,7 +12431,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -12425,7 +12572,7 @@
             "ap": 1
           },
           "activation": "Quick Tech",
-          "detail": "You channel your target’s systems through an unknown extradimensional space and unleash an incredibly powerful system attack.<br>Make a tech attack against a target within Sensors. On a success, they take 2 heat and you inflict an additional effect as follows: the first time you successfully make this attack, you inflict the First Gate on your target; each subsequent successful attack (on any target) increases the level of the effect that you inflict (e.g. your second attack inflicts the Second Gate, your third inflicts the Third Gate, etc.) until you inflict the Fourth Gate, after which the effect resets to the First Gate. Your progress persists between scenes but resets if you rest or perform a Full Repair. This action may only be used 1/round.<br>First Gate: You control your target’s standard move next turn.<br>Second Gate: Your target becomes Slowed and Impaired until the end of their next turn.<br>Third Gate: Your target becomes Stunned until the end of their next turn.<br>Fourth Gate: Your target changes allegiance temporarily, becoming an allied character until the end of their next turn. They treat your allied characters and hostile characters as their own and are treated as an allied NPC for activation and turn order. This effect ends immediately if you or any allied character damages, inflicts heat upon, or attacks (including Grapple and Ram) your target, or forces them to make a save.",
+          "detail": "You channel your target’s systems through an unknown extradimensional space and unleash an incredibly powerful system attack.<br>Make a tech attack against a target within Sensors. On a success, they take 2 heat and you inflict an additional effect as follows: the first time you successfully make this attack, you inflict the First Gate on your target; each subsequent successful attack (on any target) increases the level of the effect that you inflict (e.g. your second attack inflicts the Second Gate, your third inflicts the Third Gate, etc.) until you inflict the Fourth Gate, after which the effect resets to the First Gate. Your progress persists between scenes but resets if you rest or perform a Full Repair. This action may only be used 1/round.<br>First Gate: You control your target’s standard move next turn.<br>Second Gate: Your target becomes half movement speed and disadvantage on attack rolls, ability checks, and saving throws until the end of their next turn.<br>Third Gate: Your target becomes Stunned until the end of their next turn.<br>Fourth Gate: Your target changes allegiance temporarily, becoming an allied character until the end of their next turn. They treat your allied characters and hostile characters as their own and are treated as an allied NPC for activation and turn order. This effect ends immediately if you or any allied character damages, inflicts heat upon, or attacks (including Grapple and Ram) your target, or forces them to make a save.",
           "attack": "tech",
           "damage": [
             {
@@ -12648,7 +12795,8 @@
         {
           "id": "tg_limited",
           "val": 3,
-          "converted": "Complexity 8"
+          "converted": "Complexity 8",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -12845,7 +12993,8 @@
         {
           "id": "tg_limited",
           "val": 3,
-          "converted": "Complexity 8"
+          "converted": "Complexity 8",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -13131,7 +13280,8 @@
         {
           "id": "tg_limited",
           "val": 3,
-          "converted": "Complexity 8"
+          "converted": "Complexity 8",
+          "playerFacing": true
         },
         {
           "id": "tg_exotic",
@@ -13147,7 +13297,7 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "All hostile characters within the affected area must pass a Systems save or take 1d6 energy damage and gain Lock On. On a success, they gain Lock On only.",
+          "detail": "All hostile characters within the affected area must pass a Systems save or take 1d6 energy damage and gain advantage on its next applicable attack. On a success, they gain advantage on its next applicable attack only.",
           "pilot": false,
           "damage": [
             {
@@ -13391,7 +13541,7 @@
             "ap": 1
           },
           "activation": "Quick Tech",
-          "detail": "<p>: An allied mech character within line of sight and SENSORS quickly flash reboots at the system level. This ends all effects caused by tech actions, stops NHP cascades, and gives the target Immunity to all tech actions – hostile and allied – other than this one until the end of their next turn. This cannot be used on Jammed characters.</p> <p>Additionally, roll 1d6 to determine a side effect from the table below. These effects take place immediately and don&rsquo;t count as an action or reaction. Any movement they cause is involuntary.</p> <ol> <li>Your target becomes JAMMED until the end of their next turn.</li> <li>Your target moves up to its SPEED in a direction of the GM&rsquo;s choice.</li> <li>Your target immediately moves up to 3 spaces toward the nearest character (allied or hostile) and performs an IMPROVISED ATTACK against them. If no characters are in range, it only moves.</li> <li>Your target falls PRONE and takes 2 Kinetic Damage.</li> <li>Your target vents 1d6 Heat and deals the amount cooled as energy damage to all adjacent characters.</li> <li>Your target immediately takes the STABILIZE action and can choose what to do.</li> </ol>"
+          "detail": "<p>: An allied mech character within line of sight and SENSORS quickly flash reboots at the system level. This ends all effects caused by tech actions, stops NHP cascades, and gives the target Immunity to all tech actions – hostile and allied – other than this one until the end of their next turn. This cannot be used on Suppressed characters.</p> <p>Additionally, roll 1d6 to determine a side effect from the table below. These effects take place immediately and don&rsquo;t count as an action or reaction. Any movement they cause is involuntary.</p> <ol> <li>Your target becomes Suppressed until the end of their next turn.</li> <li>Your target moves up to its SPEED in a direction of the GM&rsquo;s choice.</li> <li>Your target immediately moves up to 3 spaces toward the nearest character (allied or hostile) and performs an IMPROVISED ATTACK against them. If no characters are in range, it only moves.</li> <li>Your target falls PRONE and takes 2 Kinetic Damage.</li> <li>Your target vents 1d6 Heat and deals the amount cooled as energy damage to all adjacent characters.</li> <li>Your target immediately takes the STABILIZE action and can choose what to do.</li> </ol>"
         }
       ],
       "description": "When the problem exists between chair and chassis, aggressive solutions are needed. This rather quick solution is an old system-level reboot program that is often used by asteroid miners dealing with aging hardware.",
@@ -13502,7 +13652,7 @@
           "size": 2,
           "hp": 20,
           "evasion": 5,
-          "detail": "The plate activates for a character the first time that character enters its space during a round, or if they end their turn there.<br>Upon printing, choose a setting:<ul><li><b>Repulse:</b> Hostile characters that move onto the PCP must succeed on a Hull save or be pushed 3 spaces in the direction of your choice. If this causes them to collide with an obstruction, they are knocked Prone. Allied characters that enter the space may immediately fly 3 spaces in any direction as a free action.</li><li><b>Attract:</b> Characters that move onto the PCP must succeed on a Hull save or become Immobilized. They can clear Immobilized by successfully repeating the save as a quick action; it is also cleared if the PCP is destroyed.</li></ul>",
+          "detail": "The plate activates for a character the first time that character enters its space during a round, or if they end their turn there.<br>Upon printing, choose a setting:<ul><li><b>Repulse:</b> Hostile characters that move onto the PCP must succeed on a Hull save or be pushed 3 spaces in the direction of your choice. If this causes them to collide with an obstruction, they are knocked Prone. Allied characters that enter the space may immediately fly 3 spaces in any direction as a free action.</li><li><b>Attract:</b> Characters that move onto the PCP must succeed on a Hull save or become movement speed 0. They can clear movement speed 0 by successfully repeating the save as a quick action; it is also cleared if the PCP is destroyed.</li></ul>",
           "actions": [
             {
               "name": "Repulse",
@@ -13523,10 +13673,10 @@
               },
               "activation": "None",
               "trigger": "Characters that move onto the PCP",
-              "detail": "Must succeed on a Hull save or become Immobilized. They can clear Immobilized by successfully repeating the save as a quick action; it is also cleared if the PCP is destroyed.",
+              "detail": "Must succeed on a Hull save or become movement speed 0. They can clear movement speed 0 by successfully repeating the save as a quick action; it is also cleared if the PCP is destroyed.",
               "add_status": [
                 {
-                  "id": "immobilized",
+                  "id": "movement speed 0",
                   "save": "hull"
                 }
               ]
@@ -13706,14 +13856,14 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "You and one character within Range 3 and line of sight become Immobilized and cannot be moved in any way. For the duration, the target always considers you within range for melee attacks. On any subsequent turn, you can end this effect as a protocol, or your target can end it by successfully hitting you with a ranged or melee attack. This condition can’t be removed any other way.",
+          "detail": "You and one character within Range 3 and line of sight become movement speed 0 and cannot be moved in any way. For the duration, the target always considers you within range for melee attacks. On any subsequent turn, you can end this effect as a protocol, or your target can end it by successfully hitting you with a ranged or melee attack. This condition can’t be removed any other way.",
           "add_status": [
             {
-              "id": "immobilized",
+              "id": "movement speed 0",
               "target": "self"
             },
             {
-              "id": "immobilized"
+              "id": "movement speed 0"
             }
           ],
           "ranges": [
@@ -13828,12 +13978,14 @@
       "tags": [
         {
           "id": "tg_danger_zone",
-          "converted": "Failing"
+          "converted": "Failing",
+          "playerFacing": true
         },
         {
           "id": "tg_limited",
           "val": 1,
-          "converted": "Complexity 10"
+          "converted": "Complexity 10",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -13850,7 +14002,7 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "This system can only be used in the Danger Zone.<br>Expend a charge and choose a character adjacent to you: they must succeed on an Agility save or take 4d6 AP energy damage and be knocked Prone. On a success, they take half damage and aren’t knocked Prone. You take half of the damage inflicted – before reduction – as heat and become Stunned until the start of your next turn.",
+          "detail": "This system can only be used in the Failing (mounted structure at or below half AHP).<br>Expend a charge and choose a character adjacent to you: they must succeed on an Agility save or take 4d6 AP energy damage and be knocked Prone. On a success, they take half damage and aren’t knocked Prone. You take half of the damage inflicted – before reduction – as heat and become Stunned until the start of your next turn.",
           "damage": [
             {
               "type": "Energy",
@@ -13974,7 +14126,8 @@
         {
           "id": "tg_limited",
           "val": 1,
-          "converted": "Complexity 10"
+          "converted": "Complexity 10",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -14340,7 +14493,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -14362,7 +14516,7 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "You throw a grenade, targeting a character within Range 5. When used on an allied character, you Bolster the target and they may clear one hostile condition. When used on a hostile character, they become Impaired and Slowed until the end of their next turn.",
+          "detail": "You throw a grenade, targeting a character within Range 5. When used on an allied character, you Bolster the target and they may clear one hostile condition. When used on a hostile character, they become disadvantage on attack rolls, ability checks, and saving throws and half movement speed until the end of their next turn.",
           "ranges": [
             {
               "type": "Range",
@@ -14375,7 +14529,7 @@
           ],
           "add_status": [
             {
-              "id": "impaired",
+              "id": "disadvantage on attack rolls, ability checks, and saving throws",
               "duration": "end_next_turn_target"
             },
             {
@@ -14391,14 +14545,14 @@
           "type": "Mine",
           "hp": 10,
           "evasion": 5,
-          "detail": "Deploy a sealant mine which establishes a Burst 1 area. This mine detonates when a character moves adjacent to or over it. All allied characters (including yourself) within the affected area gain Grit+4 Overshield and clear all burn. All hostile characters in the affected area become Immobilized by quick-curing foam sealant, which hardens in place. They remain Immobilized until the hardened foam takes enough damage to break; it counts as an object with 10 HP and Evasion 5.",
+          "detail": "Deploy a sealant mine which establishes a Burst 1 area. This mine detonates when a character moves adjacent to or over it. All allied characters (including yourself) within the affected area gain Grit+4 temporary HP and clear all burn. All hostile characters in the affected area become movement speed 0 by quick-curing foam sealant, which hardens in place. They remain movement speed 0 until the hardened foam takes enough damage to break; it counts as an object with 10 HP and Evasion 5.",
           "add_status": [
             {
-              "id": "immobilized"
+              "id": "movement speed 0"
             }
           ],
           "add_other": {
-            "type": "overshield",
+            "type": "temporary HP",
             "value": "{grit}+4",
             "target": "ally"
           }
@@ -14484,7 +14638,9 @@
         {
           "id": "tg_heat_self",
           "val": 2,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "IPS-N",
@@ -14663,19 +14819,21 @@
         {
           "id": "tg_heat_self",
           "val": 1,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "IPS-N",
       "license": "Caliban",
       "license_level": 3,
-      "effect": "1/round, when you Boost, you fly, gain Overshield 3, and ignore engagement from and may freely pass through spaces occupied by larger characters (but not end your turn in their spaces). You must end this movement in a space on which you can stand, or else you fall.",
+      "effect": "1/round, when you Boost, you fly, gain temporary HP 3, and ignore engagement from and may freely pass through spaces occupied by larger characters (but not end your turn in their spaces). You must end this movement in a space on which you can stand, or else you fall.",
       "synergies": [
         {
           "locations": [
             "boost"
           ],
-          "detail": "1/round, when you Boost, you fly, gain Overshield 3, and ignore engagement from and may freely pass through spaces occupied by larger characters (but not end your turn in their spaces). You must end this movement in a space on which you can stand, or else you fall."
+          "detail": "1/round, when you Boost, you fly, gain temporary HP 3, and ignore engagement from and may freely pass through spaces occupied by larger characters (but not end your turn in their spaces). You must end this movement in a space on which you can stand, or else you fall."
         }
       ],
       "description": "Further streamlining and miniaturizing IPS-N’s Ramjet system, IPS-N’s new RMJ frame-volatility package increases a chassis’ control envelope, ensuring its pilot can maintain enhanced mobility at pace. This control, coupled with a raw increase in speed, makes any chassis far more difficult to successfully engage.",
@@ -14908,7 +15066,8 @@
         {
           "id": "tg_limited",
           "val": 1,
-          "converted": "Complexity 10"
+          "converted": "Complexity 10",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -15109,7 +15268,9 @@
         {
           "id": "tg_heat_self",
           "val": 1,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "HA",
@@ -15234,7 +15395,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -15273,7 +15435,7 @@
           ]
         }
       ],
-      "description": "Reliable and sturdy drones carrying integrated printers, restock drones allow for limited logistical flexibility via autosalvage. The bulk of a restock drone is made of RawMat, a blend of silicates and metallic materials that the drone processes into replacement parts and repair kits. This is why pilots often joke that restock drones are, simply put, “mech snacks”.",
+      "description": "Graze and sturdy drones carrying integrated printers, restock drones allow for limited logistical flexibility via autosalvage. The bulk of a restock drone is made of RawMat, a blend of silicates and metallic materials that the drone processes into replacement parts and repair kits. This is why pilots often joke that restock drones are, simply put, “mech snacks”.",
       "license_id": "mf_lancaster",
       "_source": {
         "repository": "massif-press/lancer-data",
@@ -15375,7 +15537,7 @@
             "ap": 0
           },
           "activation": "Protocol",
-          "detail": "Your mech can retract its major systems to reduce its profile. While active:<ul><li>rolls to locate you receive +1 difficulty while you are Hidden;</li><li>ranged and tech attacks against you receive +1 difficulty;</li><li>you become Slowed and can’t make attacks of any kind;</li><li>you may take other actions (e.g., Hide, Activate, and so on).</li></ul>You may end this effect as a quick action.",
+          "detail": "Your mech can retract its major systems to reduce its profile. While active:<ul><li>rolls to locate you receive +1 difficulty while you are Hidden;</li><li>ranged and tech attacks against you receive +1 difficulty;</li><li>you become half movement speed and can’t make attacks of any kind;</li><li>you may take other actions (e.g., Hide, Activate, and so on).</li></ul>You may end this effect as a quick action.",
           "add_status": [
             {
               "id": "slow",
@@ -15386,7 +15548,7 @@
             {
               "attribute": "Retractable Profile Active",
               "target": "self",
-              "detail": "Rolls to locate you receive +1 difficulty while you are Hidden; ranged and tech attacks against you receive +1 difficulty; you become Slowed and can’t make attacks of any kind."
+              "detail": "Rolls to locate you receive +1 difficulty while you are Hidden; ranged and tech attacks against you receive +1 difficulty; you become half movement speed and can’t make attacks of any kind."
             }
           ]
         },
@@ -15550,7 +15712,8 @@
         {
           "id": "tg_limited",
           "val": 3,
-          "converted": "Complexity 8"
+          "converted": "Complexity 8",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -15807,7 +15970,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -16097,7 +16261,9 @@
         {
           "id": "tg_heat_self",
           "val": 2,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "HORUS",
@@ -16553,7 +16719,8 @@
         {
           "id": "tg_limited",
           "val": 3,
-          "converted": "Complexity 8"
+          "converted": "Complexity 8",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -16571,10 +16738,10 @@
             "ap": 1
           },
           "activation": "Quick Tech",
-          "detail": "An allied mech character within Sensors and line of sight gains Overshield equal to 4 + GRIT. While they have this Overshield, they have Resistance to heat inflicted by other characters. If they lose this Overshield for any reason, they clear all heat.",
+          "detail": "An allied mech character within Sensors and line of sight gains temporary HP equal to 4 + GRIT. While they have this temporary HP, they have Resistance to heat inflicted by other characters. If they lose this temporary HP for any reason, they clear all heat.",
           "add_other": [
             {
-              "id": "overshield",
+              "id": "temporary HP",
               "target": "ally",
               "val": "4 + {grit}"
             }
@@ -16844,17 +17011,17 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "Your mech’s stabilizers extend (or retract). While they are extended, your ranged attacks gain +5 range, but you become Immobilized, can’t make melee attacks, and can’t make ranged attacks against or centered on characters, objects, or spaces within range 5.",
+          "detail": "Your mech’s stabilizers extend (or retract). While they are extended, your ranged attacks gain +5 range, but you become movement speed 0, can’t make melee attacks, and can’t make ranged attacks against or centered on characters, objects, or spaces within range 5.",
           "add_status": [
             {
-              "id": "immobilized",
+              "id": "movement speed 0",
               "target": "self"
             }
           ],
           "active_effects": [
             {
               "name": "Siege Stabilizers Active",
-              "detail": "Your ranged attacks gain +5 range, but you become Immobilized, can’t make melee attacks, and can’t make ranged attacks against or centered on characters, objects, or spaces within range 5."
+              "detail": "Your ranged attacks gain +5 range, but you become movement speed 0, can’t make melee attacks, and can’t make ranged attacks against or centered on characters, objects, or spaces within range 5."
             }
           ]
         }
@@ -16959,6 +17126,7 @@
     "spCost": 2,
     "conversionStatus": "needs_name_and_effect_review",
     "reviewFlags": [
+      "source_terminology_or_resource_needs_contextual_conversion",
       "fantasy_name_not_written"
     ]
   },
@@ -17356,7 +17524,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -17595,7 +17764,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -17788,7 +17958,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -18004,7 +18175,8 @@
         {
           "id": "tg_limited",
           "val": 1,
-          "converted": "Complexity 10"
+          "converted": "Complexity 10",
+          "playerFacing": true
         },
         {
           "id": "tg_shield"
@@ -18355,7 +18527,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         }
       ],
       "source": "HORUS",
@@ -18453,7 +18626,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -18470,15 +18644,15 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "Expend a charge to create a burst 3 flash of light. All hostile characters within the affected area that have line of sight to you must succeed on an Agility save or become Jammed, and a Systems save or become Impaired. These effects last until the end of their next turn.<br>Characters in cover from you are not affected by this system.",
+          "detail": "Expend a charge to create a burst 3 flash of light. All hostile characters within the affected area that have line of sight to you must succeed on an Agility save or become Suppressed, and a Systems save or become disadvantage on attack rolls, ability checks, and saving throws. These effects last until the end of their next turn.<br>Characters in cover from you are not affected by this system.",
           "add_status": [
             {
-              "id": "jammed",
+              "id": "Suppressed",
               "save": "agi",
               "aoe": true
             },
             {
-              "id": "impaired",
+              "id": "disadvantage on attack rolls, ability checks, and saving throws",
               "save": "sys",
               "aoe": true
             }
@@ -18706,7 +18880,8 @@
         {
           "id": "tg_limited",
           "val": 3,
-          "converted": "Complexity 8"
+          "converted": "Complexity 8",
+          "playerFacing": true
         }
       ],
       "source": "SSC",
@@ -18721,7 +18896,7 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "You project a shield of resonant ferrofluid over an allied character within Range 5. They gain Overshield equal to 4 + GRIT, but any damage dealt to this Overshield before reductions of any kind also deals equivalent kinetic damage to you as if the attacker had also damaged you, no matter how far away you are. This damage does not inherit tags or effects.",
+          "detail": "You project a shield of resonant ferrofluid over an allied character within Range 5. They gain temporary HP equal to 4 + GRIT, but any damage dealt to this temporary HP before reductions of any kind also deals equivalent kinetic damage to you as if the attacker had also damaged you, no matter how far away you are. This damage does not inherit tags or effects.",
           "ranges": [
             {
               "type": "range",
@@ -18734,7 +18909,7 @@
           ],
           "add_other": [
             {
-              "id": "overshield",
+              "id": "temporary HP",
               "target": "ally",
               "val": "4 + {grit}"
             }
@@ -18914,7 +19089,7 @@
           },
           "activation": "Full Tech",
           "name": "Wandering Nightmare",
-          "detail": "You generate a Blast 2 zone of distorted timeflow within SENSORS and line of sight that affects all characters other than you. Characters within the affected area cannot take reactions, and if they start their turn within it, they must succeed on a Systems save or take 2 Heat and become Slowed until the end of their next turn. This effect lasts until this action is taken again or the scene ends."
+          "detail": "You generate a Blast 2 zone of distorted timeflow within SENSORS and line of sight that affects all characters other than you. Characters within the affected area cannot take reactions, and if they start their turn within it, they must succeed on a Systems save or take 2 Heat and become half movement speed until the end of their next turn. This effect lasts until this action is taken again or the scene ends."
         }
       ],
       "description": "Speaker 1 (M.A2.SP1) [Audio, Length: 150:06][Dated 7658U, 35:50] (recovered: GZ Alhambra) [UIBTERMAGANT-TANGENT ROYAL]<br>“Where does it go? Where does it go? Where does it go? Where does it go? Where does it go? Where does it go? Where does it go? Where does it go? Where does it go? Where does it go?",
@@ -19468,10 +19643,10 @@
             "ap": 1
           },
           "activation": "Quick Tech",
-          "detail": "Choose a hostile or willing allied character within Sensors. If they are allied, they float 6 spaces into the air, becoming Immobilized while in the air but counting as flying and unable to fall. They can choose to sink harmlessly to the ground at the end of any of their turns or the start of any of yours. If they are hostile, they must succeed on an Engineering save or experience the same effect as an allied character; however, they sink harmlessly to the ground at the end of their next turn. Hostile characters can each be affected 1/scene.",
+          "detail": "Choose a hostile or willing allied character within Sensors. If they are allied, they float 6 spaces into the air, becoming movement speed 0 while in the air but counting as flying and unable to fall. They can choose to sink harmlessly to the ground at the end of any of their turns or the start of any of yours. If they are hostile, they must succeed on an Engineering save or experience the same effect as an allied character; however, they sink harmlessly to the ground at the end of their next turn. Hostile characters can each be affected 1/scene.",
           "add_status": [
             {
-              "id": "immobilized",
+              "id": "movement speed 0",
               "target": "any",
               "save": "eng"
             }
@@ -19585,7 +19760,7 @@
             "ap": 1
           },
           "activation": "Quick Tech",
-          "detail": "An allied mech character within Sensors gains a Disruptive Charge until the start of your next turn. When a hostile character enters a space within Range 3 of the target, the Disruptive Charge sparks to that character and then dissipates. The character struck by the spark takes 2 AP energy damage and must succeed on an Engineering save or be knocked back 2 spaces, knocked Prone, and Shredded until the end of their next turn.<br>Characters that start their turns within Range 3 of the target are unaffected until they move outside of that area and re - enter it.",
+          "detail": "An allied mech character within Sensors gains a Disruptive Charge until the start of your next turn. When a hostile character enters a space within Range 3 of the target, the Disruptive Charge sparks to that character and then dissipates. The character struck by the spark takes 2 AP energy damage and must succeed on an Engineering save or be knocked back 2 spaces, knocked Prone, and AC reduced by 2 and no damage resistances until the end of their next turn.<br>Characters that start their turns within Range 3 of the target are unaffected until they move outside of that area and re - enter it.",
           "ranges": [
             {
               "type": "range",
@@ -19616,7 +19791,7 @@
               "save": "engineering"
             },
             {
-              "id": "shredded",
+              "id": "AC reduced by 2 and no damage resistances",
               "duration": "end_next_turn_target",
               "save": "engineering"
             }
@@ -19749,7 +19924,8 @@
         {
           "id": "tg_limited",
           "val": 3,
-          "converted": "Complexity 8"
+          "converted": "Complexity 8",
+          "playerFacing": true
         }
       ],
       "source": "SSC",
@@ -19764,10 +19940,10 @@
             "ap": 1
           },
           "activation": "Quick Tech",
-          "detail": "An allied character within Sensors and line of sight gains Overshield equal to 4 + GRIT. While they have this Overshield, all their melee attacks gain AP, and the first time each turn that they either hit with a melee attack or take damage from a hostile character, they release a Burst 1 energy blast centered on them. All hostile characters in the affected area take 1 AP energy damage.",
+          "detail": "An allied character within Sensors and line of sight gains temporary HP equal to 4 + GRIT. While they have this temporary HP, all their melee attacks gain AP, and the first time each turn that they either hit with a melee attack or take damage from a hostile character, they release a Burst 1 energy blast centered on them. All hostile characters in the affected area take 1 AP energy damage.",
           "add_other": [
             {
-              "id": "overshield",
+              "id": "temporary HP",
               "target": "ally",
               "val": "4 + {grit}"
             }
@@ -19899,7 +20075,9 @@
         {
           "id": "tg_heat_self",
           "val": 2,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "SSC",
@@ -19915,7 +20093,7 @@
             "ap": 0
           },
           "activation": "Protocol",
-          "detail": "Your NHP can rapidly fire and retarget your weapons – far faster than thought. You become Immobilized until the start of your next turn; however, during this time, you may reroll each missed melee or ranged attack roll once, choosing a new target within the attack’s Range. If the attack was part of an area of effect, it must target a character in the same area. Any given target can't be hit more than once as part of the same action.",
+          "detail": "Your NHP can rapidly fire and retarget your weapons – far faster than thought. You become movement speed 0 until the start of your next turn; however, during this time, you may reroll each missed melee or ranged attack roll once, choosing a new target within the attack’s Range. If the attack was part of an area of effect, it must target a character in the same area. Any given target can't be hit more than once as part of the same action.",
           "active_effects": [
             {
               "name": "TLALOC Protocol Active",
@@ -19925,7 +20103,7 @@
           ],
           "add_status": [
             {
-              "id": "immobilized",
+              "id": "movement speed 0",
               "target": "self",
               "duration": "next_turn_start_self"
             }
@@ -20324,7 +20502,8 @@
         {
           "id": "tg_limited",
           "val": 3,
-          "converted": "Complexity 8"
+          "converted": "Complexity 8",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -20462,7 +20641,9 @@
         {
           "id": "tg_heat_self",
           "val": 1,
-          "converted": "Instability"
+          "converted": "Instability",
+          "selfDamage": "1d4 Force per source point to the mounted structure",
+          "playerFacing": true
         }
       ],
       "source": "GMS",
@@ -20641,7 +20822,7 @@
             "ap": 1
           },
           "activation": "Quick Tech",
-          "detail": "Choose a character within Sensors and line of sight. They must pass a Systems save or take 2 Heat, become Slowed, and become unable to take reactions. This effects ends if they take any amount of damage or make a successful Systems save as a quick action."
+          "detail": "Choose a character within Sensors and line of sight. They must pass a Systems save or take 2 Heat, become half movement speed, and become unable to take reactions. This effects ends if they take any amount of damage or make a successful Systems save as a quick action."
         }
       ],
       "description": "M.A2.SP2 [Audio loop, diversion instance #1, timestamp 45:50] (recovered: GZ Alhambra) [UIBTERMAGANT-TANGENT ROYAL]<br>“Dark. Wet. Drink deep, and descend. The water is warm and well. It is very busy here, though you cannot see it. The swimmers are curious. The flea always jumps from time to time. It will drink it all. It will drink it deep—“",
@@ -20804,7 +20985,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -20929,7 +21111,7 @@
             "ap": 1
           },
           "activation": "Invade",
-          "detail": "All characters of your choice within burst 2 of your target must succeed on a Systems save or become Slowed until they end one of their turns not adjacent to any character.",
+          "detail": "All characters of your choice within burst 2 of your target must succeed on a Systems save or become half movement speed until they end one of their turns not adjacent to any character.",
           "add_status": [
             {
               "id": "slow",
@@ -21070,7 +21252,8 @@
         {
           "id": "tg_limited",
           "val": 6,
-          "converted": "Complexity 5"
+          "converted": "Complexity 5",
+          "playerFacing": true
         },
         {
           "id": "tg_turn",
@@ -21281,7 +21464,8 @@
         {
           "id": "tg_limited",
           "val": 6,
-          "converted": "Complexity 5"
+          "converted": "Complexity 5",
+          "playerFacing": true
         },
         {
           "id": "tg_turn",
@@ -21394,6 +21578,7 @@
     "spCost": 0,
     "conversionStatus": "needs_name_and_effect_review",
     "reviewFlags": [
+      "source_terminology_or_resource_needs_contextual_conversion",
       "fantasy_name_not_written"
     ]
   },
@@ -21537,7 +21722,8 @@
         {
           "id": "tg_limited",
           "val": 6,
-          "converted": "Complexity 5"
+          "converted": "Complexity 5",
+          "playerFacing": true
         },
         {
           "id": "tg_turn",
@@ -21650,6 +21836,7 @@
     "spCost": 0,
     "conversionStatus": "needs_name_and_effect_review",
     "reviewFlags": [
+      "source_terminology_or_resource_needs_contextual_conversion",
       "fantasy_name_not_written"
     ]
   },
@@ -21726,7 +21913,8 @@
         {
           "id": "tg_limited",
           "val": 2,
-          "converted": "Complexity 9"
+          "converted": "Complexity 9",
+          "playerFacing": true
         },
         {
           "id": "tg_unique"
@@ -21749,7 +21937,7 @@
           "size": 1,
           "hp": 10,
           "evasion": 5,
-          "detail": "The Webjaw Snare does not obstruct movement, and can’t be attacked until it is triggered.<br>The snare is triggered when any character moves over it. They must succeed on a Hull save or take 1d6 AP kinetic damage and become Immobilized. This effect lasts until the snare is destroyed.",
+          "detail": "The Webjaw Snare does not obstruct movement, and can’t be attacked until it is triggered.<br>The snare is triggered when any character moves over it. They must succeed on a Hull save or take 1d6 AP kinetic damage and become movement speed 0. This effect lasts until the snare is destroyed.",
           "damage": [
             {
               "type": "Kinetic",
@@ -21766,7 +21954,7 @@
           ],
           "add_status": [
             {
-              "id": "immobilized",
+              "id": "movement speed 0",
               "save": "hull"
             }
           ]
@@ -21861,7 +22049,7 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "This sealant can be sprayed on characters or free spaces within range 5 and line of sight. It has different effects depending on the target:<ul><li><b>Hostile Characters:</b> Your target must succeed on an Agility save or they become Slowed until the end of their next turn and clear all burn.</li><li><b>Allied Characters:</b> Your target clears all burn but they become Slowed until the end of their next turn.</li><li><b>Free Space:</b> Any fires within blast 1 are extinguished and the area becomes difficult terrain for the rest of the scene.</li></ul>",
+          "detail": "This sealant can be sprayed on characters or free spaces within range 5 and line of sight. It has different effects depending on the target:<ul><li><b>Hostile Characters:</b> Your target must succeed on an Agility save or they become half movement speed until the end of their next turn and clear all burn.</li><li><b>Allied Characters:</b> Your target clears all burn but they become half movement speed until the end of their next turn.</li><li><b>Free Space:</b> Any fires within blast 1 are extinguished and the area becomes difficult terrain for the rest of the scene.</li></ul>",
           "add_status": [
             {
               "id": "slow",
@@ -21886,6 +22074,7 @@
     "spCost": 2,
     "conversionStatus": "needs_name_and_effect_review",
     "reviewFlags": [
+      "source_terminology_or_resource_needs_contextual_conversion",
       "fantasy_name_not_written"
     ]
   }

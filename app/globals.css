@@ -313,3 +313,29 @@ body { background: #0e1013; color: #e7dfcf; }
   .diagram-caption { font-size:9px; }
   .loadout-footnote,.core-copy small { font-size:10px; }
 }
+
+.nonweapon-manager { display:flex; flex-direction:column; gap:12px; }
+.nonweapon-tabs { display:flex; gap:7px; border-bottom:1px solid #383d3d; }
+.nonweapon-tabs button,.nonweapon-toolbar>button,.nonweapon-card button { min-height:34px; padding:7px 11px; border:1px solid #48483f; background:#1b1e1d; color:#d9ceb8; font-size:11px; }
+.nonweapon-tabs button[aria-pressed="true"] { border-color:#a58f66; background:#332f26; color:#f0ddb0; }
+.nonweapon-toolbar { display:flex; align-items:end; gap:10px; }
+.nonweapon-toolbar label { display:flex; flex:1; flex-direction:column; gap:5px; color:#a4a49b; font-size:10px; }
+.nonweapon-toolbar input,.nonweapon-controls select { min-height:34px; padding:6px 9px; border:1px solid #454a48; background:#111515; color:#ded9cd; }
+.nonweapon-toolbar>button { background:#332f26; }
+.nonweapon-list { display:grid; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); gap:9px; max-height:min(68vh,760px); overflow:auto; padding:2px; }
+.nonweapon-card { min-width:0; padding:12px; border:1px solid #373c3c; background:#151919; }
+.nonweapon-card.selected { border-color:#897957; background:linear-gradient(130deg,#28251f,#171a19); }
+.nonweapon-card-head { display:flex; justify-content:space-between; gap:10px; }
+.nonweapon-card-head span,.nonweapon-card-head small { color:#96988e; font-size:9px; text-transform:capitalize; }
+.nonweapon-card-head h3 { margin:4px 0; color:#e2d8c5; font:16px Georgia,serif; }
+.nonweapon-card-head strong { flex:none; color:#c9b98f; font-size:10px; }
+.nonweapon-card p { max-height:112px; overflow:auto; margin:9px 0; color:#b2b5ad; font-size:10px; line-height:1.55; }
+.nonweapon-card>button { margin-top:8px; }
+.nonweapon-controls { display:flex; align-items:end; justify-content:space-between; gap:8px; }
+.nonweapon-controls label { display:flex; flex-direction:column; gap:4px; color:#999b92; font-size:9px; }
+.nonweapon-controls select { min-width:100px; }
+.nonweapon-controls button { flex:none; }
+.conversion-pending { display:block; color:#c8a66e; font-size:9px; line-height:1.4; }
+.nonweapon-error,.nonweapon-notice { margin:0; padding:8px 10px; border:1px solid #54443b; color:#e3a99e; font-size:11px; }
+.nonweapon-notice { border-color:#3e5546; color:#a9ceb2; }
+@media(max-width:740px) { .nonweapon-toolbar { align-items:stretch; flex-direction:column; }.nonweapon-list { max-height:65vh; grid-template-columns:1fr; }.nonweapon-tabs { overflow:auto; }.nonweapon-tabs button { flex:none; } }

@@ -159,14 +159,14 @@
       "name": "Hellswarm",
       "description": "In a moment, with aught but desire, the pilot of a Balor may quick-print a cloak comprised of countless minuscule drones: a hellswarm cloak – living shield and fluid-dynamic knife, cutting and guarding, in one shimmering wave. They become Hivemaster, and their will is obeyed by millions.",
       "active_name": "Hive Frenzy",
-      "active_effect": "Your nanites switch into a hyperactive mode, causing the following effects until the end of the scene:<ul><li>You and adjacent allies gain soft cover.</li><li>Scouring Swarm deals 4 kinetic, instead of 2.</li><li>Regeneration restores 1/2 of your total HP, instead of 1/4.</li><li>If you would take structure damage, roll 1d6: on 6, your mech hellishly pulls itself together, taking no structure damage, returning to 1 HP, and gaining Immunity to all damage until the end of the current turn.</li><li>You become Shredded and cannot clear this condition for the duration.</li></ul>",
+      "active_effect": "Your nanites switch into a hyperactive mode, causing the following effects until the end of the scene:<ul><li>You and adjacent allies gain soft cover.</li><li>Scouring Swarm deals 4 kinetic, instead of 2.</li><li>Regeneration restores 1/2 of your total HP, instead of 1/4.</li><li>If you would take structure damage, roll 1d6: on 6, your mech hellishly pulls itself together, taking no structure damage, returning to 1 HP, and gaining Immunity to all damage until the end of the current turn.</li><li>You become AC reduced by 2 and no damage resistances and cannot clear this condition for the duration.</li></ul>",
       "active_effects": [
         {
           "name": "Hive Frenzy",
-          "detail": "Your nanites switch into a hyperactive mode, causing the following effects until the end of the scene:<ul><li>You and adjacent allies gain soft cover.</li><li>Scouring Swarm deals 4 kinetic, instead of 2.</li><li>Regeneration restores 1/2 of your total HP, instead of 1/4.</li><li>If you would take structure damage, roll 1d6: on 6, your mech hellishly pulls itself together, taking no structure damage, returning to 1 HP, and gaining Immunity to all damage until the end of the current turn.</li><li>You become Shredded and cannot clear this condition for the duration.</li></ul>",
+          "detail": "Your nanites switch into a hyperactive mode, causing the following effects until the end of the scene:<ul><li>You and adjacent allies gain soft cover.</li><li>Scouring Swarm deals 4 kinetic, instead of 2.</li><li>Regeneration restores 1/2 of your total HP, instead of 1/4.</li><li>If you would take structure damage, roll 1d6: on 6, your mech hellishly pulls itself together, taking no structure damage, returning to 1 HP, and gaining Immunity to all damage until the end of the current turn.</li><li>You become AC reduced by 2 and no damage resistances and cannot clear this condition for the duration.</li></ul>",
           "add_status": [
             {
-              "id": "shredded",
+              "id": "AC reduced by 2 and no damage resistances",
               "target": "self"
             }
           ],
@@ -222,7 +222,7 @@
       "name": "Apocalypse Rail",
       "description": "Fresh from the Armory’s dayside research and development campus, the LGC-04 “Apocalypse Rail” is an exponential gravitic catapult – a to-scale test product pushed to licensed pilots for field trials as part of the Armory’s ongoing Plenary Beach Magnitude Weapons Test Project.<br>Distinct from current logarithmic short- or long-spool ship-to-ship weapons (kinetic or energetic/particular), this new platform taps into the Armory’s current gravitic research to exponentially charge and distribute a kinetic payload downrange. This increase in potential energy loading and decrease in total charge time comes at the cost of stability: where the logarithmic spool cannon is stable and shock-resistant, the exponential gravitic catapult is prone to destabilization. For the time being, built-in failsafes will trigger in the event of sudden traumatic destabilization to prevent detonation of the system, resetting any charging process underway at the time of the shock.<br>The LGC-04 “Apocalypse Rail” system is scaled considerably down from its intended operational role – that is, replacing capital ship spinal spool cannons – in order to effect the accumulation of live data for use in improving the system prior to naval adoption.",
       "active_name": "Charge Rail",
-      "active_effect": "When activated, you start charging the Barbarossa’s Apocalypse Rail, an incredibly powerful ship-to-ship long-spool weapon system that requires target calibration. Gain an Apocalypse Die, 1d6 starting at 4. At the start of each of your turns, lower the value of the Apocalypse Die by 1, to a minimum of 1. If you move (even involuntarily) or become Stunned or Jammed, the Apocalypse Die resets to 4 and then continues to count down as usual.<br>If the value of the Apocalypse Die is 1–3, you can attack on your turn with the Apocalypse Rail as a full action, but can’t move or take any other actions on the same turn. After an attack with the Apocalypse Rail, the Apocalypse Die resets to 4. If you reach the end of the scene without using it, you regain 1 CP.<br>At the end of the scene, lose the Apocalypse Die, and the Apocalypse Rail stops charging.",
+      "active_effect": "When activated, you start charging the Barbarossa’s Apocalypse Rail, an incredibly powerful ship-to-ship long-spool weapon system that requires target calibration. Gain an Apocalypse Die, 1d6 starting at 4. At the start of each of your turns, lower the value of the Apocalypse Die by 1, to a minimum of 1. If you move (even involuntarily) or become Stunned or Suppressed, the Apocalypse Die resets to 4 and then continues to count down as usual.<br>If the value of the Apocalypse Die is 1–3, you can attack on your turn with the Apocalypse Rail as a full action, but can’t move or take any other actions on the same turn. After an attack with the Apocalypse Rail, the Apocalypse Die resets to 4. If you reach the end of the scene without using it, you regain 1 CP.<br>At the end of the scene, lose the Apocalypse Die, and the Apocalypse Rail stops charging.",
       "sourceActivation": "Quick",
       "actionCost": {
         "type": "ap",
@@ -267,7 +267,7 @@
       "name": "Magnetic Field Projector",
       "description": "Magnetic field generators are a portable and field-deployable variation on typical magnetic defense technologies. When activated, they create a magnetic bubble that traps all incoming ferrous projectiles. The strength of the field is so great that it can even draw mechs to its center. When the field is dispersed or its solid-state battery burns out – a feature, not a flaw – the field undergoes a sudden catastrophic implosion, drawing all captured projectiles to a point at the center of the bubble.",
       "active_name": "Mag Field",
-      "active_effect": "This system projects a blast 3 magnetic field with at least one space adjacent to you, causing the following effects until the end of your next turn:<ul><li>The affected area is difficult terrain.</li><li>Ranged attacks that deal kinetic or explosive can’t enter or leave the affected area – projectiles stop at the edge, doing no damage. Record each attack stopped this way.</li><li>Mechs and other characters made at least partly of metal that start their turn in the affected area or enter it for the first time in a round must succeed on a Hull save or be pulled as close to the center as possible and become Immobilized.</li></ul>When the effect ends, any ranged attacks that were stopped resume their trajectory – toward the center of the affected area. The GM rolls attacks against each character within, gaining +1 per blocked attack (to a maximum of +6). On hit, these attacks deal 1d6 kinetic damage per blocked attack (to a maximum of 6d6 kinetic damage).",
+      "active_effect": "This system projects a blast 3 magnetic field with at least one space adjacent to you, causing the following effects until the end of your next turn:<ul><li>The affected area is difficult terrain.</li><li>Ranged attacks that deal kinetic or explosive can’t enter or leave the affected area – projectiles stop at the edge, doing no damage. Record each attack stopped this way.</li><li>Mechs and other characters made at least partly of metal that start their turn in the affected area or enter it for the first time in a round must succeed on a Hull save or be pulled as close to the center as possible and become movement speed 0.</li></ul>When the effect ends, any ranged attacks that were stopped resume their trajectory – toward the center of the affected area. The GM rolls attacks against each character within, gaining +1 per blocked attack (to a maximum of +6). On hit, these attacks deal 1d6 kinetic damage per blocked attack (to a maximum of 6d6 kinetic damage).",
       "sourceActivation": "Full",
       "actionCost": {
         "type": "ap",
@@ -472,7 +472,7 @@
       "name": "Assault Grapples",
       "description": "The IPS-N-branded Assault Grappling System is a class-leading technology rated for hauling, supporting, and securing chassis of sizes up to Schedule 4. Grapple heads are interchangeable and can be swapped for engagement with soft or hard targets – either electrified or loaded with codespike systems for long-distance incapacitation.",
       "active_name": "Omni-harpoon",
-      "active_effect": "This system fires grappling harpoons at any number of targets within Range 5 and line of sight. Affected characters must succeed on a Hull save or take 2d6 Kinetic damage and be knocked Prone, then pulled adjacent to you, or as close as possible. They become Immobilized until the end of their next turn. On a success, they take half damage and are otherwise unaffected.",
+      "active_effect": "This system fires grappling harpoons at any number of targets within Range 5 and line of sight. Affected characters must succeed on a Hull save or take 2d6 Kinetic damage and be knocked Prone, then pulled adjacent to you, or as close as possible. They become movement speed 0 until the end of their next turn. On a success, they take half damage and are otherwise unaffected.",
       "sourceActivation": "Quick",
       "actionCost": {
         "type": "ap",
@@ -490,7 +490,7 @@
           },
           "activation": "Quick",
           "trigger": "You fire grappling harpoons at any number of targets within Range 5 and line of sight.",
-          "detail": "Affected characters must succeed on a Hull save or take 2d6 Kinetic damage and be knocked Prone, then pulled adjacent to you, or as close as possible. They become Immobilized until the end of their next turn. On a success, they take half damage and are otherwise unaffected.",
+          "detail": "Affected characters must succeed on a Hull save or take 2d6 Kinetic damage and be knocked Prone, then pulled adjacent to you, or as close as possible. They become movement speed 0 until the end of their next turn. On a success, they take half damage and are otherwise unaffected.",
           "ranges": [
             {
               "type": "Burst",
@@ -523,7 +523,7 @@
               "aoe": true
             },
             {
-              "id": "immobilized",
+              "id": "movement speed 0",
               "duration": "next_turn_end_target",
               "save": "hull",
               "aoe": true
@@ -652,7 +652,7 @@
     "converted": {
       "name": "Advanced Intrusion Package",
       "active_name": "Wide-Area Code Pulse",
-      "active_effect": "Choose any number of hostile characters within Sensors and make a special Invade tech attack against them, ignoring Invisible and line of sight. On hit, apply the effects of Invade as normal, choosing options for each target. On miss, targets become Impaired until the end of their next turn.",
+      "active_effect": "Choose any number of hostile characters within Sensors and make a special Invade tech attack against them, ignoring Invisible and line of sight. On hit, apply the effects of Invade as normal, choosing options for each target. On miss, targets become disadvantage on attack rolls, ability checks, and saving throws until the end of their next turn.",
       "sourceActivation": "Full",
       "actionCost": {
         "type": "ap",
@@ -670,7 +670,7 @@
             "ap": 1
           },
           "activation": "Invade",
-          "detail": "Push your target 2 spaces in any direction and knock them Prone. If they are already Prone, they become Immobilized until the end of their next turn. You may only Immobilize each character this way 1/scene.",
+          "detail": "Push your target 2 spaces in any direction and knock them Prone. If they are already Prone, they become movement speed 0 until the end of their next turn. You may only Immobilize each character this way 1/scene.",
           "cost": 0,
           "tech_attack": true
         },
@@ -779,7 +779,7 @@
             "ap": 2
           },
           "activation": "Full",
-          "detail": "Choose a character within range 30 but further than range 5 to focus on; while focusing, you become Immobilized and can’t take reactions, but you deal bonus damage based on weapon size (aux: 1d6, main: 2d6, heavy or larger: 3d6) on ranged critical hits against them, as long as they aren’t in cover or within range 5.<br>You may only focus on one character at a time. As a protocol, you may cease focusing on a target.",
+          "detail": "Choose a character within range 30 but further than range 5 to focus on; while focusing, you become movement speed 0 and can’t take reactions, but you deal bonus damage based on weapon size (aux: 1d6, main: 2d6, heavy or larger: 3d6) on ranged critical hits against them, as long as they aren’t in cover or within range 5.<br>You may only focus on one character at a time. As a protocol, you may cease focusing on a target.",
           "ranges": [
             {
               "type": "Burst",
@@ -793,7 +793,7 @@
           ],
           "add_status": [
             {
-              "id": "immobilized",
+              "id": "movement speed 0",
               "target": "self"
             }
           ]
@@ -929,7 +929,7 @@
     "converted": {
       "name": "Fortress",
       "active_name": "Fortress Protocol",
-      "active_effect": "You deploy heavy stabilizers and your mech becomes more like a fortified emplacement than a vehicle. When activated, two sections of hard cover (line 2, Size 1) unfold from your mech, drawn in any direction. These cover sections have Immunity to all damage.<br>Additionally, the following effects apply while active:<ul><li>You become Immobilized.</li><li>You benefit from hard cover, even in the open, and gain Immunity to Knockback, Prone, and all involuntary movement.</li><li>When you Brace, you may take a full action on your next turn instead of just a quick action.</li><li>Any character that gains hard cover from you or your cover sections gains Immunity to Knockback, Prone, and all involuntary movement, and gains the benefits of Blast Plating.</li></ul>This system can be deactivated as a protocol. Otherwise, it lasts until the end of the current scene.",
+      "active_effect": "You deploy heavy stabilizers and your mech becomes more like a fortified emplacement than a vehicle. When activated, two sections of hard cover (line 2, Size 1) unfold from your mech, drawn in any direction. These cover sections have Immunity to all damage.<br>Additionally, the following effects apply while active:<ul><li>You become movement speed 0.</li><li>You benefit from hard cover, even in the open, and gain Immunity to Knockback, Prone, and all involuntary movement.</li><li>When you Brace, you may take a full action on your next turn instead of just a quick action.</li><li>Any character that gains hard cover from you or your cover sections gains Immunity to Knockback, Prone, and all involuntary movement, and gains the benefits of Blast Plating.</li></ul>This system can be deactivated as a protocol. Otherwise, it lasts until the end of the current scene.",
       "active_deployables": [
         {
           "name": "Fortress Cover",
@@ -957,7 +957,7 @@
           ],
           "add_status": [
             {
-              "id": "immobilized",
+              "id": "movement speed 0",
               "target": "self"
             }
           ],
@@ -1277,11 +1277,11 @@
     "converted": {
       "name": "Darian Regalia",
       "active_name": "Xerxes Apex",
-      "active_effect": "For the rest of this scene, any mech targeted by an attack using the Marathon Arc Bow releases a bolt of lightning after the attack resolves, striking a character of your choice within RANGE 3, which can be the character it originated from. This lightning bolt either deals 2 AP damage (no attack or save) or increases the target’s OVERSHIELD by +2. The same character can be struck by multiple bolts.",
+      "active_effect": "For the rest of this scene, any mech targeted by an attack using the Marathon Arc Bow releases a bolt of lightning after the attack resolves, striking a character of your choice within RANGE 3, which can be the character it originated from. This lightning bolt either deals 2 AP damage (no attack or save) or increases the target’s temporary HP by +2. The same character can be struck by multiple bolts.",
       "active_effects": [
         {
           "name": "Xerxes Apex",
-          "detail": "For the rest of this scene, any mech targeted by an attack using the Marathon Arc Bow releases a bolt of lightning after the attack resolves, striking a character of your choice within RANGE 3, which can be the character it originated from. This lightning bolt either deals 2 AP damage (no attack or save) or increases the target’s OVERSHIELD by +2. The same character can be struck by multiple bolts.",
+          "detail": "For the rest of this scene, any mech targeted by an attack using the Marathon Arc Bow releases a bolt of lightning after the attack resolves, striking a character of your choice within RANGE 3, which can be the character it originated from. This lightning bolt either deals 2 AP damage (no attack or save) or increases the target’s temporary HP by +2. The same character can be struck by multiple bolts.",
           "condition": "Mech is targeted by an attack using the Marathon Arc Bow",
           "damage": [
             {
@@ -1298,7 +1298,7 @@
           ],
           "add_other": [
             {
-              "type": "overshield",
+              "type": "temporary HP",
               "val": 2
             }
           ],
@@ -1330,7 +1330,7 @@
             "ap": 0
           },
           "activation": "Protocol",
-          "detail": "For the rest of this scene, any mech targeted by an attack using the Marathon Arc Bow releases a bolt of lightning after the attack resolves, striking a character of your choice within RANGE 3, which can be the character it originated from. This lightning bolt either deals 2 AP damage (no attack or save) or increases the target's OVERSHIELD by +2. The same character can be struck by multiple bolts."
+          "detail": "For the rest of this scene, any mech targeted by an attack using the Marathon Arc Bow releases a bolt of lightning after the attack resolves, striking a character of your choice within RANGE 3, which can be the character it originated from. This lightning bolt either deals 2 AP damage (no attack or save) or increases the target's temporary HP by +2. The same character can be struck by multiple bolts."
         }
       ],
       "integrated": [
@@ -1530,17 +1530,17 @@
       "name": "Juggernaut Reactor",
       "description": "Inside his great suit the fireman smiles. He is a salamander upon the world, belching flame, cleaning away history, and leaving a new land for the living.",
       "passive_name": "Furiosa",
-      "passive_effect": "While in the DANGER ZONE, you are surrounded by shimmering heat that interferes with targeting. You gain soft cover. Additionally, other than you, characters within Burst 1 can’t take reactions.",
+      "passive_effect": "While in the Failing (mounted structure at or below half AHP), you are surrounded by shimmering heat that interferes with targeting. You gain soft cover. Additionally, other than you, characters within Burst 1 can’t take reactions.",
       "passive_synergies": [
         {
           "locations": [
             "heat"
           ],
-          "detail": "While in the DANGER ZONE, you are surrounded by shimmering heat that interferes with targeting. You gain soft cover. Additionally, other than you, characters within Burst 1 can’t take reactions."
+          "detail": "While in the Failing (mounted structure at or below half AHP), you are surrounded by shimmering heat that interferes with targeting. You gain soft cover. Additionally, other than you, characters within Burst 1 can’t take reactions."
         }
       ],
       "active_name": "A Pleasure to Burn",
-      "active_effect": "<p>For the rest of the scene, the Genghis is wreathed in coruscating heat. Your FURIOSA aura grows to Burst 2, and your mech ignores all difficult terrain, simply melting through it.</p> <p>If you overheat during this time, your mech releases a blast of heat that melts the ground beneath it. Characters other than you within the affected area of FURIOSA take 1d6 AP Energy damage and must succeed on a HULL save or become IMMOBILIZED until the end of their next turn. The area then becomes difficult terrain for the rest of the scene.</p>",
+      "active_effect": "<p>For the rest of the scene, the Genghis is wreathed in coruscating heat. Your FURIOSA aura grows to Burst 2, and your mech ignores all difficult terrain, simply melting through it.</p> <p>If you overheat during this time, your mech releases a blast of heat that melts the ground beneath it. Characters other than you within the affected area of FURIOSA take 1d6 AP Energy damage and must succeed on a HULL save or become movement speed 0 until the end of their next turn. The area then becomes difficult terrain for the rest of the scene.</p>",
       "sourceActivation": "Protocol",
       "actionCost": {
         "type": "first_action",
@@ -1623,13 +1623,13 @@
         "ap": 0
       },
       "activation": "Protocol",
-      "active_effect": "You gain Immunity to all conditions not caused by your own systems, talents, etc, until the end of your next turn, and clear all such conditions you already have (including that that can't be cleared normally). You also clear Exposed, stand from Prone, and gain Grit+4 Overshield. At the end of your next turn, clear this Overshield. This ability can be used even if you would not normally be able to take this action (e.g., if you are Stunned).<br><br>Using this ability during combat counts as expending a Limited charge.",
+      "active_effect": "You gain Immunity to all conditions not caused by your own systems, talents, etc, until the end of your next turn, and clear all such conditions you already have (including that that can't be cleared normally). You also clear Exposed, stand from Prone, and gain Grit+4 temporary HP. At the end of your next turn, clear this temporary HP. This ability can be used even if you would not normally be able to take this action (e.g., if you are Stunned).<br><br>Using this ability during combat counts as expending a Limited charge.",
       "active_effects": [
         {
           "name": "Exo Amplification",
-          "detail": "You gain Immunity to all conditions not caused by your own systems, talents, etc, until the end of your next turn, and clear all such conditions you already have (including that that can't be cleared normally). You also clear Exposed, stand from Prone, and gain Grit+4 Overshield. At the end of your next turn, clear this Overshield. This ability can be used even if you would not normally be able to take this action (e.g., if you are Stunned).<br><br>Using this ability during combat counts as expending a Limited charge.",
+          "detail": "You gain Immunity to all conditions not caused by your own systems, talents, etc, until the end of your next turn, and clear all such conditions you already have (including that that can't be cleared normally). You also clear Exposed, stand from Prone, and gain Grit+4 temporary HP. At the end of your next turn, clear this temporary HP. This ability can be used even if you would not normally be able to take this action (e.g., if you are Stunned).<br><br>Using this ability during combat counts as expending a Limited charge.",
           "add_other": {
-            "type": "overshield",
+            "type": "temporary HP",
             "value": "{grit}+4",
             "target": "self"
           }
@@ -1871,7 +1871,7 @@
         {
           "name": "Snare OROCHI Drone",
           "type": "Drone",
-          "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make an Agility save. On a failure, they become Immobilized. They only cease to be Immobilized when the drone is destroyed or no longer adjacent, or they succeed on an Agility save as a quick action.",
+          "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make an Agility save. On a failure, they become movement speed 0. They only cease to be movement speed 0 when the drone is destroyed or no longer adjacent, or they succeed on an Agility save as a quick action.",
           "sourceActivation": "None",
           "actionCost": {
             "type": "passive"
@@ -1888,7 +1888,7 @@
         {
           "name": "Shredder OROCHI Drone",
           "type": "Drone",
-          "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make a Hull save. On a failure, they take 1 kinetic damage and become Shredded until the end of their next turn.",
+          "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make a Hull save. On a failure, they take 1 kinetic damage and become AC reduced by 2 and no damage resistances until the end of their next turn.",
           "sourceActivation": "None",
           "actionCost": {
             "type": "passive"
@@ -1905,7 +1905,7 @@
         {
           "name": "Hunter OROCHI Drone",
           "type": "Drone",
-          "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make a Systems save. On a failure, they receive Lock On.",
+          "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make a Systems save. On a failure, they receive advantage on its next applicable attack.",
           "sourceActivation": "None",
           "actionCost": {
             "type": "passive"
@@ -2089,7 +2089,7 @@
       "activation": "Protocol",
       "use": "Encounter",
       "passive_name": "Jolly Roger",
-      "passive_effect": "<p>At the start of every combat scene, your Kidd automatically connects to its paired Jolly Roger orbital satellite weapon. The efficacy of the Jolly Roger depends on maintaining a high level of calibration with the Kidd, which is tracked with a JOLLY ROGER DIE - 1d6, starting at 1.</p> <p>The die ticks up by 1 whenever you:</p> <ul> <li>deploy a DRONE or DEPLOYABLE</li> <li>take a tech action that targets at least one allied character.</li> </ul> <p>Each option can only increase the value of the of the JOLLY ROGER DIE once per round independently; however, the die also ticks up by 1 any time a hostile character takes a tech action against an allied character within your SENSORS, with no limit.</p> <p>1/round, you can activate the Jolly Roger as a quick action, resetting the JOLLY ROGER DIE to 1. Choose one of the following effects, based on the value of the die:</p> <p><b class='accent--text'>3+</b> <b>Plunder</b>: SCAN every hostile character in a Blast 1 area and give them LOCK ON.</p> <p><b class='accent--text'>5+</b> <b>Swindle</b>: Every hostile character in a Blast 1 area must succeed on a SYSTEMS save or become IMPAIRED, JAMMED, and SLOWED until the end of their next turn.</p> <p><b class='accent--text'>6</b> <b>Shiver Timbers</b>: Fire a beam weapon, punching a narrow hole through walls and obstructions. One hostile character must succeed on an AGILITY save or take 3d6 AP Energy Damage. On a success, they take half damage</p> <p>You do not require line of sight for any of these effects, they have the effective range of the battlefield, and they easily penetrate objects and terrain, although more potent barriers (e.g., energy shields that prevent effects from crossing them due to line of sight) block them normally</p>",
+      "passive_effect": "<p>At the start of every combat scene, your Kidd automatically connects to its paired Jolly Roger orbital satellite weapon. The efficacy of the Jolly Roger depends on maintaining a high level of calibration with the Kidd, which is tracked with a JOLLY ROGER DIE - 1d6, starting at 1.</p> <p>The die ticks up by 1 whenever you:</p> <ul> <li>deploy a DRONE or DEPLOYABLE</li> <li>take a tech action that targets at least one allied character.</li> </ul> <p>Each option can only increase the value of the of the JOLLY ROGER DIE once per round independently; however, the die also ticks up by 1 any time a hostile character takes a tech action against an allied character within your SENSORS, with no limit.</p> <p>1/round, you can activate the Jolly Roger as a quick action, resetting the JOLLY ROGER DIE to 1. Choose one of the following effects, based on the value of the die:</p> <p><b class='accent--text'>3+</b> <b>Plunder</b>: SCAN every hostile character in a Blast 1 area and give them advantage on its next applicable attack.</p> <p><b class='accent--text'>5+</b> <b>Swindle</b>: Every hostile character in a Blast 1 area must succeed on a SYSTEMS save or become disadvantage on attack rolls, ability checks, and saving throws, Suppressed, and half movement speed until the end of their next turn.</p> <p><b class='accent--text'>6</b> <b>Shiver Timbers</b>: Fire a beam weapon, punching a narrow hole through walls and obstructions. One hostile character must succeed on an AGILITY save or take 3d6 AP Energy Damage. On a success, they take half damage</p> <p>You do not require line of sight for any of these effects, they have the effective range of the battlefield, and they easily penetrate objects and terrain, although more potent barriers (e.g., energy shields that prevent effects from crossing them due to line of sight) block them normally</p>",
       "passive_actions": [
         {
           "name": "Plunder 3+",
@@ -2099,7 +2099,7 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "SCAN every hostile character in a Blast 1 area and give them LOCK ON.",
+          "detail": "SCAN every hostile character in a Blast 1 area and give them advantage on its next applicable attack.",
           "frequency": "1/round"
         },
         {
@@ -2110,7 +2110,7 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "Every hostile character in a Blast 1 area must succeed on a SYSTEMS save or become IMPAIRED, JAMMED, and SLOWED until the end of their next turn.",
+          "detail": "Every hostile character in a Blast 1 area must succeed on a SYSTEMS save or become disadvantage on attack rolls, ability checks, and saving throws, Suppressed, and half movement speed until the end of their next turn.",
           "frequency": "1/round"
         },
         {
@@ -2348,36 +2348,36 @@
       "name": "Latch Drone",
       "description": "Known colloquially as a “Wingman”, latch drones are companion drones carried by and deployed from a chassis. Pilots are recommended not to develop emotional attachments to these drones due to their high casualty rate.",
       "active_name": "Supercharger",
-      "active_effect": "Your Latch Drone clamps onto an allied mech within its Range. For the rest of the scene you take 1 heat at the start of each of your turns, but your target gains +1 accuracy on all attacks, checks, and saves, and Immunity to the Impaired, Jammed, Slowed, Shredded, and Immobilized conditions from characters other than itself. This effect ends if either character becomes Stunned.<br>While this system is active, you cannot use the Latch Drone for any other purpose.",
+      "active_effect": "Your Latch Drone clamps onto an allied mech within its Range. For the rest of the scene you take 1 heat at the start of each of your turns, but your target gains +1 accuracy on all attacks, checks, and saves, and Immunity to the disadvantage on attack rolls, ability checks, and saving throws, Suppressed, half movement speed, AC reduced by 2 and no damage resistances, and movement speed 0 conditions from characters other than itself. This effect ends if either character becomes Stunned.<br>While this system is active, you cannot use the Latch Drone for any other purpose.",
       "active_effects": [
         {
           "name": "Supercharger",
-          "detail": "Your target gains +1 accuracy on all attacks, checks, and saves, and Immunity to the Impaired, Jammed, Slowed, Shredded, and Immobilized conditions from characters other than itself. This effect ends if either character becomes Stunned.",
+          "detail": "Your target gains +1 accuracy on all attacks, checks, and saves, and Immunity to the disadvantage on attack rolls, ability checks, and saving throws, Suppressed, half movement speed, AC reduced by 2 and no damage resistances, and movement speed 0 conditions from characters other than itself. This effect ends if either character becomes Stunned.",
           "duration": "next_turn_start_self",
           "add_status": [
             {
               "id": "immunity",
-              "val": "impaired",
+              "val": "disadvantage on attack rolls, ability checks, and saving throws",
               "target": "target"
             },
             {
               "id": "immunity",
-              "val": "jammed",
+              "val": "Suppressed",
               "target": "target"
             },
             {
               "id": "immunity",
-              "val": "slowed",
+              "val": "half movement speed",
               "target": "target"
             },
             {
               "id": "immunity",
-              "val": "shredded",
+              "val": "AC reduced by 2 and no damage resistances",
               "target": "target"
             },
             {
               "id": "immunity",
-              "val": "immobilized",
+              "val": "movement speed 0",
               "target": "target"
             }
           ]
@@ -2802,7 +2802,7 @@
       "name": "SSC-41 Tengu-Assisted Missile Tubes",
       "description": "By redlining its integrated Vigilante launchers, the Viceroy can deliver a devastating saturation bombardment of its close surroundings. Weathering the onslaught thanks to its blast-resistant exterior, the Viceroy can utilize this salvo, when coupled with the miniaturized Tengu one-burst jump system, for a variety of advanced battlefield tactics. This allows it to either deliver a near-unstoppable alpha strike or make a dramatic exit. “Heaven’s downpour” is a technique that strikes fear in any that face a Viceroy pilot in combat.",
       "active_name": "Heaven’s Downpour",
-      "active_effect": "Center a Burst 3 missile swarm on yourself. Hostile characters in the area must succeed on a Hull save or take 1d6+3 Explosive damage and be knocked Prone. On a successful save they take half damage and remain standing. You may consume an affected character’s Lock On to make them automatically fail the save. <br>Before or after taking this action you may Fly up to your Speed, ignoring Engagement and Reactions. You must end this movement on solid ground or begin falling.",
+      "active_effect": "Center a Burst 3 missile swarm on yourself. Hostile characters in the area must succeed on a Hull save or take 1d6+3 Explosive damage and be knocked Prone. On a successful save they take half damage and remain standing. You may consume an affected character’s advantage on its next applicable attack to make them automatically fail the save. <br>Before or after taking this action you may Fly up to your Speed, ignoring Engagement and Reactions. You must end this movement on solid ground or begin falling.",
       "use": "Encounter",
       "sourceActivation": "Quick",
       "actionCost": {
@@ -2819,7 +2819,7 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "Center a Burst 3 missile swarm on yourself. Hostile characters must succeed on a Hull save or take 1d6+3 Explosive damage and be knocked Prone (half damage on success). Consume Lock On to auto-fail. Before or after, Fly up to your Speed ignoring Engagement and Reactions.",
+          "detail": "Center a Burst 3 missile swarm on yourself. Hostile characters must succeed on a Hull save or take 1d6+3 Explosive damage and be knocked Prone (half damage on success). Consume advantage on its next applicable attack to auto-fail. Before or after, Fly up to your Speed ignoring Engagement and Reactions.",
           "damage": [
             {
               "type": "Explosive",
@@ -2973,14 +2973,14 @@
           },
           "activation": "Quick",
           "trigger": "You hit with a tech attack.",
-          "detail": "When you hit with a tech attack, you may activate this system, causing your target to become Slowed until the end of your next turn. If they are already Slowed, they become Immobilized until the end of your next turn; if they are already Immobilized, they become Stunned until the end of your next turn. Each character can only be Stunned by this effect once per combat but can be Slowed or Immobilized any number of times.",
+          "detail": "When you hit with a tech attack, you may activate this system, causing your target to become half movement speed until the end of your next turn. If they are already half movement speed, they become movement speed 0 until the end of your next turn; if they are already movement speed 0, they become Stunned until the end of your next turn. Each character can only be Stunned by this effect once per combat but can be half movement speed or movement speed 0 any number of times.",
           "add_status": [
             {
               "id": "slow",
               "duration": "next_turn_end_self"
             },
             {
-              "id": "immobilized",
+              "id": "movement speed 0",
               "duration": "next_turn_end_self"
             },
             {
@@ -3072,15 +3072,15 @@
       "name": "Execration of the Names of the Unworthy Dead",
       "description": "“I inscribe thy name, I threaten thee with the second death. I kill thy name, and this I kill thee again in the afterlife.“",
       "active_name": "Weighing of Inequitable Hearts",
-      "active_effect": "One hostile character and one allied character both within Range 5 and line of sight to you or a void husk, become INTANGIBLE until the end of your next turn. Two characters must be chosen for this effect to occur. This ability is <b>Efficient</b> and will refund 1 Core Point at the end of any scene in which this ability was used.",
+      "active_effect": "One hostile character and one allied character both within Range 5 and line of sight to you or a void husk, become Ethereal until the end of your next turn. Two characters must be chosen for this effect to occur. This ability is <b>Efficient</b> and will refund 1 Core Point at the end of any scene in which this ability was used.",
       "active_effects": [
         {
           "name": "Weighing of Inequitable Hearts",
-          "detail": "One hostile character and one allied character both within Range 5 and line of sight to you or a void husk, become INTANGIBLE until the end of your next turn. Two characters must be chosen for this effect to occur.",
+          "detail": "One hostile character and one allied character both within Range 5 and line of sight to you or a void husk, become Ethereal until the end of your next turn. Two characters must be chosen for this effect to occur.",
           "condition": "You use this ability",
           "add_status": [
             {
-              "id": "intangible",
+              "id": "Ethereal",
               "duration": "next_turn_end_target",
               "aoe": true
             }
@@ -3112,7 +3112,7 @@
             "ap": 1
           },
           "activation": "Quick",
-          "detail": "One hostile character and one allied character both within Range 5 and line of sight to you or a void husk, become INTANGIBLE until the end of your next turn. Two characters must be chosen for this effect to occur. This ability is <b>Efficient</b> and will refund 1 Core Point at the end of any scene in which this ability was used."
+          "detail": "One hostile character and one allied character both within Range 5 and line of sight to you or a void husk, become Ethereal until the end of your next turn. Two characters must be chosen for this effect to occur. This ability is <b>Efficient</b> and will refund 1 Core Point at the end of any scene in which this ability was used."
         }
       ],
       "passive_name": "Execrate",
@@ -3127,10 +3127,10 @@
           },
           "activation": "Quick Tech",
           "frequency": "1/round",
-          "detail": "1/round You may target another character in line of sight within Range 3 of a void husk, banishing them to an interstitial space. Allied characters can choose whether or not to be affected, and hostile characters can avoid being affected by succeeding on a SYSTEMS save. Banished characters exist in a shadowy gray realm, making them INTANGIBLE.<br>This effect lasts until the banished character moves adjacent or starts their turn adjacent to a void husk, either of which returns them to physical space and clears INTANGIBLE.",
+          "detail": "1/round You may target another character in line of sight within Range 3 of a void husk, banishing them to an interstitial space. Allied characters can choose whether or not to be affected, and hostile characters can avoid being affected by succeeding on a SYSTEMS save. Banished characters exist in a shadowy gray realm, making them Ethereal.<br>This effect lasts until the banished character moves adjacent or starts their turn adjacent to a void husk, either of which returns them to physical space and clears Ethereal.",
           "add_status": [
             {
-              "id": "intangible"
+              "id": "Ethereal"
             }
           ],
           "save": "systems",
@@ -3477,7 +3477,7 @@
           },
           "activation": "None",
           "trigger": "Immediately after attacking",
-          "detail": "Move 4 spaces in any direction as long as you aren't Immobilized or Slowed. This movement ignores engagement and doesn’t provoke reactions."
+          "detail": "Move 4 spaces in any direction as long as you aren't movement speed 0 or half movement speed. This movement ignores engagement and doesn’t provoke reactions."
         }
       ],
       "use": "Encounter",
@@ -3650,7 +3650,7 @@
       "name": "M35 Mjolnir Cannon",
       "description": "IPS-N’s M35 Mjolnir cannon is a carryover from Northstar’s Watchman line of defensive weapons, reworked for frontline combat. The Mjolnir is a hard-mounted, multi-barrel auxiliary cannon that uses magnetic acceleration to fire stacks of airburst projectiles at its target. It’s an impulse weapon, tied to the pilot’s second-tier neural processes with mediation from a COMP/CON or NHP; even in death, a pilot’s Mjolnir will continue to identify and attack hostile targets until reaching total systemic failure. For this reason, the Mjolnir is often referred to as a deadgun – one of many such weapons to be found among CQB-oriented pilots.",
       "active_name": "Thunder God",
-      "active_effect": "You start to spin your M35 Mjolnir up, beginning with no chambered rounds. For the rest of the scene, you load two rounds into chambers at the end of any of your turns in which you haven’t fired the M35 Mjolnir . It can hold a maximum of six rounds.<br>When you fire the M35 Mjolnir, all chambers fire simultaneously, dealing 4 kinetic damage per loaded round. If you fire four or more rounds at once, the attack gains AP and, on a hit, your target becomes Shredded until the end of their next turn.",
+      "active_effect": "You start to spin your M35 Mjolnir up, beginning with no chambered rounds. For the rest of the scene, you load two rounds into chambers at the end of any of your turns in which you haven’t fired the M35 Mjolnir . It can hold a maximum of six rounds.<br>When you fire the M35 Mjolnir, all chambers fire simultaneously, dealing 4 kinetic damage per loaded round. If you fire four or more rounds at once, the attack gains AP and, on a hit, your target becomes AC reduced by 2 and no damage resistances until the end of their next turn.",
       "sourceActivation": "Protocol",
       "actionCost": {
         "type": "first_action",
@@ -4396,7 +4396,7 @@
       "name": "Limit Restriction Zero",
       "description": "<p>“I argue that it is Man who is shapeless; far from immutable, he is given form by the environment around him. In civilization, man is as divine as old God, who judges and creates; he is clothed in finery, and enjoys literature, art, company, and purpose. When left alone in the savage wilderness of nature, Man comports himself accordingly.”</p><p>— Harrison II, “Mandate, Vol II: On Nature, On Savagery, On Reason”</p>",
       "active_name": "Crush Limiter",
-      "active_effect": "For the rest of the scene, the Enkidu gains the Bifurcate action, which can only be used in the DANGER ZONE",
+      "active_effect": "For the rest of the scene, the Enkidu gains the Bifurcate action, which can only be used in the Failing (mounted structure at or below half AHP)",
       "sourceActivation": "Protocol",
       "actionCost": {
         "type": "first_action",
@@ -4496,7 +4496,7 @@
       "name": "WATCHDOG Co-Pilot",
       "description": "IPS-N security teams are no strangers to the dangers of ship-to-ship or ship-to-station boarding actions. Tight corridors, unstable gravity, dark environments, hard vacuum, and the potential dual threat of both organic and inorganic opposition make boarding actions some of the most statistically deadly engagement – according to IPS-N’s internal metrics, even the winning side should expect at least 30% casualties. Hoping to lessen the cognitive burden on pilots and any NHPs or COMP/CONs installed in their chassis, IPS-N developed the WATCHDOG co-pilot. The WATCHDOG is a simple subsentient partition: a flash-homunculus of aggregated intelligence generated from thousands of after-action reports from boarding actions, debriefings, and volunteer donors. Not an NHP, nor even a COMP/CON, the WATCHDOG is a robust tactical program similar to a smart weapon. That said, its ability to operate without cycling presents certain advantages: namely, these co-pilots have some capacity to learn and make best-guess predictions based on analysis of their pilots. WATCHDOGs tend to have plain personalities – to whatever extend they can be said to have one – and are a favorite of pilots looking for a no-nonsense attitude and crisp, efficient counsel.<br>The WATCHDOG system is currently under review by a joint USB/UDoJ-HR commission, but there has been no formal stay on production yet issued.",
       "active_name": "Hyper-Reflex Mode",
-      "active_effect": "For the rest of this scene:<ul><li>If you have less than threat 3 with a ranged weapon, it increases to 3.</li><li>1/round, you may take an additional Overwatch reaction.</li><li>Any character you hit with Overwatch becomes Immobilized until the end of their next turn.</li></ul>",
+      "active_effect": "For the rest of this scene:<ul><li>If you have less than threat 3 with a ranged weapon, it increases to 3.</li><li>1/round, you may take an additional Overwatch reaction.</li><li>Any character you hit with Overwatch becomes movement speed 0 until the end of their next turn.</li></ul>",
       "active_bonuses": [
         {
           "id": "min_range",
@@ -4521,11 +4521,11 @@
         },
         {
           "name": "Hyper-Reflex Immobilize",
-          "detail": "Any character you hit with Overwatch becomes Immobilized until the end of their next turn.",
+          "detail": "Any character you hit with Overwatch becomes movement speed 0 until the end of their next turn.",
           "condition": "You hit a character with Overwatch",
           "add_status": [
             {
-              "id": "immobilized",
+              "id": "movement speed 0",
               "duration": "next_turn_end_target"
             }
           ]
@@ -4536,7 +4536,7 @@
           "locations": [
             "overwatch"
           ],
-          "detail": "Any character you hit with Overwatch becomes Immobilized until the end of their next turn."
+          "detail": "Any character you hit with Overwatch becomes movement speed 0 until the end of their next turn."
         }
       ],
       "use": "Encounter",
@@ -4768,7 +4768,7 @@
       "name": "Ferroreactive Shell",
       "description": "“The first test nearly ended the program. Exotic Materials is a … liberal department within the Constellation, but even our executives were hesitant to approve a second run. The data generated by WW_01 was invaluable, and we were sure we could get it right with a second test – all we needed was the sigma on its rewrite cone! Suits just get leery when systems fail. They forget that progress takes blood – sometimes literally – as payment for a breakthrough.”",
       "active_name": "Hyperactive mode",
-      "active_effect": "For the rest of the scene, Ferroreactive Armor gives +2 Armor each time instead of +1, to a max of +12. Each time your armor increases in this way, your mech deals 1 AP kinetic damage to all characters in a Burst 1 area as it draws raw material from the environment. If your benefit from Ferroreactive Armor would increase past +12, it explodes instead, dealing 1 AP kinetic damage in a Burst 2 area around you. All characters within the affected area must succeed on a HULL save or be knocked PRONE, then IMMOBILIZED and SHREDDED until the end of their next turns. The benefit from Ferroreactive Armor resets to 0, although it continues to be active and this effect can occur multiple times in a scene.",
+      "active_effect": "For the rest of the scene, Ferroreactive Armor gives +2 Armor each time instead of +1, to a max of +12. Each time your armor increases in this way, your mech deals 1 AP kinetic damage to all characters in a Burst 1 area as it draws raw material from the environment. If your benefit from Ferroreactive Armor would increase past +12, it explodes instead, dealing 1 AP kinetic damage in a Burst 2 area around you. All characters within the affected area must succeed on a HULL save or be knocked PRONE, then movement speed 0 and AC reduced by 2 and no damage resistances until the end of their next turns. The benefit from Ferroreactive Armor resets to 0, although it continues to be active and this effect can occur multiple times in a scene.",
       "active_effects": [
         {
           "name": "Hyperactive mode",
@@ -4798,7 +4798,7 @@
       "active_actions": [
         {
           "name": "Hyperactive mode: Explosion",
-          "detail": "If your benefit from Ferroreactive Armor would increase past +12, it explodes instead, dealing 1 AP kinetic damage in a Burst 2 area around you. All characters within the affected area must succeed on a HULL save or be knocked PRONE, then IMMOBILIZED and SHREDDED until the end of their next turns. The benefit from Ferroreactive Armor resets to 0, although it continues to be active and this effect can occur multiple times in a scene.",
+          "detail": "If your benefit from Ferroreactive Armor would increase past +12, it explodes instead, dealing 1 AP kinetic damage in a Burst 2 area around you. All characters within the affected area must succeed on a HULL save or be knocked PRONE, then movement speed 0 and AC reduced by 2 and no damage resistances until the end of their next turns. The benefit from Ferroreactive Armor resets to 0, although it continues to be active and this effect can occur multiple times in a scene.",
           "condition": "Your armor increases from Ferroreactive Armor would exceed 12",
           "sourceActivation": "None",
           "actionCost": {
@@ -4825,11 +4825,11 @@
               "duration": "next_turn_end_target"
             },
             {
-              "id": "immobilized",
+              "id": "movement speed 0",
               "duration": "next_turn_end_target"
             },
             {
-              "id": "shredded",
+              "id": "AC reduced by 2 and no damage resistances",
               "duration": "next_turn_end_target"
             }
           ]

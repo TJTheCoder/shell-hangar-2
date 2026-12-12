@@ -1,6 +1,9 @@
 [
   {
     "id": "mf_hydra::core::Guardian OROCHI Drone",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Guardian OROCHI Drone",
     "sourceOwnerId": "mf_hydra::core",
     "original": {
       "name": "Guardian OROCHI Drone",
@@ -26,11 +29,36 @@
       "hp": "5 + {grit}",
       "evasion": "{evasion}",
       "edef": "{edef}",
-      "speed": "{speed}"
-    }
+      "speed": "{speed}",
+      "recallActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "redeployActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_movement_stat_has_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_movement_stat_has_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review"
+    ]
   },
   {
     "id": "mf_hydra::core::Snare OROCHI Drone",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Snare OROCHI Drone",
     "sourceOwnerId": "mf_hydra::core",
     "original": {
       "name": "Snare OROCHI Drone",
@@ -48,7 +76,7 @@
     "converted": {
       "name": "Snare OROCHI Drone",
       "type": "Drone",
-      "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make an Agility save. On a failure, they become Immobilized. They only cease to be Immobilized when the drone is destroyed or no longer adjacent, or they succeed on an Agility save as a quick action.",
+      "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make an Agility save. On a failure, they become movement speed 0. They only cease to be movement speed 0 when the drone is destroyed or no longer adjacent, or they succeed on an Agility save as a quick action.",
       "activation": "None",
       "recall": "Quick",
       "redeploy": "Quick",
@@ -56,11 +84,38 @@
       "hp": "5 + {grit}",
       "evasion": "{evasion}",
       "edef": "{edef}",
-      "speed": "{speed}"
-    }
+      "speed": "{speed}",
+      "recallActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "redeployActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_movement_stat_has_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_movement_stat_has_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "mf_hydra::core::Shredder OROCHI Drone",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Shredder OROCHI Drone",
     "sourceOwnerId": "mf_hydra::core",
     "original": {
       "name": "Shredder OROCHI Drone",
@@ -78,7 +133,7 @@
     "converted": {
       "name": "Shredder OROCHI Drone",
       "type": "Drone",
-      "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make a Hull save. On a failure, they take 1 kinetic damage and become Shredded until the end of their next turn.",
+      "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make a Hull save. On a failure, they take 1 kinetic damage and become AC reduced by 2 and no damage resistances until the end of their next turn.",
       "activation": "None",
       "recall": "Quick",
       "redeploy": "Quick",
@@ -86,11 +141,36 @@
       "hp": "5 + {grit}",
       "evasion": "{evasion}",
       "edef": "{edef}",
-      "speed": "{speed}"
-    }
+      "speed": "{speed}",
+      "recallActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "redeployActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_movement_stat_has_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_movement_stat_has_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review"
+    ]
   },
   {
     "id": "mf_hydra::core::Hunter OROCHI Drone",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Hunter OROCHI Drone",
     "sourceOwnerId": "mf_hydra::core",
     "original": {
       "name": "Hunter OROCHI Drone",
@@ -108,7 +188,7 @@
     "converted": {
       "name": "Hunter OROCHI Drone",
       "type": "Drone",
-      "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make a Systems save. On a failure, they receive Lock On.",
+      "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make a Systems save. On a failure, they receive advantage on its next applicable attack.",
       "activation": "None",
       "recall": "Quick",
       "redeploy": "Quick",
@@ -116,11 +196,36 @@
       "hp": "5 + {grit}",
       "evasion": "{evasion}",
       "edef": "{edef}",
-      "speed": "{speed}"
-    }
+      "speed": "{speed}",
+      "recallActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "redeployActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_movement_stat_has_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_movement_stat_has_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review"
+    ]
   },
   {
     "id": "mf_kobold::trait:2::Slag Spray",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Slag Spray",
     "sourceOwnerId": "mf_kobold::trait:2",
     "original": {
       "name": "Slag Spray",
@@ -138,11 +243,30 @@
       "hp": 10,
       "evasion": 5,
       "activation": "Quick",
-      "detail": "This semi-molten polymer grants hard cover."
-    }
+      "detail": "This semi-molten polymer grants hard cover.",
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review"
+    ]
   },
   {
     "id": "mf_minotaur_alt_wraith::trait:1::Void Husk",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Void Husk",
     "sourceOwnerId": "mf_minotaur_alt_wraith::trait:1",
     "original": {
       "name": "Void Husk",
@@ -154,11 +278,22 @@
       "name": "Void Husk",
       "type": "Void Husk",
       "activation": "Free",
-      "detail": "The <b>void husk</b> is an <b>intangible</b> object that doesn’t cause obstruction. The husk is the same size as its target, immune to all damage and effects, and emits a Burst 2 aura while active that affects both Intangible and tangible characters. Hostile characters are SLOWED while they are at least partly in the area."
-    }
+      "detail": "The <b>void husk</b> is an <b>Ethereal</b> object that doesn’t cause obstruction. The husk is the same size as its target, immune to all damage and effects, and emits a Burst 2 aura while active that affects both Ethereal and tangible characters. Hostile characters are half movement speed while they are at least partly in the area.",
+      "activationActionCost": {
+        "type": "free"
+      },
+      "reviewFlags": []
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written"
+    ]
   },
   {
     "id": "mf_zheng::trait:1::Destructive Swing Cover",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Destructive Swing Cover",
     "sourceOwnerId": "mf_zheng::trait:1",
     "original": {
       "name": "Destructive Swing Cover",
@@ -176,11 +311,29 @@
       "hp": 10,
       "evasion": 5,
       "size": 1,
-      "detail": "This terrain grants hard cover"
-    }
+      "detail": "This terrain grants hard cover",
+      "activationActionCost": {
+        "type": "free"
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review"
+    ]
   },
   {
     "id": "ms_aegis_shield_generator::Aegis Shield Generator",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Aegis Shield Generator",
     "sourceOwnerId": "ms_aegis_shield_generator",
     "original": {
       "type": "Deployable",
@@ -228,11 +381,30 @@
         {
           "id": "tg_shield"
         }
+      ],
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review"
       ]
-    }
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review"
+    ]
   },
   {
     "id": "ms_assassin_drone::Assassin Drone",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Assassin Drone",
     "sourceOwnerId": "ms_assassin_drone",
     "original": {
       "type": "Drone",
@@ -284,11 +456,36 @@
             }
           ]
         }
+      ],
+      "recallActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "redeployActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
       ]
-    }
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_autoloader_drone::Autoloader Drone",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Autoloader Drone",
     "sourceOwnerId": "ms_autoloader_drone",
     "original": {
       "type": "Drone",
@@ -306,11 +503,28 @@
       "hp": 5,
       "edef": 10,
       "evasion": 10,
-      "detail": "1/round, one character adjacent to it may reload a Loading weapon as a quick action. It deactivates at the end of the scene."
-    }
+      "detail": "1/round, one character adjacent to it may reload a Loading weapon as a quick action. It deactivates at the end of the scene.",
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_bb_breach_blast_charges::Breaching Charge",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Breaching Charge",
     "sourceOwnerId": "ms_bb_breach_blast_charges",
     "original": {
       "name": "Breaching Charge",
@@ -334,11 +548,22 @@
           "activation": "Quick",
           "detail": "Characters within a Burst 1 area must succeed on an Agility save or take 2d6 AP explosive damage. On a success, they take half damage. Objects and terrain are hit automatically and take 30 AP explosive damage."
         }
+      ],
+      "reviewFlags": [
+        "deployable_source_mechanic_needs_contextual_conversion"
       ]
-    }
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_blink_charges::Blink Mine",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Blink Mine",
     "sourceOwnerId": "ms_blink_charges",
     "original": {
       "name": "Blink Mine",
@@ -348,11 +573,19 @@
     "converted": {
       "name": "Blink Mine",
       "type": "Mine",
-      "detail": "Once detonated, the character that triggered it must pass an Engineering save or be teleported to a free, valid space of your choice within Range 5 of the mine and become JAMMED until the end of their next turn. If they pass, they still teleport but do not become Jammed."
-    }
+      "detail": "Once detonated, the character that triggered it must pass an Engineering save or be teleported to a free, valid space of your choice within Range 5 of the mine and become Suppressed until the end of their next turn. If they pass, they still teleport but do not become Suppressed.",
+      "reviewFlags": []
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written"
+    ]
   },
   {
     "id": "ms_caltrop_launcher::Caltrop Field",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Caltrop Field",
     "sourceOwnerId": "ms_caltrop_launcher",
     "original": {
       "type": "Deployable",
@@ -390,11 +623,26 @@
         {
           "id": "tg_invulnerable"
         }
+      ],
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_size_to_huge_grid_conversion_needs_review"
       ]
-    }
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_size_to_huge_grid_conversion_needs_review"
+    ]
   },
   {
     "id": "ms_clamp_bombs::Clamp Bombs",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Clamp Bombs",
     "sourceOwnerId": "ms_clamp_bombs",
     "original": {
       "name": "Clamp Bombs",
@@ -418,11 +666,23 @@
           "attribute": "Clamp Bombs Attached",
           "detail": "The bombs will detonate at the end of your next turn, dealing 1d6+3 AP Explosive damage. All characters adjacent to you take half damage. You can disarm and detach the bombs by voluntarily moving at least 4 spaces before the end of your turn."
         }
-      ]
-    }
+      ],
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": []
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written"
+    ]
   },
   {
     "id": "ms_exo_markeys_fusebox::Markey’s Fusebox",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Markey’s Fusebox",
     "sourceOwnerId": "ms_exo_markeys_fusebox",
     "original": {
       "name": "Markey’s Fusebox",
@@ -456,11 +716,32 @@
           "val": 3
         }
       ],
-      "detail": "Expend a charge to set an explosive charge in a free adjacent space. It arms at the end of the round; once armed, it explodes if it takes any damage or heat. Characters within Burst 3 must succeed on an AGILITY save or take 2d6 Explosive damage and be pushed out of the affected area, or as far as possible. On a success, they are still pushed but take half damage."
-    }
+      "detail": "Expend a charge to set an explosive charge in a free adjacent space. It arms at the end of the round; once armed, it explodes if it takes any damage or heat. Characters within Burst 3 must succeed on an AGILITY save or take 2d6 Explosive damage and be pushed out of the affected area, or as far as possible. On a success, they are still pushed but take half damage.",
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_ferrospike_barrier::Ferrospike Barrier",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Ferrospike Barrier",
     "sourceOwnerId": "ms_ferrospike_barrier",
     "original": {
       "name": "Ferrospike Barrier",
@@ -494,11 +775,30 @@
           "val": "1d6",
           "ap": true
         }
+      ],
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review"
       ]
-    }
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review"
+    ]
   },
   {
     "id": "ms_flash_charges::Flash Mine",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Flash Mine",
     "sourceOwnerId": "ms_flash_charges",
     "original": {
       "name": "Flash Mine",
@@ -520,11 +820,19 @@
           "val": 1
         }
       ],
-      "detail": "This mine detonates in a Burst 1 area when a character moves adjacent to or over it. Characters within the affected area must succeed on an Agility save or they only have line of sight to adjacent spaces until the end of their next turn."
-    }
+      "detail": "This mine detonates in a Burst 1 area when a character moves adjacent to or over it. Characters within the affected area must succeed on an Agility save or they only have line of sight to adjacent spaces until the end of their next turn.",
+      "reviewFlags": []
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written"
+    ]
   },
   {
     "id": "ms_forge_2_subaltern_squad::Emplacement",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Emplacement",
     "sourceOwnerId": "ms_forge_2_subaltern_squad",
     "original": {
       "type": "Project",
@@ -544,11 +852,30 @@
       "cost": 1,
       "size": 1,
       "hp": 5,
-      "detail": "When finished, this elevated emplacement is SIZE 1 and 3 spaces high. The top third is a is a shielded platform that can fit characters up to a combined SIZE 1 (the rest is solid metal or plastic). Firing slits allow line of sight both into and out of the emplacement but give characters within hard cover from all directions. Characters can enter or exit the emplacement from any adjacent space as a quick action. Upon entering, they move into the shielded platform. Characters and DEPLOYABLES can stand on the flat roof of the structure, but don’t gain cover."
-    }
+      "detail": "When finished, this elevated emplacement is SIZE 1 and 3 spaces high. The top third is a is a shielded platform that can fit characters up to a combined SIZE 1 (the rest is solid metal or plastic). Firing slits allow line of sight both into and out of the emplacement but give characters within hard cover from all directions. Characters can enter or exit the emplacement from any adjacent space as a quick action. Upon entering, they move into the shielded platform. Characters and DEPLOYABLES can stand on the flat roof of the structure, but don’t gain cover.",
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_forge_2_subaltern_squad::Snare Foam",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Snare Foam",
     "sourceOwnerId": "ms_forge_2_subaltern_squad",
     "original": {
       "type": "Project",
@@ -568,11 +895,28 @@
       "cost": 1,
       "size": 1,
       "hp": 5,
-      "detail": "When finished, this project continually sprays foam around it, creating a Burst 2 area of difficult terrain. Destroying it removes the effect."
-    }
+      "detail": "When finished, this project continually sprays foam around it, creating a Burst 2 area of difficult terrain. Destroying it removes the effect.",
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review"
+    ]
   },
   {
     "id": "ms_forge_2_subaltern_squad::Damping Station",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Damping Station",
     "sourceOwnerId": "ms_forge_2_subaltern_squad",
     "original": {
       "type": "Project",
@@ -592,11 +936,30 @@
       "cost": 1,
       "size": 1,
       "hp": 5,
-      "detail": "When finished, this repair station generates a Burst 1 field within which allied characters gain IMMUNITY to burn and clear any burn currently affecting them."
-    }
+      "detail": "When finished, this repair station generates a Burst 1 field within which allied characters gain IMMUNITY to burn and clear any burn currently affecting them.",
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_forge_2_subaltern_squad::Armor Pack",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Armor Pack",
     "sourceOwnerId": "ms_forge_2_subaltern_squad",
     "original": {
       "type": "Project",
@@ -616,11 +979,28 @@
       "cost": 1,
       "size": 1,
       "hp": 5,
-      "detail": "When finished, this pack latches onto the next allied character that moves adjacent to it and fuses onto them. The project is destroyed, but they gain +1 ARMOR for the rest of the scene. This could temporarily put them over the armor maximum."
-    }
+      "detail": "When finished, this pack latches onto the next allied character that moves adjacent to it and fuses onto them. The project is destroyed, but they gain +1 ARMOR for the rest of the scene. This could temporarily put them over the armor maximum.",
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review"
+    ]
   },
   {
     "id": "ms_grounding_charges::Grounding Mine",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Grounding Mine",
     "sourceOwnerId": "ms_grounding_charges",
     "original": {
       "name": "Grounding Mine",
@@ -656,11 +1036,22 @@
             }
           ]
         }
+      ],
+      "reviewFlags": [
+        "deployable_source_mechanic_needs_contextual_conversion"
       ]
-    }
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_h0r_os_system_upgrade_ii::Construct Other: Ideal Image",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Construct Other: Ideal Image",
     "sourceOwnerId": "ms_h0r_os_system_upgrade_ii",
     "original": {
       "name": "Construct Other: Ideal Image",
@@ -684,11 +1075,28 @@
         {
           "id": "tg_invulnerable"
         }
+      ],
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
       ]
-    }
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_h0r_os_system_upgrade_ii::Construct Other: False Idol",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Construct Other: False Idol",
     "sourceOwnerId": "ms_h0r_os_system_upgrade_ii",
     "original": {
       "name": "Construct Other: False Idol",
@@ -710,11 +1118,32 @@
       "evasion": 10,
       "activation": "Quick Tech",
       "detail": "Choose a free space within Sensors and a target – either yourself or an allied character within Sensors. You create a false idol – an illusory decoy of your target – in the chosen space. Before attempting to take any hostile actions against your target, characters with line of sight to the false idol must make a Systems save. On a failure, they don’t lose the action, but cannot target the original character and believe the false idol is real instead until the end of their next turn.<br>The false idol is the same Size as your target, can benefit from cover, and has Evasion 10, E-Defense 10, and 1 HP. It disappears if it takes heat or damage, or at the end of the scene. If you create a second idol, the previous one disappears.",
-      "save": "sys"
-    }
+      "save": "sys",
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_h0r_os_system_upgrade_iii::Dimensional Emblems",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Dimensional Emblems",
     "sourceOwnerId": "ms_h0r_os_system_upgrade_iii",
     "original": {
       "name": "Dimensional Emblems",
@@ -744,11 +1173,27 @@
         }
       ],
       "activation": "None",
-      "recall": "Free"
-    }
+      "recall": "Free",
+      "recallActionCost": {
+        "type": "free"
+      },
+      "reviewFlags": [
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_havok_charges::HAVOK Mine",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "HAVOK Mine",
     "sourceOwnerId": "ms_havok_charges",
     "original": {
       "name": "HAVOK Mine",
@@ -786,11 +1231,22 @@
           "save_half": true
         }
       ],
-      "detail": "When a character moves over or adjacent to this mine, it detonates with a focused explosion in a line 5 path in the direction of the character who triggered it. Characters within the affected area must succeed on an Agility save or take 4 burn. On a success, they take 2 burn."
-    }
+      "detail": "When a character moves over or adjacent to this mine, it detonates with a focused explosion in a line 5 path in the direction of the character who triggered it. Characters within the affected area must succeed on an Agility save or take 4 burn. On a success, they take 2 burn.",
+      "reviewFlags": [
+        "deployable_source_mechanic_needs_contextual_conversion"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_hive_drone::Hive Drone",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Hive Drone",
     "sourceOwnerId": "ms_hive_drone",
     "original": {
       "type": "Drone",
@@ -826,11 +1282,36 @@
           "val": 1,
           "ap": true
         }
+      ],
+      "recallActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "redeployActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
       ]
-    }
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_iceout_drone::ICEOUT Drone",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "ICEOUT Drone",
     "sourceOwnerId": "ms_iceout_drone",
     "original": {
       "type": "Drone",
@@ -864,11 +1345,32 @@
           "activation": "Quick",
           "detail": "The ICEOUT drone can be moved to any point within Sensors."
         }
+      ],
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
       ]
-    }
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_javelin_rockets::Javelin Rocket",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Javelin Rocket",
     "sourceOwnerId": "ms_javelin_rockets",
     "original": {
       "name": "Javelin Rocket",
@@ -902,11 +1404,19 @@
           "val": 3
         }
       ],
-      "detail": "When a character moves into or passes above the marked position of this rocket – no more than 10 spaces up – they are hit by a rocket, taking 3 kinetic damage. Each space can be triggered once and then the effect disappears on that space."
-    }
+      "detail": "When a character moves into or passes above the marked position of this rocket – no more than 10 spaces up – they are hit by a rocket, taking 3 kinetic damage. Each space can be triggered once and then the effect disappears on that space.",
+      "reviewFlags": []
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written"
+    ]
   },
   {
     "id": "ms_lotus_projector::Lotus Projector",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Lotus Projector",
     "sourceOwnerId": "ms_lotus_projector",
     "original": {
       "type": "Drone",
@@ -928,11 +1438,36 @@
       "evasion": 10,
       "recall": "Quick",
       "redeploy": "Quick",
-      "detail": "This scout drone can be deployed to a space within Sensors and line of sight, where it emits a Burst 2 field with the following effects:<ul><li>You know the current location, HP, Evasion, E-Defense, and Heat of all characters within the affected area.</li><li>Hostile characters cannot Hide in the area, and if they end their turn in the affected area they cease to be Hidden.</li><li>Hostile characters can’t benefit from being Invisible while in the affected area.</li></ul>You can recall and redeploy your scout drone as a quick action."
-    }
+      "detail": "This scout drone can be deployed to a space within Sensors and line of sight, where it emits a Burst 2 field with the following effects:<ul><li>You know the current location, HP, Evasion, E-Defense, and Heat of all characters within the affected area.</li><li>Hostile characters cannot Hide in the area, and if they end their turn in the affected area they cease to be Hidden.</li><li>Hostile characters can’t benefit from being Invisible while in the affected area.</li></ul>You can recall and redeploy your scout drone as a quick action.",
+      "recallActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "redeployActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_mesmer_charges::Mesmer Mine",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Mesmer Mine",
     "sourceOwnerId": "ms_mesmer_charges",
     "original": {
       "name": "Mesmer Mine",
@@ -962,7 +1497,7 @@
           "val": 2
         }
       ],
-      "detail": "Characters within the affected Burst 2 area must succeed on a Systems save or become Immobilized until the end of their next turn.",
+      "detail": "Characters within the affected Burst 2 area must succeed on a Systems save or become movement speed 0 until the end of their next turn.",
       "add_status": [
         {
           "id": "immobilized",
@@ -970,11 +1505,19 @@
           "save": "sys",
           "aoe": true
         }
-      ]
-    }
+      ],
+      "reviewFlags": []
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written"
+    ]
   },
   {
     "id": "ms_omnibus_plate::Omnibus Plate",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Omnibus Plate",
     "sourceOwnerId": "ms_omnibus_plate",
     "original": {
       "name": "Omnibus Plate",
@@ -994,11 +1537,30 @@
       "size": 1,
       "hp": 10,
       "evasion": 5,
-      "detail": "The plate cannot be moved, is flat, and does not block movement. It is large enough to hold a single SIZE 1 or smaller DRONE or DEPLOYABLE at a time. DRONES and DEPLOYABLES placed on the plate gain RESISTANCE to all damage and gain +1 to the size of any BURST or BLAST effects they generate. Additionally, any of their effects that require adjacency can now be activated from within Range 2."
-    }
+      "detail": "The plate cannot be moved, is flat, and does not block movement. It is large enough to hold a single SIZE 1 or smaller DRONE or DEPLOYABLE at a time. DRONES and DEPLOYABLES placed on the plate gain RESISTANCE to all damage and gain +1 to the size of any BURST or BLAST effects they generate. Additionally, any of their effects that require adjacency can now be activated from within Range 2.",
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review"
+    ]
   },
   {
     "id": "ms_pattern_a_jericho_deployable_cover::Jericho Deployable Cover",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Jericho Deployable Cover",
     "sourceOwnerId": "ms_pattern_a_jericho_deployable_cover",
     "original": {
       "name": "Jericho Deployable Cover",
@@ -1020,11 +1582,36 @@
       "evasion": 5,
       "detail": "Deploy two sections of Size 1 hard cover in free spaces adjacent to you and to each other. Each section is an object with 5 Evasion and 10 HP that can be targeted and destroyed individually. Both sections of cover can be picked up again as a full action.<br>Repairing the system restores both sections.",
       "recall": "Full",
-      "redeploy": "Quick"
-    }
+      "redeploy": "Quick",
+      "recallActionCost": {
+        "type": "ap",
+        "ap": 2
+      },
+      "redeployActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_pattern_a_smoke_charges::Smoke Mine",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Smoke Mine",
     "sourceOwnerId": "ms_pattern_a_smoke_charges",
     "original": {
       "name": "Smoke Mine",
@@ -1046,11 +1633,19 @@
           "val": 3
         }
       ],
-      "detail": "This mine detonates when any allied character moves over or adjacent to it. All characters and objects within a Burst 3 area benefit from soft cover until the end of the detonating character’s next turn, at which point the smoke disperses."
-    }
+      "detail": "This mine detonates when any allied character moves over or adjacent to it. All characters and objects within a Burst 3 area benefit from soft cover until the end of the detonating character’s next turn, at which point the smoke disperses.",
+      "reviewFlags": []
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written"
+    ]
   },
   {
     "id": "ms_pattern_b_hex_charges::Explosive Mine",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Explosive Mine",
     "sourceOwnerId": "ms_pattern_b_hex_charges",
     "original": {
       "name": "Explosive Mine",
@@ -1092,11 +1687,23 @@
         }
       ],
       "activation": "Quick",
-      "detail": "All characters within a Burst 1 area must pass an Agility save or take 2d6 Explosive damage. On a success, they take half damage."
-    }
+      "detail": "All characters within a Burst 1 area must pass an Agility save or take 2d6 Explosive damage. On a success, they take half damage.",
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": []
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written"
+    ]
   },
   {
     "id": "ms_pattern_c_advanced_charges::Lurker Mine",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Lurker Mine",
     "sourceOwnerId": "ms_pattern_c_advanced_charges",
     "original": {
       "name": "Lurker Mine",
@@ -1170,11 +1777,19 @@
             }
           ]
         }
-      ]
-    }
+      ],
+      "reviewFlags": []
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written"
+    ]
   },
   {
     "id": "ms_perimeter_command_plate::Perimeter Command Plate",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Perimeter Command Plate",
     "sourceOwnerId": "ms_perimeter_command_plate",
     "original": {
       "name": "Perimeter Command Plate",
@@ -1211,7 +1826,7 @@
       "size": 2,
       "hp": 20,
       "evasion": 5,
-      "detail": "The plate activates for a character the first time that character enters its space during a round, or if they end their turn there.<br>Upon printing, choose a setting:<ul><li><b>Repulse:</b> Hostile characters that move onto the PCP must succeed on a Hull save or be pushed 3 spaces in the direction of your choice. If this causes them to collide with an obstruction, they are knocked Prone. Allied characters that enter the space may immediately fly 3 spaces in any direction as a free action.</li><li><b>Attract:</b> Characters that move onto the PCP must succeed on a Hull save or become Immobilized. They can clear Immobilized by successfully repeating the save as a quick action; it is also cleared if the PCP is destroyed.</li></ul>",
+      "detail": "The plate activates for a character the first time that character enters its space during a round, or if they end their turn there.<br>Upon printing, choose a setting:<ul><li><b>Repulse:</b> Hostile characters that move onto the PCP must succeed on a Hull save or be pushed 3 spaces in the direction of your choice. If this causes them to collide with an obstruction, they are knocked Prone. Allied characters that enter the space may immediately fly 3 spaces in any direction as a free action.</li><li><b>Attract:</b> Characters that move onto the PCP must succeed on a Hull save or become movement speed 0. They can clear movement speed 0 by successfully repeating the save as a quick action; it is also cleared if the PCP is destroyed.</li></ul>",
       "actions": [
         {
           "name": "Repulse",
@@ -1232,11 +1847,28 @@
             }
           ]
         }
+      ],
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
       ]
-    }
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_portable_bunker::Portable Bunker",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Portable Bunker",
     "sourceOwnerId": "ms_portable_bunker",
     "original": {
       "type": "Deployable",
@@ -1256,11 +1888,30 @@
       "size": 4,
       "hp": 40,
       "evasion": 5,
-      "detail": "All characters completely within the bunker's 4x4 area gain hard cover against all attacks from outside the bunker from all directions and Resistance to damage from Blast, Line, Burst, and Cone attacks that originate outside the bunker.<br>The bunker is open topped, and characters may enter or exit at will. It can’t be moved or deactivated once deployed."
-    }
+      "detail": "All characters completely within the bunker's 4x4 area gain hard cover against all attacks from outside the bunker from all directions and Resistance to damage from Blast, Line, Burst, and Cone attacks that originate outside the bunker.<br>The bunker is open topped, and characters may enter or exit at will. It can’t be moved or deactivated once deployed.",
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review"
+    ]
   },
   {
     "id": "ms_quickfoam_charges::Sealant Mine",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Sealant Mine",
     "sourceOwnerId": "ms_quickfoam_charges",
     "original": {
       "name": "Sealant Mine",
@@ -1284,7 +1935,7 @@
       "type": "Mine",
       "hp": 10,
       "evasion": 5,
-      "detail": "Deploy a sealant mine which establishes a Burst 1 area. This mine detonates when a character moves adjacent to or over it. All allied characters (including yourself) within the affected area gain Grit+4 Overshield and clear all burn. All hostile characters in the affected area become Immobilized by quick-curing foam sealant, which hardens in place. They remain Immobilized until the hardened foam takes enough damage to break; it counts as an object with 10 HP and Evasion 5.",
+      "detail": "Deploy a sealant mine which establishes a Burst 1 area. This mine detonates when a character moves adjacent to or over it. All allied characters (including yourself) within the affected area gain Grit+4 temporary HP and clear all burn. All hostile characters in the affected area become movement speed 0 by quick-curing foam sealant, which hardens in place. They remain movement speed 0 until the hardened foam takes enough damage to break; it counts as an object with 10 HP and Evasion 5.",
       "add_status": [
         {
           "id": "immobilized"
@@ -1294,11 +1945,26 @@
         "type": "overshield",
         "value": "{grit}+4",
         "target": "ally"
-      }
-    }
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_source_mechanic_needs_contextual_conversion"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_restock_drone::Restock Drone",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Restock Drone",
     "sourceOwnerId": "ms_restock_drone",
     "original": {
       "type": "Drone",
@@ -1332,11 +1998,32 @@
           "activation": "Quick",
           "detail": "Clear 1d6 heat and one condition, and reloading one Loading weapon. After being activated, the drone immediately disintegrates."
         }
+      ],
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
       ]
-    }
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_roller_directed_payload_charges::Bouncing Mine",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Bouncing Mine",
     "sourceOwnerId": "ms_roller_directed_payload_charges",
     "original": {
       "name": "Bouncing Mine",
@@ -1384,11 +2071,19 @@
         {
           "id": "tg_smart"
         }
-      ]
-    }
+      ],
+      "reviewFlags": []
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written"
+    ]
   },
   {
     "id": "ms_sentinel_drone::Sentinel Drone",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Sentinel Drone",
     "sourceOwnerId": "ms_sentinel_drone",
     "original": {
       "type": "Drone",
@@ -1410,11 +2105,36 @@
       "evasion": 10,
       "detail": "The sentinel drone can be deployed to any free space within Sensors and line of sight, where it establishes a burst 2 security perimeter. Hostile characters within the affected area take 3 kinetic damage from the drone’s automatic fire before making any attack.<br>The sentinel drone can be redeployed to a new location or recalled as a quick action.",
       "recall": "Quick",
-      "redeploy": "Quick"
-    }
+      "redeploy": "Quick",
+      "recallActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "redeployActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_smokestack_heatsink::SMOKESTACK Heat Sink",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "SMOKESTACK Heat Sink",
     "sourceOwnerId": "ms_smokestack_heatsink",
     "original": {
       "name": "SMOKESTACK Heat Sink",
@@ -1438,11 +2158,32 @@
       "evasion": 10,
       "edef": 10,
       "heat": 6,
-      "detail": "Expend a charge to deploy a pylon that absorbs heat in a Burst 2 area around itself. It absorbs any heat dealt to characters at least partially within the affected area from any source (before reductions, including RESISTANCE). Once the pylon has absorbed 6 Heat, it explodes. Characters within the affected area must succeed on an AGILITY save or take 1d6+3 AP Energy Damage. On a success, they take half damage. Objects and DEPLOYABLES are hit automatically. Any excess heat absorbed by the pylon as part of the same action or effect that caused it to explode disperses with no effect."
-    }
+      "detail": "Expend a charge to deploy a pylon that absorbs heat in a Burst 2 area around itself. It absorbs any heat dealt to characters at least partially within the affected area from any source (before reductions, including RESISTANCE). Once the pylon has absorbed 6 Heat, it explodes. Characters within the affected area must succeed on an AGILITY save or take 1d6+3 AP Energy Damage. On a success, they take half damage. Objects and DEPLOYABLES are hit automatically. Any excess heat absorbed by the pylon as part of the same action or effect that caused it to explode disperses with no effect.",
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_spear_charges::Loitering Payload",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Loitering Payload",
     "sourceOwnerId": "ms_spear_charges",
     "original": {
       "name": "Loitering Payload",
@@ -1470,11 +2211,19 @@
           "save": "agility",
           "save_half": true
         }
-      ]
-    }
+      ],
+      "reviewFlags": []
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written"
+    ]
   },
   {
     "id": "ms_spike_charges::Spike Mine",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Spike Mine",
     "sourceOwnerId": "ms_spike_charges",
     "original": {
       "name": "Spike Mine",
@@ -1498,11 +2247,23 @@
           "val": 2
         }
       ],
-      "detail": "Once activated, characters within a Burst 2 must pass an Agility save or a spike grenade attaches itself to them as described above."
-    }
+      "detail": "Once activated, characters within a Burst 2 must pass an Agility save or a spike grenade attaches itself to them as described above.",
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": []
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written"
+    ]
   },
   {
     "id": "ms_stasis_barrier::Stasis Barrier",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Stasis Barrier",
     "sourceOwnerId": "ms_stasis_barrier",
     "original": {
       "type": "Deployable",
@@ -1526,11 +2287,26 @@
         {
           "id": "tg_invulnerable"
         }
+      ],
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_source_mechanic_needs_contextual_conversion"
       ]
-    }
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_tempest_drone::Tempest Drone",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Tempest Drone",
     "sourceOwnerId": "ms_tempest_drone",
     "original": {
       "type": "Drone",
@@ -1576,11 +2352,36 @@
         {
           "id": "tg_resistall"
         }
+      ],
+      "recallActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "redeployActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
       ]
-    }
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_turret_drones::Turret Drone",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Turret Drone",
     "sourceOwnerId": "ms_turret_drones",
     "original": {
       "name": "Turret Drone",
@@ -1628,11 +2429,26 @@
             }
           ]
         }
+      ],
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review"
       ]
-    }
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review"
+    ]
   },
   {
     "id": "ms_utility_drone::Utility Drone",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Utility Drone",
     "sourceOwnerId": "ms_utility_drone",
     "original": {
       "name": "Utility Drone",
@@ -1658,11 +2474,36 @@
       "cost": 1,
       "hp": 5,
       "evasion": 10,
-      "edef": 10
-    }
+      "edef": 10,
+      "redeployActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review",
+        "deployable_source_mechanic_needs_contextual_conversion"
+      ]
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review",
+      "deployable_source_mechanic_needs_contextual_conversion"
+    ]
   },
   {
     "id": "ms_webjaw_snare::Webjaw Snare",
+    "kind": "deployable",
+    "name": null,
+    "originalName": "Webjaw Snare",
     "sourceOwnerId": "ms_webjaw_snare",
     "original": {
       "type": "Deployable",
@@ -1694,7 +2535,7 @@
       "size": 1,
       "hp": 10,
       "evasion": 5,
-      "detail": "The Webjaw Snare does not obstruct movement, and can’t be attacked until it is triggered.<br>The snare is triggered when any character moves over it. They must succeed on a Hull save or take 1d6 AP kinetic damage and become Immobilized. This effect lasts until the snare is destroyed.",
+      "detail": "The Webjaw Snare does not obstruct movement, and can’t be attacked until it is triggered.<br>The snare is triggered when any character moves over it. They must succeed on a Hull save or take 1d6 AP kinetic damage and become movement speed 0. This effect lasts until the snare is destroyed.",
       "damage": [
         {
           "type": "Kinetic",
@@ -1708,7 +2549,23 @@
           "id": "immobilized",
           "save": "hull"
         }
+      ],
+      "activationActionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "reviewFlags": [
+        "deployable_hp_formula_has_no_approved_conversion",
+        "deployable_defense_statistics_have_no_approved_conversion",
+        "deployable_size_to_huge_grid_conversion_needs_review"
       ]
-    }
+    },
+    "spCost": 0,
+    "reviewFlags": [
+      "fantasy_name_not_written",
+      "deployable_hp_formula_has_no_approved_conversion",
+      "deployable_defense_statistics_have_no_approved_conversion",
+      "deployable_size_to_huge_grid_conversion_needs_review"
+    ]
   }
 ]

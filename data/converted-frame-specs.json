@@ -2,7 +2,7 @@
   {
     "id": "mf_amber_phantom::trait:1",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Veil of Watchful Stillness",
     "originalName": "Hyperawareness",
     "source": {
       "repository": "massif-press/ows-data",
@@ -23,27 +23,34 @@
     },
     "converted": {
       "name": "Hyperawareness",
-      "description": "At the start of each round, until the Amber Phantom takes its turn, all attacks against it are made with +1 Difficulty and it makes all saves with +1 Accuracy.",
+      "description": "At the start of each round, until your turn begins, attacks against you have disadvantage and you have advantage on saving throws.",
       "active_effects": [
         {
           "name": "Hyperawareness",
           "detail": "At the start of each round, until you take your turn, all attacks against you are made with +1 Difficulty and you make all saves with +1 Accuracy."
         }
-      ]
+      ],
+      "effect": "At the start of each round, until your turn begins, attacks against you have disadvantage and you have advantage on saving throws."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "At the start of each round, until your turn begins, attacks against you have disadvantage and you have advantage on saving throws.",
+    "mechanics": {
+      "activation": "passive",
+      "duration": "round_start_until_own_turn",
+      "attackDisadvantage": true,
+      "savingThrowAdvantage": true
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_amber_phantom::trait:2",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Oracle's Reversal",
     "originalName": "Battle Oracle",
     "source": {
       "repository": "massif-press/ows-data",
@@ -67,7 +74,7 @@
     },
     "converted": {
       "name": "Battle Oracle",
-      "description": "1/round, when a hostile character misses the Amber Phantom with an attack, it may pull a character within Sensors up to 2 spaces in any direction.",
+      "description": "Once per round, when a hostile creature misses you with an attack, choose one creature within your Sensors range and move it up to 20 feet in any direction.",
       "actions": [
         {
           "name": "Battle Oracle",
@@ -80,16 +87,24 @@
           "trigger": "A hostile character misses you with an attack.",
           "detail": "Pull a character within Sensors up to 2 spaces in any direction."
         }
-      ]
+      ],
+      "effect": "Once per round, when a hostile creature misses you with an attack, choose one creature within your Sensors range and move it up to 20 feet in any direction."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "Once per round, when a hostile creature misses you with an attack, choose one creature within your Sensors range and move it up to 20 feet in any direction.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "hostile_creature_misses_shell_with_attack",
+      "targetRange": "Sensors",
+      "forcedMovementFeet": 20
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_atlas::trait:1",
@@ -153,7 +168,7 @@
   {
     "id": "mf_atlas::trait:2",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Hunter's Slip",
     "originalName": "Jäger Dodge",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -176,7 +191,7 @@
     },
     "converted": {
       "name": "Jäger Dodge",
-      "description": "1/round, when you take damage from a larger character, gain RESISTANCE to that damage and move 3 spaces in any direction as a reaction. This ignores engagement and doesn’t provoke reactions.",
+      "description": "Once per round, when a creature larger than Huge deals damage to you, gain resistance to that damage and move up to 30 feet in any direction. This movement ignores opportunity attacks and does not use your reaction.",
       "actions": [
         {
           "name": "Jäger Dodge",
@@ -188,16 +203,27 @@
           "trigger": "You take damage from a character larger than yourself",
           "detail": "Gain resistance to that damage and move 3 spaces in any direction, ignoring engagement and reactions."
         }
-      ]
+      ],
+      "effect": "Once per round, when a creature larger than Huge deals damage to you, gain resistance to that damage and move up to 30 feet in any direction. This movement ignores opportunity attacks and does not use your reaction."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "Once per round, when a creature larger than Huge deals damage to you, gain resistance to that damage and move up to 30 feet in any direction. This movement ignores opportunity attacks and does not use your reaction.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "larger_creature_deals_damage_to_you",
+      "damageResistance": "triggering_damage",
+      "movementFeet": 30,
+      "movementDirection": "any",
+      "usesReaction": false,
+      "provokesOpportunityAttacks": false
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_atlas::trait:3",
@@ -259,7 +285,7 @@
   {
     "id": "mf_atlas::trait:4",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Unshielded Heart",
     "originalName": "Exposed Reactor",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -283,7 +309,7 @@
     },
     "converted": {
       "name": "Exposed Reactor",
-      "description": "The Atlas receives +1 Difficulty on ENGINEERING checks and saves.",
+      "description": "You have disadvantage on Constitution ability checks and Constitution saving throws.",
       "synergies": [
         {
           "locations": [
@@ -292,16 +318,26 @@
           ],
           "detail": "The Atlas takes +1 difficulty on Engineering checks and saves."
         }
-      ]
+      ],
+      "effect": "You have disadvantage on Constitution ability checks and Constitution saving throws."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You have disadvantage on Constitution ability checks and Constitution saving throws.",
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Constitution"
+      ],
+      "savingThrowDisadvantage": [
+        "Constitution"
+      ]
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_balor::trait:1",
@@ -455,7 +491,7 @@
   {
     "id": "mf_barbarossa::trait:1",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Heavy Frame",
     "originalName": "Heavy Frame",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -476,27 +512,36 @@
     },
     "converted": {
       "name": "Heavy Frame",
-      "description": "The Barbarossa can’t be pushed, pulled, knocked Prone, or knocked back by smaller characters.",
+      "description": "A creature smaller than Huge cannot forcibly move you, knock you prone, or push or pull you against your will.",
       "active_effects": [
         {
           "name": "Heavy Frame",
           "detail": "The Barbarossa can’t be pushed, pulled, knocked Prone, or knocked back by smaller characters."
         }
-      ]
+      ],
+      "effect": "A creature smaller than Huge cannot forcibly move you, knock you prone, or push or pull you against your will."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "A creature smaller than Huge cannot forcibly move you, knock you prone, or push or pull you against your will.",
+    "mechanics": {
+      "activation": "passive",
+      "sizeThreshold": "smaller_than_huge",
+      "immunities": [
+        "forced_movement",
+        "prone"
+      ]
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_barbarossa::trait:2",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Stormproof Plating",
     "originalName": "Pressure Plating",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -523,7 +568,7 @@
     },
     "converted": {
       "name": "Pressure Plating",
-      "description": "The Barbarossa has resistance to Explosive Damage.",
+      "description": "You have resistance to Fire, Cold, Lightning, Thunder, and Acid damage.",
       "active_effects": [
         {
           "name": "Pressure Plating",
@@ -535,21 +580,33 @@
             }
           ]
         }
-      ]
+      ],
+      "effect": "You have resistance to Fire, Cold, Lightning, Thunder, and Acid damage."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You have resistance to Fire, Cold, Lightning, Thunder, and Acid damage.",
+    "mechanics": {
+      "activation": "passive",
+      "damageResistance": [
+        "Fire",
+        "Cold",
+        "Lightning",
+        "Thunder",
+        "Acid"
+      ],
+      "sourceDamageFamily": "Explosive"
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_barbarossa::trait:3",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Bastion Presence",
     "originalName": "Colossus",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -570,27 +627,34 @@
     },
     "converted": {
       "name": "Colossus",
-      "description": "Adjacent allied characters can use the Barbarossa for hard cover.",
+      "description": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you.",
       "active_effects": [
         {
           "name": "Colossus",
           "detail": "Adjacent allied characters can use the Barbarossa for hard cover."
         }
-      ]
+      ],
+      "effect": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you.",
+    "mechanics": {
+      "activation": "passive",
+      "grantsCover": "three_quarters",
+      "coverBonus": 5,
+      "eligibleTargets": "adjacent_allies"
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_barbarossa::trait:4",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Heavy Footwork",
     "originalName": "Slow",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -611,22 +675,32 @@
     },
     "converted": {
       "name": "Slow",
-      "description": "The Barbarossa receives +1 difficulty on Agility checks and saves.",
+      "description": "You have disadvantage on Dexterity ability checks and Dexterity saving throws.",
       "bonuses": [
         {
           "id": "agility",
           "accuracy": -1
         }
-      ]
+      ],
+      "effect": "You have disadvantage on Dexterity ability checks and Dexterity saving throws."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You have disadvantage on Dexterity ability checks and Dexterity saving throws.",
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Dexterity"
+      ],
+      "savingThrowDisadvantage": [
+        "Dexterity"
+      ]
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_black_witch::trait:1",
@@ -735,7 +809,7 @@
   {
     "id": "mf_black_witch_alt_orchidea::trait:1",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Unbroken Guard",
     "originalName": "Perfect Parry",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -756,27 +830,39 @@
     },
     "converted": {
       "name": "Perfect Parry",
-      "description": "The Orchis and all adjacent allied characters have IMMUNITY to all damage and effects from missed attacks.",
+      "description": "You and allied creatures adjacent to you take no damage and suffer no effects from attacks that miss.",
       "active_effects": [
         {
           "name": "Perfect Parry",
           "detail": "You and all adjacent allied characters have IMMUNITY to all damage and effects from missed attacks."
         }
-      ]
+      ],
+      "effect": "You and allied creatures adjacent to you take no damage and suffer no effects from attacks that miss."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You and allied creatures adjacent to you take no damage and suffer no effects from attacks that miss.",
+    "mechanics": {
+      "activation": "passive",
+      "beneficiaries": [
+        "self",
+        "adjacent_allies"
+      ],
+      "missedAttackImmunity": [
+        "damage",
+        "effects"
+      ]
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_black_witch_alt_orchidea::trait:2",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Shelter Wall",
     "originalName": "Guardian",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -797,27 +883,35 @@
     },
     "converted": {
       "name": "Guardian",
-      "description": "Adjacent allied characters can use the Orchis for hard cover.",
+      "description": "Adjacent allied creatures can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the far side of you.",
       "active_effects": [
         {
           "name": "Guardian",
           "detail": "Adjacent allied characters can use you for hard cover."
         }
-      ]
+      ],
+      "effect": "Adjacent allied creatures can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the far side of you."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "Adjacent allied creatures can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the far side of you.",
+    "mechanics": {
+      "activation": "passive",
+      "grantsCover": "three_quarters",
+      "coverBonus": 5,
+      "eligibleTargets": "adjacent_allies",
+      "appliesAgainst": "effects_originating_on_far_side"
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_black_witch_alt_orchidea::trait:3",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Companion March",
     "originalName": "Royal Guard",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -838,22 +932,32 @@
     },
     "converted": {
       "name": "Royal Guard",
-      "description": "When an allied mech adjacent to the Orchis moves, the Orchis can also move with that character as long as it doesn’t break adjacency, mirroring that character’s movement. The Orchis is still affected by obstructions and, between its turns, can only move a total number of spaces with this ability equal to its SPEED + 1. This effect doesn’t take a reaction, and doesn’t provoke reactions or obey engagement.",
+      "description": "When an adjacent ally moves, you can move alongside it without using your reaction, provided you remain adjacent. You still obey obstructions and can move no more than your speed plus 10 feet between your turns. This movement does not provoke opportunity attacks.",
       "active_effects": [
         {
           "name": "Royal Guard",
           "detail": "When an allied mech adjacent to you moves, you can also move with that character as long as you don’t break adjacency, mirroring that character’s movement. You are still affected by obstructions and, between your turns, can only move a total number of spaces with this ability equal to your SPEED + 1. This effect doesn’t take a reaction, and doesn’t provoke reactions or obey engagement."
         }
-      ]
+      ],
+      "effect": "When an adjacent ally moves, you can move alongside it without using your reaction, provided you remain adjacent. You still obey obstructions and can move no more than your speed plus 10 feet between your turns. This movement does not provoke opportunity attacks."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "When an adjacent ally moves, you can move alongside it without using your reaction, provided you remain adjacent. You still obey obstructions and can move no more than your speed plus 10 feet between your turns. This movement does not provoke opportunity attacks.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "trigger": "adjacent_ally_moves",
+      "movement": "mirror_ally_movement_while_adjacent",
+      "maximumBetweenTurns": "speed_plus_10_feet",
+      "usesReaction": false,
+      "provokesOpportunityAttacks": false,
+      "obstructionsApply": true
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_blackbeard::trait:1",
@@ -971,7 +1075,7 @@
   {
     "id": "mf_blackbeard::trait:3",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Thin Copper Circuit",
     "originalName": "Exposed Reactor",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -992,22 +1096,32 @@
     },
     "converted": {
       "name": "Exposed Reactor",
-      "description": "The Blackbeard receives +1 Difficulty on ENGINEERING checks and saves.",
+      "description": "You have disadvantage on Constitution ability checks and Constitution saving throws.",
       "bonuses": [
         {
           "id": "engineering",
           "accuracy": -1
         }
-      ]
+      ],
+      "effect": "You have disadvantage on Constitution ability checks and Constitution saving throws."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You have disadvantage on Constitution ability checks and Constitution saving throws.",
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Constitution"
+      ],
+      "savingThrowDisadvantage": [
+        "Constitution"
+      ]
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_caliban::trait:1",
@@ -1113,7 +1227,7 @@
     },
     "converted": {
       "name": "Slam",
-      "description": "1/round, when the Caliban knocks a character into a wall, mech, or other obstruction that would cause it to stop moving, it may force its target to pass a HULL save or take 1d6 Kinetic Damage and become IMPAIRED until the end of its next turn."
+      "description": "1/round, when the Caliban knocks a character into a wall, mech, or other obstruction that would cause it to stop moving, it may force its target to pass a HULL save or take 1d6 Kinetic Damage and become disadvantage on attack rolls, ability checks, and saving throws until the end of its next turn."
     },
     "damage": [],
     "ranges": [],
@@ -1127,7 +1241,7 @@
   {
     "id": "mf_caliban::trait:4",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Glass Cipher",
     "originalName": "Weak Computer",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -1151,7 +1265,7 @@
     },
     "converted": {
       "name": "Weak Computer",
-      "description": "The Caliban takes +1 Difficulty on all SYSTEMS saves and checks.",
+      "description": "You have disadvantage on Intelligence ability checks and Intelligence saving throws.",
       "synergies": [
         {
           "locations": [
@@ -1160,16 +1274,26 @@
           ],
           "detail": "The Caliban takes +1 Difficulty on all systems saves and checks"
         }
-      ]
+      ],
+      "effect": "You have disadvantage on Intelligence ability checks and Intelligence saving throws."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You have disadvantage on Intelligence ability checks and Intelligence saving throws.",
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Intelligence"
+      ],
+      "savingThrowDisadvantage": [
+        "Intelligence"
+      ]
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_chomolungma::trait:1",
@@ -1189,7 +1313,7 @@
     },
     "converted": {
       "name": "Brilliance",
-      "description": "1/scene, the Chomolungma may take any Quick Tech action as a free action, and then may either Bolster or Lock On as a free action."
+      "description": "1/scene, the Chomolungma may take any Quick Tech action as a free action, and then may either Bolster or advantage on its next applicable attack as a free action."
     },
     "damage": [],
     "ranges": [],
@@ -1335,7 +1459,7 @@
   {
     "id": "mf_deaths_head::trait:2",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Needlepoint Guidance",
     "originalName": "Perfected Targeting",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1363,7 +1487,7 @@
     },
     "converted": {
       "name": "Perfected Targeting",
-      "description": "The Death’s Head gains an additional +1 to all ranged attack rolls.",
+      "description": "You gain a +1 bonus to attack rolls with ranged weapons.",
       "bonuses": [
         {
           "id": "attack",
@@ -1376,21 +1500,27 @@
             "Nexus"
           ]
         }
-      ]
+      ],
+      "effect": "You gain a +1 bonus to attack rolls with ranged weapons."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You gain a +1 bonus to attack rolls with ranged weapons.",
+    "mechanics": {
+      "activation": "passive",
+      "attackRollModifier": 1,
+      "attackMode": "ranged"
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_drake::trait:1",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Heavy Frame",
     "originalName": "Heavy Frame",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1418,7 +1548,7 @@
     },
     "converted": {
       "name": "Heavy Frame",
-      "description": "The Drake can’t be pushed, pulled, knocked Prone, or knocked back by smaller characters.",
+      "description": "A creature smaller than Huge cannot forcibly move you, knock you prone, or push or pull you against your will.",
       "active_effects": [
         {
           "name": "Heavy Frame",
@@ -1431,21 +1561,30 @@
             }
           ]
         }
-      ]
+      ],
+      "effect": "A creature smaller than Huge cannot forcibly move you, knock you prone, or push or pull you against your will."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "A creature smaller than Huge cannot forcibly move you, knock you prone, or push or pull you against your will.",
+    "mechanics": {
+      "activation": "passive",
+      "sizeThreshold": "smaller_than_huge",
+      "immunities": [
+        "forced_movement",
+        "prone"
+      ]
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_drake::trait:2",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Blastward Plating",
     "originalName": "Blast Plating",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1466,28 +1605,38 @@
     },
     "converted": {
       "name": "Blast Plating",
-      "description": "The Drake has Resistance to damage, burn and heat from blast, burst, line, and cone attacks.",
+      "description": "You have resistance to damage from Blast, Burst, Line, and Cone attacks.",
       "add_resist": [
         {
           "resist": "aoe",
           "target": "self"
         }
-      ]
+      ],
+      "effect": "You have resistance to damage from Blast, Burst, Line, and Cone attacks."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "source_terminology_or_resource_needs_contextual_conversion",
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You have resistance to damage from Blast, Burst, Line, and Cone attacks.",
+    "mechanics": {
+      "activation": "passive",
+      "damageResistance": "all_damage_components",
+      "attackShapes": [
+        "Blast",
+        "Burst",
+        "Line",
+        "Cone"
+      ]
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_drake::trait:3",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Heavy Footwork",
     "originalName": "Slow",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1508,27 +1657,37 @@
     },
     "converted": {
       "name": "Slow",
-      "description": "The Drake receives +1 difficulty on Agility checks and saves.",
+      "description": "You have disadvantage on Dexterity ability checks and Dexterity saving throws.",
       "bonuses": [
         {
           "id": "agility",
           "accuracy": -1
         }
-      ]
+      ],
+      "effect": "You have disadvantage on Dexterity ability checks and Dexterity saving throws."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You have disadvantage on Dexterity ability checks and Dexterity saving throws.",
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Dexterity"
+      ],
+      "savingThrowDisadvantage": [
+        "Dexterity"
+      ]
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_drake::trait:4",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Guardian's Shelter",
     "originalName": "Guardian",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1549,27 +1708,34 @@
     },
     "converted": {
       "name": "Guardian",
-      "description": "Adjacent allied characters can use the Drake for hard cover.",
+      "description": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you.",
       "active_effects": [
         {
           "name": "Guardian",
           "detail": "Adjacent allied characters can use you for hard cover."
         }
-      ]
+      ],
+      "effect": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you.",
+    "mechanics": {
+      "activation": "passive",
+      "grantsCover": "three_quarters",
+      "coverBonus": 5,
+      "eligibleTargets": "adjacent_allies"
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_dusk_wing::trait:1",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Skyhook Vents",
     "originalName": "Maneuverability Jets",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1590,27 +1756,37 @@
     },
     "converted": {
       "name": "Maneuverability Jets",
-      "description": "The Dusk Wing can hover when it moves.",
+      "description": "While flying, you can hover. If you are knocked prone or your flying speed becomes 0, you remain aloft instead of falling.",
       "active_effects": [
         {
           "name": "Maneuverability Jets",
           "detail": "You can hover when you move."
         }
-      ]
+      ],
+      "effect": "While flying, you can hover. If you are knocked prone or your flying speed becomes 0, you remain aloft instead of falling."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "While flying, you can hover. If you are knocked prone or your flying speed becomes 0, you remain aloft instead of falling.",
+    "mechanics": {
+      "activation": "passive",
+      "movementMode": "fly",
+      "hover": true,
+      "doesNotFallWhen": [
+        "knocked_prone",
+        "fly_speed_0"
+      ]
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_dusk_wing::trait:2",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Masquer's Interlude",
     "originalName": "Harlequin Cloak",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1639,7 +1815,7 @@
     },
     "converted": {
       "name": "Harlequin Cloak",
-      "description": "During its turn, the Dusk Wing is Invisible; it reappears at the end of the turn.",
+      "description": "You are Invisible during your turn. This ends at the end of your turn.",
       "active_effects": [
         {
           "name": "Harlequin Cloak",
@@ -1653,21 +1829,28 @@
             }
           ]
         }
-      ]
+      ],
+      "effect": "You are Invisible during your turn. This ends at the end of your turn."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You are Invisible during your turn. This ends at the end of your turn.",
+    "mechanics": {
+      "activation": "passive",
+      "condition": "Invisible",
+      "duration": "during_own_turn",
+      "endsOn": "end_of_own_turn"
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_dusk_wing::trait:3",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Brittle Array",
     "originalName": "Fragile",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1688,22 +1871,32 @@
     },
     "converted": {
       "name": "Fragile",
-      "description": "The Dusk Wing receives +1 difficulty on Hull checks and saves.",
+      "description": "You have disadvantage on Strength ability checks and Strength saving throws.",
       "bonuses": [
         {
           "id": "hull",
           "accuracy": -1
         }
-      ]
+      ],
+      "effect": "You have disadvantage on Strength ability checks and Strength saving throws."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You have disadvantage on Strength ability checks and Strength saving throws.",
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Strength"
+      ],
+      "savingThrowDisadvantage": [
+        "Strength"
+      ]
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_Empakaai_alt_blackbeard::trait:1",
@@ -1802,7 +1995,7 @@
     },
     "converted": {
       "name": "Storm Shield",
-      "description": "The Emperor’s HP is not increased by its pilot's GRIT. Instead, at the start of any scene, the Emperor gains OVERSHIELD equal to 6+GRIT. This OVERSHIELD refreshes any time the Emperor takes structure damage.",
+      "description": "The Emperor’s HP is not increased by its pilot's GRIT. Instead, at the start of any scene, the Emperor gains temporary HP equal to 6+GRIT. This temporary HP refreshes any time the Emperor takes structure damage.",
       "bonuses": [
         {
           "id": "hp",
@@ -1813,10 +2006,10 @@
         {
           "name": "Storm Shield",
           "condition": "At the start of any scene or when taking structure damage",
-          "detail": "You gain OVERSHIELD equal to 6 + GRIT. This OVERSHIELD refreshes any time you takes structure damage",
+          "detail": "You gain temporary HP equal to 6 + GRIT. This temporary HP refreshes any time you takes structure damage",
           "add_other": [
             {
-              "type": "overshield",
+              "type": "temporary HP",
               "val": "6 + {grit}",
               "target": "self"
             }
@@ -1865,15 +2058,15 @@
     },
     "converted": {
       "name": "Imperial Vestment",
-      "description": "Whenever the Emperor grants OVERSHIELD to another character, it gains the same amount of OVERSHIELD. If the Emperor gains OVERSHIELD from any source, including this trait, it increases its current OVERSHIELD by that amount instead of replacing it. Its OVERSHIELD cannot exceed the amount granted by Storm Shield.",
+      "description": "Whenever the Emperor grants temporary HP to another character, it gains the same amount of temporary HP. If the Emperor gains temporary HP from any source, including this trait, it increases its current temporary HP by that amount instead of replacing it. Its temporary HP cannot exceed the amount granted by Storm Shield.",
       "active_effects": [
         {
           "name": "Imperial Vestment",
-          "condition": "You grant OVERSHIELD to another character",
-          "detail": "Gain the same amount of OVERSHIELD.",
+          "condition": "You grant temporary HP to another character",
+          "detail": "Gain the same amount of temporary HP.",
           "add_other": [
             {
-              "type": "overshield",
+              "type": "temporary HP",
               "val": 1,
               "target": "self"
             }
@@ -2005,6 +2198,7 @@
     "spCost": 0,
     "conversionStatus": "needs_name_and_effect_review",
     "reviewFlags": [
+      "source_terminology_or_resource_needs_contextual_conversion",
       "fantasy_name_not_written"
     ]
   },
@@ -2078,6 +2272,7 @@
     "spCost": 0,
     "conversionStatus": "needs_name_and_effect_review",
     "reviewFlags": [
+      "source_terminology_or_resource_needs_contextual_conversion",
       "fantasy_name_not_written"
     ]
   },
@@ -2114,7 +2309,7 @@
   {
     "id": "mf_genghis_alt_worldkiller_genghis_mk_i::trait:3",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Frayed Logic",
     "originalName": "Weak Computer",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -2137,7 +2332,7 @@
     },
     "converted": {
       "name": "Weak Computer",
-      "description": "The Genghis receives +1 Difficulty on all SYSTEM saves and checks.",
+      "description": "You have disadvantage on Intelligence ability checks and Intelligence saving throws.",
       "synergies": [
         {
           "locations": [
@@ -2145,16 +2340,26 @@
           ],
           "detail": "The Genghis receives +1 Difficulty on all SYSTEM saves and checks."
         }
-      ]
+      ],
+      "effect": "You have disadvantage on Intelligence ability checks and Intelligence saving throws."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You have disadvantage on Intelligence ability checks and Intelligence saving throws.",
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Intelligence"
+      ],
+      "savingThrowDisadvantage": [
+        "Intelligence"
+      ]
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_gilgamesh::trait:1",
@@ -2260,7 +2465,7 @@
   {
     "id": "mf_goblin::trait:1",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Theorem Targeting",
     "originalName": "Liturgicode",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2281,22 +2486,27 @@
     },
     "converted": {
       "name": "Liturgicode",
-      "description": "The Goblin gains +1 accuracy on tech attacks.",
+      "description": "You gain a +1 bonus to Shell Tech Attack rolls.",
       "bonuses": [
         {
           "id": "tech_attack",
           "accuracy": 1
         }
-      ]
+      ],
+      "effect": "You gain a +1 bonus to Shell Tech Attack rolls."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You gain a +1 bonus to Shell Tech Attack rolls.",
+    "mechanics": {
+      "activation": "passive",
+      "techAttackRollModifier": 1
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_goblin::trait:2",
@@ -2353,7 +2563,7 @@
   {
     "id": "mf_goblin::trait:3",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Brittle Frame",
     "originalName": "Fragile",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2374,22 +2584,32 @@
     },
     "converted": {
       "name": "Fragile",
-      "description": "The Goblin receives +1 difficulty on Hull checks and saves.",
+      "description": "You have disadvantage on Strength ability checks and Strength saving throws.",
       "bonuses": [
         {
           "id": "hull",
           "accuracy": -1
         }
-      ]
+      ],
+      "effect": "You have disadvantage on Strength ability checks and Strength saving throws."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You have disadvantage on Strength ability checks and Strength saving throws.",
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Strength"
+      ],
+      "savingThrowDisadvantage": [
+        "Strength"
+      ]
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_gorgon::trait:1",
@@ -2504,7 +2724,7 @@
   {
     "id": "mf_gorgon::trait:3",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Shelter Wall",
     "originalName": "Guardian",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2525,22 +2745,30 @@
     },
     "converted": {
       "name": "Guardian",
-      "description": "Adjacent allied characters may use the Gorgon for hard cover.",
+      "description": "Adjacent allied creatures can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the far side of you.",
       "active_effects": [
         {
           "name": "Guardian",
           "detail": "Adjacent allied characters may use you for hard cover."
         }
-      ]
+      ],
+      "effect": "Adjacent allied creatures can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the far side of you."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "Adjacent allied creatures can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the far side of you.",
+    "mechanics": {
+      "activation": "passive",
+      "grantsCover": "three_quarters",
+      "coverBonus": 5,
+      "eligibleTargets": "adjacent_allies",
+      "appliesAgainst": "effects_originating_on_far_side"
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_hydra::trait:1",
@@ -2848,7 +3076,7 @@
     },
     "converted": {
       "name": "Reroute Power",
-      "description": "As a quick action 1/round, the Kidd can destroy one of its DEPLOYABLES or DRONES that was not deployed or created in the same round to either grant 1d6+1 OVERSHIELD to an allied character or deal 1d6+1 AP Energy Damage to a hostile character. The target, allied or hostile, must be adjacent to whatever is destroyed. Systems without LIMITED that are destroyed this way must be repaired before they can be used again.",
+      "description": "As a quick action 1/round, the Kidd can destroy one of its DEPLOYABLES or DRONES that was not deployed or created in the same round to either grant 1d6+1 temporary HP to an allied character or deal 1d6+1 AP Energy Damage to a hostile character. The target, allied or hostile, must be adjacent to whatever is destroyed. Systems without LIMITED that are destroyed this way must be repaired before they can be used again.",
       "actions": [
         {
           "name": "Reroute Power",
@@ -2859,7 +3087,7 @@
           },
           "activation": "Quick",
           "frequency": "1/round",
-          "detail": "Destroy one of your deployables or drones to either grant 1d6+1 OVERSHIELD to an allied character or deal 1d6+1 AP Energy Damage to a hostile character. The target, allied or hostile, must be adjacent to whatever is destroyed. Systems without LIMITED that are destroyed this way must be repaired before they can be used again."
+          "detail": "Destroy one of your deployables or drones to either grant 1d6+1 temporary HP to an allied character or deal 1d6+1 AP Energy Damage to a hostile character. The target, allied or hostile, must be adjacent to whatever is destroyed. Systems without LIMITED that are destroyed this way must be repaired before they can be used again."
         }
       ]
     },
@@ -3050,6 +3278,7 @@
     "spCost": 0,
     "conversionStatus": "needs_name_and_effect_review",
     "reviewFlags": [
+      "source_terminology_or_resource_needs_contextual_conversion",
       "fantasy_name_not_written"
     ]
   },
@@ -3151,11 +3380,11 @@
     },
     "converted": {
       "name": "Emergency Blinkfields",
-      "description": "Whenever the Kutuzov or any allied character within Sensors takes the Brace reaction, they clear Shredded (or ignore its effects if it can't be cleared normally) from hostile sources, and attacks they Brace against can't inflict Shredded.",
+      "description": "Whenever the Kutuzov or any allied character within Sensors takes the Brace reaction, they clear AC reduced by 2 and no damage resistances (or ignore its effects if it can't be cleared normally) from hostile sources, and attacks they Brace against can't inflict AC reduced by 2 and no damage resistances.",
       "active_effects": [
         {
           "name": "Emergency Blinkfields",
-          "detail": "Whenever the Kutuzov or any allied character within Sensors takes the Brace reaction, they clear Shredded (or ignore its effects if it can't be cleared normally) from hostile sources, and attacks they Brace against can't inflict Shredded.",
+          "detail": "Whenever the Kutuzov or any allied character within Sensors takes the Brace reaction, they clear AC reduced by 2 and no damage resistances (or ignore its effects if it can't be cleared normally) from hostile sources, and attacks they Brace against can't inflict AC reduced by 2 and no damage resistances.",
           "ranges": [
             {
               "type": "Range",
@@ -3226,6 +3455,7 @@
     "spCost": 0,
     "conversionStatus": "needs_name_and_effect_review",
     "reviewFlags": [
+      "source_terminology_or_resource_needs_contextual_conversion",
       "fantasy_name_not_written"
     ]
   },
@@ -3337,7 +3567,7 @@
     },
     "converted": {
       "name": "Soul Vessel",
-      "description": "At the start of the Lich's turn, set down a SOUL VESSEL at its current location (replacing any previous markers). 1/round, as a reaction when the Lich is hit by an attack, fails a save or check, or takes damage or Heat from any source (even itself), it may immediately gain IMMUNITY to all damage, heat, or conditions from that effect. It then teleports to the marker or as close as possible. The Lich can also take this reaction at the end of any turn, including its own, but if it does so it only teleports and does not gain IMMUNITY. It can't take this reaction if it is JAMMED, STUNNED, GRAPPLED, or unable to take reactions for any reason."
+      "description": "At the start of the Lich's turn, set down a SOUL VESSEL at its current location (replacing any previous markers). 1/round, as a reaction when the Lich is hit by an attack, fails a save or check, or takes damage or Heat from any source (even itself), it may immediately gain IMMUNITY to all damage, heat, or conditions from that effect. It then teleports to the marker or as close as possible. The Lich can also take this reaction at the end of any turn, including its own, but if it does so it only teleports and does not gain IMMUNITY. It can't take this reaction if it is Suppressed, STUNNED, GRAPPLED, or unable to take reactions for any reason."
     },
     "damage": [],
     "ranges": [],
@@ -3425,6 +3655,7 @@
     "spCost": 0,
     "conversionStatus": "needs_name_and_effect_review",
     "reviewFlags": [
+      "source_terminology_or_resource_needs_contextual_conversion",
       "fantasy_name_not_written"
     ]
   },
@@ -3535,11 +3766,11 @@
     },
     "converted": {
       "name": "Power Flux",
-      "description": "1/round, when the Lycan takes heat, a hostile character within Range 3 must pass a Systems save or become Impaired and Slowed until the end of their next turn.",
+      "description": "1/round, when the Lycan takes heat, a hostile character within Range 3 must pass a Systems save or become disadvantage on attack rolls, ability checks, and saving throws and half movement speed until the end of their next turn.",
       "active_effects": [
         {
           "name": "Power Flux",
-          "detail": "1/round, when the Lycan takes heat, a hostile character within Range 3 must pass a Systems save or become Impaired and Slowed until the end of their next turn.",
+          "detail": "1/round, when the Lycan takes heat, a hostile character within Range 3 must pass a Systems save or become disadvantage on attack rolls, ability checks, and saving throws and half movement speed until the end of their next turn.",
           "frequency": "1/round",
           "ranges": [
             {
@@ -3553,7 +3784,7 @@
           ],
           "add_status": [
             {
-              "id": "impaired",
+              "id": "disadvantage on attack rolls, ability checks, and saving throws",
               "save": "systems"
             },
             {
@@ -3641,6 +3872,7 @@
     "spCost": 0,
     "conversionStatus": "needs_name_and_effect_review",
     "reviewFlags": [
+      "source_terminology_or_resource_needs_contextual_conversion",
       "fantasy_name_not_written"
     ]
   },
@@ -4055,7 +4287,7 @@
     },
     "converted": {
       "name": "Invert Cockpit",
-      "description": "You may Mount or Dismount the Minotaur for the first time each round as a free action. Additionally, the Minotaur doesn’t become Impaired when you Eject.",
+      "description": "You may Mount or Dismount the Minotaur for the first time each round as a free action. Additionally, the Minotaur doesn’t become disadvantage on attack rolls, ability checks, and saving throws when you Eject.",
       "actions": [
         {
           "name": "Mount/Dismount (Invert Cockpit)",
@@ -4073,7 +4305,7 @@
           "locations": [
             "eject"
           ],
-          "detail": "The Minotaur doesn’t become Impaired when you Eject."
+          "detail": "The Minotaur doesn’t become disadvantage on attack rolls, ability checks, and saving throws when you Eject."
         }
       ]
     },
@@ -4202,11 +4434,11 @@
     },
     "converted": {
       "name": "Sculptor of Fate",
-      "description": "1/round, when the Calendula hits a character with a tech attack, it can create a void husk in a free space within RANGE 3 of its target. Void husks are INTANGIBLE objects that don’t cause obstruction. The husk is the same SIZE as its target, has IMMUNITY to all damage and effects, and emits a BURST 2 aura while active that affects both Intangible and tangible characters. Hostile characters are SLOWED while they are at least partly in the area. The Calendula can create any number of husks, all of which disintegrate at the end of the scene.",
+      "description": "1/round, when the Calendula hits a character with a tech attack, it can create a void husk in a free space within RANGE 3 of its target. Void husks are Ethereal objects that don’t cause obstruction. The husk is the same SIZE as its target, has IMMUNITY to all damage and effects, and emits a BURST 2 aura while active that affects both Ethereal and tangible characters. Hostile characters are half movement speed while they are at least partly in the area. The Calendula can create any number of husks, all of which disintegrate at the end of the scene.",
       "active_effects": [
         {
           "name": "Sculptor of Fate",
-          "detail": "You can create a void husk in a free space within RANGE 3 of its target. Void husks are INTANGIBLE objects that don’t cause obstruction. The husk is the same SIZE as its target, has IMMUNITY to all damage and effects, and emits a BURST 2 aura while active that affects both Intangible and tangible characters. Hostile characters are SLOWED while they are at least partly in the area. You can create any number of husks, all of which disintegrate at the end of the scene.",
+          "detail": "You can create a void husk in a free space within RANGE 3 of its target. Void husks are Ethereal objects that don’t cause obstruction. The husk is the same SIZE as its target, has IMMUNITY to all damage and effects, and emits a BURST 2 aura while active that affects both Ethereal and tangible characters. Hostile characters are half movement speed while they are at least partly in the area. You can create any number of husks, all of which disintegrate at the end of the scene.",
           "condition": "Calendula hits a character with a tech attack",
           "frequency": "1/round"
         }
@@ -4220,7 +4452,7 @@
             "type": "free"
           },
           "activation": "Free",
-          "detail": "The <b>void husk</b> is an <b>intangible</b> object that doesn’t cause obstruction. The husk is the same size as its target, immune to all damage and effects, and emits a Burst 2 aura while active that affects both Intangible and tangible characters. Hostile characters are SLOWED while they are at least partly in the area."
+          "detail": "The <b>void husk</b> is an <b>Ethereal</b> object that doesn’t cause obstruction. The husk is the same size as its target, immune to all damage and effects, and emits a Burst 2 aura while active that affects both Ethereal and tangible characters. Hostile characters are half movement speed while they are at least partly in the area."
         }
       ]
     },
@@ -4269,15 +4501,15 @@
     },
     "converted": {
       "name": "Grammaton Law",
-      "description": "SLOWED hostile characters are also SHREDDED while within Range 3 of the Calendula.",
+      "description": "half movement speed hostile characters are also AC reduced by 2 and no damage resistances while within Range 3 of the Calendula.",
       "active_effects": [
         {
           "name": "Grammaton Law",
-          "detail": "SLOWED hostile characters are also SHREDDED while within Range 3 of the Calendula.",
-          "condition": "Hostile character is SLOWED and within Range 3 of Calendula",
+          "detail": "half movement speed hostile characters are also AC reduced by 2 and no damage resistances while within Range 3 of the Calendula.",
+          "condition": "Hostile character is half movement speed and within Range 3 of Calendula",
           "add_status": [
             {
-              "id": "shredded"
+              "id": "AC reduced by 2 and no damage resistances"
             }
           ],
           "ranges": [
@@ -4343,7 +4575,7 @@
     },
     "converted": {
       "name": "Grammaton Mantle",
-      "description": "As a protocol, the Calendula can become INTANGIBLE until the start of its next turn.",
+      "description": "As a protocol, the Calendula can become Ethereal until the start of its next turn.",
       "actions": [
         {
           "name": "Grammaton Mantle",
@@ -4353,10 +4585,10 @@
             "ap": 0
           },
           "activation": "Protocol",
-          "detail": "As a protocol, you can become INTANGIBLE until the start of your next turn.",
+          "detail": "As a protocol, you can become Ethereal until the start of your next turn.",
           "add_status": [
             {
-              "id": "intangible",
+              "id": "Ethereal",
               "target": "self",
               "duration": "next_turn_start_self"
             }
@@ -4512,7 +4744,7 @@
     },
     "converted": {
       "name": "Seeking Payload",
-      "description": "The Monarch can use a Launcher weapon to attack a character with the Lock On condition as if its weapon had Seeking, but must consume the Lock On during the attack. When it does so, the attack’s damage cannot be reduced in any way.",
+      "description": "The Monarch can use a Launcher weapon to attack a character with the advantage on its next applicable attack condition as if its weapon had Seeking, but must consume the advantage on its next applicable attack during the attack. When it does so, the attack’s damage cannot be reduced in any way.",
       "synergies": [
         {
           "locations": [
@@ -4524,7 +4756,7 @@
           "weapon_sizes": [
             "any"
           ],
-          "detail": "The Monarch can use a Launcher weapon to attack a character with the Lock On condition as if its weapon had Seeking, but must consume the Lock On during the attack. When it does so, the attack’s damage cannot be reduced in any way."
+          "detail": "The Monarch can use a Launcher weapon to attack a character with the advantage on its next applicable attack condition as if its weapon had Seeking, but must consume the advantage on its next applicable attack during the attack. When it does so, the attack’s damage cannot be reduced in any way."
         }
       ]
     },
@@ -4598,7 +4830,7 @@
   {
     "id": "mf_mourning_cloak::trait:2",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Phantom Reflex Matrix",
     "originalName": "Biotic Components",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4619,22 +4851,32 @@
     },
     "converted": {
       "name": "Biotic Components",
-      "description": "The Mourning Cloak gains +1 accuracy on Agility checks and saves.",
+      "description": "You have advantage on Dexterity ability checks and Dexterity saving throws.",
       "bonuses": [
         {
           "id": "agility",
           "accuracy": 1
         }
-      ]
+      ],
+      "effect": "You have advantage on Dexterity ability checks and Dexterity saving throws."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You have advantage on Dexterity ability checks and Dexterity saving throws.",
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckAdvantage": [
+        "Dexterity"
+      ],
+      "savingThrowAdvantage": [
+        "Dexterity"
+      ]
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_napoleon::trait:1",
@@ -4841,7 +5083,7 @@
     },
     "converted": {
       "name": "Skirmisher",
-      "description": "After attacking, the Nelson can immediately move 1 space in any direction as long as it isn’t Immobilized or Slowed. This movement ignores engagement and doesn’t provoke reactions.",
+      "description": "After attacking, the Nelson can immediately move 1 space in any direction as long as it isn’t movement speed 0 or half movement speed. This movement ignores engagement and doesn’t provoke reactions.",
       "actions": [
         {
           "name": "Skirmisher",
@@ -4851,7 +5093,7 @@
           },
           "activation": "None",
           "trigger": "Immediately after attacking",
-          "detail": "Move 1 space in any direction as long as it isn’t Immobilized or Slowed. This movement ignores engagement and doesn’t provoke reactions."
+          "detail": "Move 1 space in any direction as long as it isn’t movement speed 0 or half movement speed. This movement ignores engagement and doesn’t provoke reactions."
         }
       ]
     },
@@ -5025,7 +5267,7 @@
     },
     "converted": {
       "name": "Shielded Magazines",
-      "description": "The Raleigh can make ranged attacks when Jammed.",
+      "description": "The Raleigh can make ranged attacks when Suppressed.",
       "synergies": [
         {
           "locations": [
@@ -5034,7 +5276,7 @@
           "weapon_types": [
             "ranged"
           ],
-          "detail": "The Raleigh can make ranged attacks when Jammed."
+          "detail": "The Raleigh can make ranged attacks when Suppressed."
         }
       ]
     },
@@ -5210,14 +5452,14 @@
     },
     "converted": {
       "name": "Reinforced Frame",
-      "description": "The Saladin has Immunity to Shredded.",
+      "description": "The Saladin has Immunity to AC reduced by 2 and no damage resistances.",
       "active_effects": [
         {
           "name": "Reinforced Frame",
-          "detail": "You have Immunity to Shredded.",
+          "detail": "You have Immunity to AC reduced by 2 and no damage resistances.",
           "add_immunity": [
             {
-              "immunity": "shredded",
+              "immunity": "AC reduced by 2 and no damage resistances",
               "target": "self"
             }
           ]
@@ -5399,12 +5641,12 @@
     },
     "converted": {
       "name": "Mathur Stop",
-      "description": "When the Sherman clears all heat, you may choose to receive heat equal to half its Heat Cap, putting it in the Danger Zone.",
+      "description": "When the Sherman clears all heat, you may choose to receive heat equal to half its Heat Cap, putting it in the Failing (mounted structure at or below half AHP).",
       "active_effects": [
         {
           "name": "Mathur Stop",
           "trigger": "You clear all heat.",
-          "detail": "You may choose to receive heat equal to half your Heat Cap, putting you in the Danger Zone."
+          "detail": "You may choose to receive heat equal to half your Heat Cap, putting you in the Failing (mounted structure at or below half AHP)."
         }
       ],
       "synergies": [
@@ -5412,7 +5654,7 @@
           "locations": [
             "heat"
           ],
-          "detail": "When the Sherman clears all heat, you may choose to receive heat equal to half its Heat Cap, putting it in the Danger Zone."
+          "detail": "When the Sherman clears all heat, you may choose to receive heat equal to half its Heat Cap, putting it in the Failing (mounted structure at or below half AHP)."
         }
       ]
     },
@@ -5940,15 +6182,15 @@
     },
     "converted": {
       "name": "Prophetic Scanners",
-      "description": "1/round, when the Swallowtail inflicts Lock On, its target also becomes Shredded until the end of its next turn.",
+      "description": "1/round, when the Swallowtail inflicts advantage on its next applicable attack, its target also becomes AC reduced by 2 and no damage resistances until the end of its next turn.",
       "active_effects": [
         {
           "name": "Prophetic Scanners",
           "frequency": "1/round",
-          "condition": "You inflict Lock On on a target",
+          "condition": "You inflict advantage on its next applicable attack on a target",
           "add_status": [
             {
-              "id": "shredded",
+              "id": "AC reduced by 2 and no damage resistances",
               "target": "target",
               "duration": "turn_end_target"
             }
@@ -6021,13 +6263,13 @@
     },
     "converted": {
       "name": "Invigorating Scanners",
-      "description": "1/round when the Swallowtail inflicts Lock On, an allied character in its sensor range and line of sight can move up to its speed as a reaction.",
+      "description": "1/round when the Swallowtail inflicts advantage on its next applicable attack, an allied character in its sensor range and line of sight can move up to its speed as a reaction.",
       "synergies": [
         {
           "locations": [
             "lock_on"
           ],
-          "detail": "1/round when the Swallowtail inflicts Lock On, an allied character in its sensor range and line of sight can move up to its speed as a reaction."
+          "detail": "1/round when the Swallowtail inflicts advantage on its next applicable attack, an allied character in its sensor range and line of sight can move up to its speed as a reaction."
         }
       ]
     },
@@ -6160,6 +6402,7 @@
     "spCost": 0,
     "conversionStatus": "needs_name_and_effect_review",
     "reviewFlags": [
+      "source_terminology_or_resource_needs_contextual_conversion",
       "fantasy_name_not_written"
     ]
   },
@@ -6196,11 +6439,11 @@
     },
     "converted": {
       "name": "Plasma Sheath",
-      "description": "When the Tokugawa is in the Danger Zone and attacks with a weapon that deals any amount of energy, all bonus damage becomes burn.",
+      "description": "When the Tokugawa is in the Failing (mounted structure at or below half AHP) and attacks with a weapon that deals any amount of energy, all bonus damage becomes burn.",
       "active_effects": [
         {
           "name": "Plasma Sheath",
-          "condition": "You are in the Danger Zone and attack with a weapon that deals any amount of energy.",
+          "condition": "You are in the Failing (mounted structure at or below half AHP) and attack with a weapon that deals any amount of energy.",
           "detail": "All bonus damage becomes burn."
         }
       ],
@@ -6209,7 +6452,7 @@
           "locations": [
             "attack"
           ],
-          "detail": "When the Tokugawa is in the Danger Zone and attacks with a weapon that deals any amount of energy, all bonus damage becomes burn."
+          "detail": "When the Tokugawa is in the Failing (mounted structure at or below half AHP) and attacks with a weapon that deals any amount of energy, all bonus damage becomes burn."
         }
       ]
     },
@@ -6249,13 +6492,13 @@
     },
     "converted": {
       "name": "Primal Fury",
-      "description": "<p>When the Enkidu ends its turn in the DANGER ZONE, it rears up, extends its PLASMA TALONS (see below), and enters a state of primal fury with the following effects:</p> <ul> <li>On hit, characters struck by the Enkidu&rsquo;s PLASMA TALONS immediately become IMMOBILIZED until the end of their next turn.</li> <li>As a special reaction, the Enkidu must use its PLASMA TALONS to attack any character (hostile or allied) that enters, exits or moves more than 1 space within its THREAT. This special reaction can be used once a turn, any number of times a round, and doesn’t count against the maximum number of reactions a turn, so the Enkidu can take other reactions normally.</li> </ul> <p>This state ends at the start of the Enkidu&rsquo;s turn, or if the Enkidu exits the DANGER ZONE.</p>",
+      "description": "<p>When the Enkidu ends its turn in the Failing (mounted structure at or below half AHP), it rears up, extends its PLASMA TALONS (see below), and enters a state of primal fury with the following effects:</p> <ul> <li>On hit, characters struck by the Enkidu&rsquo;s PLASMA TALONS immediately become movement speed 0 until the end of their next turn.</li> <li>As a special reaction, the Enkidu must use its PLASMA TALONS to attack any character (hostile or allied) that enters, exits or moves more than 1 space within its THREAT. This special reaction can be used once a turn, any number of times a round, and doesn’t count against the maximum number of reactions a turn, so the Enkidu can take other reactions normally.</li> </ul> <p>This state ends at the start of the Enkidu&rsquo;s turn, or if the Enkidu exits the Failing (mounted structure at or below half AHP).</p>",
       "synergies": [
         {
           "locations": [
             "heat"
           ],
-          "detail": "When the Enkidu ends its turn in the Danger Zone, it enters the Primal Fury state."
+          "detail": "When the Enkidu ends its turn in the Failing (mounted structure at or below half AHP), it enters the Primal Fury state."
         }
       ]
     },
@@ -6295,13 +6538,13 @@
     },
     "converted": {
       "name": "All Fours",
-      "description": "While it’s in the DANGER ZONE, the Enkidu can’t make ranged or tech attacks but has 6 base SPEED.",
+      "description": "While it’s in the Failing (mounted structure at or below half AHP), the Enkidu can’t make ranged or tech attacks but has 6 base SPEED.",
       "synergies": [
         {
           "locations": [
             "heat"
           ],
-          "detail": "While it’s in the DANGER ZONE, the Enkidu can’t make ranged or tech attacks but has 6 base SPEED."
+          "detail": "While it’s in the Failing (mounted structure at or below half AHP), the Enkidu can’t make ranged or tech attacks but has 6 base SPEED."
         }
       ]
     },
@@ -6512,15 +6755,15 @@
     },
     "converted": {
       "name": "Dismemberment",
-      "description": "When the Vlad inflicts Immobilize on another character, the target also becomes Shredded for the same duration.",
+      "description": "When the Vlad inflicts Immobilize on another character, the target also becomes AC reduced by 2 and no damage resistances for the same duration.",
       "active_effects": [
         {
           "name": "Dismemberment",
           "condition": "You inflict Immobilize on another character",
-          "detail": "The target also becomes Shredded for the same duration.",
+          "detail": "The target also becomes AC reduced by 2 and no damage resistances for the same duration.",
           "add_status": [
             {
-              "id": "shredded"
+              "id": "AC reduced by 2 and no damage resistances"
             }
           ]
         }
@@ -6530,7 +6773,7 @@
           "locations": [
             "attack"
           ],
-          "detail": "When the Vlad inflicts Immobilize on another character, the target also becomes Shredded for the same duration."
+          "detail": "When the Vlad inflicts Immobilize on another character, the target also becomes AC reduced by 2 and no damage resistances for the same duration."
         }
       ]
     },
@@ -6677,7 +6920,7 @@
     },
     "converted": {
       "name": "Rooted",
-      "description": "While this mech is Immobilized, it has resistance to Kinetic damage and cannot be knocked back or knocked prone. It can choose to become immobilized until the end of its next turn as a protocol.",
+      "description": "While this mech is movement speed 0, it has resistance to Kinetic damage and cannot be knocked back or knocked prone. It can choose to become movement speed 0 until the end of its next turn as a protocol.",
       "actions": [
         {
           "name": "Rooted",
@@ -6687,10 +6930,10 @@
             "ap": 0
           },
           "activation": "Protocol",
-          "detail": "Become immobilized until the end of your next turn.",
+          "detail": "Become movement speed 0 until the end of your next turn.",
           "add_status": [
             {
-              "id": "immobilized",
+              "id": "movement speed 0",
               "target": "self",
               "duration": "next_turn_end_self"
             }
@@ -6747,15 +6990,15 @@
     },
     "converted": {
       "name": "Harden",
-      "description": "When the White Witch braces, it gains overshield equal to 4 + GRIT before it takes damage.",
+      "description": "When the White Witch braces, it gains temporary HP equal to 4 + GRIT before it takes damage.",
       "active_effects": [
         {
           "name": "Harden",
-          "detail": "When you Brace, gain overshield equal to 4 + GRIT before you take damage.",
+          "detail": "When you Brace, gain temporary HP equal to 4 + GRIT before you take damage.",
           "condition": "Bracing",
           "add_other": [
             {
-              "type": "overshield",
+              "type": "temporary HP",
               "val": "4 + {grit}",
               "target": "self"
             }
@@ -6767,7 +7010,7 @@
           "locations": [
             "brace"
           ],
-          "detail": "When the White Witch braces, it gains overshield equal to 4 + GRIT before it takes damage."
+          "detail": "When the White Witch braces, it gains temporary HP equal to 4 + GRIT before it takes damage."
         }
       ]
     },

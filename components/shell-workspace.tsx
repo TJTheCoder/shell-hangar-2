@@ -1,16 +1,19 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { BookOpen, Check, ChevronDown, CircleHelp, Crosshair, Gauge, LoaderCircle, Save, Shield, Sparkles, Swords, X } from "lucide-react";
+import { BookOpen, Check, ChevronDown, Crosshair, Gauge, LoaderCircle, Save, Shield, Sparkles, Swords, X } from "lucide-react";
 import { EquipmentManager } from "@/components/equipment-manager";
 import { GossamerVeilManager } from "@/components/gossamer-veil-manager";
 import { ShellStructureManager } from "@/components/shell-structure-manager";
 import { UniversalActionReference } from "@/components/universal-action-reference";
+import { NonweaponManager } from "@/components/nonweapon-manager";
 import { calculateShellStats, GENERATIONS, isGeneration, STRUCTURES, validateShellName, type Generation, type StructureId } from "@/lib/shell";
 import { deriveFaces, deriveShellStructure, type StructureState } from "@/lib/structure";
 
 type Equipped = { id: string; structure: StructureId; shell_weapon_catalog: { fantasy_name: string; weight_class: string; sp_cost: number } };
-type Panel = "armory" | "structure" | "rules" | "actions" | "unavailable" | null;
+type Panel = "armory" | "structure" | "rules" | "actions" | "customize" | null;
+type Customization = { standardSystems: { id: string; structure: StructureId }[]; frameSpecs: string[]; coreSystemId: string | null };
+type NonweaponCatalogRow = { id: string; kind: string; name: string | null; spCost: number; playerDescription?: string; mechanics?: Record<string, unknown> };
 const statsLabels = [
   ["AC", "ac"], ["AHP", "ahp"], ["Attack", "attackBonus"], ["Tech", "techAttackBonus"],
   ["Save", "savingThrow"], ["DC", "saveDc"], ["Speed", "walkingSpeedFeet"], ["Sensors", "sensors"],
@@ -33,16 +36,17 @@ export function ShellWorkspace() {
   const [name, setName] = useState("");
   const [generation, setGeneration] = useState<Generation>("W");
   const [items, setItems] = useState<Equipped[]>([]);
+  const [customization, setCustomization] = useState<Customization>({ standardSystems: [], frameSpecs: [], coreSystemId: null });
+  const [nonweaponNames, setNonweaponNames] = useState<Record<string, NonweaponCatalogRow>>({});
   const [structural, setStructural] = useState<StructureState | null>(null);
   const [selected, setSelected] = useState<StructureId>("hull");
   const [panel, setPanel] = useState<Panel>(null);
   const [lastPanel, setLastPanel] = useState<Exclude<Panel, null>>("rules");
-  const [visited, setVisited] = useState({ armory: false, structure: false, rules: false, actions: false });
+  const [visited, setVisited] = useState({ armory: false, structure: false, rules: false, actions: false, customize: false });
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [saveState, setSaveState] = useState<"saved" | "dirty" | "error">("saved");
   const [error, setError] = useState("");
-  const [query, setQuery] = useState("");
   const [renderMode, setRenderMode] = useState<"construct" | "faces">("construct");
   const closeButtonRef = useRef<HTMLButtonElement>(null);
 
@@ -58,11 +62,14 @@ export function ShellWorkspace() {
 
   useEffect(() => {
     let active = true;
-    Promise.all([fetch("/api/shell", { cache: "no-store" }), fetch("/api/shell/equipment", { cache: "no-store" }), fetch("/api/shell/structure-state", { cache: "no-store" })])
-      .then(async ([a, b, c]) => {
-        const [s, e, integrity] = await Promise.all([a.json(), b.json(), c.json()]);
-        if (!a.ok || !b.ok || !c.ok || !isGeneration(s.generation)) throw new Error(s.error ?? "Could not load the shared Shell.");
-        if (active) { setName(s.name); setGeneration(s.generation); setItems(e); setStructural(integrity); }
+    Promise.all([fetch("/api/shell", { cache: "no-store" }), fetch("/api/shell/equipment", { cache: "no-store" }), fetch("/api/shell/structure-state", { cache: "no-store" }), fetch("/api/shell/customization", { cache: "no-store" }), fetch("/api/catalog?summary=1", { cache: "no-store" })])
+      .then(async ([a, b, c, d, e]) => {
+        const [s, equipment, integrity, selected, catalog] = await Promise.all([a.json(), b.json(), c.json(), d.json(), e.json()]);
+        if (!a.ok || !b.ok || !c.ok || !d.ok || !e.ok || !isGeneration(s.generation)) throw new Error(s.error ?? selected.error ?? catalog.error ?? "Could not load the shared Shell.");
+        if (active) {
+          setName(s.name); setGeneration(s.generation); setItems(equipment); setStructural(integrity); setCustomization(selected);
+          setNonweaponNames(Object.fromEntries([...catalog.standardSystems, ...catalog.frameSpecs, ...catalog.coreSystems].map((item: NonweaponCatalogRow) => [item.id, item])));
+        }
       }).catch((cause: unknown) => { if (active) setError(cause instanceof Error ? cause.message : "Could not load the shared Shell."); })
       .finally(() => { if (active) setLoading(false); });
     return () => { active = false; };
@@ -94,7 +101,7 @@ export function ShellWorkspace() {
   }, [panel]);
 
   const stats = useMemo(() => calculateShellStats(generation), [generation]);
-  const usedSp = items.reduce((sum, item) => sum + item.shell_weapon_catalog.sp_cost, 0);
+  const usedSp = items.reduce((sum, item) => sum + item.shell_weapon_catalog.sp_cost, 0) + customization.standardSystems.reduce((sum, item) => sum + Number(nonweaponNames[item.id]?.spCost ?? 0), 0);
   const selectedStructure = STRUCTURES.find((structure) => structure.id === selected)!;
   const selectedAHP = structural?.structures[selected];
   const selectedItems = items.filter((item) => item.structure === selected);
@@ -111,16 +118,15 @@ export function ShellWorkspace() {
     finally { setSaving(false); }
   };
 
-  const openUnavailable = (category: string) => { setQuery(category); setPanel("unavailable"); };
   const showPanel = (next: Panel) => {
     if (next) {
       setLastPanel(next);
-      if (next !== "unavailable") setVisited((old) => ({ ...old, [next]: true }));
+      setVisited((old) => ({ ...old, [next]: true }));
     }
     setPanel(next);
   };
   const visiblePanel = panel ?? lastPanel;
-  const modalTitle = visiblePanel === "armory" ? "Weapon Armory" : visiblePanel === "structure" ? "Structure and field state" : visiblePanel === "rules" ? "Rules reference" : visiblePanel === "actions" ? "Universal actions" : query;
+  const modalTitle = visiblePanel === "armory" ? "Weapon Armory" : visiblePanel === "structure" ? "Structure and field state" : visiblePanel === "rules" ? "Rules reference" : visiblePanel === "actions" ? "Universal actions" : "Systems and Frame Specs";
 
   return <div className="foundry-app">
     <a className="skip-link" href="#main-content">Skip to Shell</a>
@@ -171,23 +177,27 @@ export function ShellWorkspace() {
           <section className="loadout-section"><div className="loadout-section-head"><h3>Weapons</h3><button type="button" onClick={() => showPanel("armory")}>Armory <span>＋</span></button></div>
             {items.length ? <ul className="installed-list">{items.map((item) => <li key={item.id} className={selected === item.structure ? "current" : ""}><button type="button" onClick={() => setSelected(item.structure)}><span className="equipment-glyph">⌁</span><span className="installed-name">{item.shell_weapon_catalog.fantasy_name}<small>{STRUCTURES.find((s) => s.id === item.structure)?.name} · {item.shell_weapon_catalog.weight_class}</small></span><b>{item.shell_weapon_catalog.sp_cost} SP</b></button></li>)}</ul> : <p className="quiet-empty">No weapons installed</p>}
           </section>
-          <section className="loadout-section unavailable-section"><div className="loadout-section-head"><h3>Systems</h3><button type="button" onClick={() => openUnavailable("Systems")}>Unavailable</button></div></section>
-          <section className="loadout-section unavailable-section"><div className="loadout-section-head"><h3>Frame Specs <small>0/4</small></h3><button type="button" onClick={() => openUnavailable("Frame Specs")}>Unavailable</button></div></section>
-          <section className="core-module"><div className="core-orbit" aria-hidden="true"><Sparkles size={19}/></div><div className="core-copy"><span>Core System</span><strong>Unassigned</strong><small>Unavailable</small></div><button type="button" aria-label="Inspect Core System catalog" onClick={() => openUnavailable("Core System")}>＋</button></section>
+          <section className="loadout-section"><div className="loadout-section-head"><h3>Systems <small>{customization.standardSystems.length} mounted</small></h3><button type="button" onClick={() => showPanel("customize")}>Configure</button></div>{customization.standardSystems.length ? <ul className="installed-list">{customization.standardSystems.map((item, index) => {
+            const host = structural?.structures[item.structure];
+            const status = !host ? "Checking structure" : host.ahp <= 0 ? "Offline · structure destroyed" : "Operational";
+            return <li key={`${item.id}:${item.structure}:${index}`}><button type="button" onClick={() => setSelected(item.structure)}><span className="equipment-glyph">⌘</span><span className="installed-name">{nonweaponNames[item.id]?.name ?? item.id}<small>{STRUCTURES.find((part) => part.id === item.structure)?.name} · {status}{nonweaponNames[item.id]?.playerDescription ? ` · ${nonweaponNames[item.id].playerDescription}` : ""}</small></span><b>{nonweaponNames[item.id]?.spCost ?? 0} SP</b></button></li>;
+          })}</ul> : <p className="quiet-empty">No systems installed</p>}</section>
+          <section className="loadout-section"><div className="loadout-section-head"><h3>Frame Specs <small>{customization.frameSpecs.length}/4</small></h3><button type="button" onClick={() => showPanel("customize")}>Select</button></div>{customization.frameSpecs.map((id) => <p className="quiet-empty" key={id}><b>{nonweaponNames[id]?.name ?? id}</b>{nonweaponNames[id]?.playerDescription ? ` — ${nonweaponNames[id].playerDescription}` : ""}</p>)}</section>
+          <section className="core-module"><div className="core-orbit" aria-hidden="true"><Sparkles size={19}/></div><div className="core-copy"><span>Core System</span><strong>{customization.coreSystemId ? nonweaponNames[customization.coreSystemId]?.name ?? customization.coreSystemId : "Unassigned"}</strong><small>{customization.coreSystemId ? nonweaponNames[customization.coreSystemId]?.playerDescription ?? "Selected" : "None selected"}</small></div><button type="button" aria-label="Select Core System" onClick={() => showPanel("customize")}>＋</button></section>
           <div className="loadout-footnote">Equipment on a destroyed structure remains installed and returns when the structure is repaired.</div>
         </aside>
       </div>}
     </main>
 
-    {(Object.values(visited).some(Boolean) || panel === "unavailable") && <div className={`foundry-overlay ${panel ? "" : "is-hidden"}`} aria-hidden={!panel} onMouseDown={(event) => { if (event.target === event.currentTarget) setPanel(null); }}>
-      <section className={`foundry-dialog ${visiblePanel === "armory" ? "armory-dialog" : visiblePanel === "rules" || visiblePanel === "actions" ? "reference-dialog" : ""}`} role="dialog" aria-modal="true" aria-label={modalTitle}>
+    {Object.values(visited).some(Boolean) && <div className={`foundry-overlay ${panel ? "" : "is-hidden"}`} aria-hidden={!panel} onMouseDown={(event) => { if (event.target === event.currentTarget) setPanel(null); }}>
+      <section className={`foundry-dialog ${visiblePanel === "armory" || visiblePanel === "customize" ? "armory-dialog" : visiblePanel === "rules" || visiblePanel === "actions" ? "reference-dialog" : ""}`} role="dialog" aria-modal="true" aria-label={modalTitle}>
         <header className="dialog-header"><div><span className="instrument-kicker">{visiblePanel === "armory" ? "SHELL HANGAR / ARMORY" : visiblePanel === "structure" ? "SHELL HANGAR / FIELD STATE" : "SHELL HANGAR / REFERENCE"}</span><h2>{modalTitle}</h2></div><button ref={closeButtonRef} type="button" className="icon-close" onClick={() => setPanel(null)} aria-label="Close"><X size={18}/></button></header>
         <div className="dialog-content">
           {visited.armory && <div className={`panel-view ${panel !== "armory" ? "inactive" : ""}`} aria-hidden={panel !== "armory"}><EquipmentManager generation={generation}/></div>}
           {visited.structure && <div className={`panel-view ${panel !== "structure" ? "inactive" : ""}`} aria-hidden={panel !== "structure"}><ShellStructureManager generation={generation}/><div className="context-gameplay"><GossamerVeilManager generation={generation}/><UniversalActionReference/></div></div>}
           {visited.rules && <div className={`panel-view ${panel !== "rules" ? "inactive" : ""}`} aria-hidden={panel !== "rules"}><RulesReference onActions={() => showPanel("actions")}/></div>}
           {visited.actions && <div className={`panel-view ${panel !== "actions" ? "inactive" : ""}`} aria-hidden={panel !== "actions"}><UniversalActionReference/></div>}
-          {panel === "unavailable" && <div className="unavailable-dialog"><CircleHelp size={27}/><p>{query} catalog is not available in this release.</p><small>This equipment category is still being prepared. No unreviewed entries are offered for installation.</small><button type="button" onClick={() => setPanel(null)}>Return to Shell</button></div>}
+          {visited.customize && <div className={`panel-view ${panel !== "customize" ? "inactive" : ""}`} aria-hidden={panel !== "customize"}><NonweaponManager onSaved={(next) => setCustomization(next)}/></div>}
         </div>
       </section>
     </div>}

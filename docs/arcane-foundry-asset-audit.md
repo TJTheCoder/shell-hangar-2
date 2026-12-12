@@ -1,15 +1,25 @@
 # Project Lailah asset audit
 
-## Finding
+## Verified identification and source data
 
-The level 30 Lailah ST entry is identifiable in local extracted table metadata from the separate read-only XCX workspace at `/home/tanuj/xcx-mods`. `work/betrayal/prototype/text/CHR_DlList_ms.json` maps string row 124 to **AS0430 Lailah ST**. `work/betrayal/prototype/common/CHR_DlList.json` row 120 points to level 30, resource `dl039100`, animation `dl039100`, parts `parts_dl039100`, CEA `dl039100`, and mesh effects `mesh_dl039100`.
+The local XCX table metadata maps resource `dl039100` to **AS0430 Lailah ST, level 30**. The user's XCI is present at `/mnt/c/Recomp/Data/Games/Xenoblade Chronicles X Definitive Edition [0100453019AA8000][US][Base+Up v1.0.1].xci`. This run used the matching Recomp merged RomFS 2.0.0 `.arh`/`.ard` archive pair rather than extracting the XCI.
 
-Those table records establish the model resource identifier, but the associated model data is not present in the checked local files. In particular, there is no `dl039100.wimdo`, matching rig/skeleton, `parts_dl039100.ces`, or `mesh_dl039100.ces` under the local extracted XCX workspace, and no GLB/glTF export exists there. The few extracted character models are unrelated resources, including `dl719100.wimdo` and `dl080110.wimdo`.
+The user explicitly authorized AI-assisted XbxDeTool use. The current XbxDeTool working tree at `/home/tanuj/xcx-mods/work/XbxDeTool` was inspected; extraction and all experiments were confined to `/tmp`. XbxDeTool's selective `extract-file` command successfully extracted `dl039100.wimdo`, `mesh_dl039100.ces`, `parts_dl039100.ces`, companion CEA/WIMTP/WISMT/WIEFP files, `dl039100_rig.skl`, `hkc/dl/dl039100.sar`, and 56 referenced shared textures. Neither the XCI nor Recomp files were modified, and no game assets were copied into this public repository.
 
-The XCX workspace also contains `work/betrayal/xc3_lib/xc3_gltf`, whose README explicitly lists XCX and XCX Definitive Edition support and exports `.wimdo` assets to glTF or GLB, including mesh attributes, skeletons, skin weights, materials, and textures. This is a viable conversion path in principle. There is no prebuilt `xc3_gltf` binary in the workspace; an offline build attempt failed because the Rust `arbitrary` dependency is not cached. The read-only extraction pipeline at `work/simulated-online-recomp/tools/extract_xcx.py` expects base/update inputs and local keys, while `work/XbxDeTool` extracts `.arh`/`.ard` members and XBC1 wrappers. The Lailah `.wimdo` and its referenced parts/mesh resources are still absent from the checked extracted files, so the converter cannot yet be run on that model. Its geometry, hierarchy, materials, skeleton, texture set, and standing pose could not be verified. The model could be web-rendered if its game asset is extracted for private use, but the public deployment still needs an authorized distributable asset.
+Example extraction command:
 
-## Production decision
+```sh
+dotnet XbxDeTool.dll extract-file -i /tmp/lailah-work/sts.arh -f /chr/dl/dl039100.wimdo -o /tmp/lailah-work/assets
+```
 
-The actual game archive is available on the local mounted drive, but this public Vercel application must not redistribute proprietary game assets without confirmed permission. No game archive was copied or modified, and no proprietary asset was added to Shell Hangar. The production workspace uses an original, lightweight interactive SVG schematic instead. Its logical structure groups map to the approved Shell structures, while the separate Faces view uses the approved six-face mapping and reads the same live structural state.
+## Conversion result and current blocker
 
-The schematic is a 2D accessible fallback, not an extracted Lailah model or a 3D renderer. It has no camera presets, mesh hit testing, orbit controls, or actual model geometry. If a privately supplied, authorized glTF is made available later, it can be investigated separately without committing it to the public deployment.
+`xc3_gltf` reads the extracted model but fails on `/chr/cmntex/50/503bb95e_h.wismt`: the archive entry reports 3,856 bytes on disk and zero expanded bytes, and the extracted file is zero-filled. The converter expected at least 524,288 bytes. No valid alternate copy was found in the searched local Recomp data.
+
+For a geometry-only diagnostic, a temporary copy of a same-sized sibling texture was substituted in `/tmp` only. `xc3_gltf` then emitted a 13,174,632-byte GLB with 51 geometry objects and 159 scene nodes (bounds approximately 6.77 × 8.53 × 7.13). A local preview is `/tmp/lailah-work/Lailah_30_geometry_preview.png`. This verifies that XbxDeTool extraction and GLB geometry export work, but the substitute texture and fallback materials prevent identity and appearance confirmation. The preview does not establish that the full Lailah model is visually correct.
+
+The next asset step is to obtain the intact matching `503bb95e_h.wismt` from a properly authorized game-data extraction, then rerun `xc3_gltf` and visually confirm the full model. The supplied XCI has not yet been extracted or compared. The test GLB and screenshot remain private under `/tmp`; neither is in the public deployment.
+
+## Application status
+
+The production site still uses its original accessible 2D SVG Construct schematic and rules-accurate Faces view. No 3D viewer, mesh-to-structure mapping, camera controls, or 3D damage-state interaction has been implemented. No model screenshots exist for isometric/front/rear/selected structures or mobile views. The 2D SVG remains the product fallback while a verified, distributable model is unavailable.

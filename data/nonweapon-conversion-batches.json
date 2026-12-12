@@ -1,0 +1,56 @@
+{
+  "frame_specs_001": {
+    "category": "frame-spec",
+    "status": "complete",
+    "sourceIds": [
+      "mf_amber_phantom::trait:1",
+      "mf_amber_phantom::trait:2",
+      "mf_barbarossa::trait:1",
+      "mf_barbarossa::trait:2",
+      "mf_barbarossa::trait:3",
+      "mf_barbarossa::trait:4",
+      "mf_drake::trait:1",
+      "mf_drake::trait:2",
+      "mf_drake::trait:3",
+      "mf_drake::trait:4",
+      "mf_deaths_head::trait:2",
+      "mf_mourning_cloak::trait:2",
+      "mf_dusk_wing::trait:3",
+      "mf_atlas::trait:4",
+      "mf_caliban::trait:4"
+    ],
+    "reviewNotes": [
+      "Converted Lancer advantage/disadvantage into D&D advantage/disadvantage on the matching checks and saves.",
+      "Mapped Explosive-family resistance to Fire, Cold, Lightning, Thunder, and Acid without advancing a wheel.",
+      "Mapped allied hard cover to three-quarters cover (+5 AC and Dexterity saves)."
+    ]
+  },
+  "batch_002": {
+    "category": "mixed",
+    "status": "complete",
+    "completedAt": "2026-12-11",
+    "sourceIds": [
+      "ms_active_camouflage",
+      "ms_eva_module",
+      "ms_bulwark_mods",
+      "ms_armor_lock_plating",
+      "ms_expanded_compartment",
+      "mf_atlas::trait:2",
+      "mf_black_witch_alt_orchidea::trait:1",
+      "mf_black_witch_alt_orchidea::trait:2",
+      "mf_black_witch_alt_orchidea::trait:3",
+      "mf_blackbeard::trait:3",
+      "mf_dusk_wing::trait:1",
+      "mf_dusk_wing::trait:2",
+      "mf_genghis_alt_worldkiller_genghis_mk_i::trait:3",
+      "mf_goblin::trait:1",
+      "mf_goblin::trait:3",
+      "mf_gorgon::trait:3"
+    ],
+    "reviewNotes": [
+      "Converted Active Camouflage, EVA Module, Bulwark Mods, Armor-Lock Plating, and Expanded Compartment from their complete source effects; preserved SP and Unique restrictions.",
+      "Converted source distance units at 10 feet per space and applied the approved First Action, condition, cover, ability-association, and Instability rules.",
+      "Force self-damage for Instability does not advance a damage wheel."
+    ]
+  }
+}
