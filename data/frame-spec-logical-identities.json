@@ -1,0 +1,54 @@
+{
+  "groups": {
+    "mf_unshielded_heart": [
+      "mf_atlas::trait:4",
+      "mf_blackbeard::trait:3",
+      "mf_kobold::trait:3"
+    ],
+    "mf_unyielding_mass": [
+      "mf_barbarossa::trait:1",
+      "mf_drake::trait:1"
+    ],
+    "mf_blastward_mantle": [
+      "mf_barbarossa::trait:2",
+      "mf_micro_monarch::trait:3"
+    ],
+    "mf_stonebound_step": [
+      "mf_barbarossa::trait:4",
+      "mf_drake::trait:3"
+    ],
+    "mf_bastion_presence": [
+      "mf_barbarossa::trait:3",
+      "mf_black_witch_alt_orchidea::trait:2",
+      "mf_drake::trait:4",
+      "mf_gorgon::trait:3",
+      "mf_sagarmatha::trait:1",
+      "mf_saladin::trait:2",
+      "mf_tortuga::trait:2",
+      "mf_white_witch::trait:4"
+    ],
+    "mf_frayed_reason": [
+      "mf_caliban::trait:4",
+      "mf_genghis_alt_worldkiller_genghis_mk_i::trait:3",
+      "mf_zheng::trait:2"
+    ],
+    "mf_replaceable_parts": [
+      "mf_chomolungma::trait:3",
+      "mf_sagarmatha::trait:3",
+      "mf_standard_pattern_i_everest::trait:2"
+    ],
+    "mf_cracked_foundation": [
+      "mf_dusk_wing::trait:3",
+      "mf_goblin::trait:3"
+    ],
+    "mf_insulated": [
+      "mf_genghis::trait:1",
+      "mf_genghis_alt_worldkiller_genghis_mk_i::trait:1",
+      "mf_lancaster::trait:1"
+    ],
+    "mf_slag_carapace": [
+      "mf_lycan::trait:1",
+      "mf_manticore::trait:1"
+    ]
+  }
+}

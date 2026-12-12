@@ -3,6 +3,7 @@
     "id": "ms___scorpion_v70.1",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms___scorpion_v70.1",
     "originalName": "//SCORPION V70.1",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -139,6 +140,7 @@
     "id": "ms_accelerate",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_accelerate",
     "originalName": "Accelerate",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -222,6 +224,7 @@
     "id": "ms_aceso_stabilizer",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_aceso_stabilizer",
     "originalName": "Aceso Stabilizer",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -357,6 +360,7 @@
     "id": "ms_active_camouflage",
     "kind": "standard-system",
     "name": "Gloam Mantle",
+    "logicalId": "ms_active_camouflage",
     "originalName": "Active Camouflage",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -485,6 +489,7 @@
     "id": "ms_adjutant_class_compcon",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_adjutant_class_compcon",
     "originalName": "ADJUTANT-Class Comp/Con",
     "source": {
       "repository": "massif-press/osr-data",
@@ -590,6 +595,7 @@
     "id": "ms_aegis_shield_generator",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_aegis_shield_generator",
     "originalName": "Aegis Shield Generator",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -724,6 +730,7 @@
     "id": "ms_aggressive_system_sync",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_aggressive_system_sync",
     "originalName": "Aggressive System Sync",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -872,6 +879,7 @@
     "id": "ms_agni_class_nhp",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_agni_class_nhp",
     "originalName": "AGNI-Class NHP",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1015,6 +1023,7 @@
     "id": "ms_argonaut_shield",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_argonaut_shield",
     "originalName": "Argonaut Shield",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1122,6 +1131,7 @@
     "id": "ms_armament_redundancy",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_armament_redundancy",
     "originalName": "Armament Redundancy",
     "source": {
       "repository": "massif-press/dustgrave-data",
@@ -1205,6 +1215,7 @@
     "id": "ms_armor_lock_plating",
     "kind": "standard-system",
     "name": "Ironbound Aegis",
+    "logicalId": "ms_armor_lock_plating",
     "originalName": "Armor-Lock Plating",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1336,6 +1347,7 @@
     "id": "ms_assassin_drone",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_assassin_drone",
     "originalName": "Assassin Drone",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1474,6 +1486,7 @@
     "id": "ms_asura_class_nhp",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_asura_class_nhp",
     "originalName": "ASURA-Class NHP",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1588,6 +1601,7 @@
     "id": "ms_athena_class_nhp",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_athena_class_nhp",
     "originalName": "ATHENA-Class NHP",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1693,6 +1707,7 @@
     "id": "ms_auto_cooler",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_auto_cooler",
     "originalName": "Auto-Cooler",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1774,6 +1789,7 @@
     "id": "ms_autoloader_drone",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_autoloader_drone",
     "originalName": "Autoloader Drone",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1874,6 +1890,7 @@
     "id": "ms_ayah_of_the_syzygy",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_ayah_of_the_syzygy",
     "originalName": "Āyah of the Syzygy",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -1993,6 +2010,7 @@
     "id": "ms_bb_breach_blast_charges",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_bb_breach_blast_charges",
     "originalName": "BB Breach/Blast Charges",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2202,6 +2220,7 @@
     "id": "ms_beckoner",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_beckoner",
     "originalName": "Beckoner",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2338,6 +2357,7 @@
     "id": "ms_black_ice_module",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_black_ice_module",
     "originalName": "Black ICE Module",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2423,6 +2443,7 @@
     "id": "ms_blink_charges",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_blink_charges",
     "originalName": "Blink Charges",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -2538,6 +2559,7 @@
     "id": "ms_blinkshield",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_blinkshield",
     "originalName": "Blinkshield",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2651,6 +2673,7 @@
     "id": "ms_blinkspace_tunneler",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_blinkspace_tunneler",
     "originalName": "Blinkspace Tunneler",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -2738,6 +2761,7 @@
     "id": "ms_bulwark_mods",
     "kind": "standard-system",
     "name": "Surefoot Mantle",
+    "logicalId": "ms_bulwark_mods",
     "originalName": "Bulwark Mods",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2822,6 +2846,7 @@
     "id": "ms_cable_winch_system",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_cable_winch_system",
     "originalName": "Cable Winch System",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2894,6 +2919,7 @@
     "id": "ms_caltrop_launcher",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_caltrop_launcher",
     "originalName": "Caltrop Launcher",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3026,6 +3052,7 @@
     "id": "ms_camuss_razor",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_camuss_razor",
     "originalName": "Camus’s Razor",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -3162,6 +3189,7 @@
     "id": "ms_charged_stake",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_charged_stake",
     "originalName": "Charged Stake",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3282,6 +3310,7 @@
     "id": "ms_clamp_bombs",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_clamp_bombs",
     "originalName": "Clamp Bombs",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3388,6 +3417,7 @@
     "id": "ms_cockpit_integrated_stim_pump",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_cockpit_integrated_stim_pump",
     "originalName": "Cockpit-Integrated Stim Pump",
     "source": {
       "repository": "massif-press/dustgrave-data",
@@ -3533,6 +3563,7 @@
     "id": "ms_comp_con_class_assistant_unit",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_comp_con_class_assistant_unit",
     "originalName": "COMP/CON-Class Assistant Unit",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3641,6 +3672,7 @@
     "id": "ms_core_siphon",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_core_siphon",
     "originalName": "Core Siphon",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3734,6 +3766,7 @@
     "id": "ms_custom_paint_job",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_custom_paint_job",
     "originalName": "Custom Paint Job",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3813,6 +3846,7 @@
     "id": "ms_deep_well_heat_sink",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_deep_well_heat_sink",
     "originalName": "Deep Well Heat Sink",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3893,6 +3927,7 @@
     "id": "ms_didymos_class_nhp",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_didymos_class_nhp",
     "originalName": "DIDYMOS-Class NHP",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -3996,6 +4031,7 @@
     "id": "ms_distort",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_distort",
     "originalName": "Realspace Breach",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -4079,6 +4115,7 @@
     "id": "ms_dominions_breadth",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_dominions_breadth",
     "originalName": "Dominion's Breadth",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -4246,6 +4283,7 @@
     "id": "ms_emergency_repair_module",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_emergency_repair_module",
     "originalName": "Emergency Repair Module",
     "source": {
       "repository": "massif-press/ows-data",
@@ -4343,6 +4381,7 @@
     "id": "ms_emp_pulse",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_emp_pulse",
     "originalName": "EMP Pulse",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4449,6 +4488,7 @@
     "id": "ms_enclave_pattern_support_shield",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_enclave_pattern_support_shield",
     "originalName": "ENCLAVE-Pattern Support Shield",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4615,6 +4655,7 @@
     "id": "ms_eva_module",
     "kind": "standard-system",
     "name": "Aetheric Traverse",
+    "logicalId": "ms_eva_module",
     "originalName": "EVA Module",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4704,6 +4745,7 @@
     "id": "ms_exo_carapace_cladding",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_exo_carapace_cladding",
     "originalName": "Carapace Cladding",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -4802,6 +4844,7 @@
     "id": "ms_exo_cynosure",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_exo_cynosure",
     "originalName": "Cynosure",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -4904,6 +4947,7 @@
     "id": "ms_exo_emi_theater",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_exo_emi_theater",
     "originalName": "Emi Theater",
     "source": {
       "repository": "massif-press/ssmr-data",
@@ -4996,6 +5040,7 @@
     "id": "ms_exo_fragment_beggar_one",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_exo_fragment_beggar_one",
     "originalName": "Fragment of Beggar One",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -5101,6 +5146,7 @@
     "id": "ms_exo_kinesthetic_suit_upgrade",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_exo_kinesthetic_suit_upgrade",
     "originalName": "Kinesthetic Suit Upgrade",
     "source": {
       "repository": "massif-press/ssmr-data",
@@ -5194,6 +5240,7 @@
     "id": "ms_exo_markeys_fusebox",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_exo_markeys_fusebox",
     "originalName": "Markey’s Fusebox",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -5329,6 +5376,7 @@
     "id": "ms_exo_mist_feathers",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_exo_mist_feathers",
     "originalName": "Mist Feathers",
     "source": {
       "repository": "massif-press/ssmr-data",
@@ -5400,6 +5448,7 @@
     "id": "ms_exo_opportunity",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_exo_opportunity",
     "originalName": "Opportunity",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -5494,6 +5543,7 @@
     "id": "ms_exo_snapdragon_launcher",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_exo_snapdragon_launcher",
     "originalName": "Snapdragon Anti-Chassis Guided Missile Launcher",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -5574,6 +5624,7 @@
     "id": "ms_exo_upgraded_network_array",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_exo_upgraded_network_array",
     "originalName": "Upgraded Network Array",
     "source": {
       "repository": "massif-press/ssmr-data",
@@ -5644,6 +5695,7 @@
     "id": "ms_expanded_compartment",
     "kind": "standard-system",
     "name": "Hermit's Reliquary",
+    "logicalId": "ms_expanded_compartment",
     "originalName": "Expanded Compartment",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -5770,6 +5822,7 @@
     "id": "ms_explosive_vents",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_explosive_vents",
     "originalName": "Explosive Vents",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -5949,6 +6002,7 @@
     "id": "ms_external_ammo_feed",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_external_ammo_feed",
     "originalName": "External Ammo Feed",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -6043,6 +6097,7 @@
     "id": "ms_external_batteries",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_external_batteries",
     "originalName": "External Batteries",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -6172,6 +6227,7 @@
     "id": "ms_eye_of_horus",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_eye_of_horus",
     "originalName": "Eye of HORUS",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -6267,6 +6323,7 @@
     "id": "ms_fade_cloak",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_fade_cloak",
     "originalName": "FADE Cloak",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -6360,6 +6417,7 @@
     "id": "ms_ferrospike_barrier",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_ferrospike_barrier",
     "originalName": "Ferrospike Barrier",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -6478,6 +6536,7 @@
     "id": "ms_ferrous_lash",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_ferrous_lash",
     "originalName": "Ferrous Lash",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -6575,6 +6634,7 @@
     "id": "ms_field_approved_brass_ignorant_modifications",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_field_approved_brass_ignorant_modifications",
     "originalName": "Field-Approved, Brass Ignorant Modifications",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -6661,6 +6721,7 @@
     "id": "ms_flak_launcher",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_flak_launcher",
     "originalName": "Flak Launcher",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -6747,6 +6808,7 @@
     "id": "ms_flash_anchor",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_flash_anchor",
     "originalName": "Flash Anchor",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -6852,6 +6914,7 @@
     "id": "ms_flash_charges",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_flash_charges",
     "originalName": "Flash Charges",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -7028,6 +7091,7 @@
     "id": "ms_flicker_field_projector",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_flicker_field_projector",
     "originalName": "Flicker Field Projector",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -7122,6 +7186,7 @@
     "id": "ms_forge_2_subaltern_squad",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_forge_2_subaltern_squad",
     "originalName": "FORGE-2 Subaltern Squad",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -7308,6 +7373,7 @@
     "id": "ms_forge_clamps",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_forge_clamps",
     "originalName": "Forge Clamps",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -7381,6 +7447,7 @@
     "id": "ms_grounding_charges",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_grounding_charges",
     "originalName": "Grounding Charges",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -7569,6 +7636,7 @@
     "id": "ms_h0r_os_system_upgrade_i",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_h0r_os_system_upgrade_i",
     "originalName": "H0R_OS System Upgrade I",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -7717,6 +7785,7 @@
     "id": "ms_h0r_os_system_upgrade_ii",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_h0r_os_system_upgrade_ii",
     "originalName": "H0R_OS System Upgrade II",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -7843,6 +7912,7 @@
     "id": "ms_h0r_os_system_upgrade_iii",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_h0r_os_system_upgrade_iii",
     "originalName": "H0R_OS System Upgrade III",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -8011,6 +8081,7 @@
     "id": "ms_hardlight_defense_system",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_hardlight_defense_system",
     "originalName": "Hardlight Defense System",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -8221,6 +8292,7 @@
     "id": "ms_hardpoint_reinforcement",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_hardpoint_reinforcement",
     "originalName": "Hardpoint Reinforcement",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -8288,6 +8360,7 @@
     "id": "ms_havok_charges",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_havok_charges",
     "originalName": "HAVOK Charges",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -8537,6 +8610,7 @@
     "id": "ms_high_stress_mag_clamps",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_high_stress_mag_clamps",
     "originalName": "High-Stress Mag Clamps",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -8614,6 +8688,7 @@
     "id": "ms_hive_drone",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_hive_drone",
     "originalName": "Hive Drone",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -8732,6 +8807,7 @@
     "id": "ms_hunter_lock",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_hunter_lock",
     "originalName": "Hunter Lock",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -8840,6 +8916,7 @@
     "id": "ms_hunter_logic_suite",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_hunter_logic_suite",
     "originalName": "Hunter Logic Suite",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -8975,6 +9052,7 @@
     "id": "ms_hyperdense_armor",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_hyperdense_armor",
     "originalName": "HyperDense Armor",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -9127,6 +9205,7 @@
     "id": "ms_iceout_drone",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_iceout_drone",
     "originalName": "ICEOUT Drone",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -9253,6 +9332,7 @@
     "id": "ms_iconoclast",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_iconoclast",
     "originalName": "Unstable NHP",
     "source": {
       "repository": "massif-press/dustgrave-data",
@@ -9428,6 +9508,7 @@
     "id": "ms_immolate",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_immolate",
     "originalName": "IMMOLATE",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -9518,6 +9599,7 @@
     "id": "ms_interdiction_field",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_interdiction_field",
     "originalName": "Interdiction Field",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -9613,6 +9695,7 @@
     "id": "ms_jäger_kunst_i",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_jäger_kunst_i",
     "originalName": "Jäger Kunst I",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -9706,6 +9789,7 @@
     "id": "ms_jäger_kunst_ii",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_jäger_kunst_ii",
     "originalName": "Jäger Kunst II",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -9803,6 +9887,7 @@
     "id": "ms_javelin_rockets",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_javelin_rockets",
     "originalName": "Javelin Rockets",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -9953,6 +10038,7 @@
     "id": "ms_kinetic_compensator",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_kinetic_compensator",
     "originalName": "Kinetic Compensator",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -10060,6 +10146,7 @@
     "id": "ms_law_of_blades",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_law_of_blades",
     "originalName": "Law of Blades",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -10164,6 +10251,7 @@
     "id": "ms_lb_oc_cloaking_field",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_lb_oc_cloaking_field",
     "originalName": "LB/OC Cloaking Field",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -10311,6 +10399,7 @@
     "id": "ms_lightning_generator",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_lightning_generator",
     "originalName": "Lightning Generator",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -10492,6 +10581,7 @@
     "id": "ms_lotus_projector",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_lotus_projector",
     "originalName": "Lotus Projector",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -10586,6 +10676,7 @@
     "id": "ms_lucifer_class_nhp",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_lucifer_class_nhp",
     "originalName": "LUCIFER-Class NHP",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -10716,6 +10807,7 @@
     "id": "ms_magnetic_shield",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_magnetic_shield",
     "originalName": "Magnetic Shield",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -10804,6 +10896,7 @@
     "id": "ms_manipulators",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_manipulators",
     "originalName": "Manipulators",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -10879,6 +10972,7 @@
     "id": "ms_markerlight",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_markerlight",
     "originalName": "Markerlight",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -11006,6 +11100,7 @@
     "id": "ms_mesmer_charges",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_mesmer_charges",
     "originalName": "Mesmer Charges",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -11201,6 +11296,7 @@
     "id": "ms_mesmertrance_dampener",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_mesmertrance_dampener",
     "originalName": "MesmerTrance Dampener",
     "source": {
       "repository": "massif-press/dustgrave-data",
@@ -11305,6 +11401,7 @@
     "id": "ms_metafold_carver",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_metafold_carver",
     "originalName": "Metafold Carver",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -11394,6 +11491,7 @@
     "id": "ms_metahook",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_metahook",
     "originalName": "Metahook",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -11491,6 +11589,7 @@
     "id": "ms_mimic_mesh",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_mimic_mesh",
     "originalName": "Mimic Mesh",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -11603,6 +11702,7 @@
     "id": "ms_miniaturized_linac_coherent_beam_cannon",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_miniaturized_linac_coherent_beam_cannon",
     "originalName": "Miniaturized LinAc Coherent Beam Cannon",
     "source": {
       "repository": "massif-press/osr-data",
@@ -11751,6 +11851,7 @@
     "id": "ms_monitor_module",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_monitor_module",
     "originalName": "Monitor Module",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -11866,6 +11967,7 @@
     "id": "ms_mule_harness",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_mule_harness",
     "originalName": "MULE Harness",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -11932,6 +12034,7 @@
     "id": "ms_multi_gear_maneuver_system",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_multi_gear_maneuver_system",
     "originalName": "Multi-Gear Maneuver System",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -12017,6 +12120,7 @@
     "id": "ms_neurospike",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_neurospike",
     "originalName": "Neurospike",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -12143,6 +12247,7 @@
     "id": "ms_noah_class_nhp",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_noah_class_nhp",
     "originalName": "NOAH-Class NHP",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -12262,6 +12367,7 @@
     "id": "ms_oasis_wall",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_oasis_wall",
     "originalName": "OASIS Wall",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -12373,6 +12479,7 @@
     "id": "ms_omnibus_plate",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_omnibus_plate",
     "originalName": "Omnibus Plate",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -12483,6 +12590,7 @@
     "id": "ms_osiris_class_nhp",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_osiris_class_nhp",
     "originalName": "OSIRIS-Class NHP",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -12631,6 +12739,7 @@
     "id": "ms_pattern_a_jericho_deployable_cover",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_pattern_a_jericho_deployable_cover",
     "originalName": "Pattern-A Jericho Deployable Cover",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -12721,6 +12830,7 @@
     "id": "ms_pattern_a_smoke_charges",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_pattern_a_smoke_charges",
     "originalName": "Pattern-A Smoke Charges",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -12900,6 +13010,7 @@
     "id": "ms_pattern_b_hex_charges",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_pattern_b_hex_charges",
     "originalName": "Pattern-B HEX Charges",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -13163,6 +13274,7 @@
     "id": "ms_pattern_c_advanced_charges",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_pattern_c_advanced_charges",
     "originalName": "Pattern-C Advanced Charges",
     "source": {
       "repository": "massif-press/osr-data",
@@ -13482,6 +13594,7 @@
     "id": "ms_pebcac",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_pebcac",
     "originalName": "PEBCAC",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -13569,6 +13682,7 @@
     "id": "ms_perimeter_command_plate",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_perimeter_command_plate",
     "originalName": "Perimeter Command Plate",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -13707,6 +13821,7 @@
     "id": "ms_personalizations",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_personalizations",
     "originalName": "Personalizations",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -13792,6 +13907,7 @@
     "id": "ms_pinning_spire",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_pinning_spire",
     "originalName": "Pinning Spire",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -13909,6 +14025,7 @@
     "id": "ms_plasma_gauntlet",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_plasma_gauntlet",
     "originalName": "Plasma Gauntlet",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -14070,6 +14187,7 @@
     "id": "ms_portable_bunker",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_portable_bunker",
     "originalName": "Portable Bunker",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -14176,6 +14294,7 @@
     "id": "ms_puppetmaster",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_puppetmaster",
     "originalName": "PUPPETMASTER",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -14310,6 +14429,7 @@
     "id": "ms_purifying_code",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_purifying_code",
     "originalName": "Purifying Code",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -14399,6 +14519,7 @@
     "id": "ms_quickfoam_charges",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_quickfoam_charges",
     "originalName": "Quickfoam Charges",
     "source": {
       "repository": "massif-press/ows-data",
@@ -14588,6 +14709,7 @@
     "id": "ms_ramjet",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_ramjet",
     "originalName": "Ramjet",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -14680,6 +14802,7 @@
     "id": "ms_rapid_burst_jump_jet_system",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_rapid_burst_jump_jet_system",
     "originalName": "Rapid Burst Jump Jet System",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -14758,6 +14881,7 @@
     "id": "ms_rapid_maneuver_jets",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_rapid_maneuver_jets",
     "originalName": "Rapid Maneuver Jets",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -14859,6 +14983,7 @@
     "id": "ms_reactive_weave",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_reactive_weave",
     "originalName": "Reactive Weave",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -14941,6 +15066,7 @@
     "id": "ms_reactor_stabilizer",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_reactor_stabilizer",
     "originalName": "Reactor Stabilizer",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -15019,6 +15145,7 @@
     "id": "ms_redundant_systems_upgrade",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_redundant_systems_upgrade",
     "originalName": "Redundant Systems Upgrade",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -15110,6 +15237,7 @@
     "id": "ms_reinforced_cabling",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_reinforced_cabling",
     "originalName": "Reinforced Cabling",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -15208,6 +15336,7 @@
     "id": "ms_repulser_field",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_repulser_field",
     "originalName": "Repulser Field",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -15332,6 +15461,7 @@
     "id": "ms_restock_drone",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_restock_drone",
     "originalName": "Restock Drone",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -15458,6 +15588,7 @@
     "id": "ms_retractable_profile",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_retractable_profile",
     "originalName": "Retractable Profile",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -15590,6 +15721,7 @@
     "id": "ms_rewrite",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_rewrite",
     "originalName": "Antilinear Time",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -15662,6 +15794,7 @@
     "id": "ms_ricochet_blades",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_ricochet_blades",
     "originalName": "Ricochet Blades",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -15757,6 +15890,7 @@
     "id": "ms_roland_chamber",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_roland_chamber",
     "originalName": "“Roland” Chamber",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -15886,6 +16020,7 @@
     "id": "ms_roller_directed_payload_charges",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_roller_directed_payload_charges",
     "originalName": "“Roller” Directed Payload Charges",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -16093,6 +16228,7 @@
     "id": "ms_scanner_swarm",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_scanner_swarm",
     "originalName": "Scanner Swarm",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -16188,6 +16324,7 @@
     "id": "ms_scylla_class_nhp",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_scylla_class_nhp",
     "originalName": "SCYLLA-Class NHP",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -16322,6 +16459,7 @@
     "id": "ms_seismic_pulse",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_seismic_pulse",
     "originalName": "Seismic Ripper",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -16394,6 +16532,7 @@
     "id": "ms_sekhmet_class_nhp",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_sekhmet_class_nhp",
     "originalName": "SEKHMET-Class NHP",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -16560,6 +16699,7 @@
     "id": "ms_sentinel_drone",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_sentinel_drone",
     "originalName": "Sentinel Drone",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -16644,6 +16784,7 @@
     "id": "ms_shahnameh",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_shahnameh",
     "originalName": "Shahnameh",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -16777,6 +16918,7 @@
     "id": "ms_siege_ram",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_siege_ram",
     "originalName": "Siege Ram",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -16944,6 +17086,7 @@
     "id": "ms_siege_stabilizers",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_siege_stabilizers",
     "originalName": "Siege Stabilizers",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -17048,6 +17191,7 @@
     "id": "ms_singularity_motivator",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_singularity_motivator",
     "originalName": "Singularity Motivator",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -17134,6 +17278,7 @@
     "id": "ms_sisyphus_class_nhp",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_sisyphus_class_nhp",
     "originalName": "SISYPHUS-Class NHP",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -17252,6 +17397,7 @@
     "id": "ms_smite",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_smite",
     "originalName": "Smite",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -17465,6 +17611,7 @@
     "id": "ms_smokestack_heatsink",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_smokestack_heatsink",
     "originalName": "SMOKESTACK Heat Sink",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -17578,6 +17725,7 @@
     "id": "ms_spaceborn_1",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_spaceborn_1",
     "originalName": "Spaceborn EVA",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -17675,6 +17823,7 @@
     "id": "ms_spear_charges",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_spear_charges",
     "originalName": "SPEAR Charges",
     "source": {
       "repository": "massif-press/ows-data",
@@ -17891,6 +18040,7 @@
     "id": "ms_spike_charges",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_spike_charges",
     "originalName": "Spike Charges",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -18038,6 +18188,7 @@
     "id": "ms_stable_structure",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_stable_structure",
     "originalName": "Stable Structure",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -18111,6 +18262,7 @@
     "id": "ms_stasis_barrier",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_stasis_barrier",
     "originalName": "Stasis Barrier",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -18234,6 +18386,7 @@
     "id": "ms_stasis_bolt",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_stasis_bolt",
     "originalName": "Stasis Bolt",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -18345,6 +18498,7 @@
     "id": "ms_stasis_generator",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_stasis_generator",
     "originalName": "Stasis Generator",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -18475,6 +18629,7 @@
     "id": "ms_stay_of_execution",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_stay_of_execution",
     "originalName": "Stay of Execution",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -18567,6 +18722,7 @@
     "id": "ms_stuncrown",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_stuncrown",
     "originalName": "StunCrown",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -18682,6 +18838,7 @@
     "id": "ms_swarm_body",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_swarm_body",
     "originalName": "Swarm Body",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -18808,6 +18965,7 @@
     "id": "ms_sympathetic_shield",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_sympathetic_shield",
     "originalName": "Sympathetic Shield",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -18947,6 +19105,7 @@
     "id": "ms_synthetic_muscle_netting",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_synthetic_muscle_netting",
     "originalName": "Synthetic Muscle Netting",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -19040,6 +19199,7 @@
     "id": "ms_tear_firmament",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_tear_firmament",
     "originalName": "Wandering Nightmare",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -19115,6 +19275,7 @@
     "id": "ms_technophile_1",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_technophile_1",
     "originalName": "Servant-Class NHP",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -19202,6 +19363,7 @@
     "id": "ms_technophile_2",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_technophile_2",
     "originalName": "Student-Class NHP",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -19307,6 +19469,7 @@
     "id": "ms_technophile_3",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_technophile_3",
     "originalName": "Enlightenment-Class NHP",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -19424,6 +19587,7 @@
     "id": "ms_tempest_drone",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_tempest_drone",
     "originalName": "Tempest Drone",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -19562,6 +19726,7 @@
     "id": "ms_tesseract",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_tesseract",
     "originalName": "Tesseract",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -19675,6 +19840,7 @@
     "id": "ms_the_imperial_eye",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_the_imperial_eye",
     "originalName": "The Imperial Eye",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -19844,6 +20010,7 @@
     "id": "ms_the_walk_of_kings",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_the_walk_of_kings",
     "originalName": "The Walk of Kings",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -20001,6 +20168,7 @@
     "id": "ms_tlaloc_class_nhp",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_tlaloc_class_nhp",
     "originalName": "TLALOC-Class NHP",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -20132,6 +20300,7 @@
     "id": "ms_total_strength_suite_i",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_total_strength_suite_i",
     "originalName": "Total Strength Suite I",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -20204,6 +20373,7 @@
     "id": "ms_total_strength_suite_ii",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_total_strength_suite_ii",
     "originalName": "Total Strength Suite II",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -20286,6 +20456,7 @@
     "id": "ms_total_strength_suite_iii",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_total_strength_suite_iii",
     "originalName": "Total Strength Suite III",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -20358,6 +20529,7 @@
     "id": "ms_tracking_bug",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_tracking_bug",
     "originalName": "Tracking Bug",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -20433,6 +20605,7 @@
     "id": "ms_turret_drones",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_turret_drones",
     "originalName": "Turret Drones",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -20583,6 +20756,7 @@
     "id": "ms_type_3_projected_shield",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_type_3_projected_shield",
     "originalName": "Type-3 Projected Shield",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -20682,6 +20856,7 @@
     "id": "ms_type_i_flight_system",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_type_i_flight_system",
     "originalName": "Type-I Flight System",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -20758,6 +20933,7 @@
     "id": "ms_unhinge_chronoflow",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_unhinge_chronoflow",
     "originalName": "Unhinge Chronology",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -20848,6 +21024,7 @@
     "id": "ms_unravel",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_unravel",
     "originalName": "Final Secret",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -20922,6 +21099,7 @@
     "id": "ms_utility_drone",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_utility_drone",
     "originalName": "Utility Drone",
     "source": {
       "repository": "massif-press/ows-data",
@@ -21033,6 +21211,7 @@
     "id": "ms_viral_logic_suite",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_viral_logic_suite",
     "originalName": "Viral Logic Suite",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -21161,6 +21340,7 @@
     "id": "ms_walking_armory_1",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_walking_armory_1",
     "originalName": "Ammo Case I",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -21328,6 +21508,7 @@
     "id": "ms_walking_armory_2",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_walking_armory_2",
     "originalName": "Ammo Case II",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -21586,6 +21767,7 @@
     "id": "ms_walking_armory_3",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_walking_armory_3",
     "originalName": "Ammo Case III",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -21844,6 +22026,7 @@
     "id": "ms_webjaw_snare",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_webjaw_snare",
     "originalName": "Webjaw Snare",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -21997,6 +22180,7 @@
     "id": "ms_whitewash_sealant_spray",
     "kind": "standard-system",
     "name": null,
+    "logicalId": "ms_whitewash_sealant_spray",
     "originalName": "Whitewash Sealant Spray",
     "source": {
       "repository": "massif-press/lancer-data",

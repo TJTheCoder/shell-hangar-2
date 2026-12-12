@@ -1,157 +1,627 @@
 {
   "mf_amber_phantom::trait:1": {
-    "name": "Veil of Watchful Stillness",
+    "name": "Prescient Veil",
     "playerDescription": "At the start of each round, until your turn begins, attacks against you have disadvantage and you have advantage on saving throws.",
-    "mechanics": { "activation": "passive", "duration": "round_start_until_own_turn", "attackDisadvantage": true, "savingThrowAdvantage": true }
+    "mechanics": {
+      "activation": "passive",
+      "duration": "round_start_until_own_turn",
+      "attackDisadvantage": true,
+      "savingThrowAdvantage": true
+    }
   },
   "mf_amber_phantom::trait:2": {
     "name": "Oracle's Reversal",
     "playerDescription": "Once per round, when a hostile creature misses you with an attack, choose one creature within your Sensors range and move it up to 20 feet in any direction.",
-    "mechanics": { "activation": "triggered_passive", "frequency": "once_per_round", "trigger": "hostile_creature_misses_shell_with_attack", "targetRange": "Sensors", "forcedMovementFeet": 20 }
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "hostile_creature_misses_shell_with_attack",
+      "targetRange": "Sensors",
+      "forcedMovementFeet": 20
+    }
   },
   "mf_barbarossa::trait:1": {
-    "name": "Heavy Frame",
+    "name": "Unyielding Mass",
     "playerDescription": "A creature smaller than Huge cannot forcibly move you, knock you prone, or push or pull you against your will.",
-    "mechanics": { "activation": "passive", "sizeThreshold": "smaller_than_huge", "immunities": ["forced_movement", "prone"] }
+    "mechanics": {
+      "activation": "passive",
+      "sizeThreshold": "smaller_than_huge",
+      "immunities": [
+        "forced_movement",
+        "prone"
+      ],
+      "logicalId": "mf_heavy_frame"
+    },
+    "logicalId": "mf_unyielding_mass"
   },
   "mf_barbarossa::trait:2": {
-    "name": "Stormproof Plating",
+    "name": "Blastward Mantle",
     "playerDescription": "You have resistance to Fire, Cold, Lightning, Thunder, and Acid damage.",
-    "mechanics": { "activation": "passive", "damageResistance": ["Fire", "Cold", "Lightning", "Thunder", "Acid"], "sourceDamageFamily": "Explosive" }
+    "mechanics": {
+      "activation": "passive",
+      "damageResistance": [
+        "Fire",
+        "Cold",
+        "Lightning",
+        "Thunder",
+        "Acid"
+      ],
+      "sourceDamageFamily": "Explosive"
+    },
+    "logicalId": "mf_blastward_mantle"
   },
   "mf_barbarossa::trait:3": {
     "name": "Bastion Presence",
     "playerDescription": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you.",
-    "mechanics": { "activation": "passive", "grantsCover": "three_quarters", "coverBonus": 5, "eligibleTargets": "adjacent_allies" }
+    "mechanics": {
+      "activation": "passive",
+      "grantsCover": "three_quarters",
+      "coverBonus": 5,
+      "eligibleTargets": "adjacent_allies",
+      "appliesAgainst": "effects_originating_on_far_side"
+    },
+    "logicalId": "mf_bastion_presence"
   },
   "mf_barbarossa::trait:4": {
-    "name": "Heavy Footwork",
+    "name": "Stonebound Step",
     "playerDescription": "You have disadvantage on Dexterity ability checks and Dexterity saving throws.",
-    "mechanics": { "activation": "passive", "abilityCheckDisadvantage": ["Dexterity"], "savingThrowDisadvantage": ["Dexterity"] }
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Dexterity"
+      ],
+      "savingThrowDisadvantage": [
+        "Dexterity"
+      ],
+      "logicalId": "mf_slow"
+    },
+    "logicalId": "mf_stonebound_step"
   },
   "mf_drake::trait:1": {
-    "name": "Heavy Frame",
+    "name": "Unyielding Mass",
     "playerDescription": "A creature smaller than Huge cannot forcibly move you, knock you prone, or push or pull you against your will.",
-    "mechanics": { "activation": "passive", "sizeThreshold": "smaller_than_huge", "immunities": ["forced_movement", "prone"] }
+    "mechanics": {
+      "activation": "passive",
+      "sizeThreshold": "smaller_than_huge",
+      "immunities": [
+        "forced_movement",
+        "prone"
+      ],
+      "logicalId": "mf_heavy_frame"
+    },
+    "logicalId": "mf_unyielding_mass"
   },
   "mf_drake::trait:2": {
     "name": "Blastward Plating",
     "playerDescription": "You have resistance to damage from Blast, Burst, Line, and Cone attacks.",
-    "mechanics": { "activation": "passive", "damageResistance": "all_damage_components", "attackShapes": ["Blast", "Burst", "Line", "Cone"] }
+    "mechanics": {
+      "activation": "passive",
+      "damageResistance": "all_damage_components",
+      "attackShapes": [
+        "Blast",
+        "Burst",
+        "Line",
+        "Cone"
+      ]
+    }
   },
   "mf_drake::trait:3": {
-    "name": "Heavy Footwork",
+    "name": "Stonebound Step",
     "playerDescription": "You have disadvantage on Dexterity ability checks and Dexterity saving throws.",
-    "mechanics": { "activation": "passive", "abilityCheckDisadvantage": ["Dexterity"], "savingThrowDisadvantage": ["Dexterity"] }
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Dexterity"
+      ],
+      "savingThrowDisadvantage": [
+        "Dexterity"
+      ],
+      "logicalId": "mf_slow"
+    },
+    "logicalId": "mf_stonebound_step"
   },
   "mf_drake::trait:4": {
-    "name": "Guardian's Shelter",
+    "name": "Bastion Presence",
     "playerDescription": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you.",
-    "mechanics": { "activation": "passive", "grantsCover": "three_quarters", "coverBonus": 5, "eligibleTargets": "adjacent_allies" }
+    "mechanics": {
+      "activation": "passive",
+      "grantsCover": "three_quarters",
+      "coverBonus": 5,
+      "eligibleTargets": "adjacent_allies",
+      "appliesAgainst": "effects_originating_on_far_side"
+    },
+    "logicalId": "mf_bastion_presence"
   },
   "mf_deaths_head::trait:2": {
     "name": "Needlepoint Guidance",
     "playerDescription": "You gain a +1 bonus to attack rolls with ranged weapons.",
-    "mechanics": { "activation": "passive", "attackRollModifier": 1, "attackMode": "ranged" }
+    "mechanics": {
+      "activation": "passive",
+      "attackRollModifier": 1,
+      "attackMode": "ranged"
+    }
   },
   "mf_mourning_cloak::trait:2": {
-    "name": "Phantom Reflex Matrix",
+    "name": "Fleet Reflexes",
     "playerDescription": "You have advantage on Dexterity ability checks and Dexterity saving throws.",
-    "mechanics": { "activation": "passive", "abilityCheckAdvantage": ["Dexterity"], "savingThrowAdvantage": ["Dexterity"] }
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckAdvantage": [
+        "Dexterity"
+      ],
+      "savingThrowAdvantage": [
+        "Dexterity"
+      ]
+    }
   },
   "mf_dusk_wing::trait:3": {
-    "name": "Brittle Array",
+    "name": "Cracked Foundation",
     "playerDescription": "You have disadvantage on Strength ability checks and Strength saving throws.",
-    "mechanics": { "activation": "passive", "abilityCheckDisadvantage": ["Strength"], "savingThrowDisadvantage": ["Strength"] }
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Strength"
+      ],
+      "savingThrowDisadvantage": [
+        "Strength"
+      ]
+    },
+    "logicalId": "mf_cracked_foundation"
   },
   "mf_atlas::trait:4": {
     "name": "Unshielded Heart",
     "playerDescription": "You have disadvantage on Constitution ability checks and Constitution saving throws.",
-    "mechanics": { "activation": "passive", "abilityCheckDisadvantage": ["Constitution"], "savingThrowDisadvantage": ["Constitution"] }
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Constitution"
+      ],
+      "savingThrowDisadvantage": [
+        "Constitution"
+      ]
+    },
+    "logicalId": "mf_unshielded_heart"
   },
   "mf_caliban::trait:4": {
-    "name": "Glass Cipher",
+    "name": "Frayed Reason",
     "playerDescription": "You have disadvantage on Intelligence ability checks and Intelligence saving throws.",
-    "mechanics": { "activation": "passive", "abilityCheckDisadvantage": ["Intelligence"], "savingThrowDisadvantage": ["Intelligence"] }
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Intelligence"
+      ],
+      "savingThrowDisadvantage": [
+        "Intelligence"
+      ]
+    },
+    "logicalId": "mf_frayed_reason"
   },
   "ms_active_camouflage": {
     "name": "Gloam Mantle",
     "playerDescription": "First Action: Become Invisible until you take damage or the end of your next turn. When this system activates, it deals 2d4 Force damage to the structure where it is mounted (Instability 2).",
-    "mechanics": { "activation": "first_action", "activationTiming": "start_of_turn", "actionCost": { "type": "first_action", "ap": 0 }, "condition": "Invisible", "endsOn": ["takes_damage", "end_of_next_turn"], "instability": { "value": 2, "dice": "2d4", "damageType": "Force", "target": "mounted_structure", "trigger": "activation", "advancesWheel": false }, "unique": true }
+    "mechanics": {
+      "activation": "first_action",
+      "activationTiming": "start_of_turn",
+      "actionCost": {
+        "type": "first_action",
+        "ap": 0
+      },
+      "condition": "Invisible",
+      "endsOn": [
+        "takes_damage",
+        "end_of_next_turn"
+      ],
+      "instability": {
+        "value": 2,
+        "dice": "2d4",
+        "damageType": "Force",
+        "target": "mounted_structure",
+        "trigger": "activation",
+        "advancesWheel": false
+      },
+      "unique": true
+    }
   },
   "ms_eva_module": {
     "name": "Aetheric Traverse",
     "playerDescription": "While underwater or in zero gravity, you can fly at your normal speed and are not Slowed by that environment.",
-    "mechanics": { "activation": "passive", "environment": ["underwater", "zero_gravity"], "movementMode": "fly", "flySpeed": "normal_speed", "environmentalSlowImmunity": true, "unique": true }
+    "mechanics": {
+      "activation": "passive",
+      "environment": [
+        "underwater",
+        "zero_gravity"
+      ],
+      "movementMode": "fly",
+      "flySpeed": "normal_speed",
+      "environmentalSlowImmunity": true,
+      "unique": true
+    }
   },
   "ms_bulwark_mods": {
     "name": "Surefoot Mantle",
     "playerDescription": "You ignore the movement cost of difficult terrain.",
-    "mechanics": { "activation": "passive", "movement": { "ignoreDifficultTerrain": true }, "unique": true }
+    "mechanics": {
+      "activation": "passive",
+      "movement": {
+        "ignoreDifficultTerrain": true
+      },
+      "unique": true
+    }
   },
   "ms_armor_lock_plating": {
     "name": "Ironbound Aegis",
     "playerDescription": "When you use Guard while Grappled, end every Grapple affecting you. Until the end of your next turn, attacks against you have disadvantage; you automatically succeed on Strength and Dexterity saving throws and contested checks; and you are immune to knockback, Grappled, Prone, and forced movement caused by creatures smaller than Gargantuan. Whenever you use Guard, this system deals 2d4 Force damage to the structure where it is mounted (Instability 2).",
-    "mechanics": { "activation": "guard_trigger", "trigger": "use_guard", "endsGrapplesAffectingSelf": true, "duration": "until_end_of_next_turn", "attackRollsAgainstSelf": "disadvantage", "savingThrowsAutomaticallySucceed": ["Strength", "Dexterity"], "contestedChecksAutomaticallySucceed": true, "immunities": ["knockback", "Grappled", "Prone", "forced_movement_by_creature_smaller_than_gargantuan"], "instability": { "value": 2, "dice": "2d4", "damageType": "Force", "target": "mounted_structure", "trigger": "use_guard", "advancesWheel": false }, "unique": true }
+    "mechanics": {
+      "activation": "guard_trigger",
+      "trigger": "use_guard",
+      "endsGrapplesAffectingSelf": true,
+      "duration": "until_end_of_next_turn",
+      "attackRollsAgainstSelf": "disadvantage",
+      "savingThrowsAutomaticallySucceed": [
+        "Strength",
+        "Dexterity"
+      ],
+      "contestedChecksAutomaticallySucceed": true,
+      "immunities": [
+        "knockback",
+        "Grappled",
+        "Prone",
+        "forced_movement_by_creature_smaller_than_gargantuan"
+      ],
+      "instability": {
+        "value": 2,
+        "dice": "2d4",
+        "damageType": "Force",
+        "target": "mounted_structure",
+        "trigger": "use_guard",
+        "advancesWheel": false
+      },
+      "unique": true
+    }
   },
   "ms_expanded_compartment": {
     "name": "Hermit's Reliquary",
     "playerDescription": "The cockpit can shelter one additional Small or smaller passenger or object. A sheltered passenger or object cannot be targeted or affected from outside the Shell. At the start of your turn, a capable passenger may take or return control as a First Action. While a passenger controls the Shell, you have disadvantage on attack rolls, ability checks, and saving throws, and your speed is halved.",
-    "mechanics": { "activation": "passive_and_first_action", "passengerCapacity": 1, "maxPassengerSize": "Small", "passengerCanBeObject": true, "protection": { "untargetableFromOutside": true, "unaffectedByEffectsFromOutside": true }, "controlTransfer": { "actionCost": { "type": "first_action", "ap": 0 }, "timing": "start_of_turn", "requiresCapablePassenger": true }, "penaltiesWhilePassengerControls": { "attackRolls": "disadvantage", "abilityChecks": "disadvantage", "savingThrows": "disadvantage", "speedMultiplier": 0.5 }, "unique": true }
+    "mechanics": {
+      "activation": "passive_and_first_action",
+      "passengerCapacity": 1,
+      "maxPassengerSize": "Small",
+      "passengerCanBeObject": true,
+      "protection": {
+        "untargetableFromOutside": true,
+        "unaffectedByEffectsFromOutside": true
+      },
+      "controlTransfer": {
+        "actionCost": {
+          "type": "first_action",
+          "ap": 0
+        },
+        "timing": "start_of_turn",
+        "requiresCapablePassenger": true
+      },
+      "penaltiesWhilePassengerControls": {
+        "attackRolls": "disadvantage",
+        "abilityChecks": "disadvantage",
+        "savingThrows": "disadvantage",
+        "speedMultiplier": 0.5
+      },
+      "unique": true
+    }
   },
   "mf_atlas::trait:2": {
     "name": "Hunter's Slip",
     "playerDescription": "Once per round, when a creature larger than Huge deals damage to you, gain resistance to that damage and move up to 30 feet in any direction. This movement ignores opportunity attacks and does not use your reaction.",
-    "mechanics": { "activation": "triggered_passive", "frequency": "once_per_round", "trigger": "larger_creature_deals_damage_to_you", "damageResistance": "triggering_damage", "movementFeet": 30, "movementDirection": "any", "usesReaction": false, "provokesOpportunityAttacks": false }
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "larger_creature_deals_damage_to_you",
+      "damageResistance": "triggering_damage",
+      "movementFeet": 30,
+      "movementDirection": "any",
+      "usesReaction": false,
+      "provokesOpportunityAttacks": false
+    }
   },
   "mf_black_witch_alt_orchidea::trait:1": {
     "name": "Unbroken Guard",
     "playerDescription": "You and allied creatures adjacent to you take no damage and suffer no effects from attacks that miss.",
-    "mechanics": { "activation": "passive", "beneficiaries": ["self", "adjacent_allies"], "missedAttackImmunity": ["damage", "effects"] }
+    "mechanics": {
+      "activation": "passive",
+      "beneficiaries": [
+        "self",
+        "adjacent_allies"
+      ],
+      "missedAttackImmunity": [
+        "damage",
+        "effects"
+      ]
+    }
   },
   "mf_black_witch_alt_orchidea::trait:2": {
-    "name": "Shelter Wall",
-    "playerDescription": "Adjacent allied creatures can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the far side of you.",
-    "mechanics": { "activation": "passive", "grantsCover": "three_quarters", "coverBonus": 5, "eligibleTargets": "adjacent_allies", "appliesAgainst": "effects_originating_on_far_side" }
+    "name": "Bastion Presence",
+    "playerDescription": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you.",
+    "mechanics": {
+      "activation": "passive",
+      "grantsCover": "three_quarters",
+      "coverBonus": 5,
+      "eligibleTargets": "adjacent_allies",
+      "appliesAgainst": "effects_originating_on_far_side"
+    },
+    "logicalId": "mf_bastion_presence"
   },
   "mf_black_witch_alt_orchidea::trait:3": {
     "name": "Companion March",
     "playerDescription": "When an adjacent ally moves, you can move alongside it without using your reaction, provided you remain adjacent. You still obey obstructions and can move no more than your speed plus 10 feet between your turns. This movement does not provoke opportunity attacks.",
-    "mechanics": { "activation": "triggered_passive", "trigger": "adjacent_ally_moves", "movement": "mirror_ally_movement_while_adjacent", "maximumBetweenTurns": "speed_plus_10_feet", "usesReaction": false, "provokesOpportunityAttacks": false, "obstructionsApply": true }
+    "mechanics": {
+      "activation": "triggered_passive",
+      "trigger": "adjacent_ally_moves",
+      "movement": "mirror_ally_movement_while_adjacent",
+      "maximumBetweenTurns": "speed_plus_10_feet",
+      "usesReaction": false,
+      "provokesOpportunityAttacks": false,
+      "obstructionsApply": true
+    }
   },
   "mf_blackbeard::trait:3": {
-    "name": "Thin Copper Circuit",
+    "name": "Unshielded Heart",
     "playerDescription": "You have disadvantage on Constitution ability checks and Constitution saving throws.",
-    "mechanics": { "activation": "passive", "abilityCheckDisadvantage": ["Constitution"], "savingThrowDisadvantage": ["Constitution"] }
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Constitution"
+      ],
+      "savingThrowDisadvantage": [
+        "Constitution"
+      ]
+    },
+    "logicalId": "mf_unshielded_heart"
   },
   "mf_dusk_wing::trait:1": {
     "name": "Skyhook Vents",
     "playerDescription": "While flying, you can hover. If you are knocked prone or your flying speed becomes 0, you remain aloft instead of falling.",
-    "mechanics": { "activation": "passive", "movementMode": "fly", "hover": true, "doesNotFallWhen": ["knocked_prone", "fly_speed_0"] }
+    "mechanics": {
+      "activation": "passive",
+      "movementMode": "fly",
+      "hover": true,
+      "doesNotFallWhen": [
+        "knocked_prone",
+        "fly_speed_0"
+      ]
+    }
   },
   "mf_dusk_wing::trait:2": {
     "name": "Masquer's Interlude",
     "playerDescription": "You are Invisible during your turn. This ends at the end of your turn.",
-    "mechanics": { "activation": "passive", "condition": "Invisible", "duration": "during_own_turn", "endsOn": "end_of_own_turn" }
+    "mechanics": {
+      "activation": "passive",
+      "condition": "Invisible",
+      "duration": "during_own_turn",
+      "endsOn": "end_of_own_turn"
+    }
   },
   "mf_genghis_alt_worldkiller_genghis_mk_i::trait:3": {
-    "name": "Frayed Logic",
+    "name": "Frayed Reason",
     "playerDescription": "You have disadvantage on Intelligence ability checks and Intelligence saving throws.",
-    "mechanics": { "activation": "passive", "abilityCheckDisadvantage": ["Intelligence"], "savingThrowDisadvantage": ["Intelligence"] }
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Intelligence"
+      ],
+      "savingThrowDisadvantage": [
+        "Intelligence"
+      ]
+    },
+    "logicalId": "mf_frayed_reason"
   },
   "mf_goblin::trait:1": {
-    "name": "Theorem Targeting",
-    "playerDescription": "You gain a +1 bonus to Shell Tech Attack rolls.",
-    "mechanics": { "activation": "passive", "techAttackRollModifier": 1 }
+    "name": "Witchsight",
+    "playerDescription": "You gain a +1 bonus to Tech Attack rolls.",
+    "mechanics": {
+      "activation": "passive",
+      "techAttackRollModifier": 1
+    }
   },
   "mf_goblin::trait:3": {
-    "name": "Brittle Frame",
+    "name": "Cracked Foundation",
     "playerDescription": "You have disadvantage on Strength ability checks and Strength saving throws.",
-    "mechanics": { "activation": "passive", "abilityCheckDisadvantage": ["Strength"], "savingThrowDisadvantage": ["Strength"] }
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Strength"
+      ],
+      "savingThrowDisadvantage": [
+        "Strength"
+      ]
+    },
+    "logicalId": "mf_cracked_foundation"
   },
   "mf_gorgon::trait:3": {
-    "name": "Shelter Wall",
-    "playerDescription": "Adjacent allied creatures can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the far side of you.",
-    "mechanics": { "activation": "passive", "grantsCover": "three_quarters", "coverBonus": 5, "eligibleTargets": "adjacent_allies", "appliesAgainst": "effects_originating_on_far_side" }
+    "name": "Bastion Presence",
+    "playerDescription": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you.",
+    "mechanics": {
+      "activation": "passive",
+      "grantsCover": "three_quarters",
+      "coverBonus": 5,
+      "eligibleTargets": "adjacent_allies",
+      "appliesAgainst": "effects_originating_on_far_side"
+    },
+    "logicalId": "mf_bastion_presence"
+  },
+  "mf_atlas::trait:1": {
+    "name": "Titanstride",
+    "playerDescription": "For Shove and Grapple, you count as Large. You can move through and share spaces with Gargantuan creatures and ignore their engagement. While sharing a space with any creature, you have half cover (+2 AC and Dexterity saves).",
+    "mechanics": {
+      "activation": "passive",
+      "sizeForShoveGrapple": "Large",
+      "canShareSpaceWith": "Gargantuan",
+      "ignoreEngagementFrom": "Gargantuan",
+      "coverWhenSharing": "half",
+      "coverBonus": 2
+    }
+  },
+  "mf_atlas::trait:3": {
+    "name": "The Finisher",
+    "playerDescription": "Once per round, a hit with a melee attack against a Prone creature deals an additional 1d6 damage of that attack’s type.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "melee_attack_hits_prone_target",
+      "bonusDamage": "1d6",
+      "damageType": "inherits_attack",
+      "criticalHitDiceDouble": true
+    }
+  },
+  "mf_black_witch::trait:1": {
+    "name": "Repulsor Field",
+    "playerDescription": "You have resistance to Slashing, Bludgeoning, Piercing, and Poison damage.",
+    "mechanics": {
+      "activation": "passive",
+      "damageResistance": [
+        "Slashing",
+        "Bludgeoning",
+        "Piercing",
+        "Poison"
+      ],
+      "sourceDamageFamily": "Kinetic"
+    }
+  },
+  "mf_black_witch::trait:2": {
+    "name": "Magnetic Parry",
+    "playerDescription": "Once per round, when an attack would deal Kinetic-family damage to you or an adjacent ally, use your Reaction and roll 1d6. On 5 or 6, the attack misses. This cannot be used while Invisible.",
+    "mechanics": {
+      "activation": "reaction",
+      "frequency": "once_per_round",
+      "trigger": "incoming_kinetic_family_attack_against_self_or_adjacent_ally",
+      "roll": "1d6",
+      "success": "5+",
+      "outcome": "attack_misses",
+      "excludesCondition": "Invisible"
+    }
+  },
+  "mf_blackbeard::trait:1": {
+    "name": "Grapnel Line",
+    "playerDescription": "You can Grapple a target within 50 feet. On a successful Grapple, you move by the most direct route to an adjacent space. If no suitable space is open, the Grapple ends and you do not move.",
+    "mechanics": {
+      "activation": "passive",
+      "grappleRangeFeet": 50,
+      "onSuccess": "move_adjacent_to_target",
+      "path": "most_direct",
+      "ifNoValidSpace": "grapple_ends_without_movement"
+    }
+  },
+  "mf_balor::trait:1": {
+    "name": "Scouring Swarm",
+    "playerDescription": "When a creature starts its turn Grappled by you or adjacent to you, it takes 2d4 Poison damage.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "trigger": "creature_starts_turn_grappled_by_or_adjacent_to_self",
+      "damage": "2d4",
+      "damageType": "Poison",
+      "sourceDamageType": "Kinetic",
+      "advancesWheel": false
+    }
+  },
+  "mf_caliban::trait:2": {
+    "name": "Pursue Prey",
+    "playerDescription": "When you inflict knockback, you can move up to the same distance toward that target by the most direct route as part of the same action. This movement ignores engagement and does not provoke reactions.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "trigger": "you_inflict_knockback",
+      "movementDistance": "equal_to_knockback",
+      "movementToward": "target",
+      "path": "most_direct",
+      "partOfTriggeringAction": true,
+      "ignoreEngagement": true,
+      "provokesReactions": false
+    }
+  },
+  "mf_chomolungma::trait:1": {
+    "name": "Brilliance",
+    "playerDescription": "Once per scene, take a Quick Tech action as a free action, then take either Bolster or Lock On as a free action.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_scene",
+      "effect": "quick_tech_action_free_then_bolster_or_lock_on_free",
+      "usesPerTurnLimitsApply": true
+    }
+  },
+  "mf_chomolungma::trait:2": {
+    "name": "Data Siphon",
+    "playerDescription": "Whenever you make a Tech Attack against a hostile creature, you can also Search that creature automatically.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "trigger": "tech_attack_against_hostile_creature",
+      "additionalAction": "Search",
+      "automatic": true
+    }
+  },
+  "mf_deaths_head::trait:1": {
+    "name": "Neurolink",
+    "playerDescription": "Once per round, when you make your first ranged attack, you can reroll the attack roll. You must use the second result.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "first_ranged_attack_each_round",
+      "reroll": "attack_roll",
+      "mustKeepNewResult": true
+    }
+  },
+  "mf_gorgon::trait:1": {
+    "name": "Metastatic Paralysis",
+    "playerDescription": "When a creature’s attack roll against you is a natural 1 or 2, the attack misses and that creature is Stunned until the end of its next turn.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "trigger": "attack_roll_against_self_natural_1_or_2",
+      "outcome": "attack_misses",
+      "attackerCondition": "Stunned",
+      "conditionDuration": "end_of_attacker_next_turn"
+    }
+  },
+  "mf_iskander::trait:1": {
+    "name": "Assault Launcher",
+    "playerDescription": "Once per round, one grenade you throw or mine you place has a range of 150 feet.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "eligibleUse": "one_grenade_throw_or_mine_placement",
+      "rangeFeet": 150
+    }
+  },
+  "mf_atlas::core": {
+    "name": "The Last Pursuit",
+    "playerDescription": "While this Core is Exposed, your walking speed increases by 10 feet; you have half cover (+2 AC and Dexterity saves); and you can Hide in the open. Once per round, when you attack while Hidden, the target must succeed on a Strength save against your Shell save DC or become Prone before the attack roll.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "active_while_core_exposed",
+      "statModifiers": {
+        "walkingSpeedFeet": 10,
+        "ac": 2
+      },
+      "coverWhenActive": "half",
+      "coverBonus": 2,
+      "canHideWithoutCover": true,
+      "hiddenAttackTrigger": "melee_or_ranged_attack_while_hidden",
+      "frequency": "once_per_round",
+      "targetSave": "Strength",
+      "saveAgainst": "shell_save_dc",
+      "failureCondition": "Prone",
+      "saveTiming": "before_attack_roll"
+    }
+  },
+  "mf_emperor::trait:3": {
+    "name": "Sovereign Presence",
+    "playerDescription": "Once per round when you target a creature with an attack, you can force it to make a Constitution save against your Shell save DC. On a failure, each time it takes damage before the start of your next turn, it takes an additional 1d4 damage of the same type.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "target_creature_with_attack",
+      "targetSave": "Constitution",
+      "saveAgainst": "shell_save_dc",
+      "failureEffect": {
+        "additionalDamage": "1d4",
+        "damageType": "inherits_each_damage_event",
+        "duration": "until_start_of_own_next_turn"
+      }
+    }
   }
 }

@@ -1,0 +1,1737 @@
+{
+  "sourceRecordCount": 425,
+  "counts": {
+    "standard-system": 184,
+    "frame-spec": 139,
+    "core-system": 52,
+    "deployable": 50
+  },
+  "statuses": {
+    "blocked": 10,
+    "unreviewed": 370,
+    "available": 31,
+    "mechanically_validated": 14
+  },
+  "entries": {
+    "ms___scorpion_v70.1": {
+      "category": "standard-system",
+      "status": "blocked",
+      "reason": "This effect applies Heat to an enemy. Shell Hangar has no approved conversion from enemy Heat to a D&D 5e effect; no Heat resource or replacement mechanic is invented.",
+      "decision": "enemy_heat_conversion"
+    },
+    "ms_accelerate": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_aceso_stabilizer": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_active_camouflage": {
+      "category": "standard-system",
+      "status": "available"
+    },
+    "ms_adjutant_class_compcon": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_aegis_shield_generator": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_aggressive_system_sync": {
+      "category": "standard-system",
+      "status": "blocked",
+      "decision": "enemy_heat_conversion",
+      "reason": "This effect applies Heat to an enemy. Shell Hangar has no approved conversion from enemy Heat to a D&D 5e effect; no Heat resource or replacement mechanic is invented."
+    },
+    "ms_agni_class_nhp": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_argonaut_shield": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_armament_redundancy": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_armor_lock_plating": {
+      "category": "standard-system",
+      "status": "available"
+    },
+    "ms_assassin_drone": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_asura_class_nhp": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_athena_class_nhp": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_auto_cooler": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_autoloader_drone": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_ayah_of_the_syzygy": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_bb_breach_blast_charges": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_beckoner": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_black_ice_module": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_blink_charges": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_blinkshield": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_blinkspace_tunneler": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_bulwark_mods": {
+      "category": "standard-system",
+      "status": "available"
+    },
+    "ms_cable_winch_system": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_caltrop_launcher": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_camuss_razor": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_charged_stake": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_clamp_bombs": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_cockpit_integrated_stim_pump": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_comp_con_class_assistant_unit": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_core_siphon": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_custom_paint_job": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_deep_well_heat_sink": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_didymos_class_nhp": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_distort": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_dominions_breadth": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_emergency_repair_module": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_emp_pulse": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_enclave_pattern_support_shield": {
+      "category": "standard-system",
+      "status": "blocked",
+      "decision": "enemy_heat_conversion",
+      "reason": "This effect applies Heat to an enemy. Shell Hangar has no approved conversion from enemy Heat to a D&D 5e effect; no Heat resource or replacement mechanic is invented."
+    },
+    "ms_eva_module": {
+      "category": "standard-system",
+      "status": "available"
+    },
+    "ms_exo_carapace_cladding": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_exo_cynosure": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_exo_emi_theater": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_exo_fragment_beggar_one": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_exo_kinesthetic_suit_upgrade": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_exo_markeys_fusebox": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_exo_mist_feathers": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_exo_opportunity": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_exo_snapdragon_launcher": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_exo_upgraded_network_array": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_expanded_compartment": {
+      "category": "standard-system",
+      "status": "available"
+    },
+    "ms_explosive_vents": {
+      "category": "standard-system",
+      "status": "blocked",
+      "decision": "enemy_heat_conversion",
+      "reason": "This effect applies Heat to an enemy. Shell Hangar has no approved conversion from enemy Heat to a D&D 5e effect; no Heat resource or replacement mechanic is invented."
+    },
+    "ms_external_ammo_feed": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_external_batteries": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_eye_of_horus": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_fade_cloak": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_ferrospike_barrier": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_ferrous_lash": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_field_approved_brass_ignorant_modifications": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_flak_launcher": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_flash_anchor": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_flash_charges": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_flicker_field_projector": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_forge_2_subaltern_squad": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_forge_clamps": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_grounding_charges": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_h0r_os_system_upgrade_i": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_h0r_os_system_upgrade_ii": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_h0r_os_system_upgrade_iii": {
+      "category": "standard-system",
+      "status": "blocked",
+      "decision": "enemy_heat_conversion",
+      "reason": "This effect applies Heat to an enemy. Shell Hangar has no approved conversion from enemy Heat to a D&D 5e effect; no Heat resource or replacement mechanic is invented."
+    },
+    "ms_hardlight_defense_system": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_hardpoint_reinforcement": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_havok_charges": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_high_stress_mag_clamps": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_hive_drone": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_hunter_lock": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_hunter_logic_suite": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_hyperdense_armor": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_iceout_drone": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_iconoclast": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_immolate": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_interdiction_field": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_jäger_kunst_i": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_jäger_kunst_ii": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_javelin_rockets": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_kinetic_compensator": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_law_of_blades": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_lb_oc_cloaking_field": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_lightning_generator": {
+      "category": "standard-system",
+      "status": "blocked",
+      "decision": "enemy_heat_conversion",
+      "reason": "This effect applies Heat to an enemy. Shell Hangar has no approved conversion from enemy Heat to a D&D 5e effect; no Heat resource or replacement mechanic is invented."
+    },
+    "ms_lotus_projector": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_lucifer_class_nhp": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_magnetic_shield": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_manipulators": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_markerlight": {
+      "category": "standard-system",
+      "status": "blocked",
+      "decision": "enemy_heat_conversion",
+      "reason": "This effect applies Heat to an enemy. Shell Hangar has no approved conversion from enemy Heat to a D&D 5e effect; no Heat resource or replacement mechanic is invented."
+    },
+    "ms_mesmer_charges": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_mesmertrance_dampener": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_metafold_carver": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_metahook": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_mimic_mesh": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_miniaturized_linac_coherent_beam_cannon": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_monitor_module": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_mule_harness": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_multi_gear_maneuver_system": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_neurospike": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_noah_class_nhp": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_oasis_wall": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_omnibus_plate": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_osiris_class_nhp": {
+      "category": "standard-system",
+      "status": "blocked",
+      "decision": "enemy_heat_conversion",
+      "reason": "This effect applies Heat to an enemy. Shell Hangar has no approved conversion from enemy Heat to a D&D 5e effect; no Heat resource or replacement mechanic is invented."
+    },
+    "ms_pattern_a_jericho_deployable_cover": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_pattern_a_smoke_charges": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_pattern_b_hex_charges": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_pattern_c_advanced_charges": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_pebcac": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_perimeter_command_plate": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_personalizations": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_pinning_spire": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_plasma_gauntlet": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_portable_bunker": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_puppetmaster": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_purifying_code": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_quickfoam_charges": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_ramjet": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_rapid_burst_jump_jet_system": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_rapid_maneuver_jets": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_reactive_weave": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_reactor_stabilizer": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_redundant_systems_upgrade": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_reinforced_cabling": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_repulser_field": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_restock_drone": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_retractable_profile": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_rewrite": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_ricochet_blades": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_roland_chamber": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_roller_directed_payload_charges": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_scanner_swarm": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_scylla_class_nhp": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_seismic_pulse": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_sekhmet_class_nhp": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_sentinel_drone": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_shahnameh": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_siege_ram": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_siege_stabilizers": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_singularity_motivator": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_sisyphus_class_nhp": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_smite": {
+      "category": "standard-system",
+      "status": "blocked",
+      "decision": "enemy_heat_conversion",
+      "reason": "This effect applies Heat to an enemy. Shell Hangar has no approved conversion from enemy Heat to a D&D 5e effect; no Heat resource or replacement mechanic is invented."
+    },
+    "ms_smokestack_heatsink": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_spaceborn_1": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_spear_charges": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_spike_charges": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_stable_structure": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_stasis_barrier": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_stasis_bolt": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_stasis_generator": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_stay_of_execution": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_stuncrown": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_swarm_body": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_sympathetic_shield": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_synthetic_muscle_netting": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_tear_firmament": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_technophile_1": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_technophile_2": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_technophile_3": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_tempest_drone": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_tesseract": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_the_imperial_eye": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_the_walk_of_kings": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_tlaloc_class_nhp": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_total_strength_suite_i": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_total_strength_suite_ii": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_total_strength_suite_iii": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_tracking_bug": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_turret_drones": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_type_3_projected_shield": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_type_i_flight_system": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_unhinge_chronoflow": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_unravel": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_utility_drone": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_viral_logic_suite": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_walking_armory_1": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_walking_armory_2": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_walking_armory_3": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_webjaw_snare": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "ms_whitewash_sealant_spray": {
+      "category": "standard-system",
+      "status": "unreviewed"
+    },
+    "mf_amber_phantom::trait:1": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_amber_phantom::trait:2": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_atlas::trait:1": {
+      "category": "frame-spec",
+      "status": "mechanically_validated"
+    },
+    "mf_atlas::trait:2": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_atlas::trait:3": {
+      "category": "frame-spec",
+      "status": "mechanically_validated"
+    },
+    "mf_atlas::trait:4": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_balor::trait:1": {
+      "category": "frame-spec",
+      "status": "mechanically_validated"
+    },
+    "mf_balor::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_balor::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_barbarossa::trait:1": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_barbarossa::trait:2": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_barbarossa::trait:3": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_barbarossa::trait:4": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_black_witch::trait:1": {
+      "category": "frame-spec",
+      "status": "mechanically_validated"
+    },
+    "mf_black_witch::trait:2": {
+      "category": "frame-spec",
+      "status": "mechanically_validated"
+    },
+    "mf_black_witch_alt_orchidea::trait:1": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_black_witch_alt_orchidea::trait:2": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_black_witch_alt_orchidea::trait:3": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_blackbeard::trait:1": {
+      "category": "frame-spec",
+      "status": "mechanically_validated"
+    },
+    "mf_blackbeard::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_blackbeard::trait:3": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_caliban::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_caliban::trait:2": {
+      "category": "frame-spec",
+      "status": "mechanically_validated"
+    },
+    "mf_caliban::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_caliban::trait:4": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_chomolungma::trait:1": {
+      "category": "frame-spec",
+      "status": "mechanically_validated"
+    },
+    "mf_chomolungma::trait:2": {
+      "category": "frame-spec",
+      "status": "mechanically_validated"
+    },
+    "mf_chomolungma::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_deaths_head::trait:1": {
+      "category": "frame-spec",
+      "status": "mechanically_validated"
+    },
+    "mf_deaths_head::trait:2": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_drake::trait:1": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_drake::trait:2": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_drake::trait:3": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_drake::trait:4": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_dusk_wing::trait:1": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_dusk_wing::trait:2": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_dusk_wing::trait:3": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_Empakaai_alt_blackbeard::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_Empakaai_alt_blackbeard::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_emperor::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_emperor::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_emperor::trait:3": {
+      "category": "frame-spec",
+      "status": "mechanically_validated"
+    },
+    "mf_genghis::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_genghis::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_genghis_alt_worldkiller_genghis_mk_i::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_genghis_alt_worldkiller_genghis_mk_i::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_genghis_alt_worldkiller_genghis_mk_i::trait:3": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_gilgamesh::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_gilgamesh::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_goblin::trait:1": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_goblin::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_goblin::trait:3": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_gorgon::trait:1": {
+      "category": "frame-spec",
+      "status": "mechanically_validated"
+    },
+    "mf_gorgon::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_gorgon::trait:3": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_hydra::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_hydra::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_iskander::trait:1": {
+      "category": "frame-spec",
+      "status": "mechanically_validated"
+    },
+    "mf_iskander::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_iskander::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_kidd::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_kidd::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_kidd::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_kobold::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_kobold::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_kobold::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_kutuzov::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_kutuzov::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_lancaster::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_lancaster::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_lancaster::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_lich::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_lich::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_lycan::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_lycan::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_lycan::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_manticore::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_manticore::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_manticore::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_metalmark::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_metalmark::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_micro_monarch::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_micro_monarch::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_micro_monarch::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_minotaur::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_minotaur::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_minotaur::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_minotaur_alt_wraith::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_minotaur_alt_wraith::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_minotaur_alt_wraith::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_monarch::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_monarch::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_mourning_cloak::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_mourning_cloak::trait:2": {
+      "category": "frame-spec",
+      "status": "available"
+    },
+    "mf_napoleon::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_napoleon::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_nelson::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_nelson::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_pegasus::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_pegasus::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_raleigh::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_raleigh::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_sagarmatha::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_sagarmatha::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_sagarmatha::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_saladin::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_saladin::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_saladin::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_sherman::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_sherman::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_sherman::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_standard_pattern_i_everest::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_standard_pattern_i_everest::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_störtebeker::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_störtebeker::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_sunzi::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_sunzi::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_sunzi::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_swallowtail::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_swallowtail::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_swallowtail_alt_swallowtail_ranger_variant::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_swallowtail_alt_swallowtail_ranger_variant::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_swallowtail_alt_swallowtail_ranger_variant::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_tokugawa::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_tokugawa::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_tokugawa_alt_enkidu::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_tokugawa_alt_enkidu::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_tokugawa_alt_enkidu::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_tokugawa_alt_enkidu::trait:4": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_tortuga::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_tortuga::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_vlad::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_vlad::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_white_witch::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_white_witch::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_white_witch::trait:3": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_white_witch::trait:4": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_zheng::trait:1": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_zheng::trait:2": {
+      "category": "frame-spec",
+      "status": "unreviewed"
+    },
+    "mf_amber_phantom::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_atlas::core": {
+      "category": "core-system",
+      "status": "mechanically_validated"
+    },
+    "mf_balor::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_barbarossa::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_black_witch::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_black_witch_alt_orchidea::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_blackbeard::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_caliban::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_chomolungma::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_deaths_head::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_drake::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_dusk_wing::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_Empakaai_alt_blackbeard::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_emperor::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_genghis::core": {
+      "category": "core-system",
+      "status": "blocked",
+      "decision": "enemy_heat_conversion",
+      "reason": "This effect applies Heat to an enemy. Shell Hangar has no approved conversion from enemy Heat to a D&D 5e effect; no Heat resource or replacement mechanic is invented."
+    },
+    "mf_genghis_alt_worldkiller_genghis_mk_i::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_gilgamesh::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_goblin::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_gorgon::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_hydra::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_iskander::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_kidd::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_kobold::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_kutuzov::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_lancaster::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_lich::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_lycan::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_manticore::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_metalmark::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_micro_monarch::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_minotaur::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_minotaur_alt_wraith::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_monarch::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_mourning_cloak::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_napoleon::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_nelson::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_pegasus::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_raleigh::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_sagarmatha::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_saladin::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_sherman::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_standard_pattern_i_everest::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_störtebeker::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_sunzi::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_swallowtail::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_swallowtail_alt_swallowtail_ranger_variant::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_tokugawa::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_tokugawa_alt_enkidu::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_tortuga::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_vlad::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_white_witch::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_zheng::core": {
+      "category": "core-system",
+      "status": "unreviewed"
+    },
+    "mf_hydra::core::Guardian OROCHI Drone": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "mf_hydra::core::Snare OROCHI Drone": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "mf_hydra::core::Shredder OROCHI Drone": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "mf_hydra::core::Hunter OROCHI Drone": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "mf_kobold::trait:2::Slag Spray": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "mf_minotaur_alt_wraith::trait:1::Void Husk": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "mf_zheng::trait:1::Destructive Swing Cover": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_aegis_shield_generator::Aegis Shield Generator": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_assassin_drone::Assassin Drone": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_autoloader_drone::Autoloader Drone": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_bb_breach_blast_charges::Breaching Charge": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_blink_charges::Blink Mine": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_caltrop_launcher::Caltrop Field": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_clamp_bombs::Clamp Bombs": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_exo_markeys_fusebox::Markey’s Fusebox": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_ferrospike_barrier::Ferrospike Barrier": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_flash_charges::Flash Mine": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_forge_2_subaltern_squad::Emplacement": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_forge_2_subaltern_squad::Snare Foam": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_forge_2_subaltern_squad::Damping Station": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_forge_2_subaltern_squad::Armor Pack": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_grounding_charges::Grounding Mine": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_h0r_os_system_upgrade_ii::Construct Other: Ideal Image": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_h0r_os_system_upgrade_ii::Construct Other: False Idol": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_h0r_os_system_upgrade_iii::Dimensional Emblems": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_havok_charges::HAVOK Mine": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_hive_drone::Hive Drone": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_iceout_drone::ICEOUT Drone": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_javelin_rockets::Javelin Rocket": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_lotus_projector::Lotus Projector": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_mesmer_charges::Mesmer Mine": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_omnibus_plate::Omnibus Plate": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_pattern_a_jericho_deployable_cover::Jericho Deployable Cover": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_pattern_a_smoke_charges::Smoke Mine": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_pattern_b_hex_charges::Explosive Mine": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_pattern_c_advanced_charges::Lurker Mine": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_perimeter_command_plate::Perimeter Command Plate": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_portable_bunker::Portable Bunker": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_quickfoam_charges::Sealant Mine": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_restock_drone::Restock Drone": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_roller_directed_payload_charges::Bouncing Mine": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_sentinel_drone::Sentinel Drone": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_smokestack_heatsink::SMOKESTACK Heat Sink": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_spear_charges::Loitering Payload": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_spike_charges::Spike Mine": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_stasis_barrier::Stasis Barrier": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_tempest_drone::Tempest Drone": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_turret_drones::Turret Drone": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_utility_drone::Utility Drone": {
+      "category": "deployable",
+      "status": "unreviewed"
+    },
+    "ms_webjaw_snare::Webjaw Snare": {
+      "category": "deployable",
+      "status": "unreviewed"
+    }
+  }
+}

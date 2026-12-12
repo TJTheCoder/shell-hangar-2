@@ -3,6 +3,7 @@
     "id": "mf_amber_phantom::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_amber_phantom::core",
     "originalName": "Possibility Mapping",
     "source": {
       "repository": "massif-press/ows-data",
@@ -78,7 +79,8 @@
   {
     "id": "mf_atlas::core",
     "kind": "core-system",
-    "name": null,
+    "name": "The Last Pursuit",
+    "logicalId": "mf_atlas::core",
     "originalName": "BLOODLINE Active Assist",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -96,7 +98,7 @@
     },
     "converted": {
       "name": "BLOODLINE Active Assist",
-      "description": "The ATLAS extends microneedles into the musculature and ancillary nervous system of its pilot, melding flesh, machine, and the memory of all who wore it before.",
+      "description": "While this Core is Exposed, your walking speed increases by 10 feet; you have half cover (+2 AC and Dexterity saves); and you can Hide in the open. Once per round, when you attack while Hidden, the target must succeed on a Strength save against your Shell save DC or become Prone before the attack roll.",
       "active_name": "Final Hunt",
       "active_effect": "<p>For the rest of the scene, you:</p> <ul> <li>Move an additional 1 space when you voluntarily move for any reason (e.g. standard moves, BOOST, movement from systems or talents).</li> <li>Benefits from soft cover at all times, no matter where you are.</li> <li>Can HIDE even in the open, without requiring cover.</li> </ul> <p> The only way to reveal you is for another character to SEARCH for you or for you to lose Hidden as usual &ndash; by using BOOST, attacking, forcing a save, and so on. When active, 1/round, when you make a melee or ranged attack while HIDDEN, your target must also succeed on a HULL save or be knocked PRONE. This takes place before the attack is rolled </p>",
       "sourceActivation": "Quick",
@@ -104,22 +106,40 @@
         "type": "ap",
         "ap": 1
       },
-      "activation": "Quick"
+      "activation": "Quick",
+      "effect": "While this Core is Exposed, your walking speed increases by 10 feet; you have half cover (+2 AC and Dexterity saves); and you can Hide in the open. Once per round, when you attack while Hidden, the target must succeed on a Strength save against your Shell save DC or become Prone before the attack roll."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "source_terminology_or_resource_needs_contextual_conversion",
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "While this Core is Exposed, your walking speed increases by 10 feet; you have half cover (+2 AC and Dexterity saves); and you can Hide in the open. Once per round, when you attack while Hidden, the target must succeed on a Strength save against your Shell save DC or become Prone before the attack roll.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "active_while_core_exposed",
+      "statModifiers": {
+        "walkingSpeedFeet": 10,
+        "ac": 2
+      },
+      "coverWhenActive": "half",
+      "coverBonus": 2,
+      "canHideWithoutCover": true,
+      "hiddenAttackTrigger": "melee_or_ranged_attack_while_hidden",
+      "frequency": "once_per_round",
+      "targetSave": "Strength",
+      "saveAgainst": "shell_save_dc",
+      "failureCondition": "Prone",
+      "saveTiming": "before_attack_roll"
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_balor::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_balor::core",
     "originalName": "Hellswarm",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -200,6 +220,7 @@
     "id": "mf_barbarossa::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_barbarossa::core",
     "originalName": "Apocalypse Rail",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -247,6 +268,7 @@
     "id": "mf_black_witch::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_black_witch::core",
     "originalName": "Magnetic Field Projector",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -289,6 +311,7 @@
     "id": "mf_black_witch_alt_orchidea::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_black_witch_alt_orchidea::core",
     "originalName": "Helion",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -416,6 +439,7 @@
     "id": "mf_blackbeard::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_blackbeard::core",
     "originalName": "Assault Grapples",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -570,6 +594,7 @@
     "id": "mf_caliban::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_caliban::core",
     "originalName": "Flayer Shotgun",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -617,6 +642,7 @@
     "id": "mf_chomolungma::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_chomolungma::core",
     "originalName": "Advanced Intrusion Package",
     "source": {
       "repository": "massif-press/osr-data",
@@ -702,6 +728,7 @@
     "id": "mf_deaths_head::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_deaths_head::core",
     "originalName": "Precognitive Targeting",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -848,6 +875,7 @@
     "id": "mf_drake::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_drake::core",
     "originalName": "Fortress",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1015,6 +1043,7 @@
     "id": "mf_dusk_wing::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_dusk_wing::core",
     "originalName": "DHIYED Articulation",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1142,6 +1171,7 @@
     "id": "mf_Empakaai_alt_blackbeard::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_Empakaai_alt_blackbeard::core",
     "originalName": "The Descent to Kalunga",
     "source": {
       "repository": "massif-press/ssmr-data",
@@ -1223,6 +1253,7 @@
     "id": "mf_emperor::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_emperor::core",
     "originalName": "Darian Regalia",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -1373,6 +1404,7 @@
     "id": "mf_genghis::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_genghis::core",
     "originalName": "TBK Sustain Suite",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1500,6 +1532,7 @@
     "id": "mf_genghis_alt_worldkiller_genghis_mk_i::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_genghis_alt_worldkiller_genghis_mk_i::core",
     "originalName": "Juggernaut Reactor",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -1563,6 +1596,7 @@
     "id": "mf_gilgamesh::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_gilgamesh::core",
     "originalName": "Exoframe Engineering",
     "source": {
       "repository": "massif-press/ows-data",
@@ -1650,6 +1684,7 @@
     "id": "mf_goblin::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_goblin::core",
     "originalName": "INSTINCT Rig",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1695,6 +1730,7 @@
     "id": "mf_gorgon::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_gorgon::core",
     "originalName": "BASILISK Directed Anticognition Hyperfractal",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1767,6 +1803,7 @@
     "id": "mf_hydra::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_hydra::core",
     "originalName": "OROCHI Disarticulation",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1936,6 +1973,7 @@
     "id": "mf_iskander::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_iskander::core",
     "originalName": "Broad-Sweep Seeder",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2029,6 +2067,7 @@
     "id": "mf_kidd::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_kidd::core",
     "originalName": "The Jolly Roger",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -2149,6 +2188,7 @@
     "id": "mf_kobold::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_kobold::core",
     "originalName": "Terraform",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -2189,6 +2229,7 @@
     "id": "mf_kutuzov::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_kutuzov::core",
     "originalName": "Parallel Projectors",
     "source": {
       "repository": "massif-press/ows-data",
@@ -2292,6 +2333,7 @@
     "id": "mf_lancaster::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_lancaster::core",
     "originalName": "Latch Drone",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2407,6 +2449,7 @@
     "id": "mf_lich::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_lich::core",
     "originalName": "Chronostutter",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -2447,6 +2490,7 @@
     "id": "mf_lycan::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_lycan::core",
     "originalName": "Subversive Signature",
     "source": {
       "repository": "massif-press/ows-data",
@@ -2525,6 +2569,7 @@
     "id": "mf_manticore::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_manticore::core",
     "originalName": "Charged Exoskeleton",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2691,6 +2736,7 @@
     "id": "mf_metalmark::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_metalmark::core",
     "originalName": "Tactical Cloak",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2757,6 +2803,7 @@
     "id": "mf_micro_monarch::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_micro_monarch::core",
     "originalName": "SSC-41 Tengu-Assisted Missile Tubes",
     "source": {
       "repository": "massif-press/dustgrave-data",
@@ -2887,6 +2934,7 @@
     "id": "mf_minotaur::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_minotaur::core",
     "originalName": "Metafold Maze",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3004,6 +3052,7 @@
     "id": "mf_minotaur_alt_wraith::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_minotaur_alt_wraith::core",
     "originalName": "Execration of the Names of the Unworthy Dead",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -3178,6 +3227,7 @@
     "id": "mf_monarch::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_monarch::core",
     "originalName": "SSC-30 High-Penetration Missile System",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3302,6 +3352,7 @@
     "id": "mf_mourning_cloak::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_mourning_cloak::core",
     "originalName": "EX Slipstream Module",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3396,6 +3447,7 @@
     "id": "mf_napoleon::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_napoleon::core",
     "originalName": "Trueblack Aegis",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3439,6 +3491,7 @@
     "id": "mf_nelson::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_nelson::core",
     "originalName": "Perpetual Momentum Drive",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3502,6 +3555,7 @@
     "id": "mf_pegasus::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_pegasus::core",
     "originalName": "Ushabti Omnigun",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3627,6 +3681,7 @@
     "id": "mf_raleigh::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_raleigh::core",
     "originalName": "M35 Mjolnir Cannon",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3675,6 +3730,7 @@
     "id": "mf_sagarmatha::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_sagarmatha::core",
     "originalName": "Rallying Cry",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -3718,6 +3774,7 @@
     "id": "mf_saladin::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_saladin::core",
     "originalName": "Tachyon Loop",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3796,6 +3853,7 @@
     "id": "mf_sherman::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_sherman::core",
     "originalName": "Zone-Focus Mk IV SOLIDCORE",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3843,6 +3901,7 @@
     "id": "mf_standard_pattern_i_everest::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_standard_pattern_i_everest::core",
     "originalName": "Hyperspec Fuel Injector",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3934,6 +3993,7 @@
     "id": "mf_störtebeker::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_störtebeker::core",
     "originalName": "Truesilver Weaponry",
     "source": {
       "repository": "massif-press/dustgrave-data",
@@ -4034,6 +4094,7 @@
     "id": "mf_sunzi::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_sunzi::core",
     "originalName": "Reality Carver",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -4096,6 +4157,7 @@
     "id": "mf_swallowtail::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_swallowtail::core",
     "originalName": "Cloudscout TACSIM Swarms",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4170,6 +4232,7 @@
     "id": "mf_swallowtail_alt_swallowtail_ranger_variant::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_swallowtail_alt_swallowtail_ranger_variant::core",
     "originalName": "Gaia Inheritance",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -4216,6 +4279,7 @@
     "id": "mf_tokugawa::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_tokugawa::core",
     "originalName": "Superheated Reactor Feed",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4366,6 +4430,7 @@
     "id": "mf_tokugawa_alt_enkidu::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_tokugawa_alt_enkidu::core",
     "originalName": "Limit Restriction Zero",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -4434,6 +4499,7 @@
     "id": "mf_tortuga::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_tortuga::core",
     "originalName": "WATCHDOG Co-Pilot",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4561,6 +4627,7 @@
     "id": "mf_vlad::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_vlad::core",
     "originalName": "Shrike Armor",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4684,6 +4751,7 @@
     "id": "mf_white_witch::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_white_witch::core",
     "originalName": "Ferroreactive Shell",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -4901,6 +4969,7 @@
     "id": "mf_zheng::core",
     "kind": "core-system",
     "name": null,
+    "logicalId": "mf_zheng::core",
     "originalName": "XIONG-Type CQB Suite",
     "source": {
       "repository": "massif-press/long-rim-data",

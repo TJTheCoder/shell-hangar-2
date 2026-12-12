@@ -1,19 +1,21 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import dynamic from "next/dynamic";
 import { BookOpen, Check, ChevronDown, Crosshair, Gauge, LoaderCircle, Save, Shield, Sparkles, Swords, X } from "lucide-react";
 import { EquipmentManager } from "@/components/equipment-manager";
 import { GossamerVeilManager } from "@/components/gossamer-veil-manager";
 import { ShellStructureManager } from "@/components/shell-structure-manager";
 import { UniversalActionReference } from "@/components/universal-action-reference";
 import { NonweaponManager } from "@/components/nonweapon-manager";
-import { calculateShellStats, GENERATIONS, isGeneration, STRUCTURES, validateShellName, type Generation, type StructureId } from "@/lib/shell";
+import { applyShellStatModifiers, calculateShellStats, GENERATIONS, isGeneration, STRUCTURES, validateShellName, type Generation, type StructureId } from "@/lib/shell";
 import { deriveFaces, deriveShellStructure, type StructureState } from "@/lib/structure";
 
 type Equipped = { id: string; structure: StructureId; shell_weapon_catalog: { fantasy_name: string; weight_class: string; sp_cost: number } };
 type Panel = "armory" | "structure" | "rules" | "actions" | "customize" | null;
 type Customization = { standardSystems: { id: string; structure: StructureId }[]; frameSpecs: string[]; coreSystemId: string | null };
 type NonweaponCatalogRow = { id: string; kind: string; name: string | null; spCost: number; playerDescription?: string; mechanics?: Record<string, unknown> };
+const LailahViewer = dynamic(() => import("@/components/lailah-viewer").then((module) => module.LailahViewer), { ssr: false, loading: () => <div className="workspace-loading">Preparing local 3D viewer…</div> });
 const statsLabels = [
   ["AC", "ac"], ["AHP", "ahp"], ["Attack", "attackBonus"], ["Tech", "techAttackBonus"],
   ["Save", "savingThrow"], ["DC", "saveDc"], ["Speed", "walkingSpeedFeet"], ["Sensors", "sensors"],
@@ -47,7 +49,7 @@ export function ShellWorkspace() {
   const [saving, setSaving] = useState(false);
   const [saveState, setSaveState] = useState<"saved" | "dirty" | "error">("saved");
   const [error, setError] = useState("");
-  const [renderMode, setRenderMode] = useState<"construct" | "faces">("construct");
+  const [renderMode, setRenderMode] = useState<"construct" | "faces" | "lailah">("construct");
   const closeButtonRef = useRef<HTMLButtonElement>(null);
 
   const refreshEquipment = useCallback(async () => {
@@ -100,12 +102,21 @@ export function ShellWorkspace() {
     return () => { document.removeEventListener("keydown", closeOnEscape); previouslyFocused?.focus(); };
   }, [panel]);
 
-  const stats = useMemo(() => calculateShellStats(generation), [generation]);
+  const baseStats = useMemo(() => calculateShellStats(generation), [generation]);
+  const derived = structural ? deriveShellStructure(structural, baseStats) : null;
+  const stats = useMemo(() => {
+    const frameEffects = customization.frameSpecs.map((id) => ({ mechanics: nonweaponNames[id]?.mechanics, active: true }));
+    const systemEffects = customization.standardSystems.map((item) => ({
+      mechanics: nonweaponNames[item.id]?.mechanics,
+      active: Boolean(structural && structural.structures[item.structure].ahp > 0),
+    }));
+    const coreEffect = customization.coreSystemId ? [{ mechanics: nonweaponNames[customization.coreSystemId]?.mechanics, active: Boolean(derived?.coreExposed && !derived.coreDestroyed) }] : [];
+    return applyShellStatModifiers(baseStats, [...frameEffects, ...systemEffects, ...coreEffect], Boolean(derived?.coreExposed && !derived.coreDestroyed));
+  }, [baseStats, customization, derived, nonweaponNames, structural]);
   const usedSp = items.reduce((sum, item) => sum + item.shell_weapon_catalog.sp_cost, 0) + customization.standardSystems.reduce((sum, item) => sum + Number(nonweaponNames[item.id]?.spCost ?? 0), 0);
   const selectedStructure = STRUCTURES.find((structure) => structure.id === selected)!;
   const selectedAHP = structural?.structures[selected];
   const selectedItems = items.filter((item) => item.structure === selected);
-  const derived = structural ? deriveShellStructure(structural, stats) : null;
   const saveIdentity = async (nextName = name, nextGeneration = generation) => {
     if (!validateShellName(nextName)) { setError("Shell name must contain 1–100 characters."); setSaveState("error"); return; }
     setSaving(true); setError("");
@@ -161,12 +172,13 @@ export function ShellWorkspace() {
         </aside>
 
         <section className="schematic-stage" aria-label="Interactive Shell schematic">
-          <div className="stage-topline"><div><span className="instrument-kicker">CHASSIS / {generation}</span><h1>{name || "Unnamed Shell"}</h1></div><div className="view-switch" role="group" aria-label="Schematic view"><button type="button" aria-pressed={renderMode === "construct"} onClick={() => setRenderMode("construct")}>Construct</button><button type="button" aria-pressed={renderMode === "faces"} onClick={() => setRenderMode("faces")}>Faces</button></div></div>
+          <div className="stage-topline"><div><span className="instrument-kicker">CHASSIS / {generation}</span><h1>{name || "Unnamed Shell"}</h1></div><div className="view-switch" role="group" aria-label="Schematic view"><button type="button" aria-pressed={renderMode === "construct"} onClick={() => setRenderMode("construct")}>Construct</button><button type="button" aria-pressed={renderMode === "faces"} onClick={() => setRenderMode("faces")}>Faces</button><button type="button" aria-pressed={renderMode === "lailah"} onClick={() => setRenderMode("lailah")}>Lailah 3D</button></div></div>
           <div className="schematic-wrap">
             <div className="schematic-crosshair" aria-hidden="true"><span/><i/><b/></div>
             {renderMode === "construct" ? <ConstructSchematic selected={selected} onSelect={setSelected} structural={structural}/>
-              : <FaceSchematic selected={selected} onSelect={setSelected} structural={structural}/>}
-            <div className="diagram-caption"><span><i className="legend-brass"/>Selected</span><span><i className="legend-red"/>Destroyed</span><span><i className="legend-line"/>Shared pool</span></div>
+              : renderMode === "faces" ? <FaceSchematic selected={selected} onSelect={setSelected} structural={structural}/>
+                : <LailahViewer selected={selected} onSelect={setSelected} structural={structural}/>}
+            {renderMode !== "lailah" && <div className="diagram-caption"><span><i className="legend-brass"/>Selected</span><span><i className="legend-red"/>Destroyed</span><span><i className="legend-line"/>Shared pool</span></div>}
           </div>
           <div className="selected-readout"><div><span>Selected structure</span><strong>{selectedStructure.name}</strong></div><div><span>Integrity</span><strong className={selectedAHP && selectedAHP.ahp <= 0 ? "integrity-dead" : ""}>{selectedAHP ? `${selectedAHP.ahp} / ${selectedAHP.maxAHP} AHP` : "Loading"}</strong></div><div><span>Mounted</span><strong>{selectedItems.length} {selectedItems.length === 1 ? "item" : "items"}</strong></div><button type="button" onClick={() => setPanel("structure")}>Inspect <span aria-hidden="true">↗</span></button></div>
           <p className="perspective-note">Left and Right are named from the Shell’s perspective. The Faces view shows the six abstract exterior faces and their current shared structure pools.</p>
@@ -204,11 +216,12 @@ export function ShellWorkspace() {
   </div>;
 }
 
-function statValue(stats: ReturnType<typeof calculateShellStats>, key: typeof statsLabels[number][1]) {
+function statValue(stats: ReturnType<typeof applyShellStatModifiers>, key: typeof statsLabels[number][1]) {
   const value = stats[key];
   if (key === "sensors") return value;
   if (key === "walkingSpeedFeet") return `${value} ft.`;
-  if (key === "attackBonus" || key === "techAttackBonus" || key === "savingThrow" || key === "complexityBonus") return `+${value}`;
+  if (key === "attackBonus") return stats.rangedAttackBonus === value ? `+${value}` : `+${value} / +${stats.rangedAttackBonus} ranged`;
+  if (key === "techAttackBonus" || key === "savingThrow" || key === "complexityBonus") return `+${value}`;
   return value;
 }
 

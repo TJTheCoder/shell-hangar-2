@@ -60,6 +60,53 @@ export function calculateShellStats(generation: Generation) {
   };
 }
 
+export type PassiveEffect = { mechanics?: Record<string, unknown>; active?: boolean };
+
+/** Applies only deterministic sheet modifiers; tactical and conditional effects stay descriptive. */
+export function applyShellStatModifiers<T extends ReturnType<typeof calculateShellStats>>(
+  base: T,
+  effects: PassiveEffect[],
+  coreExposed = false,
+) {
+  const modifiers: Record<string, number> = {
+    ac: 0, ahp: 0, walkingSpeedFeet: 0, sensorsFeet: 0, attackBonus: 0,
+    rangedAttackBonus: 0, techAttackBonus: 0, savingThrow: 0, saveDc: 0,
+    complexityBonus: 0, systemPoints: 0, spares: 0,
+  };
+  for (const effect of effects) {
+    const mechanics = effect.mechanics;
+    if (!effect.active || !mechanics || (mechanics.activation === "core_exposed" && !coreExposed)) continue;
+    const statModifiers = mechanics.statModifiers;
+    if (statModifiers && typeof statModifiers === "object") {
+      for (const [key, value] of Object.entries(statModifiers)) {
+        if (key in modifiers && typeof value === "number" && Number.isFinite(value)) modifiers[key] += value;
+      }
+    }
+    if (typeof mechanics.attackRollModifier === "number") {
+      if (mechanics.attackMode === "ranged") modifiers.rangedAttackBonus += mechanics.attackRollModifier;
+      else modifiers.attackBonus += mechanics.attackRollModifier;
+    }
+    if (typeof mechanics.techAttackRollModifier === "number") modifiers.techAttackBonus += mechanics.techAttackRollModifier;
+  }
+  const sensorsFeet = base.sensorsFeet + modifiers.sensorsFeet;
+  return {
+    ...base,
+    ac: base.ac + modifiers.ac,
+    ahp: base.ahp + modifiers.ahp,
+    walkingSpeedFeet: base.walkingSpeedFeet + modifiers.walkingSpeedFeet,
+    sensorsFeet,
+    sensors: `${sensorsFeet} ft.`,
+    attackBonus: base.attackBonus + modifiers.attackBonus,
+    rangedAttackBonus: base.attackBonus + modifiers.attackBonus + modifiers.rangedAttackBonus,
+    techAttackBonus: base.techAttackBonus + modifiers.techAttackBonus,
+    savingThrow: base.savingThrow + modifiers.savingThrow,
+    saveDc: base.saveDc + modifiers.saveDc,
+    complexityBonus: base.complexityBonus + modifiers.complexityBonus,
+    systemPoints: base.systemPoints + modifiers.systemPoints,
+    spares: base.spares + modifiers.spares,
+  };
+}
+
 export const WEIGHT_CLASSES = {
   Auxiliary: { name: "Light", sp: 1 },
   Main: { name: "Medium", sp: 2 },

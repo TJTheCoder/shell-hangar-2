@@ -2,7 +2,8 @@
   {
     "id": "mf_amber_phantom::trait:1",
     "kind": "frame-spec",
-    "name": "Veil of Watchful Stillness",
+    "name": "Prescient Veil",
+    "logicalId": "mf_amber_phantom::trait:1",
     "originalName": "Hyperawareness",
     "source": {
       "repository": "massif-press/ows-data",
@@ -51,6 +52,7 @@
     "id": "mf_amber_phantom::trait:2",
     "kind": "frame-spec",
     "name": "Oracle's Reversal",
+    "logicalId": "mf_amber_phantom::trait:2",
     "originalName": "Battle Oracle",
     "source": {
       "repository": "massif-press/ows-data",
@@ -109,7 +111,8 @@
   {
     "id": "mf_atlas::trait:1",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Titanstride",
+    "logicalId": "mf_atlas::trait:1",
     "originalName": "Giantkiller",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -139,7 +142,7 @@
     },
     "converted": {
       "name": "Giantkiller",
-      "description": "The Atlas counts as SIZE 1 for RAM and GRAPPLE. It ignores engagement from larger characters and can freely move through and share the spaces they occupy (even if they’re hostile). While occupying the same spaces as any character, it gains soft cover, even from that character.",
+      "description": "For Shove and Grapple, you count as Large. You can move through and share spaces with Gargantuan creatures and ignore their engagement. While sharing a space with any creature, you have half cover (+2 AC and Dexterity saves).",
       "synergies": [
         {
           "locations": [
@@ -154,21 +157,31 @@
           ],
           "detail": "The Atlas ignores engagement from actors larger than itself, can share space with larger actors (even hostile ones) and move through their spaces unimpeded. While sharing space with any character, it gains soft cover, even from that character."
         }
-      ]
+      ],
+      "effect": "For Shove and Grapple, you count as Large. You can move through and share spaces with Gargantuan creatures and ignore their engagement. While sharing a space with any creature, you have half cover (+2 AC and Dexterity saves)."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "For Shove and Grapple, you count as Large. You can move through and share spaces with Gargantuan creatures and ignore their engagement. While sharing a space with any creature, you have half cover (+2 AC and Dexterity saves).",
+    "mechanics": {
+      "activation": "passive",
+      "sizeForShoveGrapple": "Large",
+      "canShareSpaceWith": "Gargantuan",
+      "ignoreEngagementFrom": "Gargantuan",
+      "coverWhenSharing": "half",
+      "coverBonus": 2
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_atlas::trait:2",
     "kind": "frame-spec",
     "name": "Hunter's Slip",
+    "logicalId": "mf_atlas::trait:2",
     "originalName": "Jäger Dodge",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -228,7 +241,8 @@
   {
     "id": "mf_atlas::trait:3",
     "kind": "frame-spec",
-    "name": null,
+    "name": "The Finisher",
+    "logicalId": "mf_atlas::trait:3",
     "originalName": "Finishing Blow",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -257,7 +271,7 @@
     },
     "converted": {
       "name": "Finishing Blow",
-      "description": "1/round, deal +1d6 bonus damage on a successful melee attack against a PRONE target.",
+      "description": "Once per round, a hit with a melee attack against a Prone creature deals an additional 1d6 damage of that attack’s type.",
       "synergies": [
         {
           "locations": [
@@ -271,21 +285,31 @@
           ],
           "detail": "1/round, the Atlas can deal +1d6 bonus damage with a successful melee attack against a prone target."
         }
-      ]
+      ],
+      "effect": "Once per round, a hit with a melee attack against a Prone creature deals an additional 1d6 damage of that attack’s type."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "Once per round, a hit with a melee attack against a Prone creature deals an additional 1d6 damage of that attack’s type.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "melee_attack_hits_prone_target",
+      "bonusDamage": "1d6",
+      "damageType": "inherits_attack",
+      "criticalHitDiceDouble": true
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_atlas::trait:4",
     "kind": "frame-spec",
     "name": "Unshielded Heart",
+    "logicalId": "mf_unshielded_heart",
     "originalName": "Exposed Reactor",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -342,7 +366,8 @@
   {
     "id": "mf_balor::trait:1",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Scouring Swarm",
+    "logicalId": "mf_balor::trait:1",
     "originalName": "Scouring Swarm",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -371,7 +396,7 @@
     },
     "converted": {
       "name": "Scouring Swarm",
-      "description": "The Balor deals 2 kinetic to characters of its choice that start their turn grappled by or adjacent to it.",
+      "description": "When a creature starts its turn Grappled by you or adjacent to you, it takes 2d4 Poison damage.",
       "active_effects": [
         {
           "name": "Scouring Swarm",
@@ -391,7 +416,8 @@
             }
           ]
         }
-      ]
+      ],
+      "effect": "When a creature starts its turn Grappled by you or adjacent to you, it takes 2d4 Poison damage."
     },
     "damage": [
       {
@@ -411,15 +437,24 @@
       "Kinetic": "Poison"
     },
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "When a creature starts its turn Grappled by you or adjacent to you, it takes 2d4 Poison damage.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "trigger": "creature_starts_turn_grappled_by_or_adjacent_to_self",
+      "damage": "2d4",
+      "damageType": "Poison",
+      "sourceDamageType": "Kinetic",
+      "advancesWheel": false
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_balor::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_balor::trait:2",
     "originalName": "Regeneration",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -463,6 +498,7 @@
     "id": "mf_balor::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_balor::trait:3",
     "originalName": "Self-Perpetuating",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -491,7 +527,8 @@
   {
     "id": "mf_barbarossa::trait:1",
     "kind": "frame-spec",
-    "name": "Heavy Frame",
+    "name": "Unyielding Mass",
+    "logicalId": "mf_unyielding_mass",
     "originalName": "Heavy Frame",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -534,14 +571,16 @@
       "immunities": [
         "forced_movement",
         "prone"
-      ]
+      ],
+      "logicalId": "mf_heavy_frame"
     },
     "manualConversion": true
   },
   {
     "id": "mf_barbarossa::trait:2",
     "kind": "frame-spec",
-    "name": "Stormproof Plating",
+    "name": "Blastward Mantle",
+    "logicalId": "mf_blastward_mantle",
     "originalName": "Pressure Plating",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -607,6 +646,7 @@
     "id": "mf_barbarossa::trait:3",
     "kind": "frame-spec",
     "name": "Bastion Presence",
+    "logicalId": "mf_bastion_presence",
     "originalName": "Colossus",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -647,14 +687,16 @@
       "activation": "passive",
       "grantsCover": "three_quarters",
       "coverBonus": 5,
-      "eligibleTargets": "adjacent_allies"
+      "eligibleTargets": "adjacent_allies",
+      "appliesAgainst": "effects_originating_on_far_side"
     },
     "manualConversion": true
   },
   {
     "id": "mf_barbarossa::trait:4",
     "kind": "frame-spec",
-    "name": "Heavy Footwork",
+    "name": "Stonebound Step",
+    "logicalId": "mf_stonebound_step",
     "originalName": "Slow",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -698,14 +740,16 @@
       ],
       "savingThrowDisadvantage": [
         "Dexterity"
-      ]
+      ],
+      "logicalId": "mf_slow"
     },
     "manualConversion": true
   },
   {
     "id": "mf_black_witch::trait:1",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Repulsor Field",
+    "logicalId": "mf_black_witch::trait:1",
     "originalName": "Repulsor Field",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -732,7 +776,7 @@
     },
     "converted": {
       "name": "Repulsor Field",
-      "description": "The Black Witch has Resistance to Kinetic Damage.",
+      "description": "You have resistance to Slashing, Bludgeoning, Piercing, and Poison damage.",
       "active_effects": [
         {
           "name": "Repulsor Field",
@@ -744,21 +788,33 @@
             }
           ]
         }
-      ]
+      ],
+      "effect": "You have resistance to Slashing, Bludgeoning, Piercing, and Poison damage."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You have resistance to Slashing, Bludgeoning, Piercing, and Poison damage.",
+    "mechanics": {
+      "activation": "passive",
+      "damageResistance": [
+        "Slashing",
+        "Bludgeoning",
+        "Piercing",
+        "Poison"
+      ],
+      "sourceDamageFamily": "Kinetic"
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_black_witch::trait:2",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Magnetic Parry",
+    "logicalId": "mf_black_witch::trait:2",
     "originalName": "Mag Parry",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -782,7 +838,7 @@
     },
     "converted": {
       "name": "Mag Parry",
-      "description": "1/round, as a reaction, you may attempt to parry an attack that would deal Kinetic Damage to you or an adjacent allied character. Roll 1d6: on 5+, the attack misses. This effect does not stack with Invisible.",
+      "description": "Once per round, when an attack would deal Kinetic-family damage to you or an adjacent ally, use your Reaction and roll 1d6. On 5 or 6, the attack misses. This cannot be used while Invisible.",
       "actions": [
         {
           "name": "Mag Parry",
@@ -795,21 +851,32 @@
           "trigger": "An incoming attack will deal Kinetic Damage to you or an adjacent allied character",
           "detail": "Roll 1d6: on 5+, the attack misses. This effect does not stack with Invisible."
         }
-      ]
+      ],
+      "effect": "Once per round, when an attack would deal Kinetic-family damage to you or an adjacent ally, use your Reaction and roll 1d6. On 5 or 6, the attack misses. This cannot be used while Invisible."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "Once per round, when an attack would deal Kinetic-family damage to you or an adjacent ally, use your Reaction and roll 1d6. On 5 or 6, the attack misses. This cannot be used while Invisible.",
+    "mechanics": {
+      "activation": "reaction",
+      "frequency": "once_per_round",
+      "trigger": "incoming_kinetic_family_attack_against_self_or_adjacent_ally",
+      "roll": "1d6",
+      "success": "5+",
+      "outcome": "attack_misses",
+      "excludesCondition": "Invisible"
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_black_witch_alt_orchidea::trait:1",
     "kind": "frame-spec",
     "name": "Unbroken Guard",
+    "logicalId": "mf_black_witch_alt_orchidea::trait:1",
     "originalName": "Perfect Parry",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -862,7 +929,8 @@
   {
     "id": "mf_black_witch_alt_orchidea::trait:2",
     "kind": "frame-spec",
-    "name": "Shelter Wall",
+    "name": "Bastion Presence",
+    "logicalId": "mf_bastion_presence",
     "originalName": "Guardian",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -883,14 +951,14 @@
     },
     "converted": {
       "name": "Guardian",
-      "description": "Adjacent allied creatures can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the far side of you.",
+      "description": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you.",
       "active_effects": [
         {
           "name": "Guardian",
           "detail": "Adjacent allied characters can use you for hard cover."
         }
       ],
-      "effect": "Adjacent allied creatures can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the far side of you."
+      "effect": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you."
     },
     "damage": [],
     "ranges": [],
@@ -898,7 +966,7 @@
     "spCost": 0,
     "conversionStatus": "complete",
     "reviewFlags": [],
-    "playerDescription": "Adjacent allied creatures can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the far side of you.",
+    "playerDescription": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you.",
     "mechanics": {
       "activation": "passive",
       "grantsCover": "three_quarters",
@@ -912,6 +980,7 @@
     "id": "mf_black_witch_alt_orchidea::trait:3",
     "kind": "frame-spec",
     "name": "Companion March",
+    "logicalId": "mf_black_witch_alt_orchidea::trait:3",
     "originalName": "Royal Guard",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -962,7 +1031,8 @@
   {
     "id": "mf_blackbeard::trait:1",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Grapnel Line",
+    "logicalId": "mf_blackbeard::trait:1",
     "originalName": "Grapple Cable",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -998,7 +1068,7 @@
     },
     "converted": {
       "name": "Grapple Cable",
-      "description": "The Blackbeard can Grapple targets within Range 5. If the Grapple is successful, the Blackbeard is immediately pulled adjacent to the target by the most direct path. If there are no suitable spaces, the grapple breaks and the Blackbeard does not move.",
+      "description": "You can Grapple a target within 50 feet. On a successful Grapple, you move by the most direct route to an adjacent space. If no suitable space is open, the Grapple ends and you do not move.",
       "active_actions": [
         {
           "name": "Grapple Cable",
@@ -1019,21 +1089,30 @@
           ],
           "detail": "If the Grapple is successful, you are immediately pulled adjacent to the target by the most direct path. If there are no suitable spaces, the grapple breaks and you do not move."
         }
-      ]
+      ],
+      "effect": "You can Grapple a target within 50 feet. On a successful Grapple, you move by the most direct route to an adjacent space. If no suitable space is open, the Grapple ends and you do not move."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "You can Grapple a target within 50 feet. On a successful Grapple, you move by the most direct route to an adjacent space. If no suitable space is open, the Grapple ends and you do not move.",
+    "mechanics": {
+      "activation": "passive",
+      "grappleRangeFeet": 50,
+      "onSuccess": "move_adjacent_to_target",
+      "path": "most_direct",
+      "ifNoValidSpace": "grapple_ends_without_movement"
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_blackbeard::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_blackbeard::trait:2",
     "originalName": "Lock/Kill Subsystem",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1075,7 +1154,8 @@
   {
     "id": "mf_blackbeard::trait:3",
     "kind": "frame-spec",
-    "name": "Thin Copper Circuit",
+    "name": "Unshielded Heart",
+    "logicalId": "mf_unshielded_heart",
     "originalName": "Exposed Reactor",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1127,6 +1207,7 @@
     "id": "mf_caliban::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_caliban::trait:1",
     "originalName": "Wrecking Ball",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -1183,7 +1264,8 @@
   {
     "id": "mf_caliban::trait:2",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Pursue Prey",
+    "logicalId": "mf_caliban::trait:2",
     "originalName": "Pursue Prey",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -1198,21 +1280,33 @@
     },
     "converted": {
       "name": "Pursue Prey",
-      "description": "When the Caliban inflicts KNOCKBACK as part of any action, it can move an equal number of spaces towards the same target by the most direct route possible. This movement is part of the same action, ignores engagement and doesn’t provoke reactions."
+      "description": "When you inflict knockback, you can move up to the same distance toward that target by the most direct route as part of the same action. This movement ignores engagement and does not provoke reactions.",
+      "effect": "When you inflict knockback, you can move up to the same distance toward that target by the most direct route as part of the same action. This movement ignores engagement and does not provoke reactions."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "When you inflict knockback, you can move up to the same distance toward that target by the most direct route as part of the same action. This movement ignores engagement and does not provoke reactions.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "trigger": "you_inflict_knockback",
+      "movementDistance": "equal_to_knockback",
+      "movementToward": "target",
+      "path": "most_direct",
+      "partOfTriggeringAction": true,
+      "ignoreEngagement": true,
+      "provokesReactions": false
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_caliban::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_caliban::trait:3",
     "originalName": "Slam",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -1241,7 +1335,8 @@
   {
     "id": "mf_caliban::trait:4",
     "kind": "frame-spec",
-    "name": "Glass Cipher",
+    "name": "Frayed Reason",
+    "logicalId": "mf_frayed_reason",
     "originalName": "Weak Computer",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -1298,7 +1393,8 @@
   {
     "id": "mf_chomolungma::trait:1",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Brilliance",
+    "logicalId": "mf_chomolungma::trait:1",
     "originalName": "Brilliance",
     "source": {
       "repository": "massif-press/osr-data",
@@ -1313,22 +1409,29 @@
     },
     "converted": {
       "name": "Brilliance",
-      "description": "1/scene, the Chomolungma may take any Quick Tech action as a free action, and then may either Bolster or advantage on its next applicable attack as a free action."
+      "description": "Once per scene, take a Quick Tech action as a free action, then take either Bolster or Lock On as a free action.",
+      "effect": "Once per scene, take a Quick Tech action as a free action, then take either Bolster or Lock On as a free action."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "source_terminology_or_resource_needs_contextual_conversion",
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "Once per scene, take a Quick Tech action as a free action, then take either Bolster or Lock On as a free action.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_scene",
+      "effect": "quick_tech_action_free_then_bolster_or_lock_on_free",
+      "usesPerTurnLimitsApply": true
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_chomolungma::trait:2",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Data Siphon",
+    "logicalId": "mf_chomolungma::trait:2",
     "originalName": "Data Siphon",
     "source": {
       "repository": "massif-press/osr-data",
@@ -1343,21 +1446,29 @@
     },
     "converted": {
       "name": "Data Siphon",
-      "description": "Whenever the Chomolungma makes a tech attack against a hostile character, it may also automatically Scan them."
+      "description": "Whenever you make a Tech Attack against a hostile creature, you can also Search that creature automatically.",
+      "effect": "Whenever you make a Tech Attack against a hostile creature, you can also Search that creature automatically."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "Whenever you make a Tech Attack against a hostile creature, you can also Search that creature automatically.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "trigger": "tech_attack_against_hostile_creature",
+      "additionalAction": "Search",
+      "automatic": true
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_chomolungma::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_chomolungma::trait:3",
     "originalName": "Replaceable Parts",
     "source": {
       "repository": "massif-press/osr-data",
@@ -1414,7 +1525,8 @@
   {
     "id": "mf_deaths_head::trait:1",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Neurolink",
+    "logicalId": "mf_deaths_head::trait:1",
     "originalName": "Neurolink",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1437,7 +1549,7 @@
     },
     "converted": {
       "name": "Neurolink",
-      "description": "The Death’s Head may reroll its first ranged attack each round, but must keep the second result.",
+      "description": "Once per round, when you make your first ranged attack, you can reroll the attack roll. You must use the second result.",
       "active_effects": [
         {
           "name": "Neurolink",
@@ -1445,21 +1557,30 @@
           "condition": "You make a ranged attack",
           "detail": "You may reroll your first ranged attack each round, but must keep the second result."
         }
-      ]
+      ],
+      "effect": "Once per round, when you make your first ranged attack, you can reroll the attack roll. You must use the second result."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "Once per round, when you make your first ranged attack, you can reroll the attack roll. You must use the second result.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "first_ranged_attack_each_round",
+      "reroll": "attack_roll",
+      "mustKeepNewResult": true
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_deaths_head::trait:2",
     "kind": "frame-spec",
     "name": "Needlepoint Guidance",
+    "logicalId": "mf_deaths_head::trait:2",
     "originalName": "Perfected Targeting",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1520,7 +1641,8 @@
   {
     "id": "mf_drake::trait:1",
     "kind": "frame-spec",
-    "name": "Heavy Frame",
+    "name": "Unyielding Mass",
+    "logicalId": "mf_unyielding_mass",
     "originalName": "Heavy Frame",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1577,7 +1699,8 @@
       "immunities": [
         "forced_movement",
         "prone"
-      ]
+      ],
+      "logicalId": "mf_heavy_frame"
     },
     "manualConversion": true
   },
@@ -1585,6 +1708,7 @@
     "id": "mf_drake::trait:2",
     "kind": "frame-spec",
     "name": "Blastward Plating",
+    "logicalId": "mf_drake::trait:2",
     "originalName": "Blast Plating",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1636,7 +1760,8 @@
   {
     "id": "mf_drake::trait:3",
     "kind": "frame-spec",
-    "name": "Heavy Footwork",
+    "name": "Stonebound Step",
+    "logicalId": "mf_stonebound_step",
     "originalName": "Slow",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1680,14 +1805,16 @@
       ],
       "savingThrowDisadvantage": [
         "Dexterity"
-      ]
+      ],
+      "logicalId": "mf_slow"
     },
     "manualConversion": true
   },
   {
     "id": "mf_drake::trait:4",
     "kind": "frame-spec",
-    "name": "Guardian's Shelter",
+    "name": "Bastion Presence",
+    "logicalId": "mf_bastion_presence",
     "originalName": "Guardian",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1728,7 +1855,8 @@
       "activation": "passive",
       "grantsCover": "three_quarters",
       "coverBonus": 5,
-      "eligibleTargets": "adjacent_allies"
+      "eligibleTargets": "adjacent_allies",
+      "appliesAgainst": "effects_originating_on_far_side"
     },
     "manualConversion": true
   },
@@ -1736,6 +1864,7 @@
     "id": "mf_dusk_wing::trait:1",
     "kind": "frame-spec",
     "name": "Skyhook Vents",
+    "logicalId": "mf_dusk_wing::trait:1",
     "originalName": "Maneuverability Jets",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1787,6 +1916,7 @@
     "id": "mf_dusk_wing::trait:2",
     "kind": "frame-spec",
     "name": "Masquer's Interlude",
+    "logicalId": "mf_dusk_wing::trait:2",
     "originalName": "Harlequin Cloak",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1850,7 +1980,8 @@
   {
     "id": "mf_dusk_wing::trait:3",
     "kind": "frame-spec",
-    "name": "Brittle Array",
+    "name": "Cracked Foundation",
+    "logicalId": "mf_cracked_foundation",
     "originalName": "Fragile",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -1902,6 +2033,7 @@
     "id": "mf_Empakaai_alt_blackbeard::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_Empakaai_alt_blackbeard::trait:1",
     "originalName": "Untenable Power",
     "source": {
       "repository": "massif-press/ssmr-data",
@@ -1931,6 +2063,7 @@
     "id": "mf_Empakaai_alt_blackbeard::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_Empakaai_alt_blackbeard::trait:2",
     "originalName": "Indomitable Force",
     "source": {
       "repository": "massif-press/ssmr-data",
@@ -1961,6 +2094,7 @@
     "id": "mf_emperor::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_emperor::trait:1",
     "originalName": "Storm Shield",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -2030,6 +2164,7 @@
     "id": "mf_emperor::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_emperor::trait:2",
     "originalName": "Imperial Vestment",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -2086,7 +2221,8 @@
   {
     "id": "mf_emperor::trait:3",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Sovereign Presence",
+    "logicalId": "mf_emperor::trait:3",
     "originalName": "Sovereign Presence",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -2117,7 +2253,7 @@
     },
     "converted": {
       "name": "Sovereign Presence",
-      "description": "1/round, when the Emperor targets a character with an attack, it can condemn that character, forcing them to make an ENGINEERING save. On a failure, the target takes +1 damage any time they take damage until the start of the Emperor’s next turn.",
+      "description": "Once per round when you target a creature with an attack, you can force it to make a Constitution save against your Shell save DC. On a failure, each time it takes damage before the start of your next turn, it takes an additional 1d4 damage of the same type.",
       "actions": [
         {
           "name": "Sovereign Presence",
@@ -2137,21 +2273,35 @@
           "detail": "1/round, when the Emperor targets a character with an attack, it can condemn that character, forcing them to make an ENGINEERING save. On a failure, the target takes +1 damage any time they take damage until the start of the Emperor's next turn.",
           "frequency": "1/round"
         }
-      ]
+      ],
+      "effect": "Once per round when you target a creature with an attack, you can force it to make a Constitution save against your Shell save DC. On a failure, each time it takes damage before the start of your next turn, it takes an additional 1d4 damage of the same type."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "Once per round when you target a creature with an attack, you can force it to make a Constitution save against your Shell save DC. On a failure, each time it takes damage before the start of your next turn, it takes an additional 1d4 damage of the same type.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "target_creature_with_attack",
+      "targetSave": "Constitution",
+      "saveAgainst": "shell_save_dc",
+      "failureEffect": {
+        "additionalDamage": "1d4",
+        "damageType": "inherits_each_damage_event",
+        "duration": "until_start_of_own_next_turn"
+      }
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_genghis::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_genghis::trait:1",
     "originalName": "Insulated",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2206,6 +2356,7 @@
     "id": "mf_genghis::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_genghis::trait:2",
     "originalName": "Emergency Vent",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2250,6 +2401,7 @@
     "id": "mf_genghis_alt_worldkiller_genghis_mk_i::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_genghis_alt_worldkiller_genghis_mk_i::trait:1",
     "originalName": "Insulated",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -2280,6 +2432,7 @@
     "id": "mf_genghis_alt_worldkiller_genghis_mk_i::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_genghis_alt_worldkiller_genghis_mk_i::trait:2",
     "originalName": "TBK Munitions",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -2309,7 +2462,8 @@
   {
     "id": "mf_genghis_alt_worldkiller_genghis_mk_i::trait:3",
     "kind": "frame-spec",
-    "name": "Frayed Logic",
+    "name": "Frayed Reason",
+    "logicalId": "mf_frayed_reason",
     "originalName": "Weak Computer",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -2365,6 +2519,7 @@
     "id": "mf_gilgamesh::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_gilgamesh::trait:1",
     "originalName": "Load-Bearing Hardpoints",
     "source": {
       "repository": "massif-press/ows-data",
@@ -2406,6 +2561,7 @@
     "id": "mf_gilgamesh::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_gilgamesh::trait:2",
     "originalName": "Locked and Loaded",
     "source": {
       "repository": "massif-press/ows-data",
@@ -2465,7 +2621,8 @@
   {
     "id": "mf_goblin::trait:1",
     "kind": "frame-spec",
-    "name": "Theorem Targeting",
+    "name": "Witchsight",
+    "logicalId": "mf_goblin::trait:1",
     "originalName": "Liturgicode",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2486,14 +2643,14 @@
     },
     "converted": {
       "name": "Liturgicode",
-      "description": "You gain a +1 bonus to Shell Tech Attack rolls.",
+      "description": "You gain a +1 bonus to Tech Attack rolls.",
       "bonuses": [
         {
           "id": "tech_attack",
           "accuracy": 1
         }
       ],
-      "effect": "You gain a +1 bonus to Shell Tech Attack rolls."
+      "effect": "You gain a +1 bonus to Tech Attack rolls."
     },
     "damage": [],
     "ranges": [],
@@ -2501,7 +2658,7 @@
     "spCost": 0,
     "conversionStatus": "complete",
     "reviewFlags": [],
-    "playerDescription": "You gain a +1 bonus to Shell Tech Attack rolls.",
+    "playerDescription": "You gain a +1 bonus to Tech Attack rolls.",
     "mechanics": {
       "activation": "passive",
       "techAttackRollModifier": 1
@@ -2512,6 +2669,7 @@
     "id": "mf_goblin::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_goblin::trait:2",
     "originalName": "Reactive Code",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2563,7 +2721,8 @@
   {
     "id": "mf_goblin::trait:3",
     "kind": "frame-spec",
-    "name": "Brittle Frame",
+    "name": "Cracked Foundation",
+    "logicalId": "mf_cracked_foundation",
     "originalName": "Fragile",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2614,7 +2773,8 @@
   {
     "id": "mf_gorgon::trait:1",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Metastatic Paralysis",
+    "logicalId": "mf_gorgon::trait:1",
     "originalName": "Metastatic Paralysis",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2643,7 +2803,7 @@
     },
     "converted": {
       "name": "Metastatic Paralysis",
-      "description": "When an attack roll against the Gorgon lands on 1–2, it automatically misses and the attacker becomes Stunned until the end of their next turn.",
+      "description": "When a creature’s attack roll against you is a natural 1 or 2, the attack misses and that creature is Stunned until the end of its next turn.",
       "active_effects": [
         {
           "name": "Metastatic Paralysis",
@@ -2657,21 +2817,30 @@
             }
           ]
         }
-      ]
+      ],
+      "effect": "When a creature’s attack roll against you is a natural 1 or 2, the attack misses and that creature is Stunned until the end of its next turn."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "When a creature’s attack roll against you is a natural 1 or 2, the attack misses and that creature is Stunned until the end of its next turn.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "trigger": "attack_roll_against_self_natural_1_or_2",
+      "outcome": "attack_misses",
+      "attackerCondition": "Stunned",
+      "conditionDuration": "end_of_attacker_next_turn"
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_gorgon::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_gorgon::trait:2",
     "originalName": "Gaze",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2724,7 +2893,8 @@
   {
     "id": "mf_gorgon::trait:3",
     "kind": "frame-spec",
-    "name": "Shelter Wall",
+    "name": "Bastion Presence",
+    "logicalId": "mf_bastion_presence",
     "originalName": "Guardian",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2745,14 +2915,14 @@
     },
     "converted": {
       "name": "Guardian",
-      "description": "Adjacent allied creatures can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the far side of you.",
+      "description": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you.",
       "active_effects": [
         {
           "name": "Guardian",
           "detail": "Adjacent allied characters may use you for hard cover."
         }
       ],
-      "effect": "Adjacent allied creatures can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the far side of you."
+      "effect": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you."
     },
     "damage": [],
     "ranges": [],
@@ -2760,7 +2930,7 @@
     "spCost": 0,
     "conversionStatus": "complete",
     "reviewFlags": [],
-    "playerDescription": "Adjacent allied creatures can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the far side of you.",
+    "playerDescription": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you.",
     "mechanics": {
       "activation": "passive",
       "grantsCover": "three_quarters",
@@ -2774,6 +2944,7 @@
     "id": "mf_hydra::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_hydra::trait:1",
     "originalName": "System Link",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2823,6 +2994,7 @@
     "id": "mf_hydra::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_hydra::trait:2",
     "originalName": "Shepherd Field",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2871,7 +3043,8 @@
   {
     "id": "mf_iskander::trait:1",
     "kind": "frame-spec",
-    "name": null,
+    "name": "Assault Launcher",
+    "logicalId": "mf_iskander::trait:1",
     "originalName": "Assault Launcher",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2893,28 +3066,36 @@
     },
     "converted": {
       "name": "Assault Launcher",
-      "description": "1/round, the Iskander may throw one Grenade or plant one Mine as though it has range 15.",
+      "description": "Once per round, one grenade you throw or mine you place has a range of 150 feet.",
       "active_effects": [
         {
           "name": "Assault Launcher",
           "frequency": "1/round",
           "detail": "You may throw one Grenade or plant one Mine as though it has range 15."
         }
-      ]
+      ],
+      "effect": "Once per round, one grenade you throw or mine you place has a range of 150 feet."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "Once per round, one grenade you throw or mine you place has a range of 150 feet.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "eligibleUse": "one_grenade_throw_or_mine_placement",
+      "rangeFeet": 150
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_iskander::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_iskander::trait:2",
     "originalName": "Mine Deployers",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -2966,6 +3147,7 @@
     "id": "mf_iskander::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_iskander::trait:3",
     "originalName": "Skeleton Key",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3007,6 +3189,7 @@
     "id": "mf_kidd::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_kidd::trait:1",
     "originalName": "Rapid Deployment",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -3054,6 +3237,7 @@
     "id": "mf_kidd::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_kidd::trait:2",
     "originalName": "Reroute Power",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -3105,6 +3289,7 @@
     "id": "mf_kidd::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_kidd::trait:3",
     "originalName": "Recycle",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -3152,6 +3337,7 @@
     "id": "mf_kobold::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_kobold::trait:1",
     "originalName": "Mimic Carapace",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -3181,6 +3367,7 @@
     "id": "mf_kobold::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_kobold::trait:2",
     "originalName": "Slag Spray",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -3238,6 +3425,7 @@
     "id": "mf_kobold::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_kobold::trait:3",
     "originalName": "Exposed Reactor",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -3286,6 +3474,7 @@
     "id": "mf_kutuzov::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_kutuzov::trait:1",
     "originalName": "Expulsion Zone",
     "source": {
       "repository": "massif-press/ows-data",
@@ -3354,6 +3543,7 @@
     "id": "mf_kutuzov::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_kutuzov::trait:2",
     "originalName": "Emergency Blinkfields",
     "source": {
       "repository": "massif-press/ows-data",
@@ -3421,6 +3611,7 @@
     "id": "mf_lancaster::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_lancaster::trait:1",
     "originalName": "Insulated",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3463,6 +3654,7 @@
     "id": "mf_lancaster::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_lancaster::trait:2",
     "originalName": "Combat Repair",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3512,6 +3704,7 @@
     "id": "mf_lancaster::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_lancaster::trait:3",
     "originalName": "Redundant Systems",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3553,6 +3746,7 @@
     "id": "mf_lich::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_lich::trait:1",
     "originalName": "Soul Vessel",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -3583,6 +3777,7 @@
     "id": "mf_lich::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_lich::trait:2",
     "originalName": "Immortal",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -3613,6 +3808,7 @@
     "id": "mf_lycan::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_lycan::trait:1",
     "originalName": "Slag Carapace",
     "source": {
       "repository": "massif-press/ows-data",
@@ -3663,6 +3859,7 @@
     "id": "mf_lycan::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_lycan::trait:2",
     "originalName": "Interference Field",
     "source": {
       "repository": "massif-press/ows-data",
@@ -3729,6 +3926,7 @@
     "id": "mf_lycan::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_lycan::trait:3",
     "originalName": "Power Flux",
     "source": {
       "repository": "massif-press/ows-data",
@@ -3818,6 +4016,7 @@
     "id": "mf_manticore::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_manticore::trait:1",
     "originalName": "Slag Carapace",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3880,6 +4079,7 @@
     "id": "mf_manticore::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_manticore::trait:2",
     "originalName": "Unstable System",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3909,6 +4109,7 @@
     "id": "mf_manticore::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_manticore::trait:3",
     "originalName": "Castigate the Enemies of the Godhead",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -3998,6 +4199,7 @@
     "id": "mf_metalmark::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_metalmark::trait:1",
     "originalName": "Flash Cloak",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4039,6 +4241,7 @@
     "id": "mf_metalmark::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_metalmark::trait:2",
     "originalName": "Carapace Adaptation",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4082,6 +4285,7 @@
     "id": "mf_micro_monarch::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_micro_monarch::trait:1",
     "originalName": "Near-Threat Targeting Processor",
     "source": {
       "repository": "massif-press/dustgrave-data",
@@ -4173,6 +4377,7 @@
     "id": "mf_micro_monarch::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_micro_monarch::trait:2",
     "originalName": "Vigilante Omnidirectional Launchers",
     "source": {
       "repository": "massif-press/dustgrave-data",
@@ -4216,6 +4421,7 @@
     "id": "mf_micro_monarch::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_micro_monarch::trait:3",
     "originalName": "Pressure Plating",
     "source": {
       "repository": "massif-press/dustgrave-data",
@@ -4257,6 +4463,7 @@
     "id": "mf_minotaur::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_minotaur::trait:1",
     "originalName": "Invert Cockpit",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4322,6 +4529,7 @@
     "id": "mf_minotaur::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_minotaur::trait:2",
     "originalName": "Internal Metafold",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4363,6 +4571,7 @@
     "id": "mf_minotaur::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_minotaur::trait:3",
     "originalName": "Localized Maze",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4404,6 +4613,7 @@
     "id": "mf_minotaur_alt_wraith::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_minotaur_alt_wraith::trait:1",
     "originalName": "Sculptor of Fate",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -4469,6 +4679,7 @@
     "id": "mf_minotaur_alt_wraith::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_minotaur_alt_wraith::trait:2",
     "originalName": "Grammaton Law",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -4547,6 +4758,7 @@
     "id": "mf_minotaur_alt_wraith::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_minotaur_alt_wraith::trait:3",
     "originalName": "Grammaton Mantle",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -4609,6 +4821,7 @@
     "id": "mf_monarch::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_monarch::trait:1",
     "originalName": "Avenger Silos",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4716,6 +4929,7 @@
     "id": "mf_monarch::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_monarch::trait:2",
     "originalName": "Seeking Payload",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4774,6 +4988,7 @@
     "id": "mf_mourning_cloak::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_mourning_cloak::trait:1",
     "originalName": "Hunter",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4830,7 +5045,8 @@
   {
     "id": "mf_mourning_cloak::trait:2",
     "kind": "frame-spec",
-    "name": "Phantom Reflex Matrix",
+    "name": "Fleet Reflexes",
+    "logicalId": "mf_mourning_cloak::trait:2",
     "originalName": "Biotic Components",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4882,6 +5098,7 @@
     "id": "mf_napoleon::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_napoleon::trait:1",
     "originalName": "Heavy Shielding",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4925,6 +5142,7 @@
     "id": "mf_napoleon::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_napoleon::trait:2",
     "originalName": "Flash Aegis",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -4985,6 +5203,7 @@
     "id": "mf_nelson::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_nelson::trait:1",
     "originalName": "Momentum",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -5061,6 +5280,7 @@
     "id": "mf_nelson::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_nelson::trait:2",
     "originalName": "Skirmisher",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -5110,6 +5330,7 @@
     "id": "mf_pegasus::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_pegasus::trait:1",
     "originalName": "¿%:?EXTR!UDE GUN",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -5151,6 +5372,7 @@
     "id": "mf_pegasus::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_pegasus::trait:2",
     "originalName": "By the Way, I Know Everything",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -5192,6 +5414,7 @@
     "id": "mf_raleigh::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_raleigh::trait:1",
     "originalName": "Full Metal Jacket",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -5242,6 +5465,7 @@
     "id": "mf_raleigh::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_raleigh::trait:2",
     "originalName": "Shielded Magazines",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -5294,6 +5518,7 @@
     "id": "mf_sagarmatha::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_sagarmatha::trait:1",
     "originalName": "Guardian",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -5323,6 +5548,7 @@
     "id": "mf_sagarmatha::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_sagarmatha::trait:2",
     "originalName": "Heroism",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -5369,6 +5595,7 @@
     "id": "mf_sagarmatha::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_sagarmatha::trait:3",
     "originalName": "Replaceable Parts",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -5426,6 +5653,7 @@
     "id": "mf_saladin::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_saladin::trait:1",
     "originalName": "Reinforced Frame",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -5479,6 +5707,7 @@
     "id": "mf_saladin::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_saladin::trait:2",
     "originalName": "Guardian",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -5520,6 +5749,7 @@
     "id": "mf_saladin::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_saladin::trait:3",
     "originalName": "Warp Shield",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -5571,6 +5801,7 @@
     "id": "mf_sherman::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_sherman::trait:1",
     "originalName": "Superior Reactor",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -5612,6 +5843,7 @@
     "id": "mf_sherman::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_sherman::trait:2",
     "originalName": "Mathur Stop",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -5672,6 +5904,7 @@
     "id": "mf_sherman::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_sherman::trait:3",
     "originalName": "Vent Heat",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -5748,6 +5981,7 @@
     "id": "mf_standard_pattern_i_everest::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_standard_pattern_i_everest::trait:1",
     "originalName": "Initiative",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -5794,6 +6028,7 @@
     "id": "mf_standard_pattern_i_everest::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_standard_pattern_i_everest::trait:2",
     "originalName": "Replaceable Parts",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -5835,6 +6070,7 @@
     "id": "mf_störtebeker::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_störtebeker::trait:1",
     "originalName": "Dynamic Reload",
     "source": {
       "repository": "massif-press/dustgrave-data",
@@ -5932,6 +6168,7 @@
     "id": "mf_störtebeker::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_störtebeker::trait:2",
     "originalName": "Truesilver",
     "source": {
       "repository": "massif-press/dustgrave-data",
@@ -5990,6 +6227,7 @@
     "id": "mf_sunzi::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_sunzi::trait:1",
     "originalName": "Safe Harbor",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -6019,6 +6257,7 @@
     "id": "mf_sunzi::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_sunzi::trait:2",
     "originalName": "Anchor",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -6048,6 +6287,7 @@
     "id": "mf_sunzi::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_sunzi::trait:3",
     "originalName": "Slip",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -6097,6 +6337,7 @@
     "id": "mf_swallowtail::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_swallowtail::trait:1",
     "originalName": "Integrated Cloak",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -6154,6 +6395,7 @@
     "id": "mf_swallowtail::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_swallowtail::trait:2",
     "originalName": "Prophetic Scanners",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -6212,6 +6454,7 @@
     "id": "mf_swallowtail_alt_swallowtail_ranger_variant::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_swallowtail_alt_swallowtail_ranger_variant::trait:1",
     "originalName": "Scout Battlefield",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -6241,6 +6484,7 @@
     "id": "mf_swallowtail_alt_swallowtail_ranger_variant::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_swallowtail_alt_swallowtail_ranger_variant::trait:2",
     "originalName": "Invigorating Scanners",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -6287,6 +6531,7 @@
     "id": "mf_swallowtail_alt_swallowtail_ranger_variant::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_swallowtail_alt_swallowtail_ranger_variant::trait:3",
     "originalName": "Weathering",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -6316,6 +6561,7 @@
     "id": "mf_tokugawa::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_tokugawa::trait:1",
     "originalName": "Limit Break",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -6410,6 +6656,7 @@
     "id": "mf_tokugawa::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_tokugawa::trait:2",
     "originalName": "Plasma Sheath",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -6470,6 +6717,7 @@
     "id": "mf_tokugawa_alt_enkidu::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_tokugawa_alt_enkidu::trait:1",
     "originalName": "Primal Fury",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -6516,6 +6764,7 @@
     "id": "mf_tokugawa_alt_enkidu::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_tokugawa_alt_enkidu::trait:2",
     "originalName": "All Fours",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -6562,6 +6811,7 @@
     "id": "mf_tokugawa_alt_enkidu::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_tokugawa_alt_enkidu::trait:3",
     "originalName": "Brute Strength",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -6607,6 +6857,7 @@
     "id": "mf_tokugawa_alt_enkidu::trait:4",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_tokugawa_alt_enkidu::trait:4",
     "originalName": "Bloodsense",
     "source": {
       "repository": "massif-press/wallflower-data",
@@ -6636,6 +6887,7 @@
     "id": "mf_tortuga::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_tortuga::trait:1",
     "originalName": "Sentinel",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -6680,6 +6932,7 @@
     "id": "mf_tortuga::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_tortuga::trait:2",
     "originalName": "Guardian",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -6721,6 +6974,7 @@
     "id": "mf_vlad::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_vlad::trait:1",
     "originalName": "Dismemberment",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -6790,6 +7044,7 @@
     "id": "mf_vlad::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_vlad::trait:2",
     "originalName": "Shrike Armor",
     "source": {
       "repository": "massif-press/lancer-data",
@@ -6892,6 +7147,7 @@
     "id": "mf_white_witch::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_white_witch::trait:1",
     "originalName": "Rooted",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -6954,6 +7210,7 @@
     "id": "mf_white_witch::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_white_witch::trait:2",
     "originalName": "Harden",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -7028,6 +7285,7 @@
     "id": "mf_white_witch::trait:3",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_white_witch::trait:3",
     "originalName": "Fluid Burst",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -7133,6 +7391,7 @@
     "id": "mf_white_witch::trait:4",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_white_witch::trait:4",
     "originalName": "Guardian",
     "source": {
       "repository": "massif-press/ktb-data",
@@ -7174,6 +7433,7 @@
     "id": "mf_zheng::trait:1",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_zheng::trait:1",
     "originalName": "Destructive Swings",
     "source": {
       "repository": "massif-press/long-rim-data",
@@ -7229,6 +7489,7 @@
     "id": "mf_zheng::trait:2",
     "kind": "frame-spec",
     "name": null,
+    "logicalId": "mf_zheng::trait:2",
     "originalName": "Weak Computer",
     "source": {
       "repository": "massif-press/long-rim-data",

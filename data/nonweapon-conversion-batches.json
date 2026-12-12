@@ -52,5 +52,34 @@
       "Converted source distance units at 10 feet per space and applied the approved First Action, condition, cover, ability-association, and Instability rules.",
       "Force self-damage for Instability does not advance a damage wheel."
     ]
+  },
+  "batch_003": {
+    "category": "mixed",
+    "status": "partial",
+    "completedAt": "2026-12-11",
+    "sourceIds": [
+      "mf_atlas::trait:1",
+      "mf_atlas::trait:3",
+      "mf_black_witch::trait:1",
+      "mf_black_witch::trait:2",
+      "mf_blackbeard::trait:1",
+      "mf_balor::trait:1",
+      "mf_caliban::trait:2",
+      "mf_chomolungma::trait:1",
+      "mf_chomolungma::trait:2",
+      "mf_deaths_head::trait:1",
+      "mf_gorgon::trait:1",
+      "mf_iskander::trait:1",
+      "mf_emperor::trait:3",
+      "mf_atlas::core"
+    ],
+    "reviewNotes": [
+      "Fourteen frame/core records converted from complete source effects; //SCORPION V70.1 remains a genuine blocker because its 2 Heat rider has no approved enemy-Heat-to-condition conversion.",
+      "Atlas Final Hunt uses the approved Core Exposed lifecycle; its +10 ft speed and half-cover AC modifier apply only while Core is Exposed.",
+      "Equivalent Frame Specs share logical identities and remain traceable to every original source ID."
+    ],
+    "blockedIds": [
+      "ms___scorpion_v70.1"
+    ]
   }
 }

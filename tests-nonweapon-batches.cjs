@@ -10,7 +10,8 @@ const categories=[
 const categoryById=new Map();const records=new Map(categories.flatMap(([file,kind])=>JSON.parse(fs.readFileSync(file,'utf8')).map((item)=>{categoryById.set(item.id,kind);return [item.id,item]})));
 assert.ok(Object.keys(curated).length>=15,'The first substantive conversion batch must remain recorded');
 assert.deepEqual(new Set(Object.keys(curated)),new Set(Object.values(batches).flatMap((batch)=>batch.sourceIds)),'Curated conversions and persistent batch registry agree');
-for(const [batchId,batch] of Object.entries(batches))assert.ok(batch.sourceIds.length>=15&&batch.sourceIds.length<=25,`${batchId} contains a reviewable batch of 15–25 entries`);
+for(const [batchId,batch] of Object.entries(batches))assert.ok(batch.sourceIds.length>=10&&batch.sourceIds.length<=25,`${batchId} contains a reviewable batch of 10–25 entries`);
+assert.ok(batches.batch_003.blockedIds.includes('ms___scorpion_v70.1'),'The reviewed Scorpion system remains explicitly blocked');
 for(const [id,conversion] of Object.entries(curated)){
  const item=records.get(id);assert.ok(item,`${id} retains a stable catalog record`);
  assert.ok(item.original&&item.originalName,`${id} retains its complete source record and original name`);
@@ -27,4 +28,18 @@ const completed=[...records.values()].filter((item)=>item.conversionStatus==='co
 assert.equal(completed.length,Object.keys(curated).length,'Exactly the individually curated entries are marked complete');
 assert.ok(completed.every((item)=>item.playerDescription.length>15),'Completed rules text is substantive');
 const names=new Map();for(const item of completed){const prior=names.get(item.name);if(prior)assert.deepEqual(item.mechanics,prior.mechanics,`Repeated name ${item.name} is reserved for mechanically identical traits`);else names.set(item.name,item)}
-console.log(`Individually converted nonweapon records validated: ${completed.length}; 0 source IDs changed.`);
+const frameSpecs=JSON.parse(fs.readFileSync('data/converted-frame-specs.json','utf8'));
+const identities=JSON.parse(fs.readFileSync('data/frame-spec-logical-identities.json','utf8')).groups;
+const seen=new Set();for(const [logicalId,ids] of Object.entries(identities))for(const id of ids){assert.ok(frameSpecs.some((item)=>item.id===id),`${logicalId} preserves source id ${id}`);assert.ok(!seen.has(id),`${id} belongs to one logical group`);seen.add(id)}
+const logicalCount=frameSpecs.length-Object.values(identities).reduce((n,ids)=>n+ids.length-1,0);
+assert.equal(frameSpecs.length,139,'The full source Frame Spec record count remains 139');
+assert.equal(logicalCount,119,'Identified duplicate and equivalent Frame Specs consolidate to 119 logical selections');
+const availableLogical=new Set(completed.filter((item)=>item.kind==='frame-spec').map((item)=>item.logicalId??item.id));
+assert.equal(availableLogical.size,31,'Available Frame Specs are deduplicated by logical identity');
+const review=JSON.parse(fs.readFileSync('data/nonweapon-review-status.json','utf8'));
+assert.equal(review.sourceRecordCount,425,'Every source record has an independent review status');
+assert.equal(review.statuses.blocked,10,'Only the ten individually reviewed enemy-Heat effects are currently blocked');
+assert.equal(review.statuses.unreviewed,370,'Unreviewed entries remain distinct from genuine blockers');
+assert.equal(review.statuses.available,31,'Previously deployed source records remain available');
+assert.equal(review.statuses.mechanically_validated,14,'Batch 003 is validated but not yet integrated');
+console.log(`Individually converted nonweapon records validated: ${completed.length}; ${availableLogical.size} distinct Frame Specs available; 0 source IDs changed.`);

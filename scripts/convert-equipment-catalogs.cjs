@@ -58,7 +58,7 @@ function convertRecord(record,id,kind,meta={}){
  const mechanics=visit(record);
  const curated=manual[id]??null;
  const fantasyName=curated?.name??names[id]??null;
- const item={id,kind,name:fantasyName,originalName:record.name??meta.originalName??record.active_name??record.passive_name??id,source:record._source??meta.source??null,sourceFrameId:meta.sourceFrameId??null,original:sourceDeep,converted:mechanics,damage,ranges,damageTypeWheelAssignments:assignments,spCost:kind==='standard-system'?Number(record.sp??0):0,conversionStatus:fantasyName?'needs_effect_review':'needs_name_and_effect_review',reviewFlags:[...unresolved]};
+ const item={id,kind,name:fantasyName,logicalId:curated?.logicalId??id,originalName:record.name??meta.originalName??record.active_name??record.passive_name??id,source:record._source??meta.source??null,sourceFrameId:meta.sourceFrameId??null,original:sourceDeep,converted:mechanics,damage,ranges,damageTypeWheelAssignments:assignments,spCost:kind==='standard-system'?Number(record.sp??0):0,conversionStatus:fantasyName?'needs_effect_review':'needs_name_and_effect_review',reviewFlags:[...unresolved]};
  if(!fantasyName)unresolved.add('fantasy_name_not_written');
  item.reviewFlags=[...unresolved];
  if(curated){
