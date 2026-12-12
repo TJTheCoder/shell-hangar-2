@@ -1,0 +1,612 @@
+[
+  [
+    "mw_andromeda_pattern_heavy_laser_rifle",
+    "Twinspire",
+    "Its paired projectors fire independently or in alternating patterns, giving the heavy beam a deliberate two-part rhythm."
+  ],
+  [
+    "mw_annihilation_nexus",
+    "Reckoning Engine",
+    "A superheavy smart nexus can strike again on the following turn, making its delayed second attack central to its identity."
+  ],
+  [
+    "mw_annihilator",
+    "Sunshard Cascade",
+    "Its close attack can leap into a burst of secondary attacks, echoing the weapon’s chain-reaction behavior."
+  ],
+  [
+    "mw_anti_materiel_rifle",
+    "Kingsbane Arbalest",
+    "A precise, loading arbalest for extreme distance; its accuracy and armor-piercing shot suit a formal executioner's title."
+  ],
+  [
+    "mw_arc_projector",
+    "Chainlight Scepter",
+    "A successful hit can cascade from target to target, so the name emphasizes the continuing arc rather than one impact."
+  ],
+  [
+    "mw_assault_cannon",
+    "Rotary Ballista",
+    "The cannon must spin up before gaining its more reliable firing mode; the name suggests a weapon gathering into a sustained storm."
+  ],
+  [
+    "mw_assault_rifle",
+    "Venomwood Repeater",
+    "A dependable medium-range rifle with reliable damage, built for measured volleys while advancing."
+  ],
+  [
+    "mw_autogun",
+    "Unbidden Fire",
+    "It fires as a free attack at the end of its wielder's turn, an autonomous shot arriving without a conventional trigger pull."
+  ],
+  [
+    "mw_autopod",
+    "Watchwheel",
+    "Its target-locking mechanism autonomously launches spinning blades, making it feel like a vigilant construct rather than a hand-fired weapon."
+  ],
+  [
+    "mw_blackspot_targeting_laser",
+    "Blackmark Sigil",
+    "This low-damage laser is chiefly a targeting aid that improves allied drone and seeker attacks against its marked quarry."
+  ],
+  [
+    "mw_blast_pick",
+    "Crater's Tooth",
+    "A heavy pick can be unloaded into a much more forceful explosive swing that knocks its target away."
+  ],
+  [
+    "mw_bolt_nexus",
+    "Astral Huntsman",
+    "The nexus learns a target on its first hit, then shifts to a longer-ranged, seeking profile against that quarry."
+  ],
+  [
+    "mw_bolt_thrower",
+    "Forked Quarrel",
+    "Its bolt carries two distinct damage components, giving the heavy loading weapon a double-impact identity."
+  ],
+  [
+    "mw_bristlecrown_flechette_launcher",
+    "Briarburst",
+    "A point-blank burst of flechettes ignores the usual penalty of close engagement and punishes grappled prey."
+  ],
+  [
+    "mw_brutus_shield",
+    "Pit-King's Aegis",
+    "This exotic shield is also a close melee weapon, recalling the arena champion whose signature guard it was."
+  ],
+  [
+    "mw_brutus_wrecker",
+    "Butcher's Meteor",
+    "A massive tungsten weight on a reinforced chain swings with punishing reach and can bowl its target prone."
+  ],
+  [
+    "mw_burst_launcher",
+    "Stormglass Launcher",
+    "The arcing burst projectile deals mixed force and lightning damage and leaves its target impaired."
+  ],
+  [
+    "mw_caliban_integrated",
+    "Hellmouth",
+    "The shotgun offers a close single blast or a wider, harder-hitting cone, with a butt-strike after either attack."
+  ],
+  [
+    "mw_catalyst_pistol",
+    "Witchbreath",
+    "This compact projector vents a necrotic cone at point-blank reach and runs hot with each shot."
+  ],
+  [
+    "mw_catalytic_hammer",
+    "Knellmaker",
+    "A loading hammer converts a close hit into a chance to stun, giving each swing the weight of a tolling bell."
+  ],
+  [
+    "mw_chain_axe",
+    "Rendchain",
+    "The chain-driven axe reaches beyond a normal blade and shreds a target on a successful strike."
+  ],
+  [
+    "mw_charged_blade",
+    "Brightsteel Shortsword",
+    "A charged melee blade carries armor-piercing force into a close, decisive cut."
+  ],
+  [
+    "mw_combat_drill",
+    "Lockjaw Auger",
+    "This superheavy drill punishes already disabled foes with repeated Overkill damage, locking into a target until it breaks."
+  ],
+  [
+    "mw_concussion_missiles",
+    "Thunderstone Salvo",
+    "The missiles strike with thunder, drive targets back, and can leave them impaired."
+  ],
+  [
+    "mw_cutter_mkii_plasma_torch",
+    "Slag-Singer",
+    "A short-reach cutting torch is made to chew through objects and terrain as well as enemies."
+  ],
+  [
+    "mw_cyclone_pulse_rifle",
+    "Hailwheel",
+    "This superheavy pulse rifle combines accurate sustained fire with a loading cycle and a strong reliable baseline."
+  ],
+  [
+    "mw_d_d_288",
+    "Faultmaker",
+    "Charging transforms a modest close strike into a crushing superheavy blow that can wreck terrain and scatter nearby foes."
+  ],
+  [
+    "mw_daisy_cutter",
+    "Thresher's Harvest",
+    "Its broad cone deals heavy damage and leaves smoke and debris that become cover."
+  ],
+  [
+    "mw_deck_sweeper_automatic_shotgun",
+    "Shardspitter",
+    "An inaccurate automatic shotgun is optimized for sweeping a cramped room at very short range."
+  ],
+  [
+    "mw_displacer",
+    "Rift Crucible",
+    "The weapon's blast and extreme heat suggest a violent spatial displacement rather than an ordinary projectile."
+  ],
+  [
+    "mw_electrohydraulic_claw",
+    "Sovereign Grip",
+    "A powered claw can seize a target automatically after a hit, turning its melee strike into a grapple."
+  ],
+  [
+    "mw_empakaai_alt_blackbeard_integrated",
+    "Giant's Due",
+    "The colossal claw has exceptional reach and can drag its target and nearby foes into a grapple, giving the blow a mythic scale."
+  ],
+  [
+    "mw_emperor_integrated",
+    "Pilgrim's Arc",
+    "A long line bow can supercharge allied overshields instead of attacking allies caught in its path."
+  ],
+  [
+    "mw_exo_brood_siblings_molt",
+    "Broodthorn",
+    "This exotic blade grows more dangerous against shredded or stunned targets, as if the brood's next stage feeds on weakness."
+  ],
+  [
+    "mw_exo_plasma_maul",
+    "Unspent Fury",
+    "The plasma maul never needs reloading after a miss, so its identity is relentless close punishment."
+  ],
+  [
+    "mw_exo_steelpunch_heavy_needlebeam",
+    "Citadel-Piercing Quill",
+    "Its narrow beam is built to punish armored targets and pierce a defended line."
+  ],
+  [
+    "mw_exo_sting_heavy_anti_armor_rifle",
+    "Bastion-Biter",
+    "This superheavy anti-armor rifle can exploit Lock On to ignore cover, then threaten a line behind its target."
+  ],
+  [
+    "mw_ferrofluid_lance",
+    "Quicksilver Covenant",
+    "The ferrofluid lance binds attacker and target together, immobilizing both until one breaks the compact."
+  ],
+  [
+    "mw_fold_knife",
+    "Slipstep Knife",
+    "After striking, its wielder can teleport away, making the knife's defining trick a sudden change of position."
+  ],
+  [
+    "mw_fuel_rod_gun",
+    "Winterwell",
+    "This close-range weapon's signature utility is clearing reactor heat, so the name frames it as a cooling device."
+  ],
+  [
+    "mw_fusion_rifle",
+    "Horizon's Edge",
+    "Its damage scales with the distance to the target, making range itself the weapon's measure of force."
+  ],
+  [
+    "mw_fusion_torch",
+    "Kilnline",
+    "A cutting torch projects a long line and melts terrain, leaving molten debris in its wake."
+  ],
+  [
+    "mw_gandiva_missiles",
+    "Hunter's Northstar",
+    "Accurate, seeking missiles follow a chosen quarry at long range; the name gives them a guiding star rather than a mechanical label."
+  ],
+  [
+    "mw_ghast_nexus",
+    "Wraithminder",
+    "The nexus can be deployed as a drone, so its spectral name suits a weapon that can become an independent presence."
+  ],
+  [
+    "mw_ghoul_nexus",
+    "Fangpact",
+    "Its variable damage type can be chosen, while the smart nexus retains a sinister, adaptable identity."
+  ],
+  [
+    "mw_gravity_gun",
+    "Worldfold",
+    "Though no direct damage is listed, its blast pulls everyone toward a chosen center like matter falling into a well."
+  ],
+  [
+    "mw_hammer_u_rpl",
+    "Distant Tremor",
+    "An arcing hammer projectile hits at range, knocks its quarry backward, and lands with a concussive report."
+  ],
+  [
+    "mw_hand_cannon",
+    "Duelist’s Flintlock",
+    "A loading sidearm pairs a close-range shot with a reliable minimum impact, suited to a deliberate duelist."
+  ],
+  [
+    "mw_heavy_charged_blade",
+    "Soulreaver",
+    "This heavy armor-piercing blade channels a charged close strike through a substantial sword form."
+  ],
+  [
+    "mw_heavy_machine_gun",
+    "Iron Locust",
+    "The massive, inaccurate gun unleashes a continuous swarm of shots; the title evokes a cloud of relentless iron projectiles."
+  ],
+  [
+    "mw_heavy_melee_weapon",
+    "Executioner's Greataxe",
+    "A straightforward heavy melee weapon deserves a weighty, memorable name that communicates its physical form."
+  ],
+  [
+    "mw_hhs_155_cannibal",
+    "Cannibal's Maw",
+    "Its two barrels can fire separately or together, with the combined blast trading precision for a much stronger shove."
+  ],
+  [
+    "mw_howitzer",
+    "Mountainbreaker Bombard",
+    "A long-range arcing blast weapon is a siege piece made to break fortified positions."
+  ],
+  [
+    "mw_hurricane_cluster_projector",
+    "Shard Squall",
+    "A seeking cluster projector places broad explosive zones, matching its sweeping storm of projectiles."
+  ],
+  [
+    "mw_impact_lance",
+    "Sunward Lance",
+    "A hit also attacks everyone along the line between wielder and target, turning a thrust into a dangerous passage."
+  ],
+  [
+    "mw_impaler_nailgun",
+    "Thorncaster",
+    "The nailgun reaches into close range and can immobilize a target with a successful hit."
+  ],
+  [
+    "mw_integrated_shock_claws",
+    "Nightmare Talons",
+    "These claws change profile as the mech's Go Loud state escalates, from a shock strike to a damaged final form."
+  ],
+  [
+    "mw_kinetic_hammer",
+    "Sundering Hammer",
+    "Reliable force and repeated blunt impacts make this heavy hammer feel like a smith's work turned into a weapon."
+  ],
+  [
+    "mw_krakatoa_thermobaric_flamethrower",
+    "Caldera’s Flame",
+    "A thermobaric flamethrower fills a wide cone with burning force, like a volcano exhaling."
+  ],
+  [
+    "mw_kraul_rifle",
+    "Return-Tide Harpoon",
+    "Its harpoon impales a target and lets the wielder reel toward it, reversing the usual pull of a ranged rifle."
+  ],
+  [
+    "mw_lancaster_integrated",
+    "Suture Wisp",
+    "It makes a ranged strike against an allied mech, then spends a Repair to restore half of that ally’s HP, so the name presents it as a restorative attachment."
+  ],
+  [
+    "mw_legion_nexus",
+    "Clockwork Legion",
+    "The limited nexus can release a subaltern team to act independently as a deployed drone."
+  ],
+  [
+    "mw_legionnaire_battle_rifle",
+    "Maniple’s Measure",
+    "Its charges can be spent for extra reliability or to push a target, giving the rifle a disciplined tactical role."
+  ],
+  [
+    "mw_leviathan_heavy_assault_cannon",
+    "Overwound Colossus",
+    "The cannon can spin up from a modest skirmishing shot to a devastating, slower superheavy volley."
+  ],
+  [
+    "mw_magnetic_cannon",
+    "Lodestone Coil",
+    "A line shot pulls every affected target toward its wielder, like a magnetic current drawing iron filings."
+  ],
+  [
+    "mw_mimic_gun",
+    "Arms Thief",
+    "The weapon has no fixed form and can imitate other weapons' profiles, so its name centers its shifting identity."
+  ],
+  [
+    "mw_missile_rack",
+    "Vitriol Volley",
+    "A light loading rack sends a small explosive volley over medium range."
+  ],
+  [
+    "mw_mortar",
+    "Emberpot Mortar",
+    "An arcing, inaccurate blast weapon lobs shells over cover into a compact area."
+  ],
+  [
+    "mw_nanobot_whip",
+    "Loomsnake",
+    "A long-reach smart whip can pull its target adjacent, as if countless fine filaments reel it in."
+  ],
+  [
+    "mw_nanocarbon_sword",
+    "Eversteel Longsword",
+    "A reliable, long-reach sword pairs an exceptionally hard blade with consistent strikes."
+  ],
+  [
+    "mw_nexus_hunter_killer",
+    "Hound's Pursuit",
+    "This smart hunter-killer nexus tracks targets at range with the persistence of a summoned hound."
+  ],
+  [
+    "mw_nexus_light",
+    "Needle Sprite",
+    "A light smart nexus sends a modest swarm of guided motes across the battlefield."
+  ],
+  [
+    "mw_oracle_lmg_i",
+    "Augur's Quillstorm",
+    "An accurate arcing light gun reaches far beyond its size, like a seer's volley finding its mark."
+  ],
+  [
+    "mw_pinaka_missiles",
+    "Latefall Barrage",
+    "It can place two separate blast zones and delay their impact, making timing as important as aim."
+  ],
+  [
+    "mw_pistol",
+    "Hand Crossbow",
+    "A compact, reliable sidearm covers both a short shot and a surprisingly forceful close threat."
+  ],
+  [
+    "mw_plasma_thrower",
+    "Seraph's Breath",
+    "Its cone or line of plasma can leave persistent burning spaces behind the initial sweep."
+  ],
+  [
+    "mw_power_knuckles",
+    "Thunderfists",
+    "A close powered punch can knock its target prone, making the weapon's decisive effect plain."
+  ],
+  [
+    "mw_prototype_1",
+    "Unfinished Relic",
+    "This customizable prototype invites its owner to define a damage type and use profile rather than inherit a fixed identity."
+  ],
+  [
+    "mw_prototype_2",
+    "Formless Armament",
+    "Like its sibling prototypes, it is configurable; this title emphasizes a weapon whose form and damage are chosen by its wielder."
+  ],
+  [
+    "mw_prototype_3",
+    "Weight of Heaven",
+    "Keep this strong existing title: the third configurable prototype carries the heaviest listed variable-damage expression."
+  ],
+  [
+    "mw_rail_rifle",
+    "Ironpath Bow",
+    "A rail rifle draws a straight line through its targets over a broad distance."
+  ],
+  [
+    "mw_railgun",
+    "Skyline Divider",
+    "The long, armor-piercing railgun fires an ordnance shot in a line out to extreme range."
+  ],
+  [
+    "mw_raleigh_integrated",
+    "Echoquarrel",
+    "Whenever its wielder reloads any weapon, this integrated gun answers with a free shot once per round."
+  ],
+  [
+    "mw_reaper_assault_cannon",
+    "Threshing Gong",
+    "Its alternate superheavy profile trades up to a harder, more reliable strike, like a second blow from a great bell."
+  ],
+  [
+    "mw_retort_loop",
+    "Accumulated Grudge",
+    "The loop stores charges when its wielder is hurt, then converts those stored grievances into stronger firing profiles."
+  ],
+  [
+    "mw_rocket_propelled_grenade",
+    "Thunderpot",
+    "A loading siege projectile lands in an explosive burst, combining a compact shell with a fiery name."
+  ],
+  [
+    "mw_segment_knife",
+    "A Thousand Cuts",
+    "Flash-printed blades erupt around the wielder; the title describes a single weapon producing a multitude of close cuts."
+  ],
+  [
+    "mw_sharanga_missiles",
+    "Comet-Scatter",
+    "The missile system can attack two targets at once, splitting its volley like twin comets crossing the sky."
+  ],
+  [
+    "mw_shatterhead_colony_missiles",
+    "Certain Starfall",
+    "Its arcing missiles cannot suffer difficulty on the final attack roll, giving the strike an unnerving certainty."
+  ],
+  [
+    "mw_sherman_integrated",
+    "Fourfold Ray",
+    "The solid-core weapon advances through four charge-based line profiles, growing longer and stronger as it is stabilized."
+  ],
+  [
+    "mw_shock_baton",
+    "Silencing Rod",
+    "This exotic baton can jam a target's systems, with a lesser impairment even when the save succeeds."
+  ],
+  [
+    "mw_shock_knife",
+    "Sparkwidow Stiletto",
+    "A thrown close knife inflicts both a sharp strike and lingering burn, giving its small form a dangerous after-effect."
+  ],
+  [
+    "mw_shotgun",
+    "Splinterbow",
+    "A short-range shotgun is made for sudden, loud force at the threshold of a close fight."
+  ],
+  [
+    "mw_shrapnel_cannon",
+    "Starburst Fan",
+    "The cannon creates a cone that blooms outward from its target, scattering fragments away from the impact point."
+  ],
+  [
+    "mw_siege_cannon",
+    "Fortressfall",
+    "Its operator chooses between a long arcing blast and a shorter direct-fire profile, making the mode choice its identity."
+  ],
+  [
+    "mw_slag_cannon",
+    "Foundry's Claim",
+    "A ground-level hit leaves a lasting mound of slag beside the target, changing the battlefield as it attacks."
+  ],
+  [
+    "mw_smartgun",
+    "Surety Bolt",
+    "An accurate seeking weapon that can track targets through difficult positioning, presented as a self-guiding construct."
+  ],
+  [
+    "mw_sol_pattern_laser_rifle",
+    "Solar Vesper",
+    "A standard long-range laser rifle receives a restrained, ceremonial name tied to its SOL-pattern origin."
+  ],
+  [
+    "mw_stub_cannon",
+    "Knucklebone Culverin",
+    "A short-range auxiliary cannon has limited shots and a small knockback, like a compact hand-loaded bombard."
+  ],
+  [
+    "mw_superthermal_blade",
+    "Soulbrand",
+    "The blade trades reactor heat and limited charges for a dangerous close strike, making its use a binding bargain."
+  ],
+  [
+    "mw_swarm_hive_nanites",
+    "Toothsong",
+    "A smart seeking cloud of nanites attacks as a swarm, carrying both cutting force and unresolved burn."
+  ],
+  [
+    "mw_tachyon_lance",
+    "Backdraft Flare",
+    "The superheavy lance projects a long beam and can create a dangerous backblast when its wielder is in the Danger Zone."
+  ],
+  [
+    "mw_tactical_knife",
+    "Rook's Dirk",
+    "A light thrown knife is a dependable close tool whose modest reach suits a scout's sidearm."
+  ],
+  [
+    "mw_tactical_melee_weapon",
+    "Crescent Glaive",
+    "A conventional medium melee weapon receives a clear, traditional name without implying unlisted special abilities."
+  ],
+  [
+    "mw_tempest_charged_blade",
+    "Heavencleaver",
+    "This superheavy charged blade combines armor piercing with a forceful knockback at extended reach."
+  ],
+  [
+    "mw_terashima_blade",
+    "Fivefold Sheath",
+    "Its five stances alter defense, attack, and movement, making the weapon's defining feature a practiced sequence of forms."
+  ],
+  [
+    "mw_thermal_lance",
+    "Wyrmline",
+    "A heavy thermal lance projects a long, narrow line, like a dragon's breath drawn across the field."
+  ],
+  [
+    "mw_thermal_pistol",
+    "Searshot",
+    "A short thermal line weapon is recast as a compact alchemical firearm."
+  ],
+  [
+    "mw_thermal_rifle",
+    "Mindglass Beam",
+    "The rifle’s armor-piercing shot is narrow and direct, pairing a focused identity with its thermal beam."
+  ],
+  [
+    "mw_tokugawa_alt_enkidu_integrated",
+    "Hellbriar Rakes",
+    "These long-reach talons become more reliable in the Danger Zone, rewarding a volatile close-combat style."
+  ],
+  [
+    "mw_torch",
+    "Kindlemaw",
+    "A close torch combines melee force with lingering burn and Overkill, like a beast that keeps consuming its prey."
+  ],
+  [
+    "mw_unraveler",
+    "The Last Argument",
+    "Its Reliable property ensures an attack still matters when it would otherwise fail to breach a target, making it a decisive final recourse."
+  ],
+  [
+    "mw_variable_sword",
+    "Changeling Saber",
+    "The sword's variable profile and accurate handling suggest a blade that can change its answer to the fight."
+  ],
+  [
+    "mw_veil_rifle",
+    "Mercy's Veil",
+    "Its line protects allied characters caught within it instead of attacking them, shrouding friends while striking foes."
+  ],
+  [
+    "mw_vijaya_rockets",
+    "Caustic Darts",
+    "Accurate auxiliary rockets fire quickly across short range, like magical bolts released in a brief flicker."
+  ],
+  [
+    "mw_vorpal_gun",
+    "Jabberwock's Answer",
+    "The weapon can attack only through its special reaction, making the name a deliberate allusion to the fated answering strike."
+  ],
+  [
+    "mw_vulture_dmr",
+    "Carrion Epitaph",
+    "An accurate marksman's rifle is built to finish a wounded target with an Overkill shot."
+  ],
+  [
+    "mw_war_pike",
+    "Palisade Pike",
+    "Its extended reach, thrown option, and knockback make it a battlefield pike for keeping enemies at bay."
+  ],
+  [
+    "mw_warp_rifle",
+    "Waybreaker",
+    "A hit can teleport its target according to the damage dealt, so displacement is more distinctive than the rifle's shot."
+  ],
+  [
+    "mw_xc_br_battle_rifle",
+    "Oathbound Bolter",
+    "This battle rifle gains exceptional reach against Lock On targets and marks its quarry for a follow-up attack."
+  ],
+  [
+    "mw_xc_dpm_predator_nexus",
+    "Ghosttracker Nexus",
+    "The predator nexus can strike invisible targets, as if it tracks a presence other weapons cannot perceive."
+  ],
+  [
+    "mw_xiaoli_combat_sheathe",
+    "Rain on Reeds",
+    "The combat sheathe can strike two targets and remains usable while jammed, suggesting a flowing, uninterrupted draw."
+  ]
+]

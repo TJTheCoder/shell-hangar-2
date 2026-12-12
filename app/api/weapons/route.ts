@@ -17,5 +17,5 @@ export async function GET() {
     spCost: row.sp_cost,
     ...row.details,
   }));
-  return Response.json(weapons, { headers: { "Cache-Control": "public, max-age=3600" } });
+  return Response.json(weapons, { headers: { "Cache-Control": "no-store" } });
 }

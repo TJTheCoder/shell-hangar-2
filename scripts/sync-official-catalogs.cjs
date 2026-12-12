@@ -1,0 +1,7 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- deterministic CommonJS importer */
+const fs=require('node:fs'); const path=require('node:path');
+const root=path.join(__dirname,'..'); const sources=JSON.parse(fs.readFileSync(path.join(root,'data/weapon-sources.json'),'utf8'));
+async function read(url){const r=await fetch(url,{headers:{'User-Agent':'Shell-Hangar-official-data-import/1.0'}});if(!r.ok)throw new Error(`${r.status} ${url}`);return r.json()}
+(async()=>{const frames=[],systems=[];for(const source of sources){for(const [file,out] of [['frames.json',frames],['systems.json',systems]]){const data=await read(`https://raw.githubusercontent.com/${source.repository}/${source.revision}/lib/${file}`);for(const row of data)out.push({...row,_source:{repository:source.repository,revision:source.revision,pack:source.pack,version:source.version}})}}
+for(const [name,rows] of [['original-frames.json',frames],['original-systems.json',systems]]){rows.sort((a,b)=>a.id.localeCompare(b.id));const seen=new Set();for(const row of rows){if(seen.has(row.id))throw new Error(`duplicate ${name} id ${row.id}`);seen.add(row.id)}fs.writeFileSync(path.join(root,'data',name),JSON.stringify(rows,null,2)+'\n')}
+console.log(`Synced ${frames.length} frames with ${frames.reduce((n,x)=>n+(x.traits||[]).length,0)} traits and ${frames.filter(x=>x.core_system).length} Core Systems; ${systems.length} Standard Systems.`)})().catch(e=>{console.error(e);process.exitCode=1});

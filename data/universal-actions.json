@@ -1,0 +1,282 @@
+[
+  {
+    "id": "weapon-attack-1",
+    "name": "Weapon Attack",
+    "costType": "ap",
+    "ap": 1,
+    "oncePerTurnKey": "weapon-attack",
+    "sourceCategory": "Skirmish",
+    "description": "Attack with one Light, Medium, or Heavy weapon. You may also fire one additional Light weapon attached to the same structure; that additional attack cannot deal bonus damage. Super weapons are not eligible.",
+    "suppressedAllowed": true
+  },
+  {
+    "id": "weapon-attack-2",
+    "name": "Weapon Attack",
+    "costType": "ap",
+    "ap": 2,
+    "oncePerTurnKey": "weapon-attack",
+    "sourceCategory": "Barrage",
+    "description": "Attack with two Light, Medium, or Heavy weapons, or one Super weapon. Each selected non-Super weapon may be accompanied by one additional Light weapon attached to the same structure. Additional Light attacks cannot deal bonus damage. A weapon fires no more than once in this action.",
+    "suppressedAllowed": true
+  },
+  {
+    "id": "dash",
+    "name": "Dash",
+    "costType": "ap",
+    "ap": 1,
+    "oncePerTurnKey": "dash",
+    "sourceCategory": "Boost",
+    "description": "Gain additional movement equal to your applicable movement speed this turn. Destroyed Legs or Back still remove their respective movement modes.",
+    "suppressedAllowed": true
+  },
+  {
+    "id": "help",
+    "name": "Help",
+    "costType": "ap",
+    "ap": 1,
+    "oncePerTurnKey": "help",
+    "sourceCategory": "Bolster",
+    "description": "Choose a target within Sensors. It has advantage on its next applicable ability check or saving throw before the end of your next turn. A target benefits from only one Help at a time.",
+    "suppressedAllowed": false
+  },
+  {
+    "id": "search",
+    "name": "Search",
+    "costType": "ap",
+    "ap": 1,
+    "oncePerTurnKey": "search",
+    "sourceCategory": "Scan + Search",
+    "description": "Use D&D 2024 Search (Wisdom: Insight, Medicine, Perception, or Survival as applicable), identify suspected Hidden targets within Sensors (Systems vs. Agility; found targets lose Hidden), or scan a character/object within Sensors and line of sight. A scan reveals full statistics and equipment, one hidden fact, or generic/public information. Results are accurate only at the time of the scan.",
+    "suppressedAllowed": false
+  },
+  {
+    "id": "aim",
+    "name": "Aim",
+    "costType": "ap",
+    "ap": 1,
+    "oncePerTurnKey": "aim",
+    "sourceCategory": "Lock On",
+    "description": "Choose a character within Sensors and line of sight. Mark it. The next applicable attack against it may take advantage; after that attack resolves, the mark is consumed. Aim names the action, not a condition keyword.",
+    "suppressedAllowed": false
+  },
+  {
+    "id": "disrupt",
+    "name": "Disrupt",
+    "costType": "ap",
+    "ap": 1,
+    "oncePerTurnKey": "disrupt",
+    "sourceCategory": "Fragment Signal",
+    "description": "Make a Tech Attack (d20 + Shell Tech Attack bonus vs. target Tech Defense) against a target within Sensors and line of sight. On a hit, deal 2d4 Force damage and give it disadvantage on attack rolls, ability checks, and saving throws, and half movement speed until the end of its next turn. Force does not advance a damage wheel.",
+    "suppressedAllowed": false,
+    "damage": {
+      "expression": "2d4",
+      "type": "Force",
+      "wheelAdvance": false
+    },
+    "conditions": [
+      {
+        "id": "disadvantage",
+        "duration": "end_of_target_next_turn",
+        "appliesTo": "attack rolls, ability checks, saving throws"
+      },
+      {
+        "id": "slowed",
+        "duration": "end_of_target_next_turn"
+      }
+    ]
+  },
+  {
+    "id": "opportunity-attack",
+    "name": "Opportunity Attack",
+    "costType": "reaction",
+    "frequency": "once per weapon per round",
+    "sourceCategory": "Overwatch",
+    "description": "When a hostile creature starts any movement within the relevant weapon's Threat/melee reach, before it moves, make an attack with that eligible weapon. It need not leave the weapon's reach. Overall, a Shell can take one Reaction per turn; retain this action's once-per-round frequency limit.",
+    "suppressedAllowed": false
+  },
+  {
+    "id": "guard",
+    "name": "Guard",
+    "costType": "reaction",
+    "trigger": "After an attack hits and damage is rolled",
+    "sourceCategory": "Brace",
+    "description": "Gain resistance to the triggering damage. Until the end of your next turn, subsequent attack rolls against you have disadvantage and you cannot take additional Reactions. On that next turn you have only 1 AP and cannot use standard movement, First Actions, or Free Actions.",
+    "suppressedAllowed": false
+  },
+  {
+    "id": "repair",
+    "name": "Repair",
+    "costType": "ap",
+    "ap": 2,
+    "oncePerTurnKey": "repair",
+    "sourceCategory": "Repair",
+    "description": "Restore one structure to maximum AHP and restore all equipment attached to it. Cost: 1 Spare for an intact structure, 2 for a destroyed non-Core structure, or 4 for a destroyed Core. A destroyed, Unconscious, or Stunned Shell cannot repair itself.",
+    "suppressedAllowed": false
+  },
+  {
+    "id": "surge",
+    "name": "Surge",
+    "costType": "first_action",
+    "ap": 0,
+    "oncePerTurnKey": "surge",
+    "sourceCategory": "Overcharge",
+    "description": "Once per turn, gain 1 AP and deal 2d6 + 4d4 Force damage to the front face. Bypass shared temporary HP. If Hull is intact, apply its ordinary damage divisor; if Hull is destroyed, apply the Core's double damage. Surge remains available with a destroyed Hull, but Guard blocks it during the restricted turn. No escalation, Heat, or rest reset.",
+    "suppressedAllowed": false,
+    "damage": {
+      "expression": "2d6 + 4d4",
+      "type": "Force",
+      "target": "front_face",
+      "bypassTemporaryHp": true,
+      "bypassHullMitigation": false,
+      "wheelAdvance": false
+    }
+  },
+  {
+    "id": "shove",
+    "name": "Shove",
+    "costType": "ap",
+    "ap": 1,
+    "oncePerTurnKey": "shove",
+    "sourceCategory": "Ram",
+    "description": "Make a melee Unarmed Strike against a target no more than one size larger. It makes a Strength or Dexterity save (its choice) against DC 8 + Shell Strength modifier + proficiency bonus. On a failure, push it 5 ft. or knock it Prone.",
+    "suppressedAllowed": true
+  },
+  {
+    "id": "grapple",
+    "name": "Grapple",
+    "costType": "ap",
+    "ap": 1,
+    "oncePerTurnKey": "grapple",
+    "sourceCategory": "Grapple",
+    "description": "Use a functional arm to make a melee Unarmed Strike against a target no more than one size larger. It makes a Strength or Dexterity save (its choice) against DC 8 + Shell Strength modifier + proficiency bonus. On a failure, it is Grappled. A free hand is required; one arm can grapple one creature. Escape uses Strength (Athletics) or Dexterity (Acrobatics) against the escape DC.",
+    "suppressedAllowed": true
+  },
+  {
+    "id": "hide",
+    "name": "Hide",
+    "costType": "ap",
+    "ap": 1,
+    "oncePerTurnKey": "hide",
+    "sourceCategory": "Hide",
+    "description": "When circumstances permit and you are Heavily Obscured or behind Three-Quarters or Total Cover and outside enemy line of sight, make a DC 15 Dexterity (Stealth) check. On success become Invisible; the check total is the DC to find you. The effect ends when you make a loud sound, an enemy finds you, you attack, or cast a spell with a Verbal component.",
+    "suppressedAllowed": false
+  },
+  {
+    "id": "disengage",
+    "name": "Disengage",
+    "costType": "ap",
+    "ap": 2,
+    "oncePerTurnKey": "disengage",
+    "sourceCategory": "Disengage",
+    "description": "Until the end of this turn, movement does not provoke standard or Shell-specific Opportunity Attacks.",
+    "suppressedAllowed": false
+  },
+  {
+    "id": "prepare",
+    "name": "Prepare",
+    "costType": "variable",
+    "apOptions": [
+      1,
+      2
+    ],
+    "oncePerTurnKey": "prepare",
+    "sourceCategory": "Prepare",
+    "description": "Spend AP equal to the prepared action's cost, state a trigger, then execute it as a Reaction without paying AP again. It must obey that action's normal eligibility and once-per-turn limits. While holding the preparation, you cannot move or take other actions or Reactions; drop it to regain Reactions. An untriggered preparation expires at the start of your next turn. Execution requires an available Reaction.",
+    "suppressedAllowed": false
+  },
+  {
+    "id": "unarmed-attack",
+    "name": "Unarmed Attack",
+    "costType": "ap",
+    "ap": 2,
+    "oncePerTurnKey": "unarmed-attack",
+    "sourceCategory": "Improvised Attack",
+    "description": "Make a melee attack against an adjacent target using the Shell's normal attack modifier. On a hit deal 2d6 + 2d4 Bludgeoning damage. Requires a functional arm and costs no SP.",
+    "suppressedAllowed": false,
+    "damage": {
+      "expression": "2d6 + 2d4",
+      "type": "Bludgeoning",
+      "wheelAdvance": false
+    }
+  },
+  {
+    "id": "mount",
+    "name": "Mount",
+    "costType": "first_action",
+    "ap": 0,
+    "sourceCategory": "Mount",
+    "description": "At the beginning of the turn, mount an adjacent Shell. Willing allied Shell mounting follows the same adjacency/space requirements.",
+    "suppressedAllowed": false,
+    "oncePerTurnKey": "mount"
+  },
+  {
+    "id": "dismount",
+    "name": "Dismount",
+    "costType": "first_action",
+    "ap": 0,
+    "sourceCategory": "Dismount",
+    "description": "At the beginning of the turn, dismount into an adjacent unoccupied space. If none is available, dismounting is not possible.",
+    "suppressedAllowed": false,
+    "oncePerTurnKey": "dismount"
+  },
+  {
+    "id": "activate-equipment",
+    "name": "Activate Equipment",
+    "costType": "per-ability",
+    "sourceCategory": "Activate",
+    "description": "Pay the individual equipment ability's listed cost: 1 AP, 2 AP, First Action, Free Action, or Reaction. The same named ability cannot be repeated in a turn unless it explicitly permits this. Equipment on a destroyed structure cannot activate.",
+    "suppressedAllowed": false
+  },
+  {
+    "id": "gossamer-veil",
+    "name": "Gossamer Veil",
+    "costType": "ap",
+    "ap": 2,
+    "oncePerTurnKey": "gossamer-veil",
+    "sourceCategory": "Universal Disk ability",
+    "description": "Disk innate ability; 0 SP. Target one entity within Sensors; it makes a Charisma save against Shell Save DC. On failure bind the target until dismissed as a Free Action or Disk destruction. No repeat saves. Both can affect each other but not external entities; no outside effects interact with either. Target must remain within Sensors radius. Damage to either participant is redirected to Disk after Veil modifiers and shared temporary HP.",
+    "suppressedAllowed": false,
+    "ability": {
+      "source": "disk",
+      "spCost": 0,
+      "range": "effective Sensors",
+      "save": "Charisma",
+      "saveDc": "Shell Save DC",
+      "duration": "until dismissed or Disk destroyed",
+      "maxTargets": 1,
+        "areaInteractions": "intercept_once_per_effect",
+      "damageModifiers": {
+        "Bludgeoning": 0,
+        "Piercing": 0,
+        "Poison": 0,
+        "Slashing": 0,
+        "Force": 1,
+        "Acid": 0.5,
+        "Cold": 0.5,
+        "Fire": 0.5,
+        "Lightning": 0.5,
+        "Necrotic": 0.5,
+        "Psychic": 0.5,
+        "Radiant": 0.5,
+        "Thunder": 0.5
+      }
+    }
+  },
+  {
+    "id": "free-action",
+    "name": "Free Action",
+    "costType": "free",
+    "sourceCategory": "Free Action",
+    "description": "Free actions have their own stated limits and timing. Guard may prevent them on the affected next turn.",
+    "suppressedAllowed": false
+  },
+  {
+    "id": "first-action",
+    "name": "First Action",
+    "costType": "first_action",
+    "ap": 0,
+    "sourceCategory": "Protocol",
+    "description": "Costs 0 AP, occurs at the beginning of the Shell's turn, and has no collective numerical limit. Each ability's individual restrictions still apply.",
+    "suppressedAllowed": false
+  }
+]

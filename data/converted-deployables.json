@@ -1,0 +1,1714 @@
+[
+  {
+    "id": "mf_hydra::core::Guardian OROCHI Drone",
+    "sourceOwnerId": "mf_hydra::core",
+    "original": {
+      "name": "Guardian OROCHI Drone",
+      "type": "Drone",
+      "detail": "This drone projects a shield. Ranged attacks against adjacent allied characters receive +1 difficulty.",
+      "activation": "None",
+      "recall": "Quick",
+      "redeploy": "Quick",
+      "size": 0.5,
+      "hp": "5 + {grit}",
+      "evasion": "{evasion}",
+      "edef": "{edef}",
+      "speed": "{speed}"
+    },
+    "converted": {
+      "name": "Guardian OROCHI Drone",
+      "type": "Drone",
+      "detail": "This drone projects a shield. Ranged attacks against adjacent allied characters receive +1 difficulty.",
+      "activation": "None",
+      "recall": "Quick",
+      "redeploy": "Quick",
+      "size": 0.5,
+      "hp": "5 + {grit}",
+      "evasion": "{evasion}",
+      "edef": "{edef}",
+      "speed": "{speed}"
+    }
+  },
+  {
+    "id": "mf_hydra::core::Snare OROCHI Drone",
+    "sourceOwnerId": "mf_hydra::core",
+    "original": {
+      "name": "Snare OROCHI Drone",
+      "type": "Drone",
+      "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make an Agility save. On a failure, they become Immobilized. They only cease to be Immobilized when the drone is destroyed or no longer adjacent, or they succeed on an Agility save as a quick action.",
+      "activation": "None",
+      "recall": "Quick",
+      "redeploy": "Quick",
+      "size": 0.5,
+      "hp": "5 + {grit}",
+      "evasion": "{evasion}",
+      "edef": "{edef}",
+      "speed": "{speed}"
+    },
+    "converted": {
+      "name": "Snare OROCHI Drone",
+      "type": "Drone",
+      "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make an Agility save. On a failure, they become Immobilized. They only cease to be Immobilized when the drone is destroyed or no longer adjacent, or they succeed on an Agility save as a quick action.",
+      "activation": "None",
+      "recall": "Quick",
+      "redeploy": "Quick",
+      "size": 0.5,
+      "hp": "5 + {grit}",
+      "evasion": "{evasion}",
+      "edef": "{edef}",
+      "speed": "{speed}"
+    }
+  },
+  {
+    "id": "mf_hydra::core::Shredder OROCHI Drone",
+    "sourceOwnerId": "mf_hydra::core",
+    "original": {
+      "name": "Shredder OROCHI Drone",
+      "type": "Drone",
+      "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make a Hull save. On a failure, they take 1 kinetic damage and become Shredded until the end of their next turn.",
+      "activation": "None",
+      "recall": "Quick",
+      "redeploy": "Quick",
+      "size": 0.5,
+      "hp": "5 + {grit}",
+      "evasion": "{evasion}",
+      "edef": "{edef}",
+      "speed": "{speed}"
+    },
+    "converted": {
+      "name": "Shredder OROCHI Drone",
+      "type": "Drone",
+      "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make a Hull save. On a failure, they take 1 kinetic damage and become Shredded until the end of their next turn.",
+      "activation": "None",
+      "recall": "Quick",
+      "redeploy": "Quick",
+      "size": 0.5,
+      "hp": "5 + {grit}",
+      "evasion": "{evasion}",
+      "edef": "{edef}",
+      "speed": "{speed}"
+    }
+  },
+  {
+    "id": "mf_hydra::core::Hunter OROCHI Drone",
+    "sourceOwnerId": "mf_hydra::core",
+    "original": {
+      "name": "Hunter OROCHI Drone",
+      "type": "Drone",
+      "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make a Systems save. On a failure, they receive Lock On.",
+      "activation": "None",
+      "recall": "Quick",
+      "redeploy": "Quick",
+      "size": 0.5,
+      "hp": "5 + {grit}",
+      "evasion": "{evasion}",
+      "edef": "{edef}",
+      "speed": "{speed}"
+    },
+    "converted": {
+      "name": "Hunter OROCHI Drone",
+      "type": "Drone",
+      "detail": "As a reaction, you may force characters that start their turn adjacent to this drone or move adjacent to it for the first time in a round to make a Systems save. On a failure, they receive Lock On.",
+      "activation": "None",
+      "recall": "Quick",
+      "redeploy": "Quick",
+      "size": 0.5,
+      "hp": "5 + {grit}",
+      "evasion": "{evasion}",
+      "edef": "{edef}",
+      "speed": "{speed}"
+    }
+  },
+  {
+    "id": "mf_kobold::trait:2::Slag Spray",
+    "sourceOwnerId": "mf_kobold::trait:2",
+    "original": {
+      "name": "Slag Spray",
+      "type": "Deployable",
+      "size": 1,
+      "hp": 10,
+      "evasion": 5,
+      "activation": "Quick",
+      "detail": "This semi-molten polymer grants hard cover."
+    },
+    "converted": {
+      "name": "Slag Spray",
+      "type": "Deployable",
+      "size": 1,
+      "hp": 10,
+      "evasion": 5,
+      "activation": "Quick",
+      "detail": "This semi-molten polymer grants hard cover."
+    }
+  },
+  {
+    "id": "mf_minotaur_alt_wraith::trait:1::Void Husk",
+    "sourceOwnerId": "mf_minotaur_alt_wraith::trait:1",
+    "original": {
+      "name": "Void Husk",
+      "type": "Void Husk",
+      "activation": "Free",
+      "detail": "The <b>void husk</b> is an <b>intangible</b> object that doesn’t cause obstruction. The husk is the same size as its target, immune to all damage and effects, and emits a Burst 2 aura while active that affects both Intangible and tangible characters. Hostile characters are SLOWED while they are at least partly in the area."
+    },
+    "converted": {
+      "name": "Void Husk",
+      "type": "Void Husk",
+      "activation": "Free",
+      "detail": "The <b>void husk</b> is an <b>intangible</b> object that doesn’t cause obstruction. The husk is the same size as its target, immune to all damage and effects, and emits a Burst 2 aura while active that affects both Intangible and tangible characters. Hostile characters are SLOWED while they are at least partly in the area."
+    }
+  },
+  {
+    "id": "mf_zheng::trait:1::Destructive Swing Cover",
+    "sourceOwnerId": "mf_zheng::trait:1",
+    "original": {
+      "name": "Destructive Swing Cover",
+      "type": "Deployable",
+      "activation": "Free",
+      "hp": 10,
+      "evasion": 5,
+      "size": 1,
+      "detail": "This terrain grants hard cover"
+    },
+    "converted": {
+      "name": "Destructive Swing Cover",
+      "type": "Deployable",
+      "activation": "Free",
+      "hp": 10,
+      "evasion": 5,
+      "size": 1,
+      "detail": "This terrain grants hard cover"
+    }
+  },
+  {
+    "id": "ms_aegis_shield_generator::Aegis Shield Generator",
+    "sourceOwnerId": "ms_aegis_shield_generator",
+    "original": {
+      "type": "Deployable",
+      "name": "Aegis Shield Generator",
+      "activation": "Quick",
+      "cost": 1,
+      "size": 1,
+      "hp": 10,
+      "evasion": 5,
+      "detail": "Set out three d6s to represent the generator’s remaining power. As a reaction when any character or object of your choice at least partly in the area takes damage, you may roll one of the d6s to reduce the damage by the amount rolled.<br>This effect lasts for the rest of the scene, until all dice have been rolled and the generator loses power, or the generator is destroyed.",
+      "counters": [
+        {
+          "id": "aegis_shield_die",
+          "name": "Aegis Shield Generator Power",
+          "default_value": 3,
+          "min": 0,
+          "max": 3
+        }
+      ],
+      "tags": [
+        {
+          "id": "tg_shield"
+        }
+      ]
+    },
+    "converted": {
+      "type": "Deployable",
+      "name": "Aegis Shield Generator",
+      "activation": "Quick",
+      "cost": 1,
+      "size": 1,
+      "hp": 10,
+      "evasion": 5,
+      "detail": "Set out three d6s to represent the generator’s remaining power. As a reaction when any character or object of your choice at least partly in the area takes damage, you may roll one of the d6s to reduce the damage by the amount rolled.<br>This effect lasts for the rest of the scene, until all dice have been rolled and the generator loses power, or the generator is destroyed.",
+      "counters": [
+        {
+          "id": "aegis_shield_die",
+          "name": "Aegis Shield Generator Power",
+          "default_value": 3,
+          "min": 0,
+          "max": 3
+        }
+      ],
+      "tags": [
+        {
+          "id": "tg_shield"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_assassin_drone::Assassin Drone",
+    "sourceOwnerId": "ms_assassin_drone",
+    "original": {
+      "type": "Drone",
+      "name": "Assassin Drone",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "detail": "Upon deployment, it targets a blast 2 area of your choice within line of sight and Sensors and you gain the Area Denial reaction (usable any number of times a round).<br>You may recall or redeploy the assassin drone as a quick action. Until recalled or destroyed, it remains deployed until the end of the scene.",
+      "recall": "Quick",
+      "redeploy": "Quick",
+      "actions": [
+        {
+          "name": "Area Denial",
+          "activation": "Reaction",
+          "trigger": "A hostile character starts movement in or enters the area targeted by your assassin drone.",
+          "detail": "You can make a ranged attack against them with the drone, gaining your Grit as a bonus to its roll, and dealing 3 Kinetic Damage.",
+          "damage": [
+            {
+              "type": "Kinetic",
+              "val": 3,
+              "attack": "ranged"
+            }
+          ]
+        }
+      ]
+    },
+    "converted": {
+      "type": "Drone",
+      "name": "Assassin Drone",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "detail": "Upon deployment, it targets a blast 2 area of your choice within line of sight and Sensors and you gain the Area Denial reaction (usable any number of times a round).<br>You may recall or redeploy the assassin drone as a quick action. Until recalled or destroyed, it remains deployed until the end of the scene.",
+      "recall": "Quick",
+      "redeploy": "Quick",
+      "actions": [
+        {
+          "name": "Area Denial",
+          "activation": "Reaction",
+          "trigger": "A hostile character starts movement in or enters the area targeted by your assassin drone.",
+          "detail": "You can make a ranged attack against them with the drone, gaining your Grit as a bonus to its roll, and dealing 3 Kinetic Damage.",
+          "damage": [
+            {
+              "type": "Kinetic",
+              "val": 3,
+              "attack": "ranged"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_autoloader_drone::Autoloader Drone",
+    "sourceOwnerId": "ms_autoloader_drone",
+    "original": {
+      "type": "Drone",
+      "name": "Autoloader Drone",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "detail": "1/round, one character adjacent to it may reload a Loading weapon as a quick action. It deactivates at the end of the scene."
+    },
+    "converted": {
+      "type": "Drone",
+      "name": "Autoloader Drone",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "detail": "1/round, one character adjacent to it may reload a Loading weapon as a quick action. It deactivates at the end of the scene."
+    }
+  },
+  {
+    "id": "ms_bb_breach_blast_charges::Breaching Charge",
+    "sourceOwnerId": "ms_bb_breach_blast_charges",
+    "original": {
+      "name": "Breaching Charge",
+      "type": "Mine",
+      "detail": "In addition to adjacent free spaces, this mine can also be planted on adjacent walls, pieces of cover, and terrain. Once armed, this mine must be detonated with a quick action. Characters within the affected area must succeed on an Agility save or take 2d6 AP explosive damage. On a success, they take half damage. Objects and terrain are hit automatically and take 30 AP explosive damage.",
+      "actions": [
+        {
+          "name": "Detonate",
+          "activation": "Quick",
+          "detail": "Characters within a Burst 1 area must succeed on an Agility save or take 2d6 AP explosive damage. On a success, they take half damage. Objects and terrain are hit automatically and take 30 AP explosive damage."
+        }
+      ]
+    },
+    "converted": {
+      "name": "Breaching Charge",
+      "type": "Mine",
+      "detail": "In addition to adjacent free spaces, this mine can also be planted on adjacent walls, pieces of cover, and terrain. Once armed, this mine must be detonated with a quick action. Characters within the affected area must succeed on an Agility save or take 2d6 AP explosive damage. On a success, they take half damage. Objects and terrain are hit automatically and take 30 AP explosive damage.",
+      "actions": [
+        {
+          "name": "Detonate",
+          "activation": "Quick",
+          "detail": "Characters within a Burst 1 area must succeed on an Agility save or take 2d6 AP explosive damage. On a success, they take half damage. Objects and terrain are hit automatically and take 30 AP explosive damage."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_blink_charges::Blink Mine",
+    "sourceOwnerId": "ms_blink_charges",
+    "original": {
+      "name": "Blink Mine",
+      "type": "Mine",
+      "detail": "Once detonated, the character that triggered it must pass an Engineering save or be teleported to a free, valid space of your choice within Range 5 of the mine and become JAMMED until the end of their next turn. If they pass, they still teleport but do not become Jammed."
+    },
+    "converted": {
+      "name": "Blink Mine",
+      "type": "Mine",
+      "detail": "Once detonated, the character that triggered it must pass an Engineering save or be teleported to a free, valid space of your choice within Range 5 of the mine and become JAMMED until the end of their next turn. If they pass, they still teleport but do not become Jammed."
+    }
+  },
+  {
+    "id": "ms_caltrop_launcher::Caltrop Field",
+    "sourceOwnerId": "ms_caltrop_launcher",
+    "original": {
+      "type": "Deployable",
+      "name": "Caltrop Field",
+      "activation": "Quick",
+      "size": 3,
+      "detail": "The affected area becomes difficult terrain for the rest of the scene, and mechs take 1d3 AP explosive damage when they enter the affected area for the first time in a round or end their turn within it.",
+      "damage": [
+        {
+          "type": "Explosive",
+          "val": "1d3",
+          "ap": true
+        }
+      ],
+      "tags": [
+        {
+          "id": "tg_invulnerable"
+        }
+      ]
+    },
+    "converted": {
+      "type": "Deployable",
+      "name": "Caltrop Field",
+      "activation": "Quick",
+      "size": 3,
+      "detail": "The affected area becomes difficult terrain for the rest of the scene, and mechs take 1d3 AP explosive damage when they enter the affected area for the first time in a round or end their turn within it.",
+      "damage": [
+        {
+          "type": "Explosive",
+          "val": "1d3",
+          "ap": true
+        }
+      ],
+      "tags": [
+        {
+          "id": "tg_invulnerable"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_clamp_bombs::Clamp Bombs",
+    "sourceOwnerId": "ms_clamp_bombs",
+    "original": {
+      "name": "Clamp Bombs",
+      "type": "Bomb",
+      "activation": "Quick",
+      "detail": "Expend a charge to fire a cluster of miniature bombs at a character within Sensors. They must succeed on an Engineering save, or the bombs clamp on. At the end of their next turn, the bombs detonate, dealing 1d6+3 AP Explosive damage. All characters adjacent to the target take half damage. The target can disarm and detach the bombs by voluntarily moving at least 4 spaces before the end of their turn.",
+      "add_special": [
+        {
+          "attribute": "Clamp Bombs Attached",
+          "detail": "The bombs will detonate at the end of your next turn, dealing 1d6+3 AP Explosive damage. All characters adjacent to you take half damage. You can disarm and detach the bombs by voluntarily moving at least 4 spaces before the end of your turn."
+        }
+      ]
+    },
+    "converted": {
+      "name": "Clamp Bombs",
+      "type": "Bomb",
+      "activation": "Quick",
+      "detail": "Expend a charge to fire a cluster of miniature bombs at a character within Sensors. They must succeed on an Engineering save, or the bombs clamp on. At the end of their next turn, the bombs detonate, dealing 1d6+3 AP Explosive damage. All characters adjacent to the target take half damage. The target can disarm and detach the bombs by voluntarily moving at least 4 spaces before the end of their turn.",
+      "add_special": [
+        {
+          "attribute": "Clamp Bombs Attached",
+          "detail": "The bombs will detonate at the end of your next turn, dealing 1d6+3 AP Explosive damage. All characters adjacent to you take half damage. You can disarm and detach the bombs by voluntarily moving at least 4 spaces before the end of your turn."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_exo_markeys_fusebox::Markey’s Fusebox",
+    "sourceOwnerId": "ms_exo_markeys_fusebox",
+    "original": {
+      "name": "Markey’s Fusebox",
+      "type": "Mine",
+      "activation": "Quick",
+      "size": 0.5,
+      "hp": 10,
+      "edef": 5,
+      "evasion": 5,
+      "heatcap": 10,
+      "range": [
+        {
+          "type": "Burst",
+          "val": 3
+        }
+      ],
+      "detail": "Expend a charge to set an explosive charge in a free adjacent space. It arms at the end of the round; once armed, it explodes if it takes any damage or heat. Characters within Burst 3 must succeed on an AGILITY save or take 2d6 Explosive damage and be pushed out of the affected area, or as far as possible. On a success, they are still pushed but take half damage."
+    },
+    "converted": {
+      "name": "Markey’s Fusebox",
+      "type": "Mine",
+      "activation": "Quick",
+      "size": 0.5,
+      "hp": 10,
+      "edef": 5,
+      "evasion": 5,
+      "heatcap": 10,
+      "range": [
+        {
+          "type": "Burst",
+          "val": 3
+        }
+      ],
+      "detail": "Expend a charge to set an explosive charge in a free adjacent space. It arms at the end of the round; once armed, it explodes if it takes any damage or heat. Characters within Burst 3 must succeed on an AGILITY save or take 2d6 Explosive damage and be pushed out of the affected area, or as far as possible. On a success, they are still pushed but take half damage."
+    }
+  },
+  {
+    "id": "ms_ferrospike_barrier::Ferrospike Barrier",
+    "sourceOwnerId": "ms_ferrospike_barrier",
+    "original": {
+      "name": "Ferrospike Barrier",
+      "type": "Deployable",
+      "activation": "Quick",
+      "instances": 1,
+      "size": 2,
+      "hp": 20,
+      "evasion": 5,
+      "detail": "You spray a Size 2 surge of liquid metal in a free adjacent space, where it rapidly hardens into wicked spines. It doesn’t provide obstruction initially, but at the beginning of your next turn, it becomes a solid object (20 HP) that can be used for hard cover. The first time in a round any character would move into its space after the barrier hardens, that character takes 1d6 AP kinetic damage. You can only have one barrier deployed at a time; if a new one is deployed, the first one dissolves.",
+      "damage": [
+        {
+          "type": "Kinetic",
+          "val": "1d6",
+          "ap": true
+        }
+      ]
+    },
+    "converted": {
+      "name": "Ferrospike Barrier",
+      "type": "Deployable",
+      "activation": "Quick",
+      "instances": 1,
+      "size": 2,
+      "hp": 20,
+      "evasion": 5,
+      "detail": "You spray a Size 2 surge of liquid metal in a free adjacent space, where it rapidly hardens into wicked spines. It doesn’t provide obstruction initially, but at the beginning of your next turn, it becomes a solid object (20 HP) that can be used for hard cover. The first time in a round any character would move into its space after the barrier hardens, that character takes 1d6 AP kinetic damage. You can only have one barrier deployed at a time; if a new one is deployed, the first one dissolves.",
+      "damage": [
+        {
+          "type": "Kinetic",
+          "val": "1d6",
+          "ap": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_flash_charges::Flash Mine",
+    "sourceOwnerId": "ms_flash_charges",
+    "original": {
+      "name": "Flash Mine",
+      "type": "Mine",
+      "range": [
+        {
+          "type": "Burst",
+          "val": 1
+        }
+      ],
+      "detail": "This mine detonates in a Burst 1 area when a character moves adjacent to or over it. Characters within the affected area must succeed on an Agility save or they only have line of sight to adjacent spaces until the end of their next turn."
+    },
+    "converted": {
+      "name": "Flash Mine",
+      "type": "Mine",
+      "range": [
+        {
+          "type": "Burst",
+          "val": 1
+        }
+      ],
+      "detail": "This mine detonates in a Burst 1 area when a character moves adjacent to or over it. Characters within the affected area must succeed on an Agility save or they only have line of sight to adjacent spaces until the end of their next turn."
+    }
+  },
+  {
+    "id": "ms_forge_2_subaltern_squad::Emplacement",
+    "sourceOwnerId": "ms_forge_2_subaltern_squad",
+    "original": {
+      "type": "Project",
+      "name": "Emplacement",
+      "activation": "Quick",
+      "instances": 1,
+      "cost": 1,
+      "size": 1,
+      "hp": 5,
+      "detail": "When finished, this elevated emplacement is SIZE 1 and 3 spaces high. The top third is a is a shielded platform that can fit characters up to a combined SIZE 1 (the rest is solid metal or plastic). Firing slits allow line of sight both into and out of the emplacement but give characters within hard cover from all directions. Characters can enter or exit the emplacement from any adjacent space as a quick action. Upon entering, they move into the shielded platform. Characters and DEPLOYABLES can stand on the flat roof of the structure, but don’t gain cover."
+    },
+    "converted": {
+      "type": "Project",
+      "name": "Emplacement",
+      "activation": "Quick",
+      "instances": 1,
+      "cost": 1,
+      "size": 1,
+      "hp": 5,
+      "detail": "When finished, this elevated emplacement is SIZE 1 and 3 spaces high. The top third is a is a shielded platform that can fit characters up to a combined SIZE 1 (the rest is solid metal or plastic). Firing slits allow line of sight both into and out of the emplacement but give characters within hard cover from all directions. Characters can enter or exit the emplacement from any adjacent space as a quick action. Upon entering, they move into the shielded platform. Characters and DEPLOYABLES can stand on the flat roof of the structure, but don’t gain cover."
+    }
+  },
+  {
+    "id": "ms_forge_2_subaltern_squad::Snare Foam",
+    "sourceOwnerId": "ms_forge_2_subaltern_squad",
+    "original": {
+      "type": "Project",
+      "name": "Snare Foam",
+      "activation": "Quick",
+      "instances": 1,
+      "cost": 1,
+      "size": 1,
+      "hp": 5,
+      "detail": "When finished, this project continually sprays foam around it, creating a Burst 2 area of difficult terrain. Destroying it removes the effect."
+    },
+    "converted": {
+      "type": "Project",
+      "name": "Snare Foam",
+      "activation": "Quick",
+      "instances": 1,
+      "cost": 1,
+      "size": 1,
+      "hp": 5,
+      "detail": "When finished, this project continually sprays foam around it, creating a Burst 2 area of difficult terrain. Destroying it removes the effect."
+    }
+  },
+  {
+    "id": "ms_forge_2_subaltern_squad::Damping Station",
+    "sourceOwnerId": "ms_forge_2_subaltern_squad",
+    "original": {
+      "type": "Project",
+      "name": "Damping Station",
+      "activation": "Quick",
+      "instances": 1,
+      "cost": 1,
+      "size": 1,
+      "hp": 5,
+      "detail": "When finished, this repair station generates a Burst 1 field within which allied characters gain IMMUNITY to burn and clear any burn currently affecting them."
+    },
+    "converted": {
+      "type": "Project",
+      "name": "Damping Station",
+      "activation": "Quick",
+      "instances": 1,
+      "cost": 1,
+      "size": 1,
+      "hp": 5,
+      "detail": "When finished, this repair station generates a Burst 1 field within which allied characters gain IMMUNITY to burn and clear any burn currently affecting them."
+    }
+  },
+  {
+    "id": "ms_forge_2_subaltern_squad::Armor Pack",
+    "sourceOwnerId": "ms_forge_2_subaltern_squad",
+    "original": {
+      "type": "Project",
+      "name": "Armor Pack",
+      "activation": "Quick",
+      "instances": 1,
+      "cost": 1,
+      "size": 1,
+      "hp": 5,
+      "detail": "When finished, this pack latches onto the next allied character that moves adjacent to it and fuses onto them. The project is destroyed, but they gain +1 ARMOR for the rest of the scene. This could temporarily put them over the armor maximum."
+    },
+    "converted": {
+      "type": "Project",
+      "name": "Armor Pack",
+      "activation": "Quick",
+      "instances": 1,
+      "cost": 1,
+      "size": 1,
+      "hp": 5,
+      "detail": "When finished, this pack latches onto the next allied character that moves adjacent to it and fuses onto them. The project is destroyed, but they gain +1 ARMOR for the rest of the scene. This could temporarily put them over the armor maximum."
+    }
+  },
+  {
+    "id": "ms_grounding_charges::Grounding Mine",
+    "sourceOwnerId": "ms_grounding_charges",
+    "original": {
+      "name": "Grounding Mine",
+      "type": "Mine",
+      "detail": "This mine must be detonated remotely as a quick action, affecting a single character within range 5 of the mine: they must succeed on a Hull save or be pulled as far as possible toward the mine and knocked Prone. Flying characters that fail the save are affected the same way, except they are also forced to land (this counts as falling but without damage).",
+      "actions": [
+        {
+          "name": "Detonate Grounding Mine",
+          "activation": "Quick",
+          "detail": "Detonating the Grounding Mine affects a single character within range 5 of the mine: they must succeed on a Hull save or be pulled as far as possible toward the mine and knocked Prone. Flying characters that fail the save are affected the same way, except they are also forced to land (this counts as falling but without damage).",
+          "add_status": [
+            {
+              "id": "prone",
+              "save": "hull"
+            }
+          ]
+        }
+      ]
+    },
+    "converted": {
+      "name": "Grounding Mine",
+      "type": "Mine",
+      "detail": "This mine must be detonated remotely as a quick action, affecting a single character within range 5 of the mine: they must succeed on a Hull save or be pulled as far as possible toward the mine and knocked Prone. Flying characters that fail the save are affected the same way, except they are also forced to land (this counts as falling but without damage).",
+      "actions": [
+        {
+          "name": "Detonate Grounding Mine",
+          "activation": "Quick",
+          "detail": "Detonating the Grounding Mine affects a single character within range 5 of the mine: they must succeed on a Hull save or be pulled as far as possible toward the mine and knocked Prone. Flying characters that fail the save are affected the same way, except they are also forced to land (this counts as falling but without damage).",
+          "add_status": [
+            {
+              "id": "prone",
+              "save": "hull"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_h0r_os_system_upgrade_ii::Construct Other: Ideal Image",
+    "sourceOwnerId": "ms_h0r_os_system_upgrade_ii",
+    "original": {
+      "name": "Construct Other: Ideal Image",
+      "type": "Object",
+      "size": 2,
+      "activation": "Quick Tech",
+      "detail": "You create a data construct in a free adjacent space – a Size 2 object that can look like almost anything and that appears real to all systems. The construct provides hard cover, blocks line of sight, and has Immunity to all damage. Characters treat it as an obstruction and so cannot voluntarily move into it; however, if a character attempts to stand on it or is involuntarily moved into its area, it dissipates and is immediately destroyed. It lasts for the rest of the scene, or until destroyed by an adjacent character with a successful Systems skill check as a full action. If you create a second construct, the previous one disappears.",
+      "tags": [
+        {
+          "id": "tg_invulnerable"
+        }
+      ]
+    },
+    "converted": {
+      "name": "Construct Other: Ideal Image",
+      "type": "Object",
+      "size": 2,
+      "activation": "Quick Tech",
+      "detail": "You create a data construct in a free adjacent space – a Size 2 object that can look like almost anything and that appears real to all systems. The construct provides hard cover, blocks line of sight, and has Immunity to all damage. Characters treat it as an obstruction and so cannot voluntarily move into it; however, if a character attempts to stand on it or is involuntarily moved into its area, it dissipates and is immediately destroyed. It lasts for the rest of the scene, or until destroyed by an adjacent character with a successful Systems skill check as a full action. If you create a second construct, the previous one disappears.",
+      "tags": [
+        {
+          "id": "tg_invulnerable"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_h0r_os_system_upgrade_ii::Construct Other: False Idol",
+    "sourceOwnerId": "ms_h0r_os_system_upgrade_ii",
+    "original": {
+      "name": "Construct Other: False Idol",
+      "type": "Decoy",
+      "size": 2,
+      "hp": 1,
+      "edef": 10,
+      "evasion": 10,
+      "activation": "Quick Tech",
+      "detail": "Choose a free space within Sensors and a target – either yourself or an allied character within Sensors. You create a false idol – an illusory decoy of your target – in the chosen space. Before attempting to take any hostile actions against your target, characters with line of sight to the false idol must make a Systems save. On a failure, they don’t lose the action, but cannot target the original character and believe the false idol is real instead until the end of their next turn.<br>The false idol is the same Size as your target, can benefit from cover, and has Evasion 10, E-Defense 10, and 1 HP. It disappears if it takes heat or damage, or at the end of the scene. If you create a second idol, the previous one disappears.",
+      "save": "sys"
+    },
+    "converted": {
+      "name": "Construct Other: False Idol",
+      "type": "Decoy",
+      "size": 2,
+      "hp": 1,
+      "edef": 10,
+      "evasion": 10,
+      "activation": "Quick Tech",
+      "detail": "Choose a free space within Sensors and a target – either yourself or an allied character within Sensors. You create a false idol – an illusory decoy of your target – in the chosen space. Before attempting to take any hostile actions against your target, characters with line of sight to the false idol must make a Systems save. On a failure, they don’t lose the action, but cannot target the original character and believe the false idol is real instead until the end of their next turn.<br>The false idol is the same Size as your target, can benefit from cover, and has Evasion 10, E-Defense 10, and 1 HP. It disappears if it takes heat or damage, or at the end of the scene. If you create a second idol, the previous one disappears.",
+      "save": "sys"
+    }
+  },
+  {
+    "id": "ms_h0r_os_system_upgrade_iii::Dimensional Emblems",
+    "sourceOwnerId": "ms_h0r_os_system_upgrade_iii",
+    "original": {
+      "name": "Dimensional Emblems",
+      "type": "Object",
+      "size": 1,
+      "instances": 3,
+      "detail": "You create three Size 1 data constructs in free spaces adjacent to your target, but not adjacent to each other. When a character passes through one of the constructs, they take 2 heat and the construct disappears. They last for the rest of the scene or until either they are destroyed, you take this action again, or you delete them as a free action. A construct can be destroyed by an adjacent character with a successful Systems skill check as a quick action.",
+      "damage": [
+        {
+          "type": "Heat",
+          "val": 2
+        }
+      ],
+      "activation": "None",
+      "recall": "Free"
+    },
+    "converted": {
+      "name": "Dimensional Emblems",
+      "type": "Object",
+      "size": 1,
+      "instances": 3,
+      "detail": "You create three Size 1 data constructs in free spaces adjacent to your target, but not adjacent to each other. When a character passes through one of the constructs, they take 2 heat and the construct disappears. They last for the rest of the scene or until either they are destroyed, you take this action again, or you delete them as a free action. A construct can be destroyed by an adjacent character with a successful Systems skill check as a quick action.",
+      "damage": [
+        {
+          "type": "Heat",
+          "val": 2
+        }
+      ],
+      "activation": "None",
+      "recall": "Free"
+    }
+  },
+  {
+    "id": "ms_havok_charges::HAVOK Mine",
+    "sourceOwnerId": "ms_havok_charges",
+    "original": {
+      "name": "HAVOK Mine",
+      "type": "Mine",
+      "range": [
+        {
+          "type": "Line",
+          "val": 5
+        }
+      ],
+      "damage": [
+        {
+          "type": "Burn",
+          "val": 4,
+          "save": "agi",
+          "save_half": true
+        }
+      ],
+      "detail": "When a character moves over or adjacent to this mine, it detonates with a focused explosion in a line 5 path in the direction of the character who triggered it. Characters within the affected area must succeed on an Agility save or take 4 burn. On a success, they take 2 burn."
+    },
+    "converted": {
+      "name": "HAVOK Mine",
+      "type": "Mine",
+      "range": [
+        {
+          "type": "Line",
+          "val": 5
+        }
+      ],
+      "damage": [
+        {
+          "type": "Burn",
+          "val": 4,
+          "save": "agi",
+          "save_half": true
+        }
+      ],
+      "detail": "When a character moves over or adjacent to this mine, it detonates with a focused explosion in a line 5 path in the direction of the character who triggered it. Characters within the affected area must succeed on an Agility save or take 4 burn. On a success, they take 2 burn."
+    }
+  },
+  {
+    "id": "ms_hive_drone::Hive Drone",
+    "sourceOwnerId": "ms_hive_drone",
+    "original": {
+      "type": "Drone",
+      "name": "Hive Drone",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "recall": "Quick",
+      "redeploy": "Quick",
+      "detail": "This hive drone can be deployed to a free space within Sensors and line of sight, where it releases a burst 2 greywash swarm with the following effects:<ul><li>Allied characters at least partially within the affected area gain soft cover, as does the hive drone.</li><li>Hostile characters take 1 AP kinetic damage when they start their turn in the affected area or enter it for the first time in a round. Damage from areas created by multiple hive drones does not stack.</li></ul>The drone can be deployed to a different space or recalled as a quick action.",
+      "damage": [
+        {
+          "type": "Kinetic",
+          "val": 1,
+          "ap": true
+        }
+      ]
+    },
+    "converted": {
+      "type": "Drone",
+      "name": "Hive Drone",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "recall": "Quick",
+      "redeploy": "Quick",
+      "detail": "This hive drone can be deployed to a free space within Sensors and line of sight, where it releases a burst 2 greywash swarm with the following effects:<ul><li>Allied characters at least partially within the affected area gain soft cover, as does the hive drone.</li><li>Hostile characters take 1 AP kinetic damage when they start their turn in the affected area or enter it for the first time in a round. Damage from areas created by multiple hive drones does not stack.</li></ul>The drone can be deployed to a different space or recalled as a quick action.",
+      "damage": [
+        {
+          "type": "Kinetic",
+          "val": 1,
+          "ap": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_iceout_drone::ICEOUT Drone",
+    "sourceOwnerId": "ms_iceout_drone",
+    "original": {
+      "type": "Drone",
+      "name": "ICEOUT Drone",
+      "activation": "Quick",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "detail": "Characters at least partially within the ICEOUT drone's Burst 1 area gain Immunity to all tech actions, and can’t make tech actions. Existing conditions and effects caused by tech actions are not cleared but characters have Immunity to them while they are in the area, and they can be saved against normally.<br>The ICEOUT drone can be moved to any point within Sensors as a quick action. It cannot be recalled and expires at the end of the scene.",
+      "actions": [
+        {
+          "name": "Move ICEOUT Drone",
+          "activation": "Quick",
+          "detail": "The ICEOUT drone can be moved to any point within Sensors."
+        }
+      ]
+    },
+    "converted": {
+      "type": "Drone",
+      "name": "ICEOUT Drone",
+      "activation": "Quick",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "detail": "Characters at least partially within the ICEOUT drone's Burst 1 area gain Immunity to all tech actions, and can’t make tech actions. Existing conditions and effects caused by tech actions are not cleared but characters have Immunity to them while they are in the area, and they can be saved against normally.<br>The ICEOUT drone can be moved to any point within Sensors as a quick action. It cannot be recalled and expires at the end of the scene.",
+      "actions": [
+        {
+          "name": "Move ICEOUT Drone",
+          "activation": "Quick",
+          "detail": "The ICEOUT drone can be moved to any point within Sensors."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_javelin_rockets::Javelin Rocket",
+    "sourceOwnerId": "ms_javelin_rockets",
+    "original": {
+      "name": "Javelin Rocket",
+      "type": "Rocket",
+      "range": [
+        {
+          "type": "Burst",
+          "val": 1
+        }
+      ],
+      "damage": [
+        {
+          "type": "Kinetic",
+          "val": 3
+        }
+      ],
+      "detail": "When a character moves into or passes above the marked position of this rocket – no more than 10 spaces up – they are hit by a rocket, taking 3 kinetic damage. Each space can be triggered once and then the effect disappears on that space."
+    },
+    "converted": {
+      "name": "Javelin Rocket",
+      "type": "Rocket",
+      "range": [
+        {
+          "type": "Burst",
+          "val": 1
+        }
+      ],
+      "damage": [
+        {
+          "type": "Kinetic",
+          "val": 3
+        }
+      ],
+      "detail": "When a character moves into or passes above the marked position of this rocket – no more than 10 spaces up – they are hit by a rocket, taking 3 kinetic damage. Each space can be triggered once and then the effect disappears on that space."
+    }
+  },
+  {
+    "id": "ms_lotus_projector::Lotus Projector",
+    "sourceOwnerId": "ms_lotus_projector",
+    "original": {
+      "type": "Drone",
+      "name": "Lotus Projector",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "recall": "Quick",
+      "redeploy": "Quick",
+      "detail": "This scout drone can be deployed to a space within Sensors and line of sight, where it emits a Burst 2 field with the following effects:<ul><li>You know the current location, HP, Evasion, E-Defense, and Heat of all characters within the affected area.</li><li>Hostile characters cannot Hide in the area, and if they end their turn in the affected area they cease to be Hidden.</li><li>Hostile characters can’t benefit from being Invisible while in the affected area.</li></ul>You can recall and redeploy your scout drone as a quick action."
+    },
+    "converted": {
+      "type": "Drone",
+      "name": "Lotus Projector",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "recall": "Quick",
+      "redeploy": "Quick",
+      "detail": "This scout drone can be deployed to a space within Sensors and line of sight, where it emits a Burst 2 field with the following effects:<ul><li>You know the current location, HP, Evasion, E-Defense, and Heat of all characters within the affected area.</li><li>Hostile characters cannot Hide in the area, and if they end their turn in the affected area they cease to be Hidden.</li><li>Hostile characters can’t benefit from being Invisible while in the affected area.</li></ul>You can recall and redeploy your scout drone as a quick action."
+    }
+  },
+  {
+    "id": "ms_mesmer_charges::Mesmer Mine",
+    "sourceOwnerId": "ms_mesmer_charges",
+    "original": {
+      "name": "Mesmer Mine",
+      "type": "Mine",
+      "range": [
+        {
+          "type": "Burst",
+          "val": 2
+        }
+      ],
+      "detail": "Characters within the affected Burst 2 area must succeed on a Systems save or become Immobilized until the end of their next turn.",
+      "add_status": [
+        {
+          "id": "immobilized",
+          "duration": "next_turn_end_target",
+          "save": "sys",
+          "aoe": true
+        }
+      ]
+    },
+    "converted": {
+      "name": "Mesmer Mine",
+      "type": "Mine",
+      "range": [
+        {
+          "type": "Burst",
+          "val": 2
+        }
+      ],
+      "detail": "Characters within the affected Burst 2 area must succeed on a Systems save or become Immobilized until the end of their next turn.",
+      "add_status": [
+        {
+          "id": "immobilized",
+          "duration": "next_turn_end_target",
+          "save": "sys",
+          "aoe": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_omnibus_plate::Omnibus Plate",
+    "sourceOwnerId": "ms_omnibus_plate",
+    "original": {
+      "name": "Omnibus Plate",
+      "type": "Deployable",
+      "activation": "Quick",
+      "instances": 1,
+      "size": 1,
+      "hp": 10,
+      "evasion": 5,
+      "detail": "The plate cannot be moved, is flat, and does not block movement. It is large enough to hold a single SIZE 1 or smaller DRONE or DEPLOYABLE at a time. DRONES and DEPLOYABLES placed on the plate gain RESISTANCE to all damage and gain +1 to the size of any BURST or BLAST effects they generate. Additionally, any of their effects that require adjacency can now be activated from within Range 2."
+    },
+    "converted": {
+      "name": "Omnibus Plate",
+      "type": "Deployable",
+      "activation": "Quick",
+      "instances": 1,
+      "size": 1,
+      "hp": 10,
+      "evasion": 5,
+      "detail": "The plate cannot be moved, is flat, and does not block movement. It is large enough to hold a single SIZE 1 or smaller DRONE or DEPLOYABLE at a time. DRONES and DEPLOYABLES placed on the plate gain RESISTANCE to all damage and gain +1 to the size of any BURST or BLAST effects they generate. Additionally, any of their effects that require adjacency can now be activated from within Range 2."
+    }
+  },
+  {
+    "id": "ms_pattern_a_jericho_deployable_cover::Jericho Deployable Cover",
+    "sourceOwnerId": "ms_pattern_a_jericho_deployable_cover",
+    "original": {
+      "name": "Jericho Deployable Cover",
+      "type": "Deployable",
+      "instances": 2,
+      "size": 1,
+      "hp": 10,
+      "evasion": 5,
+      "detail": "Deploy two sections of Size 1 hard cover in free spaces adjacent to you and to each other. Each section is an object with 5 Evasion and 10 HP that can be targeted and destroyed individually. Both sections of cover can be picked up again as a full action.<br>Repairing the system restores both sections.",
+      "recall": "Full",
+      "redeploy": "Quick"
+    },
+    "converted": {
+      "name": "Jericho Deployable Cover",
+      "type": "Deployable",
+      "instances": 2,
+      "size": 1,
+      "hp": 10,
+      "evasion": 5,
+      "detail": "Deploy two sections of Size 1 hard cover in free spaces adjacent to you and to each other. Each section is an object with 5 Evasion and 10 HP that can be targeted and destroyed individually. Both sections of cover can be picked up again as a full action.<br>Repairing the system restores both sections.",
+      "recall": "Full",
+      "redeploy": "Quick"
+    }
+  },
+  {
+    "id": "ms_pattern_a_smoke_charges::Smoke Mine",
+    "sourceOwnerId": "ms_pattern_a_smoke_charges",
+    "original": {
+      "name": "Smoke Mine",
+      "type": "Mine",
+      "range": [
+        {
+          "type": "Burst",
+          "val": 3
+        }
+      ],
+      "detail": "This mine detonates when any allied character moves over or adjacent to it. All characters and objects within a Burst 3 area benefit from soft cover until the end of the detonating character’s next turn, at which point the smoke disperses."
+    },
+    "converted": {
+      "name": "Smoke Mine",
+      "type": "Mine",
+      "range": [
+        {
+          "type": "Burst",
+          "val": 3
+        }
+      ],
+      "detail": "This mine detonates when any allied character moves over or adjacent to it. All characters and objects within a Burst 3 area benefit from soft cover until the end of the detonating character’s next turn, at which point the smoke disperses."
+    }
+  },
+  {
+    "id": "ms_pattern_b_hex_charges::Explosive Mine",
+    "sourceOwnerId": "ms_pattern_b_hex_charges",
+    "original": {
+      "name": "Explosive Mine",
+      "type": "Mine",
+      "range": [
+        {
+          "type": "Burst",
+          "val": 1
+        }
+      ],
+      "damage": [
+        {
+          "type": "Explosive",
+          "val": "3d6",
+          "aoe": true,
+          "save": "agi",
+          "save_half": true
+        }
+      ],
+      "activation": "Quick",
+      "detail": "All characters within a Burst 1 area must pass an Agility save or take 2d6 Explosive damage. On a success, they take half damage."
+    },
+    "converted": {
+      "name": "Explosive Mine",
+      "type": "Mine",
+      "range": [
+        {
+          "type": "Burst",
+          "val": 1
+        }
+      ],
+      "damage": [
+        {
+          "type": "Explosive",
+          "val": "3d6",
+          "aoe": true,
+          "save": "agi",
+          "save_half": true
+        }
+      ],
+      "activation": "Quick",
+      "detail": "All characters within a Burst 1 area must pass an Agility save or take 2d6 Explosive damage. On a success, they take half damage."
+    }
+  },
+  {
+    "id": "ms_pattern_c_advanced_charges::Lurker Mine",
+    "sourceOwnerId": "ms_pattern_c_advanced_charges",
+    "original": {
+      "name": "Lurker Mine",
+      "type": "Mine",
+      "detail": "This mine does not detonate as normal. Instead, gain the Selective Detonation reaction, which can be performed once per deployed lurker mine.",
+      "damage": [
+        {
+          "type": "Explosive",
+          "val": "2d6"
+        }
+      ],
+      "range": [
+        {
+          "type": "Burst",
+          "val": 1
+        }
+      ],
+      "actions": [
+        {
+          "name": "Selective Detonation",
+          "activation": "Reaction",
+          "detail": "The mine detonates and affected characters must pass an Agility save or take 2d6 explosive damage. On a success, they take half damage.",
+          "trigger": "A character enters the lurker mine’s space or an adjacent space, or begins their turn there.",
+          "damage": [
+            {
+              "type": "Explosive",
+              "val": "2d6"
+            }
+          ],
+          "range": [
+            {
+              "type": "Burst",
+              "val": 1
+            }
+          ]
+        }
+      ]
+    },
+    "converted": {
+      "name": "Lurker Mine",
+      "type": "Mine",
+      "detail": "This mine does not detonate as normal. Instead, gain the Selective Detonation reaction, which can be performed once per deployed lurker mine.",
+      "damage": [
+        {
+          "type": "Explosive",
+          "val": "2d6"
+        }
+      ],
+      "range": [
+        {
+          "type": "Burst",
+          "val": 1
+        }
+      ],
+      "actions": [
+        {
+          "name": "Selective Detonation",
+          "activation": "Reaction",
+          "detail": "The mine detonates and affected characters must pass an Agility save or take 2d6 explosive damage. On a success, they take half damage.",
+          "trigger": "A character enters the lurker mine’s space or an adjacent space, or begins their turn there.",
+          "damage": [
+            {
+              "type": "Explosive",
+              "val": "2d6"
+            }
+          ],
+          "range": [
+            {
+              "type": "Burst",
+              "val": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_perimeter_command_plate::Perimeter Command Plate",
+    "sourceOwnerId": "ms_perimeter_command_plate",
+    "original": {
+      "name": "Perimeter Command Plate",
+      "type": "Deployable",
+      "size": 2,
+      "hp": 20,
+      "evasion": 5,
+      "detail": "The plate activates for a character the first time that character enters its space during a round, or if they end their turn there.<br>Upon printing, choose a setting:<ul><li><b>Repulse:</b> Hostile characters that move onto the PCP must succeed on a Hull save or be pushed 3 spaces in the direction of your choice. If this causes them to collide with an obstruction, they are knocked Prone. Allied characters that enter the space may immediately fly 3 spaces in any direction as a free action.</li><li><b>Attract:</b> Characters that move onto the PCP must succeed on a Hull save or become Immobilized. They can clear Immobilized by successfully repeating the save as a quick action; it is also cleared if the PCP is destroyed.</li></ul>",
+      "actions": [
+        {
+          "name": "Repulse",
+          "activation": "None",
+          "trigger": "Hostile characters that move onto the PCP",
+          "detail": "Must succeed on a Hull save or be pushed 3 spaces in the direction of your choice. If this causes them to collide with an obstruction, they are knocked Prone.",
+          "save": "hull"
+        },
+        {
+          "name": "Attract",
+          "activation": "None",
+          "trigger": "Characters that move onto the PCP",
+          "detail": "Must succeed on a Hull save or become Immobilized. They can clear Immobilized by successfully repeating the save as a quick action; it is also cleared if the PCP is destroyed.",
+          "add_status": [
+            {
+              "id": "immobilized",
+              "save": "hull"
+            }
+          ]
+        }
+      ]
+    },
+    "converted": {
+      "name": "Perimeter Command Plate",
+      "type": "Deployable",
+      "size": 2,
+      "hp": 20,
+      "evasion": 5,
+      "detail": "The plate activates for a character the first time that character enters its space during a round, or if they end their turn there.<br>Upon printing, choose a setting:<ul><li><b>Repulse:</b> Hostile characters that move onto the PCP must succeed on a Hull save or be pushed 3 spaces in the direction of your choice. If this causes them to collide with an obstruction, they are knocked Prone. Allied characters that enter the space may immediately fly 3 spaces in any direction as a free action.</li><li><b>Attract:</b> Characters that move onto the PCP must succeed on a Hull save or become Immobilized. They can clear Immobilized by successfully repeating the save as a quick action; it is also cleared if the PCP is destroyed.</li></ul>",
+      "actions": [
+        {
+          "name": "Repulse",
+          "activation": "None",
+          "trigger": "Hostile characters that move onto the PCP",
+          "detail": "Must succeed on a Hull save or be pushed 3 spaces in the direction of your choice. If this causes them to collide with an obstruction, they are knocked Prone.",
+          "save": "hull"
+        },
+        {
+          "name": "Attract",
+          "activation": "None",
+          "trigger": "Characters that move onto the PCP",
+          "detail": "Must succeed on a Hull save or become Immobilized. They can clear Immobilized by successfully repeating the save as a quick action; it is also cleared if the PCP is destroyed.",
+          "add_status": [
+            {
+              "id": "immobilized",
+              "save": "hull"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_portable_bunker::Portable Bunker",
+    "sourceOwnerId": "ms_portable_bunker",
+    "original": {
+      "type": "Deployable",
+      "name": "Portable Bunker",
+      "activation": "Quick",
+      "cost": 1,
+      "size": 4,
+      "hp": 40,
+      "evasion": 5,
+      "detail": "All characters completely within the bunker's 4x4 area gain hard cover against all attacks from outside the bunker from all directions and Resistance to damage from Blast, Line, Burst, and Cone attacks that originate outside the bunker.<br>The bunker is open topped, and characters may enter or exit at will. It can’t be moved or deactivated once deployed."
+    },
+    "converted": {
+      "type": "Deployable",
+      "name": "Portable Bunker",
+      "activation": "Quick",
+      "cost": 1,
+      "size": 4,
+      "hp": 40,
+      "evasion": 5,
+      "detail": "All characters completely within the bunker's 4x4 area gain hard cover against all attacks from outside the bunker from all directions and Resistance to damage from Blast, Line, Burst, and Cone attacks that originate outside the bunker.<br>The bunker is open topped, and characters may enter or exit at will. It can’t be moved or deactivated once deployed."
+    }
+  },
+  {
+    "id": "ms_quickfoam_charges::Sealant Mine",
+    "sourceOwnerId": "ms_quickfoam_charges",
+    "original": {
+      "name": "Sealant Mine",
+      "type": "Mine",
+      "hp": 10,
+      "evasion": 5,
+      "detail": "Deploy a sealant mine which establishes a Burst 1 area. This mine detonates when a character moves adjacent to or over it. All allied characters (including yourself) within the affected area gain Grit+4 Overshield and clear all burn. All hostile characters in the affected area become Immobilized by quick-curing foam sealant, which hardens in place. They remain Immobilized until the hardened foam takes enough damage to break; it counts as an object with 10 HP and Evasion 5.",
+      "add_status": [
+        {
+          "id": "immobilized"
+        }
+      ],
+      "add_other": {
+        "type": "overshield",
+        "value": "{grit}+4",
+        "target": "ally"
+      }
+    },
+    "converted": {
+      "name": "Sealant Mine",
+      "type": "Mine",
+      "hp": 10,
+      "evasion": 5,
+      "detail": "Deploy a sealant mine which establishes a Burst 1 area. This mine detonates when a character moves adjacent to or over it. All allied characters (including yourself) within the affected area gain Grit+4 Overshield and clear all burn. All hostile characters in the affected area become Immobilized by quick-curing foam sealant, which hardens in place. They remain Immobilized until the hardened foam takes enough damage to break; it counts as an object with 10 HP and Evasion 5.",
+      "add_status": [
+        {
+          "id": "immobilized"
+        }
+      ],
+      "add_other": {
+        "type": "overshield",
+        "value": "{grit}+4",
+        "target": "ally"
+      }
+    }
+  },
+  {
+    "id": "ms_restock_drone::Restock Drone",
+    "sourceOwnerId": "ms_restock_drone",
+    "original": {
+      "type": "Drone",
+      "name": "Restock Drone",
+      "activation": "Quick",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "detail": "While adjacent to this drone, allied characters can activate it as a quick action, clearing 1d6 heat and one condition, and reloading one Loading weapon. After being activated, the drone immediately disintegrates.",
+      "actions": [
+        {
+          "name": "Activate Restock Drone",
+          "activation": "Quick",
+          "detail": "Clear 1d6 heat and one condition, and reloading one Loading weapon. After being activated, the drone immediately disintegrates."
+        }
+      ]
+    },
+    "converted": {
+      "type": "Drone",
+      "name": "Restock Drone",
+      "activation": "Quick",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "detail": "While adjacent to this drone, allied characters can activate it as a quick action, clearing 1d6 heat and one condition, and reloading one Loading weapon. After being activated, the drone immediately disintegrates.",
+      "actions": [
+        {
+          "name": "Activate Restock Drone",
+          "activation": "Quick",
+          "detail": "Clear 1d6 heat and one condition, and reloading one Loading weapon. After being activated, the drone immediately disintegrates."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_roller_directed_payload_charges::Bouncing Mine",
+    "sourceOwnerId": "ms_roller_directed_payload_charges",
+    "original": {
+      "name": "Bouncing Mine",
+      "type": "Mine",
+      "range": [
+        {
+          "type": "Burst",
+          "val": 1
+        }
+      ],
+      "detail": "This mine detonates when a flying character passes over or adjacent to it, up to 10 spaces high. The mine launches itself upwards and detonates: all characters within the affected area must succeed on a Systems save or take 2d6 explosive damage and immediately land (this counts as falling without any damage); additionally, they can’t fly until the end of their next turn. On a success, they take half damage and are otherwise unaffected.",
+      "damage": [
+        {
+          "type": "Explosive",
+          "val": "2d6",
+          "save": "sys",
+          "aoe": true
+        }
+      ],
+      "tags": [
+        {
+          "id": "tg_smart"
+        }
+      ]
+    },
+    "converted": {
+      "name": "Bouncing Mine",
+      "type": "Mine",
+      "range": [
+        {
+          "type": "Burst",
+          "val": 1
+        }
+      ],
+      "detail": "This mine detonates when a flying character passes over or adjacent to it, up to 10 spaces high. The mine launches itself upwards and detonates: all characters within the affected area must succeed on a Systems save or take 2d6 explosive damage and immediately land (this counts as falling without any damage); additionally, they can’t fly until the end of their next turn. On a success, they take half damage and are otherwise unaffected.",
+      "damage": [
+        {
+          "type": "Explosive",
+          "val": "2d6",
+          "save": "sys",
+          "aoe": true
+        }
+      ],
+      "tags": [
+        {
+          "id": "tg_smart"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_sentinel_drone::Sentinel Drone",
+    "sourceOwnerId": "ms_sentinel_drone",
+    "original": {
+      "type": "Drone",
+      "name": "Sentinel Drone",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "detail": "The sentinel drone can be deployed to any free space within Sensors and line of sight, where it establishes a burst 2 security perimeter. Hostile characters within the affected area take 3 kinetic damage from the drone’s automatic fire before making any attack.<br>The sentinel drone can be redeployed to a new location or recalled as a quick action.",
+      "recall": "Quick",
+      "redeploy": "Quick"
+    },
+    "converted": {
+      "type": "Drone",
+      "name": "Sentinel Drone",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "detail": "The sentinel drone can be deployed to any free space within Sensors and line of sight, where it establishes a burst 2 security perimeter. Hostile characters within the affected area take 3 kinetic damage from the drone’s automatic fire before making any attack.<br>The sentinel drone can be redeployed to a new location or recalled as a quick action.",
+      "recall": "Quick",
+      "redeploy": "Quick"
+    }
+  },
+  {
+    "id": "ms_smokestack_heatsink::SMOKESTACK Heat Sink",
+    "sourceOwnerId": "ms_smokestack_heatsink",
+    "original": {
+      "name": "SMOKESTACK Heat Sink",
+      "type": "Pylon",
+      "activation": "Quick",
+      "instances": 1,
+      "size": 0.5,
+      "hp": 5,
+      "evasion": 10,
+      "edef": 10,
+      "heat": 6,
+      "detail": "Expend a charge to deploy a pylon that absorbs heat in a Burst 2 area around itself. It absorbs any heat dealt to characters at least partially within the affected area from any source (before reductions, including RESISTANCE). Once the pylon has absorbed 6 Heat, it explodes. Characters within the affected area must succeed on an AGILITY save or take 1d6+3 AP Energy Damage. On a success, they take half damage. Objects and DEPLOYABLES are hit automatically. Any excess heat absorbed by the pylon as part of the same action or effect that caused it to explode disperses with no effect."
+    },
+    "converted": {
+      "name": "SMOKESTACK Heat Sink",
+      "type": "Pylon",
+      "activation": "Quick",
+      "instances": 1,
+      "size": 0.5,
+      "hp": 5,
+      "evasion": 10,
+      "edef": 10,
+      "heat": 6,
+      "detail": "Expend a charge to deploy a pylon that absorbs heat in a Burst 2 area around itself. It absorbs any heat dealt to characters at least partially within the affected area from any source (before reductions, including RESISTANCE). Once the pylon has absorbed 6 Heat, it explodes. Characters within the affected area must succeed on an AGILITY save or take 1d6+3 AP Energy Damage. On a success, they take half damage. Objects and DEPLOYABLES are hit automatically. Any excess heat absorbed by the pylon as part of the same action or effect that caused it to explode disperses with no effect."
+    }
+  },
+  {
+    "id": "ms_spear_charges::Loitering Payload",
+    "sourceOwnerId": "ms_spear_charges",
+    "original": {
+      "name": "Loitering Payload",
+      "type": "Mine",
+      "detail": "Deploy a loitering payload to a free space within range 3, where it establishes a Burst 2 area. When deployed, this mine's area cannot overlap any hostile characters. This advanced munition does not detonate normally; instead, the next time a hostile character voluntarily moves more than 1 space while within its area, up to 10 spaces high, the payload immediately launches itself at them, detonating. They must pass an Agility save or take 2d6 AP explosive damage and immediately stop and lose all remaining movement. On a success, they take half damage only. Failing to disarm this mine also causes it to detonate against that character. A character can only trigger one loitering payload per turn.",
+      "damage": [
+        {
+          "type": "Explosive",
+          "val": "2d6",
+          "ap": true,
+          "save": "agility",
+          "save_half": true
+        }
+      ]
+    },
+    "converted": {
+      "name": "Loitering Payload",
+      "type": "Mine",
+      "detail": "Deploy a loitering payload to a free space within range 3, where it establishes a Burst 2 area. When deployed, this mine's area cannot overlap any hostile characters. This advanced munition does not detonate normally; instead, the next time a hostile character voluntarily moves more than 1 space while within its area, up to 10 spaces high, the payload immediately launches itself at them, detonating. They must pass an Agility save or take 2d6 AP explosive damage and immediately stop and lose all remaining movement. On a success, they take half damage only. Failing to disarm this mine also causes it to detonate against that character. A character can only trigger one loitering payload per turn.",
+      "damage": [
+        {
+          "type": "Explosive",
+          "val": "2d6",
+          "ap": true,
+          "save": "agility",
+          "save_half": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_spike_charges::Spike Mine",
+    "sourceOwnerId": "ms_spike_charges",
+    "original": {
+      "name": "Spike Mine",
+      "activation": "Quick",
+      "type": "Mine",
+      "range": [
+        {
+          "type": "Burst",
+          "val": 2
+        }
+      ],
+      "detail": "Once activated, characters within a Burst 2 must pass an Agility save or a spike grenade attaches itself to them as described above."
+    },
+    "converted": {
+      "name": "Spike Mine",
+      "activation": "Quick",
+      "type": "Mine",
+      "range": [
+        {
+          "type": "Burst",
+          "val": 2
+        }
+      ],
+      "detail": "Once activated, characters within a Burst 2 must pass an Agility save or a spike grenade attaches itself to them as described above."
+    }
+  },
+  {
+    "id": "ms_stasis_barrier::Stasis Barrier",
+    "sourceOwnerId": "ms_stasis_barrier",
+    "original": {
+      "type": "Deployable",
+      "name": "Stasis Barrier",
+      "activation": "Quick",
+      "deactivation": "Quick",
+      "detail": "Generate a line 4 barrier 4 spaces high in free spaces with at least one space adjacent to you. It counts as an obstruction and provides soft cover, but doesn’t block line of sight.<br>When an attack is made against a character that benefits from this barrier’s soft cover, roll 1d6: on 4+, the attack is consumed by the barrier and has no effect whatsoever. The barrier lasts for the rest of the scene, or until you deactivate it as a quick action. This effect does not stack with Invisible.",
+      "tags": [
+        {
+          "id": "tg_invulnerable"
+        }
+      ]
+    },
+    "converted": {
+      "type": "Deployable",
+      "name": "Stasis Barrier",
+      "activation": "Quick",
+      "deactivation": "Quick",
+      "detail": "Generate a line 4 barrier 4 spaces high in free spaces with at least one space adjacent to you. It counts as an obstruction and provides soft cover, but doesn’t block line of sight.<br>When an attack is made against a character that benefits from this barrier’s soft cover, roll 1d6: on 4+, the attack is consumed by the barrier and has no effect whatsoever. The barrier lasts for the rest of the scene, or until you deactivate it as a quick action. This effect does not stack with Invisible.",
+      "tags": [
+        {
+          "id": "tg_invulnerable"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_tempest_drone::Tempest Drone",
+    "sourceOwnerId": "ms_tempest_drone",
+    "original": {
+      "type": "Drone",
+      "name": "Tempest Drone",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "detail": "Any character that starts their turn adjacent to the tempest drone or moves adjacent to it for the first time in a round must succeed on a Hull save or take 4 energy damage and be knocked 3 spaces directly away from the drone.<br>You may recall or redeploy the tempest drone as a quick action. Until recalled or destroyed, it remains deployed until the end of the scene.",
+      "recall": "Quick",
+      "redeploy": "Quick",
+      "damage": [
+        {
+          "type": "Energy",
+          "val": 4,
+          "save": "hull"
+        }
+      ],
+      "tags": [
+        {
+          "id": "tg_resistall"
+        }
+      ]
+    },
+    "converted": {
+      "type": "Drone",
+      "name": "Tempest Drone",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "detail": "Any character that starts their turn adjacent to the tempest drone or moves adjacent to it for the first time in a round must succeed on a Hull save or take 4 energy damage and be knocked 3 spaces directly away from the drone.<br>You may recall or redeploy the tempest drone as a quick action. Until recalled or destroyed, it remains deployed until the end of the scene.",
+      "recall": "Quick",
+      "redeploy": "Quick",
+      "damage": [
+        {
+          "type": "Energy",
+          "val": 4,
+          "save": "hull"
+        }
+      ],
+      "tags": [
+        {
+          "id": "tg_resistall"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_turret_drones::Turret Drone",
+    "sourceOwnerId": "ms_turret_drones",
+    "original": {
+      "name": "Turret Drone",
+      "type": "Drone",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "detail": "Gain the Turret Attack reaction, which can be taken once for each deployed turret drone. Turret drones cannot be recalled and expire at the end of the scene.",
+      "actions": [
+        {
+          "name": "Turret Attack",
+          "activation": "Reaction",
+          "frequency": "1/round",
+          "trigger": "An allied character within Range 10 of a turret drone makes a successful attack.",
+          "detail": "The turret drone deals 3 Kinetic damage to their target, as long as it has line of sight to their target.",
+          "damage": [
+            {
+              "type": "Kinetic",
+              "val": 3
+            }
+          ]
+        }
+      ]
+    },
+    "converted": {
+      "name": "Turret Drone",
+      "type": "Drone",
+      "size": 0.5,
+      "hp": 5,
+      "edef": 10,
+      "evasion": 10,
+      "detail": "Gain the Turret Attack reaction, which can be taken once for each deployed turret drone. Turret drones cannot be recalled and expire at the end of the scene.",
+      "actions": [
+        {
+          "name": "Turret Attack",
+          "activation": "Reaction",
+          "frequency": "1/round",
+          "trigger": "An allied character within Range 10 of a turret drone makes a successful attack.",
+          "detail": "The turret drone deals 3 Kinetic damage to their target, as long as it has line of sight to their target.",
+          "damage": [
+            {
+              "type": "Kinetic",
+              "val": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ms_utility_drone::Utility Drone",
+    "sourceOwnerId": "ms_utility_drone",
+    "original": {
+      "name": "Utility Drone",
+      "type": "Drone",
+      "detail": "Expend 1-2 charges to deploy that many utility drones to free spaces within Sensors where they each create a Burst 2 area. Hostile characters within this area make all checks and saves with +1 Difficulty, and all allied characters within this area gain +1 Accuracy on all checks and saves. This effect does not stack with other utility drones.<br><br>The utility drone can be redeployed to a new location as a quick action. It cannot be recalled and expires at the end of the scene.",
+      "size": 0.5,
+      "activation": "Quick",
+      "redeploy": "Quick",
+      "instances": 1,
+      "cost": 1,
+      "hp": 5,
+      "evasion": 10,
+      "edef": 10
+    },
+    "converted": {
+      "name": "Utility Drone",
+      "type": "Drone",
+      "detail": "Expend 1-2 charges to deploy that many utility drones to free spaces within Sensors where they each create a Burst 2 area. Hostile characters within this area make all checks and saves with +1 Difficulty, and all allied characters within this area gain +1 Accuracy on all checks and saves. This effect does not stack with other utility drones.<br><br>The utility drone can be redeployed to a new location as a quick action. It cannot be recalled and expires at the end of the scene.",
+      "size": 0.5,
+      "activation": "Quick",
+      "redeploy": "Quick",
+      "instances": 1,
+      "cost": 1,
+      "hp": 5,
+      "evasion": 10,
+      "edef": 10
+    }
+  },
+  {
+    "id": "ms_webjaw_snare::Webjaw Snare",
+    "sourceOwnerId": "ms_webjaw_snare",
+    "original": {
+      "type": "Deployable",
+      "name": "Webjaw Snare",
+      "activation": "Quick",
+      "size": 1,
+      "hp": 10,
+      "evasion": 5,
+      "detail": "The Webjaw Snare does not obstruct movement, and can’t be attacked until it is triggered.<br>The snare is triggered when any character moves over it. They must succeed on a Hull save or take 1d6 AP kinetic damage and become Immobilized. This effect lasts until the snare is destroyed.",
+      "damage": [
+        {
+          "type": "Kinetic",
+          "val": "1d6",
+          "ap": true,
+          "save": "hull"
+        }
+      ],
+      "add_status": [
+        {
+          "id": "immobilized",
+          "save": "hull"
+        }
+      ]
+    },
+    "converted": {
+      "type": "Deployable",
+      "name": "Webjaw Snare",
+      "activation": "Quick",
+      "size": 1,
+      "hp": 10,
+      "evasion": 5,
+      "detail": "The Webjaw Snare does not obstruct movement, and can’t be attacked until it is triggered.<br>The snare is triggered when any character moves over it. They must succeed on a Hull save or take 1d6 AP kinetic damage and become Immobilized. This effect lasts until the snare is destroyed.",
+      "damage": [
+        {
+          "type": "Kinetic",
+          "val": "1d6",
+          "ap": true,
+          "save": "hull"
+        }
+      ],
+      "add_status": [
+        {
+          "id": "immobilized",
+          "save": "hull"
+        }
+      ]
+    }
+  }
+]

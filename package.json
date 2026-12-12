@@ -10,7 +10,7 @@
     "lint": "eslint app components lib scripts/*.cjs *.ts *.mjs --no-warn-ignored",
     "weapons:sync": "node scripts/sync-official-weapons.cjs && node scripts/convert-weapons.cjs",
     "weapons:seed": "node scripts/export-converted-catalog.cjs",
-    "test:catalog": "node tests-weapons.cjs && node tests-shell-stats.cjs"
+    "test:catalog": "node tests-weapons.cjs && node tests-shell-stats.cjs && node tests-structures.cjs && node tests-actions.cjs"
   },
   "dependencies": {
     "@radix-ui/react-checkbox": "^1.3.1",

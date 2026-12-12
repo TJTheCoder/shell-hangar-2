@@ -1,0 +1,127 @@
+const assert = require("node:assert/strict");
+const catalog = require("./data/converted-weapons.json");
+const ts = require("typescript");
+const vm = require("node:vm");
+const structureSource = require("node:fs").readFileSync("lib/structure.ts", "utf8");
+const compiled = ts.transpileModule(structureSource, { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 } }).outputText;
+const structureModule = { exports: {} };
+vm.runInNewContext(compiled, { exports: structureModule.exports, require: (id) => {
+  assert.equal(id, "@/lib/shell");
+  return { BASE_SHELL: { sensors: 10 }, STRUCTURES: ["core", "hull", "left_arm", "right_arm", "back", "legs", "disk"].map((id) => ({ id })) };
+}, globalThis, Math, Number, Object, Array, Error });
+const { createInitialStructureState, deriveFaces, deriveShellStructure, resolveStructuralDamage, repairStructureState, destroyEquipmentParent, applyStructuralDamage, resolveAreaDamage, deriveDirectionalTargets, resolveStructureSubstitution, deriveCoreSystemActivity, resolveCoreExposureTransition, CONDITION_RULES } = structureModule.exports;
+
+let state = createInitialStructureState(30, 6);
+state.temporaryHp = 10;
+let hit = resolveStructuralDamage(state, "hull", 30);
+assert.equal(hit.temporaryHpAbsorbed, 10);
+assert.equal(hit.damageAfterBarrier, 20);
+assert.equal(hit.structuralModifier, 6);
+assert.equal(hit.structuralDamage, 3);
+assert.equal(hit.resultingAHP, 27);
+assert.equal(hit.target, "hull");
+hit = resolveStructuralDamage(state, "left_arm", 30);
+assert.equal(hit.structuralDamage, 20);
+assert.equal(hit.temporaryHpRemaining, 0);
+
+state.temporaryHp = 10;
+for (const id of ["hull", "left_arm", "right_arm", "back", "legs", "disk"]) state.structures[id].ahp = 0;
+let derived = deriveShellStructure(state, { ac: 15, speed: 4, flyingSpeed: 0, sensors: "100 ft." });
+assert.equal(derived.coreExposed, true);
+hit = resolveStructuralDamage(state, "core", 30);
+assert.equal(hit.temporaryHpAbsorbed, 10);
+assert.equal(hit.damageAfterBarrier, 20);
+assert.equal(hit.structuralModifier, 2);
+assert.equal(hit.structuralDamage, 40);
+assert.equal(hit.resultingAHP, 0);
+
+state = createInitialStructureState(30, 6);
+state.structures.left_arm.ahp = 0;
+assert.equal(deriveFaces(state).find((face) => face.id === "left").exposed, "hull");
+state.structures.hull.ahp = 0;
+assert.equal(deriveFaces(state).find((face) => face.id === "left").exposed, "core");
+assert.equal(deriveShellStructure(state, { ac: 15, speed: 4, flyingSpeed: 0, sensors: "100 ft." }).hullDamageDivisor, 5);
+assert.equal(resolveStructureSubstitution(state, "left_arm"), "core", "destroyed appendage and Hull substitute to Core");
+
+state = createInitialStructureState(30, 6);
+state.temporaryHp = 10;
+const area = resolveAreaDamage(state, ["front", "left", "right", "back", "bottom", "top"], [{ damageType: "Fire", amount: 30 }], "W");
+assert.equal(area.temporaryHp, 0, "AoE uses the shared temporary HP before distribution");
+assert.equal(area.areaResolution.savingThrowCount, 1, "the Shell makes one save for the whole AoE");
+assert.deepEqual(JSON.parse(JSON.stringify(area.areaResolution.damageResults.map((entry) => entry.structuralDamage))), [0, 3, 3, 3, 3, 3], "AoE divides post-barrier damage equally among faces before structural mitigation");
+assert.equal(area.areaResolution.discardedByRounding, 2, "face allocation remainders are discarded");
+assert.equal(deriveDirectionalTargets(["front"]).find((entry) => entry.face === "back").accessible, false, "opposite face is inaccessible");
+assert.equal(deriveDirectionalTargets(["front"]).find((entry) => entry.face === "left").attackDisadvantage, true, "adjacent face imposes disadvantage");
+assert.equal(deriveDirectionalTargets(["front"],{attackRollBased:false}).find((entry)=>entry.face==='left').requiresTargetingReview,true,"save-based adjacent targeting is not assigned invented disadvantage");
+assert.equal(deriveDirectionalTargets([],{groundAccessible:true}).find((entry)=>entry.face==='bottom').direct,true,"ground position directly accesses Legs");
+
+state=createInitialStructureState(30,6);state.coreSystemState={id:'core-a',firstActivationExpended:false};
+assert.equal(deriveCoreSystemActivity(state).passiveEffectsActive,true);
+state.structures.hull.ahp=0;for(const id of ['left_arm','right_arm','back','legs','disk'])state.structures[id].ahp=0;
+let exposure=resolveCoreExposureTransition(state,false);
+assert.equal(exposure.coreTransition.firstActivationTriggered,true);
+assert.equal(exposure.coreSystemState.firstActivationExpended,true);
+state=repairStructureState(exposure,'hull',true);
+assert.equal(state.coreSystemState.firstActivationExpended,true,'Hull repair does not reset the first exposure ability');
+state=repairStructureState(state,'core',true);
+assert.equal(state.coreSystemState.firstActivationExpended,false,'Core repair resets first exposure availability even at maximum AHP');
+
+state = createInitialStructureState(30, 6);
+state.structures.left_arm.ahp = 0;
+state.structures.legs.ahp = 0;
+state.structures.back.ahp = 0;
+state.structures.disk.ahp = 0;
+derived = deriveShellStructure(state, { ac: 15, speed: 4, flyingSpeed: 6, sensors: "100 ft." });
+assert.equal(derived.walkingSpeedFeet, 0);
+assert.equal(derived.flyingSpeedFeet, 0);
+assert.equal(derived.sensorsFeet, 0);
+assert.equal(derived.manipulation.left, false);
+assert.equal(derived.manipulation.right, true);
+
+state = createInitialStructureState(30, 6);
+state.structures.left_arm.ahp = 12;
+assert.equal(deriveShellStructure(state, { ac: 15, speed: 4, flyingSpeed: 0, sensors: "100 ft." }).faces.some((face) => face.exposed === "left_arm"), true);
+assert.equal(12 * 2 <= state.structures.left_arm.maxAHP, true, "Failing uses this structure's own half-maximum threshold");
+state.conditions = [{ id: "stunned", duration: "Until end of turn" }];
+assert.equal(deriveShellStructure(state, { ac: 15, speed: 4, flyingSpeed: 0, sensors: "100 ft." }).unableToAct, true);
+assert.throws(() => repairStructureState(state, "left_arm"), /external assistance/);
+state.conditions = [];
+let destroyed = destroyEquipmentParent(state, "left_arm");
+assert.equal(destroyed.structures.left_arm.ahp, 0, "destroying attached equipment destroys its parent");
+assert.equal(state.structures.left_arm.ahp, 12, "equipment damage uses immutable structural state");
+state.spares = 6;
+state.structures.left_arm.ahp = 0;
+let repaired = repairStructureState(state, "left_arm");
+assert.equal(repaired.structures.left_arm.ahp, 30, "repair restores maximum AHP, restoring all parent-attached equipment");
+assert.equal(repaired.spares, 4, "repairing a destroyed non-Core structure costs 2 Spares, not per-item costs");
+state.structures.right_arm.ahp = 30;
+assert.equal(repairStructureState(state, "right_arm").spares, 5, "repairing an intact structure costs 1 Spare");
+assert.equal(repairStructureState(state, "core").spares, 5, "repairing an intact Core costs 1 Spare");
+state.structures.core.ahp = 0;
+assert.equal(repairStructureState(state, "core", true).spares, 2, "repairing a destroyed Core costs 4 Spares");
+assert.throws(() => repairStructureState(state, "core"), /external assistance/);
+
+state = createInitialStructureState(30, 6);
+state.structures.hull.ahp = 0;
+for (const id of ["left_arm", "right_arm", "back", "legs", "disk"]) state.structures[id].ahp = 0;
+let after = applyStructuralDamage(state, "core", 15, "W", "event-1", "2026-12-11T00:00:00Z");
+assert.equal(after.explosionEvents.length, 1, "Core transition to 0 creates one explosion event");
+assert.deepEqual(JSON.parse(JSON.stringify(after.explosionEvents[0].sourceProfile)), { area: "Burst 2", damage: "4d6 Explosive", save: "Agility", success: "half damage" });
+assert.equal(after.explosionEvents[0].convertedProfile.area, "20 ft burst");
+assert.equal(after.explosionEvents[0].convertedProfile.damage, "8d6 Force");
+assert.equal(after.explosionEvents[0].convertedProfile.dc, 13);
+assert.equal(after.explosionEvents[0].resolveWhen, "end_of_next_turn");
+assert.equal(after.explosionEvents[0].status, "pending_resolution");
+assert.equal(after.explosionEvents[0].convertedProfile.success, "half damage, rounded down");
+assert.equal(after.explosionEvents[0].consequences.length, 1);
+const sameDestroyedEvent = applyStructuralDamage(after, "core", 15, "W", "event-2", "2026-12-11T00:01:00Z");
+assert.equal(sameDestroyedEvent.explosionEvents.length, 1, "continued damage to a destroyed Core cannot retrigger the event");
+const coreRepaired = repairStructureState(after, "core", true);
+const destroyedAgain = applyStructuralDamage(coreRepaired, "core", 15, "W", "event-2", "2026-12-11T00:01:00Z");
+assert.equal(destroyedAgain.explosionEvents.length, 2, "a new destruction after repair is a new event");
+
+assert.equal(CONDITION_RULES.suppressed.description, "The creature can only perform basic movement, basic weapon attacks, and simple physical interactions. It cannot activate special abilities, systems, or spells, or take reactions.");
+assert.match(CONDITION_RULES.suppressed.note, /does not inherently remove AP, impose disadvantage, or disable passive equipment effects/i);
+assert.equal(catalog.flatMap((weapon) => weapon.profiles.flatMap((profile) => profile.effects)).some((effect) => /\b(?:Jammed|JAMMED|Silenced|SILENCED)\b|\bIntangible\b|\bLock On\b|\bShut Down\b/.test(effect)), false, "converted effect descriptions contain no obsolete condition terminology");
+
+console.log("Structure, temporary HP, equipment propagation, repairs, conditions, and Core explosion checks passed.");

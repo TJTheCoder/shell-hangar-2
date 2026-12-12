@@ -5,15 +5,16 @@ export const STRUCTURES = [
   { id: "hull", name: "Hull", equipment: false },
   { id: "left_arm", name: "Left Arm", equipment: true },
   { id: "right_arm", name: "Right Arm", equipment: true },
-  { id: "left_leg", name: "Left Leg", equipment: true },
-  { id: "right_leg", name: "Right Leg", equipment: true },
+  { id: "back", name: "Back", equipment: true },
+  { id: "legs", name: "Legs", equipment: true },
+  { id: "disk", name: "Disk", equipment: true },
 ] as const;
 export type StructureId = (typeof STRUCTURES)[number]["id"];
 
 export const BASE_SHELL = {
   hp: 10, armor: 0, evasion: 8, eDefense: 8, heatCapacity: 6,
   repairCapacity: 5, techAttackBonus: 0, sensors: 10, saveTarget: 10,
-  systemPoints: 6, speed: 4, size: 1,
+  systemPoints: 6, speed: 4, flyingSpeed: 0, size: 1,
 } as const;
 
 export const GENERATION_DATA: Record<Generation, { licenseLevel: number; hull: number; agility: number; systems: number; engineering: number }> = {
@@ -46,10 +47,16 @@ export function calculateShellStats(generation: Generation) {
     ac: base.evasion + agility + base.armor + Math.floor(heatCapacity / 2),
     savingThrow: base.eDefense + systems - 10 + Math.floor(heatCapacity / 2),
     sensors: `${base.sensors * 10} ft.`,
+    sensorsFeet: base.sensors * 10,
     saveDc: base.saveTarget + grit,
     systemPoints: base.systemPoints + Math.floor(systems / 2) + grit + 7,
     speed: base.speed,
+    walkingSpeedFeet: base.speed * 10,
+    flyingSpeed: base.flyingSpeed,
+    flyingSpeedFeet: base.flyingSpeed * 10,
     size: base.size,
+    creatureSize: "Huge" as const,
+    occupiedGridVolume: "3×3×3" as const,
   };
 }
 
