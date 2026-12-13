@@ -140,6 +140,9 @@ const before = crypto.createHash("sha256").update(fs.readFileSync("data/converte
 execFileSync(process.execPath, ["scripts/convert-weapons.cjs"]);
 const after = crypto.createHash("sha256").update(fs.readFileSync("data/converted-weapons.json")).digest("hex");
 assert.equal(after, before, "repeated conversion must preserve names, damage assignments, and mechanics");
+const wheelStateAfter = JSON.parse(fs.readFileSync("data/damage-wheel-state.json", "utf8"));
+assert.deepEqual(wheelStateAfter.counters, wheelState.counters, "weapon conversion preserves the established weapon wheel counters");
+assert.deepEqual(wheelStateAfter.equipmentCounters, wheelState.equipmentCounters, "weapon conversion preserves independent equipment wheel counters");
 for (const weapon of weapons) {
   assert.equal(weapon.spCost, ({ Light: 1, Medium: 2, Heavy: 3, Super: 5 })[weapon.weightClass]);
   assert.ok(sourceById.has(weapon.originalId), `${weapon.originalId} links to its retained source record`);

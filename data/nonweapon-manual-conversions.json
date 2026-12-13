@@ -623,5 +623,2371 @@
         "duration": "until_start_of_own_next_turn"
       }
     }
+  },
+  "mf_blackbeard::trait:2": {
+    "name": "Grappler's Tempo",
+    "playerDescription": "While you have a creature Grappled, you may Dash and take Reactions as usual. These actions retain their normal costs and limits; Suppressed still prevents Reactions.",
+    "logicalId": "mf_blackbeard::trait:2",
+    "mechanics": {
+      "activation": "passive",
+      "condition": "while_self_grappling_a_creature",
+      "additionalActionsAllowed": [
+        "Dash",
+        "Reaction"
+      ],
+      "costsAndLimits": "normal",
+      "suppressedTakesPrecedence": true
+    }
+  },
+  "mf_caliban::trait:3": {
+    "name": "Obstruction Breaker",
+    "playerDescription": "Once per round, when you knock a creature into a wall, Shell, or other obstruction that stops its movement, it must succeed on a Strength save against your Shell save DC or take {{dice:Kinetic:1d6}} {{damage:Kinetic}} damage and suffer disadvantage on attack rolls, ability checks, and saving throws until the end of its next turn.",
+    "logicalId": "mf_caliban::trait:3",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "knockback_stopped_by_obstruction",
+      "targetSave": "Strength",
+      "saveAgainst": "shell_save_dc",
+      "failureDamage": {
+        "sourceType": "Kinetic",
+        "sourceValue": 1,
+        "damage": "{{dice:Kinetic:1d6}}",
+        "damageType": "{{damage:Kinetic}}"
+      },
+      "failureCondition": "Impaired",
+      "conditionDuration": "end_of_target_next_turn",
+      "damageComponents": [
+        {
+          "sourceType": "Kinetic",
+          "sourceValue": "1d6",
+          "assignFromDamageWheel": true
+        }
+      ]
+    }
+  },
+  "mf_blackbeard::core": {
+    "name": "The Kraken's Grasp",
+    "playerDescription": "On the first time the Core is Exposed while this activation is available, harpoon any number of creatures within 50 feet and line of sight. Each target makes a Strength save against your Shell save DC. On a failure, it takes {{dice:Kinetic:2d6}} {{damage:Kinetic}} damage, falls Prone, is pulled adjacent to you (or as close as possible), and has its movement reduced to 0 until the end of its next turn. On a success, it takes half damage and suffers no other effect.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "first_activation_on_core_exposed",
+      "targeting": {
+        "count": "any_number",
+        "rangeFeet": 50,
+        "lineOfSight": true
+      },
+      "save": "Strength",
+      "saveDc": "shell_save_dc",
+      "damage": {
+        "sourceType": "Kinetic",
+        "sourceValue": "2d6",
+        "damageType": "{{damage:Kinetic}}",
+        "saveHalf": true,
+        "damage": "{{dice:Kinetic:2d6}}"
+      },
+      "failureEffects": [
+        "Prone",
+        "pull_adjacent_or_as_close_as_possible",
+        "movement_0_until_end_of_target_next_turn"
+      ],
+      "successEffects": [
+        "half_damage_only"
+      ]
+    }
+  },
+  "mf_deaths_head::core": {
+    "name": "Deathmark Focus",
+    "playerDescription": "While the Core is Exposed, gain Mark for Death. As a 2 AP action, choose one creature 50–300 feet away and focus on it; while focused, your movement is 0 and you cannot take Reactions. Your ranged critical hits against that target deal bonus damage of the same type as the weapon: 2d6 for Light, 4d6 for Medium, or 6d6 for Heavy or Super weapons, provided the target has no cover and is more than 50 feet away. Use a First Action to end the focus.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "first_activation_on_core_exposed",
+      "grantedActions": [
+        {
+          "name": "Mark for Death",
+          "actionCost": {
+            "type": "ap",
+            "ap": 2
+          },
+          "targetRangeFeet": {
+            "min": 50,
+            "max": 300
+          },
+          "effect": {
+            "focusedTarget": 1,
+            "selfConditions": [
+              "movement_0",
+              "cannot_take_reactions"
+            ],
+            "bonusDamageOn": {
+              "attack": "ranged_critical_hit",
+              "damageType": "same_as_weapon",
+              "requiresTarget": [
+                "no_cover",
+                "more_than_50_feet"
+              ],
+              "byWeaponWeight": {
+                "Light": "2d6",
+                "Medium": "4d6",
+                "Heavy": "6d6",
+                "Super": "6d6"
+              }
+            }
+          }
+        },
+        {
+          "name": "Cease Focus",
+          "actionCost": {
+            "type": "first_action",
+            "ap": 0
+          },
+          "effect": "end_focus"
+        }
+      ]
+    }
+  },
+  "mf_dusk_wing::core": {
+    "name": "Hall of Mirrors",
+    "playerDescription": "While the Core is Exposed, leave a harmless, damage-immune hologram of your Shell in each space you leave when you begin a distinct movement during your turn. When a hostile creature starts its turn in, moves through, or moves adjacent to a hologram, it must make a Dexterity save against your Shell save DC or take {{dice:Energy:1d6}} {{damage:Energy}} damage, or half as much on a success; that hologram then vanishes. As a 1 AP action, teleport to one of your holograms within 500 feet. All remaining holograms then detonate in 10-foot-radius bursts, each dealing {{dice:Energy:1d6}} {{damage:Energy}} damage (Dexterity save for half); you cannot create new holograms until the start of your next turn.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "active_while_core_exposed",
+      "hologramCreation": {
+        "trigger": "each_unique_movement_started_during_own_turn",
+        "placement": "space_departed",
+        "size": "same_as_shell",
+        "obstruction": false,
+        "damageImmunity": "all",
+        "duration": "while_core_exposed"
+      },
+      "hologramTrigger": {
+        "target": "hostile_creature",
+        "when": [
+          "starts_turn_in",
+          "moves_through",
+          "moves_adjacent"
+        ],
+        "save": "Dexterity",
+        "saveDc": "shell_save_dc",
+        "damage": {
+          "sourceType": "Energy",
+          "sourceValue": "1d6",
+          "damageType": "{{damage:Energy}}",
+          "saveHalf": true,
+          "damage": "{{dice:Energy:1d6}}"
+        },
+        "removeHologram": true
+      },
+      "teleport": {
+        "actionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "rangeFeet": 500,
+        "destination": "any_hologram",
+        "detonatesAllRemaining": true,
+        "burstRadiusFeet": 10,
+        "damage": {
+          "sourceType": "Energy",
+          "sourceValue": "1d6",
+          "damageType": "{{damage:Energy}}",
+          "save": "Dexterity",
+          "saveHalf": true,
+          "damage": "{{dice:Energy:1d6}}"
+        },
+        "recreateBlockedUntil": "start_of_next_turn"
+      }
+    }
+  },
+  "ms_ayah_of_the_syzygy": {
+    "name": "Syzygy Field",
+    "playerDescription": "Quick Action (1 AP): Create a 20-foot-radius energy field at a point you can see within your Sensors. Until the scene ends or you use this action again, the first time each turn a hostile creature in the field is hit by a melee or ranged attack, it discharges energy. All hostile creatures at least partly in the field, including the struck creature, take 2d4 Psychic damage.",
+    "mechanics": {
+      "activation": "quick",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "range": "Sensors",
+      "requiresLineOfSight": true,
+      "area": {
+        "shape": "radius",
+        "radiusFeet": 20
+      },
+      "duration": "scene_or_until_reactivated",
+      "trigger": "first_hostile_creature_in_area_hit_by_melee_or_ranged_attack_each_turn",
+      "triggerEffect": "all_hostile_creatures_at_least_partly_in_area",
+      "damage": {
+        "dice": "2d4",
+        "damageType": "Psychic"
+      }
+    }
+  },
+  "ms_beckoner": {
+    "name": "The Beckoner",
+    "playerDescription": "Beckon (Tech, 1 AP): Take 2d6 + 2d4 Radiant damage, then swap positions with a Shell of your size or larger. Both destinations must be spaces the respective Shells can occupy. Summon (Tech, 1 AP): Choose a creature within your Sensors; each creature within 30 feet of it is pulled to an unoccupied space adjacent to it, or the closest available space.",
+    "mechanics": {
+      "beckon": {
+        "activation": "invade",
+        "actionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "selfDamage": {
+          "dice": "2d6 + 2d4",
+          "damageType": "Radiant"
+        },
+        "effect": "swap_positions",
+        "target": "Shell",
+        "minimumTargetSize": "wielder_size",
+        "destinationsMustBeOccupiable": true
+      },
+      "summon": {
+        "activation": "invade",
+        "actionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "targetRange": "Sensors",
+        "effectRangeFeet": 30,
+        "effect": "pull_each_creature_to_unoccupied_space_adjacent_to_target_or_nearest_available_space"
+      }
+    }
+  },
+  "ms_blink_charges": {
+    "name": "Blink Charges",
+    "playerDescription": "Complexity 8. Warp Grenade: Quick Action (1 AP). Throw a grenade up to 50 feet that affects a 30-foot-radius area. Choose one creature in the area and teleport it to an unoccupied space in that area. An unwilling creature may make an Intelligence save against your Shell save DC to resist. Blink Mine: When triggered and detonated, the creature makes an Intelligence save against your Shell save DC or is teleported to an unoccupied space you choose within 50 feet of the mine and becomes Suppressed until the end of its next turn. On a success, it is still teleported but is not Suppressed.",
+    "mechanics": {
+      "warpGrenade": {
+        "activation": "quick",
+        "actionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "rangeFeet": 50,
+        "area": {
+          "shape": "radius",
+          "radiusFeet": 30
+        },
+        "target": "one_creature_in_area",
+        "destination": "unoccupied_space_in_same_area",
+        "save": {
+          "ability": "Intelligence",
+          "dc": "Shell save DC",
+          "success": "negates_teleport"
+        }
+      },
+      "blinkMine": {
+        "trigger": "mine_triggered_and_detonated",
+        "save": {
+          "ability": "Intelligence",
+          "dc": "Shell save DC"
+        },
+        "failure": [
+          "teleport_to_unoccupied_space_chosen_by_owner_within_50_feet_of_mine",
+          "Suppressed_until_end_of_target_next_turn"
+        ],
+        "success": [
+          "teleport_to_unoccupied_space_chosen_by_owner_within_50_feet_of_mine"
+        ]
+      },
+      "complexity": 8
+    }
+  },
+  "ms_blinkspace_tunneler": {
+    "name": "Blinkspace Tunneler",
+    "playerDescription": "First Action: Open a tear in an adjacent unoccupied space until the end of your next turn. During movement, any other creature that enters the space at least partly may teleport to an unoccupied space adjacent to you. You may have only one tear open; opening another replaces the first. Instability 1: when the tear opens, the mounted structure takes 1d4 Force damage.",
+    "mechanics": {
+      "activation": "protocol",
+      "actionCost": {
+        "type": "first_action",
+        "ap": 0
+      },
+      "placement": "adjacent_unoccupied_space",
+      "duration": "until_end_of_next_turn",
+      "trigger": "creature_other_than_owner_enters_space_at_least_partly_during_movement",
+      "triggerEffect": "may_teleport_to_unoccupied_space_adjacent_to_owner",
+      "replacement": "opening_new_tear_closes_previous",
+      "instability": {
+        "value": 1,
+        "trigger": "tear_opens",
+        "selfDamage": {
+          "dice": "1d4",
+          "damageType": "Force",
+          "target": "mounted_structure"
+        }
+      }
+    }
+  },
+  "ms_camuss_razor": {
+    "name": "Camus's Razor",
+    "playerDescription": "Prime Camus's Razor as a Quick Action (1 AP) to gain one use of Intervention for the rest of the scene. Once per round, when an allied creature within 50 feet and line of sight is targeted by an action that deals Bludgeoning or Fire damage, you may use your Reaction to become the target instead. If it is an area effect, the attacker must reposition it to include you or as close as possible; its other targets may change. This redirection still applies if the attack could not originally have hit you.",
+    "mechanics": {
+      "prime": {
+        "activation": "quick",
+        "actionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "grants": "one_Intervention_reaction",
+        "duration": "scene"
+      },
+      "intervention": {
+        "activation": "reaction",
+        "frequency": "once_per_round",
+        "requires": "primed",
+        "trigger": "ally_within_50_feet_and_line_of_sight_targeted_by_action_dealing_Bludgeoning_or_Fire_damage",
+        "effect": "redirect_target_to_self",
+        "areaEffect": "attacker_repositions_area_to_include_self_or_as_close_as_possible; other_targets_may_change",
+        "ignoresOriginalAttackReachOrTargetability": true
+      }
+    }
+  },
+  "ms_charged_stake": {
+    "name": "Charged Stake",
+    "playerDescription": "Full Action (2 AP): Fire a stake at an adjacent creature. It must succeed on a Strength save against your Shell save DC or take 2d6 Psychic damage and become Immobilized. At the end of each of its turns while impaled, it takes 2d6 Psychic damage. It may use an Action to repeat the save, removing the stake and ending Immobilized on a success. You can have only one creature impaled at a time.",
+    "mechanics": {
+      "activation": "full",
+      "actionCost": {
+        "type": "ap",
+        "ap": 2
+      },
+      "target": "adjacent_creature",
+      "save": {
+        "ability": "Strength",
+        "dc": "Shell save DC",
+        "success": "no_effect"
+      },
+      "failure": {
+        "damage": {
+          "dice": "2d6",
+          "damageType": "Psychic"
+        },
+        "condition": "Immobilized",
+        "maximumAffectedTargets": 1
+      },
+      "ongoing": {
+        "trigger": "end_of_impaled_creature_turn",
+        "damage": {
+          "dice": "2d6",
+          "damageType": "Psychic"
+        }
+      },
+      "escape": {
+        "action": "action",
+        "repeatSave": {
+          "ability": "Strength",
+          "dc": "Shell save DC"
+        },
+        "success": [
+          "remove_stake",
+          "end_Immobilized"
+        ]
+      }
+    }
+  },
+  "ms_clamp_bombs": {
+    "name": "Clamp Bombs",
+    "playerDescription": "Complexity 7; Quick Action (1 AP): Fire a cluster of bombs at a creature within your Sensors. It makes an Intelligence save against your Shell save DC or the bombs attach. At the end of its next turn, they detonate for {{dice:Explosive:1d6+3}} {{damage:Explosive}} damage; each adjacent creature takes half that damage. The target may disarm and remove them by voluntarily moving at least 40 feet before its turn ends.",
+    "mechanics": {
+      "activation": "quick",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "range": "Sensors",
+      "save": {
+        "ability": "Intelligence",
+        "dc": "Shell save DC"
+      },
+      "failure": {
+        "condition": "bombs_attached",
+        "detonation": "end_of_target_next_turn",
+        "targetDamage": {
+          "sourceType": "Explosive",
+          "sourceValue": "1d6+3",
+          "damage": "{{dice:Explosive:1d6+3}}",
+          "damageType": "{{damage:Explosive}}"
+        },
+        "adjacentCreatureDamage": {
+          "halfOfTargetDamage": true
+        }
+      },
+      "escape": {
+        "trigger": "target_voluntarily_moves",
+        "distanceFeet": 40,
+        "deadline": "end_of_target_turn",
+        "effect": "disarm_and_remove_bombs"
+      },
+      "complexity": 7,
+      "damageComponents": [
+        {
+          "sourceType": "Explosive",
+          "sourceValue": "1d6+3",
+          "assignFromDamageWheel": true
+        }
+      ]
+    }
+  },
+  "mf_gorgon::trait:2": {
+    "name": "Second Gaze",
+    "playerDescription": "You can take two Reactions per turn instead of one.",
+    "logicalId": "mf_gorgon::trait:2",
+    "mechanics": {
+      "activation": "passive",
+      "reactionLimitPerTurn": 2
+    }
+  },
+  "ms_core_siphon": {
+    "name": "Siphon's Gambit",
+    "playerDescription": "First Action: gain advantage on your first attack roll this turn. You have disadvantage on every other attack roll until the end of this turn.",
+    "mechanics": {
+      "activation": "first_action",
+      "actionCost": {
+        "type": "first_action",
+        "ap": 0
+      },
+      "duration": "end_of_current_turn",
+      "firstAttackRollAdvantage": true,
+      "subsequentAttackRollDisadvantage": true
+    }
+  },
+  "ms_dominions_breadth": {
+    "name": "Crownfall Aegis",
+    "playerDescription": "Quick Tech (1 AP): a creature within your Sensors and line of sight gains 1 temporary HP. When it is lost, an electric pulse erupts in a 20-foot-radius area centered on that creature. Each hostile creature in the area takes 2d4 Necrotic damage and must succeed on an Intelligence save against your Shell save DC or suffer disadvantage on attack rolls, ability checks, and saving throws until the end of its next turn.",
+    "mechanics": {
+      "activation": "quick_tech",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "targetRange": "Sensors",
+      "lineOfSight": true,
+      "temporaryHp": 1,
+      "trigger": "granted_temporary_hp_is_lost",
+      "area": {
+        "shape": "radius",
+        "radiusFeet": 20,
+        "center": "affected_creature"
+      },
+      "targets": "hostile_creatures_in_area",
+      "damage": {
+        "sourceType": "Energy",
+        "sourceValue": 2,
+        "dice": "2d4",
+        "damageType": "Necrotic",
+        "advancesWheel": true
+      },
+      "save": {
+        "ability": "Intelligence",
+        "dc": "Shell save DC",
+        "failureCondition": "Impaired",
+        "duration": "end_of_target_next_turn"
+      }
+    }
+  },
+  "mf_kobold::trait:3": {
+    "name": "Unshielded Heart",
+    "playerDescription": "You have disadvantage on Constitution ability checks and Constitution saving throws.",
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Constitution"
+      ],
+      "savingThrowDisadvantage": [
+        "Constitution"
+      ]
+    },
+    "logicalId": "mf_unshielded_heart"
+  },
+  "mf_kutuzov::trait:1": {
+    "name": "Expulsion Ward",
+    "playerDescription": "Once per round during your turn, when you activate or otherwise use a Shield system, you may push hostile creatures of your choice within your Sensors up to 30 feet directly away from you.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "activates_or_uses_Shield_tagged_system_during_own_turn",
+      "target": "hostile_creatures_of_choice_within_Sensors",
+      "effect": "push_directly_away",
+      "distanceFeet": 30,
+      "save": null
+    },
+    "logicalId": "mf_kutuzov::trait:1"
+  },
+  "mf_kutuzov::trait:2": {
+    "name": "Blinkfield Refuge",
+    "playerDescription": "When you or an allied creature within your Sensors uses the Brace Reaction, it may end Shredded if the condition can be cleared. If it cannot be cleared, ignore its effects for the remaining duration. An attack against which a creature uses Brace cannot inflict Shredded on it.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "trigger": "self_or_ally_within_Sensors_uses_Brace_Reaction",
+      "conditionRemoved": "Shredded",
+      "fallbackIfNotClearable": "ignore_effects_for_remaining_duration",
+      "preventsConditionFrom": {
+        "condition": "Shredded",
+        "source": "attack_braced_against"
+      }
+    },
+    "logicalId": "mf_kutuzov::trait:2"
+  },
+  "mf_lancaster::trait:3": {
+    "name": "Shared Reserves",
+    "playerDescription": "An allied Shell adjacent to you may spend your Spares to pay the normal cost of repairing its own structure.",
+    "mechanics": {
+      "activation": "passive",
+      "beneficiary": "allied_Shell_adjacent_to_self",
+      "resourceSource": "self.Spares",
+      "effect": "pay_normal_Spare_cost_for_beneficiary_Repair"
+    },
+    "logicalId": "mf_lancaster::trait:3"
+  },
+  "mf_metalmark::core": {
+    "name": "Gloaming Shroud",
+    "playerDescription": "While your Core is Exposed and intact, you are Invisible for the duration of that state.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "active_while_core_exposed",
+      "condition": "Invisible",
+      "endsWhen": "core_exposed_ends_or_core_destroyed"
+    }
+  },
+  "mf_micro_monarch::core": {
+    "name": "Heaven's Downpour",
+    "playerDescription": "Core Exposed: as a 1 AP action, fire a missile swarm centered on yourself in a 30-foot-radius burst. Hostile creatures in the area make a Strength save against your Shell save DC, taking {{dice:Explosive:1d6+3}} {{damage:Explosive}} damage and becoming Prone on a failure, or taking half damage and remaining standing on a success. You may consume a Mark on an affected creature to make it fail the save. Before or after this action, you may Fly up to your Speed, ignoring opportunity attacks; you must end in a space that supports you or fall.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "active_while_core_exposed",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "area": {
+        "shape": "radius",
+        "radiusFeet": 30,
+        "center": "self"
+      },
+      "target": "hostile_creatures_in_area",
+      "save": {
+        "ability": "Strength",
+        "dc": "Shell save DC",
+        "failure": "full_damage_and_Prone",
+        "success": "half_damage_and_remain_standing"
+      },
+      "damageComponents": [
+        {
+          "sourceType": "Explosive",
+          "sourceValue": "1d6+3",
+          "assignFromDamageWheel": true
+        }
+      ],
+      "consumeMarkToFailSave": true,
+      "movement": {
+        "beforeOrAfter": true,
+        "type": "Fly",
+        "distance": "Speed",
+        "ignoresOpportunityAttacks": true,
+        "mustEndSupported": true
+      },
+      "integratedWeaponSource": "Vigilante launchers"
+    }
+  },
+  "mf_minotaur_alt_wraith::core": {
+    "name": "Name-Breaker",
+    "playerDescription": "While the Core is intact, you gain Execrate: once per round as a 1 AP action, choose a creature within 30 feet of one of your Void Husks and line of sight. A willing ally may choose to be affected; a hostile creature may make an Intelligence save against your Shell save DC to resist. An affected creature becomes Ethereal until it moves adjacent to or starts its turn adjacent to a Void Husk, which returns it to physical space. Core Exposed: as a 1 AP action, choose one hostile creature and one allied creature within 50 feet and line of sight of you or a Void Husk; both become Ethereal until the end of your next turn. Both targets are required.",
+    "mechanics": {
+      "activation": "passive_and_core_exposed",
+      "coreLifecycle": "passive_while_core_intact; active_while_core_exposed",
+      "passiveAction": {
+        "name": "Execrate",
+        "actionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "frequency": "once_per_round",
+        "rangeFeet": 30,
+        "lineOfSight": true,
+        "origin": "self_or_void_husk",
+        "allyMayDecline": true,
+        "hostileSave": {
+          "ability": "Intelligence",
+          "dc": "Shell save DC"
+        },
+        "condition": "Ethereal",
+        "endsWhen": [
+          "moves_adjacent_to_void_husk",
+          "starts_turn_adjacent_to_void_husk"
+        ]
+      },
+      "activeAction": {
+        "actionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "rangeFeet": 50,
+        "lineOfSight": true,
+        "origin": "self_or_void_husk",
+        "targets": [
+          "one_hostile_creature",
+          "one_allied_creature"
+        ],
+        "bothRequired": true,
+        "condition": "Ethereal",
+        "duration": "end_of_next_turn"
+      }
+    }
+  },
+  "mf_monarch::core": {
+    "name": "Divine Punishment",
+    "playerDescription": "Core Exposed: as a 2 AP action, choose any number of creatures within 500 feet that have an unobstructed path to you. Each makes a Dexterity save against your Shell save DC, taking {{dice:Explosive:1d6+4}} {{damage:Explosive}} damage on a failure or half on a success.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "active_while_core_exposed",
+      "actionCost": {
+        "type": "ap",
+        "ap": 2
+      },
+      "rangeFeet": 500,
+      "requiresPath": true,
+      "target": "any_number_of_creatures",
+      "save": {
+        "ability": "Dexterity",
+        "dc": "Shell save DC",
+        "halfDamageOnSuccess": true
+      },
+      "damageComponents": [
+        {
+          "sourceType": "Explosive",
+          "sourceValue": "1d6+4",
+          "assignFromDamageWheel": true
+        }
+      ],
+      "area": "individual_targets_not_an_aoe",
+      "weaponSource": "SSC-30 High-Penetration Missile System"
+    }
+  },
+  "mf_nelson::core": {
+    "name": "Perpetual Momentum Drive",
+    "playerDescription": "Core Exposed for the scene: after you make an attack, you may move up to 40 feet in any direction. This movement does not provoke opportunity attacks and cannot be used while Suppressed or while your Speed is 0.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "active_while_core_exposed",
+      "duration": "scene",
+      "trigger": "after_making_an_attack",
+      "movementFeet": 40,
+      "direction": "any",
+      "ignoresOpportunityAttacks": true,
+      "cannotUseWhile": [
+        "Suppressed",
+        "Speed_0"
+      ]
+    }
+  },
+  "ms_exo_kinesthetic_suit_upgrade": {
+    "name": "Kinesthetic Suit Upgrade",
+    "playerDescription": "Reaction, once per round, when a character ends its movement adjacent to you: Boost without provoking Reactions or being stopped by engagement. Until the end of your next turn, attack rolls against you have disadvantage.",
+    "mechanics": {
+      "activation": "reaction",
+      "uses": 1,
+      "refresh": "round",
+      "trigger": "character_ends_movement_adjacent_to_you",
+      "effect": {
+        "movement": "Boost",
+        "ignoresReactions": true,
+        "ignoresEngagement": true,
+        "attacksAgainstYou": "disadvantage",
+        "duration": "end_of_your_next_turn"
+      }
+    }
+  },
+  "ms_exo_snapdragon_launcher": {
+    "name": "Snapdragon Anti-Chassis Guided Missile Launcher",
+    "playerDescription": "Once per mission, make a ranged attack against a target within 150 feet. Attack using your normal Shell attack modifier; the Heavy launcher deals 4d6 + 2d4 damage of the Explosive wheel-assigned type, with Graze 4 (minimum 8 damage) and Homing. The source damage's central wheel assignment is retained for integration.",
+    "mechanics": {
+      "activation": "quick",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "uses": 1,
+      "refresh": "mission",
+      "attack": {
+        "type": "ranged",
+        "rangeFeet": 150,
+        "attackModifier": "normal_Shell_attack_modifier",
+        "weightClass": "Heavy",
+        "damage": {
+          "dice": "4d6 + 2d4",
+          "sourceType": "Explosive",
+          "wheelAssignmentRequired": true
+        },
+        "keywords": [
+          "Graze 4",
+          "Homing"
+        ]
+      },
+      "failureOpenConsequence": "launcher_does_not_fire_if_missile_door_fails_to_open"
+    }
+  },
+  "ms_exo_upgraded_network_array": {
+    "name": "Upgraded Network Array",
+    "playerDescription": "Free Action, once per scene: choose an allied character. Until the end of your next turn, use that character's Systems modifier instead of your own for checks and saves, and make Tech actions using their Sensors and drawing line of sight from their position.",
+    "mechanics": {
+      "activation": "free",
+      "actionCost": {
+        "type": "free",
+        "ap": 0
+      },
+      "uses": 1,
+      "refresh": "scene",
+      "target": "allied_character",
+      "duration": "end_of_your_next_turn",
+      "substitution": {
+        "attribute": "Systems",
+        "for": "checks_and_saves"
+      },
+      "techActions": {
+        "sensors": "target_Sensors",
+        "lineOfSightOrigin": "target_position"
+      }
+    }
+  },
+  "ms_fade_cloak": {
+    "name": "FADE Cloak",
+    "playerDescription": "Quick Action (1 AP): become Ethereal and immediately move out of phase with realspace. While Ethereal, you can move through obstructions but cannot end your turn inside one, interact with creatures or objects, or be affected by them; you cannot take or deal damage. At the start of each of your turns, roll 1d6: on 1–3, you return to realspace until the start of your next turn; on 4–6, you remain Ethereal. The cloak stays active until the scene ends or you deactivate it with a Quick Action.",
+    "mechanics": {
+      "activation": "quick",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "duration": "scene_or_until_deactivated",
+      "deactivation": {
+        "activation": "quick",
+        "actionCost": {
+          "type": "ap",
+          "ap": 1
+        }
+      },
+      "condition": "Ethereal",
+      "movement": {
+        "canPassThroughObstructions": true,
+        "cannotEndTurnWithinObstruction": true
+      },
+      "interaction": false,
+      "canTakeDamage": false,
+      "canDealDamage": false,
+      "turnStartRoll": {
+        "dice": "1d6",
+        "on": "1-3",
+        "effect": "return_to_realspace_until_start_of_next_turn",
+        "otherwise": "remain_Ethereal"
+      }
+    }
+  },
+  "mf_lycan::trait:2": {
+    "name": "Interference Field",
+    "playerDescription": "Hostile creatures within 30 feet of you have disadvantage on attack rolls that do not target you.",
+    "mechanics": {
+      "activation": "passive",
+      "area": {
+        "shape": "radius",
+        "radiusFeet": 30,
+        "center": "self"
+      },
+      "target": "hostile_creatures",
+      "effect": {
+        "attackRollDisadvantageUnlessTargetIs": "self"
+      }
+    }
+  },
+  "mf_manticore::trait:2": {
+    "name": "Unstable System",
+    "playerDescription": "When this Shell is destroyed, it triggers the standard Reactor Meltdown death explosion at the end of your next turn: a 20-foot burst dealing 8d6 Force damage. Creatures in the area make a Dexterity saving throw against your Shell save DC, taking half damage on a success (rounded down). The destruction event triggers the explosion only once.",
+    "mechanics": {
+      "activation": "shell_destroyed",
+      "trigger": "Manticore_destroyed",
+      "explosion": {
+        "sourceProfile": {
+          "area": "Burst 2",
+          "damage": "4d6 Explosive",
+          "save": "Agility",
+          "success": "half damage"
+        },
+        "convertedProfile": {
+          "area": "20 ft burst",
+          "damage": "8d6 Force",
+          "save": "Dexterity",
+          "dc": "Shell save DC",
+          "success": "half damage, rounded down"
+        },
+        "resolveWhen": "end_of_next_turn",
+        "oncePerDestructionEvent": true
+      }
+    },
+    "reason": "The source explicitly delegates to Reactor Meltdown. Reuse the already approved Core-destruction profile, timing, Force override, save conversion, and one-event behavior; no Heat resource or additional countdown is needed."
+  },
+  "mf_metalmark::trait:1": {
+    "name": "Flash Cloak",
+    "playerDescription": "You are Invisible while moving. You reappear as soon as you become stationary.",
+    "mechanics": {
+      "activation": "passive",
+      "condition": "Invisible",
+      "conditionPersistsWhile": "moving",
+      "endsWhen": "stationary"
+    }
+  },
+  "mf_micro_monarch::trait:1": {
+    "name": "Near-Threat Targeting Processor",
+    "playerDescription": "Your Launcher weapons also count as CQB weapons and have a 30-foot threat range.",
+    "mechanics": {
+      "activation": "passive",
+      "appliesTo": "weapons_of_type_Launcher",
+      "addWeaponClassification": "CQB",
+      "replaceThreatRangeFeet": 30
+    }
+  },
+  "mf_micro_monarch::trait:2": {
+    "name": "Vigilante Omnidirectional Launchers",
+    "playerDescription": "Once per round, when you score a critical hit against a creature, you may deal {{dice:Explosive:2d4}} {{damage:Explosive}} damage to any creatures of your choice within 30 feet of you and push each affected creature up to 10 feet away from you.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "critical_hit_against_creature",
+      "area": {
+        "shape": "radius",
+        "radiusFeet": 30,
+        "center": "self"
+      },
+      "target": "any_creatures_of_choice_in_area",
+      "damageComponents": [
+        {
+          "sourceType": "Explosive",
+          "sourceValue": 2,
+          "assignFromDamageWheel": true
+        }
+      ],
+      "damage": "{{dice:Explosive:2d4}}",
+      "damageType": "{{damage:Explosive}}",
+      "effect": {
+        "pushAwayFromSelfFeet": 10
+      }
+    }
+  },
+  "mf_micro_monarch::trait:3": {
+    "name": "Pressure Plating",
+    "logicalId": "mf_blastward_mantle",
+    "playerDescription": "You have resistance to Fire, Cold, Lightning, Thunder, and Acid damage.",
+    "mechanics": {
+      "activation": "passive",
+      "damageResistanceTypes": [
+        "Fire",
+        "Cold",
+        "Lightning",
+        "Thunder",
+        "Acid"
+      ]
+    },
+    "reason": "This is the Pressure Plating member of the established Blastward Mantle identity, shared with Barbarossa. Explosive damage maps across these five types; resistance applies to each type without wheel assignment or advancement."
+  },
+  "mf_minotaur::trait:1": {
+    "name": "Invert Cockpit",
+    "playerDescription": "You may Mount or Dismount this Shell as a free action once per round. Ejecting does not make you Impaired.",
+    "mechanics": {
+      "activation": "passive",
+      "mountOrDismount": {
+        "actionCost": 0,
+        "frequency": "once_per_round"
+      },
+      "ejection": {
+        "preventsCondition": "Impaired"
+      }
+    }
+  },
+  "mf_minotaur::trait:2": {
+    "name": "Internal Metafold",
+    "playerDescription": "While you are inside this Shell, you cannot be harmed in any way, including when the Shell explodes or is destroyed.",
+    "mechanics": {
+      "activation": "passive",
+      "condition": "pilot_inside_shell",
+      "immunity": "all_harm",
+      "includes": [
+        "Shell_explosion",
+        "Shell_destruction"
+      ]
+    }
+  },
+  "mf_standard_pattern_i_everest::core": {
+    "name": "Pilgrim's Surge",
+    "playerDescription": "Core Exposed: for the rest of the scene, gain +1 Accuracy on attacks, checks, and saves. Once per turn, you may Boost as a free action.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "active_while_core_exposed",
+      "duration": "scene",
+      "bonuses": {
+        "attackRolls": {
+          "accuracy": 1
+        },
+        "abilityChecks": {
+          "accuracy": 1
+        },
+        "savingThrows": {
+          "accuracy": 1
+        }
+      },
+      "freeAction": {
+        "name": "Boost",
+        "frequency": "once_per_turn"
+      }
+    }
+  },
+  "mf_minotaur::trait:3": {
+    "name": "The Uncrossed Threshold",
+    "playerDescription": "Hostile creatures cannot move through your occupied space. A hostile creature that comes within 10 feet of you must stop moving there, regardless of its size.",
+    "mechanics": {
+      "activation": "passive",
+      "movementRestriction": {
+        "target": "hostile_creatures",
+        "cannotPassThroughShellSpace": true,
+        "stopMovementWithinFeet": 10,
+        "regardlessOfSize": true
+      }
+    }
+  },
+  "mf_minotaur_alt_wraith::trait:1": {
+    "name": "Sculptor of Fate",
+    "playerDescription": "Once per round when you hit a creature with a Tech Attack, create a Void Husk in a free space within 30 feet of that target. The Ethereal husk does not obstruct movement, is immune to damage and effects, and lasts until the scene ends. It is the target’s size and emits a 20-foot-radius aura that affects Ethereal and non-Ethereal creatures; hostile creatures in the aura have half Speed. You can maintain any number of husks.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "hit_with_tech_attack",
+      "placement": {
+        "deployableId": "mf_minotaur_alt_wraith::trait:1::Void Husk",
+        "targetReference": "attacked_creature",
+        "rangeFeet": 30,
+        "requiresFreeSpace": true
+      },
+      "grantUnlimitedConcurrentDeployables": true
+    }
+  },
+  "mf_minotaur_alt_wraith::trait:2": {
+    "name": "Law of the Hollow Court",
+    "playerDescription": "Hostile creatures within 30 feet of you whose Speed is halved have AC reduced by 2 and cannot benefit from damage resistance while both conditions remain true.",
+    "mechanics": {
+      "activation": "conditional_passive",
+      "condition": {
+        "target": "hostile_creature",
+        "speed": "halved",
+        "withinFeetOfShell": 30
+      },
+      "effects": {
+        "acModifier": -2,
+        "damageResistanceDisabled": true
+      },
+      "duration": "while_condition_is_true"
+    }
+  },
+  "mf_minotaur_alt_wraith::trait:3": {
+    "name": "Mantle of the Void",
+    "playerDescription": "First Action: Become Ethereal until the start of your next turn.",
+    "mechanics": {
+      "activation": "first_action",
+      "cost": {
+        "type": "first_action",
+        "ap": 0
+      },
+      "effect": {
+        "condition": "Ethereal",
+        "target": "self",
+        "duration": "until_start_of_own_next_turn"
+      }
+    }
+  },
+  "mf_monarch::trait:1": {
+    "name": "Avenger's Echo",
+    "playerDescription": "Once per round, when you score a critical hit with a ranged weapon, deal 3d4 {{damage:Explosive}} damage to a different creature of your choice within 150 feet and line of sight. This secondary damage is not part of the triggering critical hit.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "critical_hit_with_ranged_weapon",
+      "target": {
+        "differentFrom": "critical_hit_target",
+        "rangeFeet": 150,
+        "requiresLineOfSight": true
+      },
+      "damage": "{{dice:Explosive:3}}",
+      "damageSourceType": "Explosive",
+      "damageType": "{{damage:Explosive}}",
+      "damageComponents": [
+        {
+          "sourceType": "Explosive",
+          "sourceValue": 3,
+          "assignFromDamageWheel": true
+        }
+      ]
+    }
+  },
+  "mf_monarch::trait:2": {
+    "name": "The Unerring Call",
+    "playerDescription": "When you attack a Marked creature with a Launcher, you may consume its Mark to make the attack as though it had Homing: the attack ignores cover and does not require line of sight if a physical path to the target is possible. Damage from that attack cannot be reduced by any means.",
+    "mechanics": {
+      "activation": "conditional_passive",
+      "trigger": "launcher_attack_against_marked_creature",
+      "consumeCondition": "Marked",
+      "grantedWeaponProperty": "Homing",
+      "homingEffect": {
+        "ignoresCover": true,
+        "requiresLineOfSight": false,
+        "requiresPhysicalPath": true
+      },
+      "damageReductionAllowed": false
+    }
+  },
+  "mf_mourning_cloak::trait:1": {
+    "name": "The Hunter's Solitary Cut",
+    "playerDescription": "Once per round, when you hit with a melee attack, deal an additional 1d6 damage of that attack’s type if the target has no other creatures adjacent to it, or if you are the only creature adjacent to it.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "hit_with_melee_attack",
+      "condition": {
+        "targetHasNoAdjacentCreatures": true,
+        "or": {
+          "shellIsOnlyCreatureAdjacentToTarget": true
+        }
+      },
+      "bonusDamage": {
+        "dice": "1d6",
+        "damageType": "same_as_triggering_attack"
+      }
+    }
+  },
+  "mf_napoleon::trait:1": {
+    "name": "Last Bastion",
+    "playerDescription": "When a successful saving throw or ability check would halve damage you take, reduce that damage to 1 instead.",
+    "mechanics": {
+      "activation": "passive",
+      "trigger": "successful_save_or_ability_check_would_reduce_incoming_damage_by_half",
+      "incomingDamageAfterEffect": 1
+    }
+  },
+  "mf_napoleon::trait:2": {
+    "name": "Aegis of the Final Blow",
+    "playerDescription": "When you use Guard, set the triggering attack’s damage to 1 instead of gaining resistance to it. The rest of Guard’s effects remain unchanged.",
+    "mechanics": {
+      "activation": "passive",
+      "trigger": "use_guard",
+      "replaceGuardResistance": {
+        "incomingDamage": 1
+      },
+      "preserveOtherGuardEffects": true
+    }
+  },
+  "mf_nelson::trait:1": {
+    "name": "Charger's Measure",
+    "playerDescription": "After you use Dash, your next melee attack deals an additional 1d6 damage of that attack’s type. This benefit can trigger once per round.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "after_dash",
+      "appliesTo": "next_melee_attack",
+      "bonusDamage": {
+        "dice": "1d6",
+        "damageType": "same_as_triggering_attack"
+      }
+    }
+  },
+  "mf_nelson::trait:2": {
+    "name": "Step Beyond Reach",
+    "playerDescription": "Immediately after you attack, you may move up to 10 feet in any direction. This movement requires you not to be Slowed or Immobilized, ignores hostile reach, and does not provoke opportunity attacks.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "trigger": "after_attack",
+      "movement": {
+        "distanceFeet": 10,
+        "direction": "any",
+        "requiresNot": [
+          "Slowed",
+          "Immobilized"
+        ],
+        "ignoresHostileReach": true,
+        "provokesOpportunityAttacks": false
+      }
+    }
+  },
+  "ms_flak_launcher": {
+    "name": "Skyfall Bane",
+    "playerDescription": "1 AP: choose a flying creature within 150 feet and line of sight. It makes a Dexterity save against your Shell save DC. On a failure it lands immediately without falling damage, its Speed is halved, and it cannot fly until the end of its next turn.",
+    "mechanics": {
+      "activation": "quick",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "target": "flying_creature_within_range_and_line_of_sight",
+      "rangeFeet": 150,
+      "save": {
+        "ability": "Dexterity",
+        "dc": "Shell save DC"
+      },
+      "failure": {
+        "forcedLanding": true,
+        "fallDamage": false,
+        "speedMultiplier": 0.5,
+        "cannotFly": true,
+        "duration": "until_end_of_target_next_turn"
+      }
+    }
+  },
+  "ms_flash_anchor": {
+    "name": "Stillpoint Ward",
+    "playerDescription": "Reaction, once per round: when you or an ally within your Sensors and line of sight would be pushed, pulled, knocked back, or knocked Prone, prevent that movement or condition. The protected creature is immune to those effects until the start of its next turn. This use causes Instability 2, inflicting 2d4 Force damage on the structure carrying this system.",
+    "mechanics": {
+      "activation": "reaction",
+      "frequency": "once_per_round",
+      "trigger": "self_or_ally_within_Sensors_and_line_of_sight_would_be_pushed_pulled_knocked_back_or_Prone",
+      "effect": {
+        "preventTriggeringMovementOrCondition": true,
+        "immunity": [
+          "push",
+          "pull",
+          "knockback",
+          "Prone"
+        ],
+        "duration": "until_start_of_target_next_turn"
+      },
+      "instability": {
+        "value": 2,
+        "trigger": "reaction_activation",
+        "selfDamage": "2d4 Force",
+        "target": "mounted_structure"
+      }
+    }
+  },
+  "ms_flicker_field_projector": {
+    "name": "Phantom-Step Mantle",
+    "playerDescription": "Whenever you Boost or make a standard move, you become Invisible against the next attack made against you. That attack has disadvantage; the effect ends after that attack. Only one instance of this protection can be active at a time.",
+    "mechanics": {
+      "activation": "passive",
+      "triggers": [
+        "Boost",
+        "standard_move"
+      ],
+      "effect": {
+        "condition": "Invisible",
+        "consumedBy": "next_attack_against_shell",
+        "attackAgainstShell": "disadvantage"
+      },
+      "maxConcurrentInstances": 1
+    }
+  },
+  "ms_hardpoint_reinforcement": {
+    "name": "Turncoat Rampart",
+    "playerDescription": "While you are not Slowed or Immobilized, you have resistance to all damage during your turn.",
+    "mechanics": {
+      "activation": "passive",
+      "condition": {
+        "selfHasNoneOf": [
+          "Slowed",
+          "Immobilized"
+        ]
+      },
+      "damageResistance": "all",
+      "duration": "during_own_turn"
+    }
+  },
+  "ms_high_stress_mag_clamps": {
+    "name": "Wallwalker Clamps",
+    "playerDescription": "You move across solid surfaces as if they were flat ground, without spending extra movement to climb. If you are knocked Prone while on a surface you could not normally stand on, you begin to fall.",
+    "mechanics": {
+      "activation": "passive",
+      "movement": {
+        "solidSurfacesTreatedAsGround": true,
+        "climbingMovementCost": "normal_walking_cost"
+      },
+      "proneWhileUnsupported": {
+        "trigger": "knocked_prone",
+        "effect": "begin_falling"
+      }
+    }
+  },
+  "ms_hunter_lock": {
+    "name": "Preybound Sight",
+    "playerDescription": "As a 1 AP action, mark one creature within your Sensors range. Until it is destroyed or the scene ends, you cannot choose another target. Once per round, the first successful melee or ranged attack you make against it deals an additional 3d4 damage of that attack's type.",
+    "mechanics": {
+      "activation": "quick",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "target": {
+        "type": "creature",
+        "range": "Sensors"
+      },
+      "duration": "until_target_destroyed_or_scene_ends",
+      "replacement": "cannot_choose_new_target_until_current_target_destroyed_or_scene_ends",
+      "bonusDamage": {
+        "trigger": "first_successful_melee_or_ranged_attack_against_target_each_round",
+        "damage": "3d4",
+        "damageType": "same_as_triggering_attack",
+        "sourceValue": 3
+      }
+    }
+  },
+  "ms_interdiction_field": {
+    "name": "Stillness Circle",
+    "playerDescription": "As a 1 AP action, create a 30-foot-radius field around yourself. While it remains, you are Slowed. A hostile creature that starts its turn in the field or enters it for the first time in a round makes an Intelligence save against your Shell save DC; on a failure, it is Slowed until the end of its next turn. You may designate which creatures in the field can teleport or use the field as a teleport destination. Deactivate it with a 1 AP action.",
+    "mechanics": {
+      "activation": "quick",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "area": {
+        "shape": "radius",
+        "radiusFeet": 30,
+        "center": "self",
+        "sourceArea": "Burst 3"
+      },
+      "ownerCondition": "Slowed",
+      "hostileTrigger": [
+        "starts_turn_in_area",
+        "enters_area_first_time_each_round"
+      ],
+      "save": {
+        "ability": "Intelligence",
+        "dc": "Shell save DC",
+        "failureCondition": "Slowed",
+        "duration": "until_end_of_target_next_turn"
+      },
+      "teleportation": {
+        "permittedOnlyForCreaturesChosenByOwner": true,
+        "chosenCreaturesMayUseAreaAsTeleportSpace": true
+      },
+      "deactivate": {
+        "actionCost": {
+          "type": "ap",
+          "ap": 1
+        }
+      },
+      "duration": "until_deactivated"
+    }
+  },
+  "mf_pegasus::trait:2": {
+    "name": "Known Outcome",
+    "playerDescription": "Before rolling damage, you may deal the rounded-up mathematical average of the damage expression instead. For example, 2d6 becomes 7.",
+    "mechanics": {
+      "activation": "passive",
+      "damageResolution": {
+        "replaceRollWith": "ceiling_expected_damage",
+        "timing": "before_damage_roll",
+        "appliesTo": "any_damage_expression"
+      }
+    }
+  },
+  "mf_raleigh::trait:2": {
+    "name": "Sealed Magazine",
+    "playerDescription": "Suppression does not prevent you from making basic ranged weapon attacks.",
+    "mechanics": {
+      "activation": "passive",
+      "permitsBasicRangedWeaponAttacksWhileSuppressed": true,
+      "note": "This restates the approved Suppressed rule that already permits basic weapon attacks."
+    }
+  },
+  "mf_sagarmatha::trait:1": {
+    "name": "Bastion Presence",
+    "logicalId": "mf_bastion_presence",
+    "playerDescription": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the far side of you.",
+    "mechanics": {
+      "activation": "passive",
+      "grantsCover": "three_quarters",
+      "coverBonus": 5,
+      "eligibleTargets": "adjacent_allies",
+      "appliesAgainst": "effects_originating_on_far_side"
+    }
+  },
+  "mf_sagarmatha::trait:2": {
+    "name": "Hero's Resolve",
+    "playerDescription": "Once per scene, when you use Guard, you do not suffer Guard's action or movement restrictions on your following turn.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_scene",
+      "trigger": "use_guard",
+      "guardPenaltyOverrideOnNextTurn": {
+        "ap": 2,
+        "standardMovementAvailable": true,
+        "firstActionsAvailable": true,
+        "freeActionsAvailable": true
+      }
+    }
+  },
+  "mf_saladin::trait:1": {
+    "name": "Unbroken Bastion",
+    "playerDescription": "You are immune to effects that would reduce your AC by 2 and remove your damage resistances (Shredded).",
+    "mechanics": {
+      "activation": "passive",
+      "immunities": [
+        "Shredded"
+      ],
+      "shreddedEffect": {
+        "acModifier": -2,
+        "damageResistanceDisabled": true
+      }
+    }
+  },
+  "mf_saladin::trait:2": {
+    "name": "Bastion Presence",
+    "logicalId": "mf_bastion_presence",
+    "playerDescription": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the far side of you.",
+    "mechanics": {
+      "activation": "passive",
+      "grantsCover": "three_quarters",
+      "coverBonus": 5,
+      "eligibleTargets": "adjacent_allies",
+      "appliesAgainst": "effects_originating_on_far_side"
+    }
+  },
+  "mf_sherman::trait:1": {
+    "name": "Reactor's Discipline",
+    "playerDescription": "You have advantage on Engineering ability checks and Engineering saving throws.",
+    "mechanics": {
+      "activation": "passive",
+      "advantageOn": [
+        "Engineering ability checks",
+        "Engineering saving throws"
+      ]
+    }
+  },
+  "mf_standard_pattern_i_everest::trait:1": {
+    "name": "First Through the Breach",
+    "playerDescription": "Once per scene, take any action with a 1 AP cost without spending AP.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_scene",
+      "effect": "take_one_action_costing_1_ap_without_spending_ap"
+    }
+  },
+  "mf_sunzi::trait:2": {
+    "name": "Stoneward",
+    "playerDescription": "Other creatures cannot move you against your will.",
+    "mechanics": {
+      "activation": "passive",
+      "immunity": "involuntary_movement_caused_by_other_creatures",
+      "doesNotPrevent": [
+        "voluntary_movement",
+        "environmental_movement"
+      ]
+    }
+  },
+  "mf_swallowtail::trait:1": {
+    "name": "Stillness Veil",
+    "playerDescription": "At the end of your turn, if you did not move during that turn, you become Invisible. This ends when you move, take a Reaction, or reach the start of your next turn.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "trigger": "end_of_own_turn_without_movement",
+      "condition": "Invisible",
+      "endsWhen": [
+        "moves",
+        "takes_reaction",
+        "start_of_own_next_turn"
+      ]
+    }
+  },
+  "mf_swallowtail::trait:2": {
+    "name": "Prophetic Mark",
+    "playerDescription": "Once per round, when you Mark a creature, it is also Shredded until the end of its next turn: its AC is reduced by 2 and it cannot benefit from damage resistance.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "marks_a_creature",
+      "targetEffect": {
+        "condition": "Shredded",
+        "acModifier": -2,
+        "damageResistanceDisabled": true,
+        "duration": "until_end_of_target_next_turn"
+      }
+    }
+  },
+  "mf_swallowtail_alt_swallowtail_ranger_variant::trait:2": {
+    "name": "Signal and Stride",
+    "playerDescription": "Once per round when you Mark a hostile creature, choose an allied creature within your Sensors range and line of sight. That ally may use its Reaction to move up to its Speed.",
+    "mechanics": {
+      "activation": "triggered_passive",
+      "frequency": "once_per_round",
+      "trigger": "marks_a_hostile_creature",
+      "target": "allied_creature_within_sensors_range_and_line_of_sight",
+      "effect": {
+        "actionCost": "reaction",
+        "movementDistance": "target_speed"
+      }
+    }
+  },
+  "mf_swallowtail_alt_swallowtail_ranger_variant::trait:3": {
+    "name": "Unhindered Step",
+    "playerDescription": "Difficult terrain does not cost you extra movement.",
+    "mechanics": {
+      "activation": "passive",
+      "movementMode": "ignore_difficult_terrain"
+    }
+  },
+  "ms_jäger_kunst_i": {
+    "name": "Kunst of the Quickstep",
+    "playerDescription": "First Action: Until the end of your turn, each time you move adjacent to an object or terrain of Gargantuan size or larger, you may move up to 20 feet in any direction as a Free Action. You may trigger this once for each distinct object or terrain feature each turn. This movement ignores hostile reach and does not provoke opportunity attacks. Activating this system inflicts Instability 1: deal 1d4 Force damage to its mounted structure.",
+    "mechanics": {
+      "activation": "first_action",
+      "frequency": "once_per_unique_gargantuan_object_or_terrain_each_turn",
+      "trigger": "move_adjacent_to_gargantuan_or_larger_object_or_terrain",
+      "movement": {
+        "distanceFeet": 20,
+        "actionCost": {
+          "type": "free"
+        },
+        "direction": "any",
+        "ignoresHostileReach": true,
+        "provokesOpportunityAttacks": false
+      },
+      "instability": {
+        "value": 1,
+        "dice": "1d4",
+        "damageType": "Force",
+        "target": "mounted_structure",
+        "trigger": "activation",
+        "advancesWheel": false
+      },
+      "sourceMechanics": {
+        "unique": true
+      }
+    }
+  },
+  "ms_javelin_rockets": {
+    "name": "Rain of Javelins",
+    "playerDescription": "Quick Action (1 AP): mark three unoccupied spaces within 150 feet and line of sight; no two marks may be adjacent. Until the start of your next turn, a creature that enters or passes above a marked space (up to 100 feet high) takes 3d4 Piercing damage. Each mark triggers once and then disappears. The Piercing assignment is shared with the linked Javelin Rocket profile.",
+    "mechanics": {
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "placement": {
+        "count": 3,
+        "space": "unoccupied",
+        "rangeFeet": 150,
+        "requiresLineOfSight": true,
+        "marksMayBeAdjacent": false
+      },
+      "duration": "until_start_of_own_next_turn",
+      "trigger": [
+        "creature_enters_marked_space",
+        "creature_passes_above_marked_space"
+      ],
+      "maximumHeightFeet": 100,
+      "usesPerMark": 1,
+      "damage": "3d4",
+      "damageSourceType": "Kinetic",
+      "damageType": "Piercing",
+      "damageComponents": [
+        {
+          "sourceType": "Kinetic",
+          "sourceValue": 3,
+          "damage": "3d4",
+          "damageType": "Piercing",
+          "assignFromDamageWheel": false,
+          "advancesWheel": false
+        }
+      ],
+      "linkedDeployableId": "ms_javelin_rockets::Javelin Rocket",
+      "wheelAssignmentSource": "linked_deployable",
+      "damageTypeWheelAssignments": {
+        "Kinetic": "Piercing"
+      }
+    }
+  },
+  "ms_magnetic_shield": {
+    "name": "Warden of the Iron Line",
+    "playerDescription": "Quick Action (1 AP): raise a 40-foot-long, 40-foot-high magnetic barrier starting adjacent to you. It obstructs movement by creatures or characters made at least partly of metal, but does not block line of sight. It lasts until the scene ends; creating another replaces the previous barrier. It provides half cover (+2 AC and Dexterity saves). While benefiting from that cover, a creature has resistance to Slashing, Bludgeoning, Piercing, Poison, Fire, Cold, Lightning, Thunder, and Acid damage.",
+    "mechanics": {
+      "activation": "quick",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "barrier": {
+        "shape": "line",
+        "lengthFeet": 40,
+        "heightFeet": 40,
+        "startsAtLeastOneSpaceAdjacentToShell": true,
+        "obstructsMovementFor": "creatures_or_characters_made_partly_of_metal",
+        "blocksLineOfSight": false,
+        "grantsCover": "half",
+        "coverModifiers": {
+          "ac": 2,
+          "dexteritySavingThrows": 2
+        }
+      },
+      "duration": "until_end_of_scene",
+      "replacementRule": "new_barrier_deactivates_previous",
+      "damageResistanceWhileBenefitingFromCover": [
+        "Slashing",
+        "Bludgeoning",
+        "Piercing",
+        "Poison",
+        "Fire",
+        "Cold",
+        "Lightning",
+        "Thunder",
+        "Acid"
+      ],
+      "sourceDamageFamilyMappings": {
+        "Kinetic": [
+          "Slashing",
+          "Bludgeoning",
+          "Piercing",
+          "Poison"
+        ],
+        "Explosive": [
+          "Fire",
+          "Cold",
+          "Lightning",
+          "Thunder",
+          "Acid"
+        ]
+      },
+      "sourceStatistics": {
+        "sourceLineLength": 4,
+        "sourceHeight": 4
+      }
+    }
+  },
+  "ms_manipulators": {
+    "name": "Dollmaker's Fingers",
+    "playerDescription": "Your Shell can manipulate tiny or delicate objects and operate pilot-scale controls, including touchpads that would otherwise be too small or sensitive for it. These manipulators provide no combat benefit.",
+    "mechanics": {
+      "activation": "passive",
+      "interactionCapability": [
+        "manipulate_tiny_objects",
+        "interact_with_delicate_controls",
+        "operate_pilot_scale_touchpads"
+      ],
+      "combatBenefit": false
+    }
+  },
+  "ms_mimic_mesh": {
+    "name": "Companion’s Reflex",
+    "playerDescription": "1 AP: choose an allied creature within your Sensors range. Until the end of your next turn, when a hostile creature takes an action against your chosen ally, you may use your Reaction to move up to 30 feet toward that ally before the action resolves. Follow the most direct route; this movement ignores hostile reach and does not provoke opportunity attacks. This Reaction can be used each time its trigger occurs.",
+    "mechanics": {
+      "activation": "quick",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "target": {
+        "type": "allied_creature",
+        "range": "shell_sensors"
+      },
+      "duration": "until_end_of_shell_next_turn",
+      "grantedReaction": {
+        "name": "Battlefield Awareness",
+        "trigger": "hostile_action_taken_against_chosen_ally",
+        "timing": "before_triggering_action_resolves",
+        "movementFeet": 30,
+        "route": "most_direct_toward_target",
+        "ignoresHostileReach": true,
+        "provokesOpportunityAttacks": false,
+        "frequency": "each_time_triggered"
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_puppetmaster": {
+    "name": "Shepherd of Crows",
+    "playerDescription": "Quick Tech Action — Guide the Flock: Move any number of drones within your Sensors, including drones belonging to other creatures, up to 40 feet in any direction. Quick Tech Action — Electropulse: Choose creatures within your Sensors that are adjacent to any drone or deployable, including ones owned by other creatures. They take 2d4 Radiant damage.",
+    "mechanics": {
+      "sourceName": "PUPPETMASTER",
+      "spCost": 2,
+      "unique": true,
+      "actions": [
+        {
+          "name": "Guide the Flock",
+          "activation": "quick_tech",
+          "targets": "any_number_of_drones_within_user_sensors",
+          "includesOtherOwners": true,
+          "movementFeet": 40,
+          "direction": "any"
+        },
+        {
+          "name": "Electropulse",
+          "activation": "quick_tech",
+          "targets": "creatures_chosen_by_user_within_sensors_and_adjacent_to_any_drone_or_deployable",
+          "includesOtherOwners": true,
+          "damage": {
+            "dice": "2d4",
+            "type": "Radiant",
+            "sourceExpression": "2 Energy",
+            "wheelAssignment": "existing_parent_assignment",
+            "advancesWheel": false
+          }
+        }
+      ],
+      "sourceMechanics": {
+        "damageTypeWheelAssignments": {
+          "Energy": "Radiant"
+        }
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "mf_tokugawa_alt_enkidu::trait:3": {
+    "name": "Mountain’s Measure",
+    "playerDescription": "You have advantage on Strength ability checks and Strength saving throws.",
+    "mechanics": {
+      "bonuses": [
+        {
+          "check": "Strength ability checks",
+          "conversion": "advantage",
+          "source": "+1 Accuracy"
+        },
+        {
+          "check": "Strength saving throws",
+          "conversion": "advantage",
+          "source": " +1 Accuracy"
+        }
+      ]
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "mf_tokugawa_alt_enkidu::trait:4": {
+    "name": "Red Ledger",
+    "playerDescription": "You always know whether a creature is at or below half its maximum HP, but not its exact HP.",
+    "mechanics": {
+      "information": "whether_creature_hp_is_at_or_below_half_maximum",
+      "exactValueRevealed": false
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "mf_tortuga::trait:1": {
+    "name": "Watchful Reprisal",
+    "playerDescription": "You have advantage on attack rolls made as Reactions.",
+    "mechanics": {
+      "attackRollModifier": {
+        "source": "1 Accuracy",
+        "converted": "advantage",
+        "condition": "attack_made_as_reaction"
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "mf_tortuga::trait:2": {
+    "name": "Bastion’s Shadow",
+    "playerDescription": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you.",
+    "mechanics": {
+      "effect": "three_quarters_cover",
+      "target": "adjacent_ally",
+      "bonuses": {
+        "AC": 5,
+        "dexterity_saves": 5,
+        "directional": "effects_originating_on_other_side"
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "mf_vlad::trait:1": {
+    "name": "Rending Hold",
+    "playerDescription": "When you reduce another creature’s Speed to 0, it is also Shredded for the same duration: its AC is reduced by 2 and it cannot benefit from damage resistance.",
+    "mechanics": {
+      "trigger": "reduce_another_creatures_speed_to_zero",
+      "additionalCondition": {
+        "name": "Shredded",
+        "effects": {
+          "AC": -2,
+          "damageResistanceDisabled": true
+        },
+        "duration": "same_as_speed_zero_effect"
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "mf_white_witch::trait:1": {
+    "name": "Ironroot",
+    "playerDescription": "You may use a Protocol to reduce your Speed to 0 until the end of your next turn. While your Speed is 0, you resist damage of the Kinetic wheel assignment and cannot be moved against your will or knocked Prone. The resistance’s wheel assignment is pending integration.",
+    "mechanics": {
+      "activation": "Protocol",
+      "selfCondition": {
+        "condition": "Speed 0",
+        "duration": "end_of_own_next_turn"
+      },
+      "whileSpeedZero": {
+        "resistance": {
+          "sourceType": "Kinetic",
+          "type": "pending_next_Kinetic_wheel_assignment",
+          "advancesWheel": true
+        },
+        "immunities": [
+          "involuntary_movement",
+          "Prone"
+        ]
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "mf_white_witch::trait:2": {
+    "name": "Adamant Reserve",
+    "playerDescription": "When you use Brace, gain temporary HP equal to 4 + your Grit before taking damage. The shared temporary HP pool absorbs incoming damage before structural damage modifiers.",
+    "mechanics": {
+      "trigger": "Brace",
+      "temporaryHp": "4 + Grit",
+      "timing": "before_damage",
+      "pool": "shared_nonstacking_shell_temporary_hp"
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "mf_white_witch::trait:4": {
+    "name": "Bastion Presence",
+    "logicalId": "mf_bastion_presence",
+    "playerDescription": "An allied creature adjacent to you can use you as three-quarters cover, gaining +5 AC and +5 on Dexterity saving throws against effects originating on the other side of you.",
+    "mechanics": {
+      "activation": "passive",
+      "grantsCover": "three_quarters",
+      "coverBonus": 5,
+      "eligibleTargets": "adjacent_allies",
+      "appliesAgainst": "effects_originating_on_far_side"
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "mf_zheng::trait:2": {
+    "name": "Frayed Reason",
+    "logicalId": "mf_frayed_reason",
+    "playerDescription": "You have disadvantage on Intelligence ability checks and Intelligence saving throws.",
+    "mechanics": {
+      "activation": "passive",
+      "abilityCheckDisadvantage": [
+        "Intelligence"
+      ],
+      "savingThrowDisadvantage": [
+        "Intelligence"
+      ]
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_ramjet": {
+    "name": "The Endless Charge",
+    "playerDescription": "First Action: Until the start of your next turn, when you Boost, move 20 feet farther. Your melee attacks (including Ram and Grapple) push their target 20 feet. Whenever you move during this effect, you must move your full Speed in a straight line, but you may stop early if an obstruction or hostile creature blocks you; you may change direction between separate movements. Activating this system deals 2d4 Force damage to its mounted structure (Instability 2).",
+    "mechanics": {
+      "sourceName": "Ramjet",
+      "spCost": 3,
+      "unique": true,
+      "activation": "first_action",
+      "actionCost": {
+        "type": "first_action",
+        "ap": 0
+      },
+      "duration": "until_start_of_shell_next_turn",
+      "boostMovementBonusFeet": 20,
+      "meleeAttackPushFeet": 20,
+      "movementRestriction": {
+        "mustMoveFullSpeed": true,
+        "path": "straight_line_per_movement",
+        "mayStopEarlyFor": [
+          "obstruction",
+          "hostile_creature"
+        ],
+        "mayChangeDirectionBetweenSeparateMovements": true
+      },
+      "instability": {
+        "value": 2,
+        "dice": "2d4",
+        "damageType": "Force",
+        "target": "mounted_structure",
+        "trigger": "activation",
+        "advancesWheel": false
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_rapid_burst_jump_jet_system": {
+    "name": "Stair of Wind",
+    "playerDescription": "When you Boost, you may fly during that movement. You must end the movement on the ground or another solid surface; otherwise, you immediately begin falling.",
+    "mechanics": {
+      "sourceName": "Rapid Burst Jump Jet System",
+      "spCost": 2,
+      "unique": true,
+      "trigger": "Boost",
+      "flight": {
+        "during": "Boost_movement",
+        "movementLimit": "Boost_movement_distance",
+        "mustEndOn": [
+          "ground",
+          "solid_surface"
+        ],
+        "otherwise": "immediately_begin_falling"
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_rapid_maneuver_jets": {
+    "name": "Gale Strider",
+    "playerDescription": "Once per round, when you Boost, you may fly during that movement, gain 3 temporary HP, and move through spaces occupied by larger creatures without treating them as difficult terrain or being Engaged by them. You cannot end your turn in another creature’s space and must end the flight where you can stand, or you fall. The trigger deals 1d4 Force damage to the mounted structure (Instability 1).",
+    "mechanics": {
+      "sourceName": "Rapid Maneuver Jets",
+      "spCost": 4,
+      "unique": true,
+      "trigger": "Boost",
+      "frequency": "once_per_round",
+      "flight": {
+        "during": "Boost_movement",
+        "movementLimit": "Boost_movement_distance",
+        "mustEndWhere": "can_stand",
+        "otherwise": "fall"
+      },
+      "temporaryHp": 3,
+      "movementExceptions": {
+        "mayPassThroughSpacesOccupiedBy": "larger_creatures",
+        "ignoresEngagementFrom": "larger_creatures",
+        "mayEndInOccupiedSpace": false
+      },
+      "instability": {
+        "value": 1,
+        "dice": "1d4",
+        "damageType": "Force",
+        "target": "mounted_structure",
+        "trigger": "once_per_round_boost_trigger",
+        "advancesWheel": false
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_reactive_weave": {
+    "name": "Veilstep Mantle",
+    "playerDescription": "When you use Guard (the Brace action), you become Invisible until the end of your next turn and may immediately move a distance equal to your Speed.",
+    "mechanics": {
+      "sourceName": "Reactive Weave",
+      "spCost": 1,
+      "unique": true,
+      "trigger": "Brace_Guard",
+      "condition": "Invisible",
+      "conditionDuration": "until_end_of_shell_next_turn",
+      "immediateMovement": "equal_to_shell_speed"
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_reinforced_cabling": {
+    "name": "The Skylark Line",
+    "playerDescription": "Once per turn while making a standard move, you may fly up to your Speed in a straight line along a clear path. You must end on an object or surface or begin falling. If you remain stationary, you may secure yourself to the destination, including a vertical or overhanging surface; if you are knocked Prone or pushed while secured, you fall. 1 AP: make a contested Strength check against a creature within 50 feet and line of sight. The loser falls Prone.",
+    "mechanics": {
+      "sourceName": "Reinforced Cabling",
+      "spCost": 2,
+      "actions": [
+        {
+          "name": "Grapple Swing",
+          "actionCost": {
+            "type": "passive"
+          },
+          "frequency": "once_per_turn",
+          "trigger": "during_standard_move",
+          "movement": {
+            "mode": "fly",
+            "distance": "up_to_shell_speed",
+            "path": "straight_line",
+            "requires": "clear_path",
+            "mustEndOn": [
+              "object",
+              "surface"
+            ],
+            "otherwise": "begin_falling"
+          },
+          "whileStationary": {
+            "maySecureToDestination": true,
+            "includes": [
+              "vertical_surface",
+              "overhanging_surface"
+            ]
+          },
+          "whileSecuredFallsIf": [
+            "knocked_prone",
+            "pushed"
+          ]
+        },
+        {
+          "name": "Drag Down",
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "target": {
+            "type": "creature",
+            "rangeFeet": 50,
+            "requiresLineOfSight": true
+          },
+          "contest": {
+            "ability": "Strength",
+            "opponentAbility": "Strength"
+          },
+          "loserCondition": "Prone"
+        }
+      ]
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_repulser_field": {
+    "name": "Unwelcome Tide",
+    "playerDescription": "1 AP: creatures in a 20-foot Burst centered on you make a Strength save against your Shell save DC or are pushed 20 feet directly away from you. Then all Mines in the area detonate simultaneously. You are Immune to damage and effects immediately caused by those mine detonations, but persistent effects still affect you. Activating this system deals 1d4 Force damage to its mounted structure (Instability 1).",
+    "mechanics": {
+      "sourceName": "Repulser Field",
+      "spCost": 1,
+      "unique": true,
+      "activation": "quick_action",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "area": {
+        "shape": "burst",
+        "radiusFeet": 20,
+        "center": "shell"
+      },
+      "save": {
+        "ability": "Strength",
+        "dc": "Shell save DC",
+        "onFailure": {
+          "forcedMovement": {
+            "direction": "directly_away_from_shell",
+            "distanceFeet": 20
+          }
+        }
+      },
+      "afterSave": {
+        "effect": "detonate_all_mines_simultaneously",
+        "area": "burst"
+      },
+      "immunity": {
+        "to": "damage_and_effects_immediately_caused_by_mines_detonated_by_this_system",
+        "excludes": "persistent_effects"
+      },
+      "instability": {
+        "value": 1,
+        "dice": "1d4",
+        "damageType": "Force",
+        "target": "mounted_structure",
+        "trigger": "activation",
+        "advancesWheel": false
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_retractable_profile": {
+    "name": "The Vanishing Form",
+    "playerDescription": "First Action: retract your major systems. While active, creatures have disadvantage on checks to locate you while you are Hidden, and ranged and Tech attacks against you have disadvantage. Your Speed is halved and you cannot make attacks, but you may take other actions. 1 AP: end this effect.",
+    "mechanics": {
+      "sourceName": "Retractable Profile",
+      "spCost": 1,
+      "activation": "first_action",
+      "actionCost": {
+        "type": "first_action",
+        "ap": 0
+      },
+      "endsWithAction": {
+        "type": "ap",
+        "ap": 1
+      },
+      "whileActive": {
+        "checksToLocateWhileHidden": "disadvantage",
+        "incomingRangedAttacks": "disadvantage",
+        "incomingTechAttacks": "disadvantage",
+        "speedMultiplier": 0.5,
+        "cannotMakeAttacks": true,
+        "mayTakeOtherActions": true
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_scanner_swarm": {
+    "name": "Glasswing Swarm",
+    "playerDescription": "You have advantage on Tech Attack rolls against creatures within 10 feet.",
+    "mechanics": {
+      "sourceName": "Scanner Swarm",
+      "spCost": 1,
+      "unique": true,
+      "bonus": {
+        "type": "advantage",
+        "appliesTo": "Tech Attack rolls",
+        "condition": "target_within_10_feet (adjacent)"
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_siege_stabilizers": {
+    "name": "Surefoot Bastion",
+    "playerDescription": "Quick Action (1 AP): extend or retract the stabilizers. While extended, ranged attacks gain 50 feet of range, your Speed is 0, you cannot make melee attacks, and you cannot make a ranged attack against or centered on a creature, object, or space within 50 feet.",
+    "mechanics": {
+      "sourceName": "Siege Stabilizers",
+      "spCost": 1,
+      "activation": "quick_action_toggle",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "extended": {
+        "rangedAttackRangeBonusFeet": 50,
+        "condition": "Speed 0",
+        "cannotMake": [
+          "melee_weapon_attacks"
+        ],
+        "rangedAttackRestriction": {
+          "cannotTargetOrCenterOnWithinFeet": 50,
+          "targets": [
+            "creatures",
+            "objects",
+            "spaces"
+          ]
+        }
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_stable_structure": {
+    "name": "Unbowed Core",
+    "playerDescription": "You have advantage on saving throws to avoid becoming Prone or being moved against your will.",
+    "mechanics": {
+      "spCost": 2,
+      "activation": "passive",
+      "advantageOnSavingThrows": [
+        "avoid Prone",
+        "avoid involuntary movement"
+      ]
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_stasis_barrier": {
+    "name": "The Quiet Wall",
+    "playerDescription": "Complexity 10. As a 1 AP action, expend one use to create a 40-foot-long, 40-foot-high barrier in free spaces, with at least one space adjacent to you. It is an obstruction that grants half cover (+2 AC and Dexterity saves) but does not block line of sight. When an attack targets a creature benefiting from its cover, roll 1d6; on 4–6 the barrier consumes the attack and it has no effect. It lasts until the scene ends or you dismiss it with a 1 AP action. This cover does not stack with Invisible.",
+    "mechanics": {
+      "spCost": 2,
+      "limited": {
+        "uses": 1,
+        "complexity": 10
+      },
+      "unique": true,
+      "activation": "quick_action",
+      "deployment": {
+        "actionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "geometry": {
+          "shape": "line",
+          "lengthFeet": 40,
+          "heightFeet": 40
+        },
+        "placement": "free_spaces_with_at_least_one_space_adjacent_to_owner"
+      },
+      "effect": {
+        "obstruction": true,
+        "cover": "half_cover",
+        "coverBonuses": {
+          "ac": 2,
+          "dexteritySaves": 2
+        },
+        "blocksLineOfSight": false,
+        "attackInterception": {
+          "trigger": "attack_targets_creature_benefiting_from_barrier_cover",
+          "die": "1d6",
+          "successOn": [
+            4,
+            5,
+            6
+          ],
+          "result": "attack_is_consumed_with_no_effect"
+        },
+        "duration": "until_end_of_scene",
+        "deactivationActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "nonStackingWith": "Invisible"
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_stasis_generator": {
+    "name": "Suspended Moment",
+    "playerDescription": "As a 1 AP action, choose yourself, a willing ally, or a hostile creature within 50 feet and line of sight. For each creature, this may be used only once per scene. The target is Stunned, immune to all damage and effects, and cannot be moved, targeted, or affected by any other creature or effect until the end of its next turn. A hostile target can make an Intelligence saving throw against your Shell save DC to ignore the effect.",
+    "mechanics": {
+      "spCost": 2,
+      "unique": true,
+      "activation": "quick_action",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "rangeFeet": 50,
+      "lineOfSight": true,
+      "targets": [
+        "self",
+        "willing_ally",
+        "hostile_creature"
+      ],
+      "usesPerTarget": {
+        "count": 1,
+        "period": "scene"
+      },
+      "hostileSave": {
+        "ability": "Intelligence",
+        "dc": "Shell save DC",
+        "success": "ignore_effect"
+      },
+      "effects": [
+        "Stunned",
+        "immunity_to_all_damage_and_effects",
+        "cannot_be_moved_targeted_or_affected_by_any_other_creature_or_effect"
+      ],
+      "duration": "until_end_of_target_next_turn"
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_stay_of_execution": {
+    "name": "Borrowed Moment",
+    "playerDescription": "Complexity 9. As a 1 AP Tech action, choose yourself or another creature within Sensors and line of sight. An unwilling target may make an Intelligence saving throw against your Shell save DC to resist. Until the end of its next turn, the target is immune to damage and effects from external sources. Active effects on it pause, and their durations and other relevant timers do not advance during this time. At the end of that turn, the target becomes Stunned until the end of its following turn; nothing can prevent or end this Stunned condition.",
+    "mechanics": {
+      "spCost": 2,
+      "limited": {
+        "uses": 2,
+        "complexity": 9
+      },
+      "unique": true,
+      "activation": "quick_tech",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "target": "self_or_creature_within_sensors_and_line_of_sight",
+      "save": {
+        "ability": "Intelligence",
+        "dc": "Shell save DC",
+        "appliesTo": "unwilling_target",
+        "success": "ignore_effect"
+      },
+      "firstDuration": "until_end_of_target_next_turn",
+      "firstDurationEffect": "immunity_to_damage_and_effects_from_external_sources",
+      "pauseActiveEffectsAndTimers": true,
+      "then": {
+        "condition": "Stunned",
+        "duration": "until_end_of_target_following_turn",
+        "preventOrClear": false
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_stuncrown": {
+    "name": "Sunblind Crown",
+    "playerDescription": "Complexity 9. As a 1 AP action, expend one use to create a flash in a 30-foot-radius area. Hostile creatures within the area and your line of sight make a Dexterity saving throw against your Shell save DC or become Suppressed, and an Intelligence saving throw or suffer disadvantage on attack rolls, ability checks, and saving throws. These effects last until the end of the target's next turn. Creatures with cover from you are unaffected.",
+    "mechanics": {
+      "spCost": 2,
+      "limited": {
+        "uses": 2,
+        "complexity": 9
+      },
+      "unique": true,
+      "activation": "quick_action",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "area": {
+        "shape": "radius",
+        "radiusFeet": 30
+      },
+      "target": "hostile_creatures_in_area_and_line_of_sight_not_in_cover_from_owner",
+      "saves": [
+        {
+          "ability": "Dexterity",
+          "failure": "Suppressed_until_end_of_target_next_turn"
+        },
+        {
+          "ability": "Intelligence",
+          "failure": "disadvantage_on_attack_rolls_ability_checks_and_saving_throws_until_end_of_target_next_turn"
+        }
+      ]
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_swarm_body": {
+    "name": "Thousandfold Mantle",
+    "playerDescription": "As a 1 AP action, release a swarm in a 10-foot-radius area at the end of your turn. Choose which creatures are affected. A creature that enters the area on its turn or starts its turn there makes an Intelligence saving throw against your Shell save DC, taking 3d4 Slashing damage on a failure. The damage increases by 3d4 for each of your turns you remain stationary, to a maximum of 9d4. The swarm ends when you move, including when moved involuntarily.",
+    "mechanics": {
+      "spCost": 2,
+      "activation": "quick_action",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "deploymentTiming": "end_of_activation_turn",
+      "area": {
+        "shape": "radius",
+        "radiusFeet": 10
+      },
+      "targetChoice": "owner_chooses_affected_characters",
+      "trigger": [
+        "creature_enters_area_on_its_turn",
+        "creature_starts_its_turn_in_area"
+      ],
+      "save": {
+        "ability": "Intelligence",
+        "dc": "Shell save DC",
+        "failure": "damage",
+        "success": "no_damage"
+      },
+      "damageProgression": {
+        "initial": "3d4",
+        "increasePerStationaryTurn": "3d4",
+        "maximum": "9d4",
+        "type": "Slashing",
+        "wheelAssignment": "existing_assignment",
+        "advancesWheel": false
+      },
+      "endsWhen": "owner_moves_voluntarily_or_involuntarily"
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_tlaloc_class_nhp": {
+    "name": "Raincaller NHP",
+    "playerDescription": "First Action: activate TLALOC Protocol. Until the start of your next turn, you are Immobilized. During this time, when a melee or ranged attack misses, you may reroll it once and choose a new target within the attack’s range. An area attack can retarget only a creature in the same area, and the same creature cannot be hit more than once by one action. Activation deals 2d4 Force damage to the mounted structure (Instability 2).",
+    "mechanics": {
+      "sourceName": "TLALOC-Class NHP",
+      "spCost": 3,
+      "aiTag": true,
+      "activation": "first_action",
+      "actionCost": {
+        "type": "first_action",
+        "ap": 0
+      },
+      "condition": "Immobilized",
+      "conditionDuration": "until_start_of_shell_next_turn",
+      "attackRerolls": {
+        "trigger": "melee_or_ranged_attack_misses",
+        "rerollsPerMiss": 1,
+        "mayChooseNewTarget": true,
+        "newTargetMustBeWithinOriginalAttackRange": true,
+        "areaAttackTargetMustBeInSameArea": true,
+        "targetCannotBeHitMoreThanOncePerAction": true
+      },
+      "instability": {
+        "value": 2,
+        "dice": "2d4",
+        "damageType": "Force",
+        "target": "mounted_structure",
+        "trigger": "activation",
+        "advancesWheel": false
+      },
+      "unique": true
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_total_strength_suite_ii": {
+    "name": "Grip of the Mountain",
+    "playerDescription": "First Action: deal 2d6 Kinetic-derived damage (type pending) to a creature you are Grappling. The damage type awaits ordered wheel integration.",
+    "mechanics": {
+      "sourceName": "Total Strength Suite II",
+      "spCost": 2,
+      "activation": "first_action",
+      "actionCost": {
+        "type": "first_action",
+        "ap": 0
+      },
+      "trigger": "at_least_one_creature_is_grappled_by_shell",
+      "target": "a_character_grappled_by_shell",
+      "damage": {
+        "sourceExpression": "1d6 Kinetic",
+        "expression": "2d6",
+        "damageSourceType": "Kinetic",
+        "damageType": "pending_ordered_assignment"
+      },
+      "damageTypeWheelAssignment": {
+        "sourceType": "Kinetic",
+        "assignment": "pending_ordered_integration",
+        "advancesOnce": true
+      },
+      "unique": true
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_total_strength_suite_iii": {
+    "name": "Mountain's Reprisal",
+    "playerDescription": "Full Action (2 AP): end your Grapple with a creature, push it up to 50 feet in any direction, and knock it Prone. It may pass through other creatures but must stop in a free space. Each creature it passes through makes a Strength save against your Shell save DC or becomes Prone. If it collides with an object or terrain, it stops, takes 2d6 damage of a pending Kinetic wheel assignment, and makes a Strength save or becomes Stunned until the end of its next turn.",
+    "mechanics": {
+      "sourceName": "Total Strength Suite III",
+      "spCost": 3,
+      "activation": "full_action",
+      "actionCost": {
+        "type": "ap",
+        "ap": 2
+      },
+      "trigger": "end_a_Grapple",
+      "targetEffect": {
+        "forcedMovement": {
+          "distanceFeet": 50,
+          "direction": "any",
+          "mayPassThroughOtherCreatures": true,
+          "mustEndInFreeSpace": true
+        },
+        "condition": "Prone",
+        "collision": {
+          "stopMovement": true,
+          "damage": {
+            "sourceExpression": "1d6 Kinetic",
+            "dice": "2d6",
+            "type": "pending_next_Kinetic_wheel_assignment",
+            "advancesWheel": true
+          },
+          "save": {
+            "ability": "Strength",
+            "dc": "Shell save DC",
+            "onFailure": {
+              "condition": "Stunned",
+              "duration": "end_of_target_next_turn"
+            }
+          }
+        }
+      },
+      "passedCreatureSave": {
+        "ability": "Strength",
+        "dc": "Shell save DC",
+        "onFailure": "Prone"
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_tracking_bug": {
+    "name": "The Unseen Pursuer",
+    "playerDescription": "Quick Tech (1 AP): make a Tech Attack against a creature within Sensors. On a hit, you know its exact location, current HP or structural AHP, and Speed; it cannot Hide, and you ignore its Invisible condition until the end of the scene. As a 1 AP action, it may remove the bug with an Engineering check.",
+    "mechanics": {
+      "sourceName": "Tracking Bug",
+      "spCost": 2,
+      "activation": "quick_tech",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "target": {
+        "type": "creature",
+        "range": "Sensors"
+      },
+      "attack": "Tech Attack against target Tech Defense",
+      "onHit": {
+        "duration": "end_of_scene",
+        "reveals": [
+          "exact_location",
+          "current_HP_or_structural_AHP",
+          "Speed"
+        ],
+        "targetCannot": [
+          "Hide"
+        ],
+        "userIgnoresTargetCondition": "Invisible"
+      },
+      "targetRemoval": {
+        "actionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "check": "Engineering"
+      }
+    },
+    "reviewStatus": "mechanically_validated"
   }
 }

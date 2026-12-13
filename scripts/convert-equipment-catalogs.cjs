@@ -5,11 +5,13 @@ const frames=JSON.parse(fs.readFileSync(path.join(root,'data/original-frames.jso
 const systems=JSON.parse(fs.readFileSync(path.join(root,'data/original-systems.json'),'utf8'));
 const names=fs.existsSync(path.join(root,'data/catalog-name-overrides.json'))?JSON.parse(fs.readFileSync(path.join(root,'data/catalog-name-overrides.json'),'utf8')):{};
 const manual=JSON.parse(fs.readFileSync(path.join(root,'data/nonweapon-manual-conversions.json'),'utf8'));
+const manualDeployablesPath=path.join(root,'data/nonweapon-deployable-manual-conversions.json');
+const manualDeployables=fs.existsSync(manualDeployablesPath)?JSON.parse(fs.readFileSync(manualDeployablesPath,'utf8')):{};
 const wheels={Kinetic:['Slashing','Bludgeoning','Piercing','Poison'],Explosive:['Fire','Cold','Lightning','Thunder','Acid'],Energy:['Psychic','Necrotic','Radiant'],Heat:['Force']};
 const statePath=path.join(root,'data/damage-wheel-state.json'); const wheelState=JSON.parse(fs.readFileSync(statePath,'utf8'));
 const counters={...(wheelState.equipmentCounters??wheelState.counters)};
 const previous={};
-for(const file of ['converted-frame-specs.json','converted-standard-systems.json','converted-core-systems.json']) if(fs.existsSync(path.join(root,'data',file))) for(const item of JSON.parse(fs.readFileSync(path.join(root,'data',file),'utf8'))) previous[item.id]=item;
+for(const file of ['converted-frame-specs.json','converted-standard-systems.json','converted-core-systems.json','converted-deployables.json']) if(fs.existsSync(path.join(root,'data',file))) for(const item of JSON.parse(fs.readFileSync(path.join(root,'data',file),'utf8'))) previous[item.id]=item;
 function expression(value){if(typeof value==='number')return `${value}d4`;const s=String(value??'0').trim();if(/^\d+$/.test(s))return `${s}d4`;return s.replace(/(\d+)d(\d+)\b/gi,(_,n,sides)=>`${Number(n)*(Number(sides)===3?1:2)}d${Number(sides)===3?6:sides}`).replace(/\+(\d+)(?!d)/gi,(_,n)=>` + ${n}d4`)}
 const approvedText=[
  [/\bJAMMED\b|\bJammed\b/g,'Suppressed'],[/\bSILENCED\b|\bSilenced\b/g,'Suppressed'],
@@ -24,6 +26,36 @@ const approvedText=[
  [/\bOVERTURNED\b/g,'Prone'],[/\bINTANGIBLE\b|\bIntangible\b/g,'Ethereal'],
 ];
 function convertText(value){if(typeof value!=='string')return value;return approvedText.reduce((text,[pattern,replacement])=>text.replace(new RegExp(pattern.source,pattern.flags.includes('i')?pattern.flags:`${pattern.flags}i`),replacement),value)}
+function resolveManualDamage(mechanics,assignments,damage,id){
+ if(!mechanics||typeof mechanics!=='object')return mechanics;
+ const output=JSON.parse(JSON.stringify(mechanics));
+ for(const component of output.damageComponents??[]){
+  const sourceType=component.sourceType;
+  if(!wheels[sourceType]||sourceType==='Heat')throw new Error(`${id} has invalid wheel-based manual damage type ${sourceType}`);
+  if(component.assignFromDamageWheel&&!assignments[sourceType]){const wheel=wheels[sourceType];assignments[sourceType]=wheel[(counters[sourceType]??0)%wheel.length];counters[sourceType]=(counters[sourceType]??0)+1;}
+  const requestedType=component.damageType??assignments[sourceType];
+  if(!requestedType)continue;
+  if(component.sourceCounter!==undefined&&wheels[sourceType][component.sourceCounter%wheels[sourceType].length]!==requestedType)throw new Error(`${id} ${sourceType} assignment ${requestedType} conflicts with recorded wheel counter ${component.sourceCounter}`);
+  if(assignments[sourceType]&&assignments[sourceType]!==requestedType)throw new Error(`${id} manual ${sourceType} assignment conflicts with its preserved ${assignments[sourceType]} wheel result`);
+  assignments[sourceType]=requestedType;
+  component.damageType=requestedType;component.damage=component.damage??expression(component.sourceValue);component.advancesWheel=component.advancesWheel??Boolean(component.assignFromDamageWheel||component.sourceCounter!==undefined);
+  const existing=damage.find((entry)=>entry.sourceType===sourceType&&String(entry.sourceValue)===String(component.sourceValue));
+  if(existing){if(existing.damageType!==requestedType)throw new Error(`${id} manual ${sourceType} assignment conflicts with converted damage ${existing.damageType}`);component.damage=existing.damage;continue;}
+  damage.push({sourceType,sourceValue:component.sourceValue,damage:component.damage,damageType:component.damageType,unresolved:null,advancesWheel:component.advancesWheel,sourceId:id,manualComponent:true});
+ }
+ return output;
+}
+function resolveDamageText(value,mechanics,assignments){
+ if(typeof value!=='string')return value;
+ return value.replace(/\{\{damage:([A-Za-z]+)\}\}/g,(_,sourceType)=>mechanics?.damageComponents?.find((component)=>component.sourceType===sourceType)?.damageType??assignments[sourceType]??sourceType)
+  .replace(/\{\{dice:([A-Za-z]+):([^}]+)\}\}/g,(_,sourceType,sourceValue)=>mechanics?.damageComponents?.find((component)=>component.sourceType===sourceType&&String(component.sourceValue)===sourceValue)?.damage??expression(sourceValue));
+}
+function resolveManualTemplates(value,mechanics,assignments){
+ if(typeof value==='string')return resolveDamageText(value,mechanics,assignments);
+ if(Array.isArray(value))return value.map((item)=>resolveManualTemplates(item,mechanics,assignments));
+ if(!value||typeof value!=='object')return value;
+ return Object.fromEntries(Object.entries(value).map(([key,item])=>[key,resolveManualTemplates(item,mechanics,assignments)]));
+}
 function convertRecord(record,id,kind,meta={}){
  const prior=previous[id]; const assignments={...(prior?.damageTypeWheelAssignments??{})}; const sourceDeep=JSON.parse(JSON.stringify(record));
  const damage=[]; const ranges=[]; const unresolved=new Set();
@@ -57,15 +89,18 @@ function convertRecord(record,id,kind,meta={}){
  }
  const mechanics=visit(record);
  const curated=manual[id]??null;
+ const curatedMechanics=resolveManualDamage(curated?.mechanics,assignments,damage,id);
+ const resolvedMechanics=resolveManualTemplates(curatedMechanics,curatedMechanics,assignments);
+ const playerDescription=resolveDamageText(curated?.playerDescription,resolvedMechanics,assignments);
  const fantasyName=curated?.name??names[id]??null;
  const item={id,kind,name:fantasyName,logicalId:curated?.logicalId??id,originalName:record.name??meta.originalName??record.active_name??record.passive_name??id,source:record._source??meta.source??null,sourceFrameId:meta.sourceFrameId??null,original:sourceDeep,converted:mechanics,damage,ranges,damageTypeWheelAssignments:assignments,spCost:kind==='standard-system'?Number(record.sp??0):0,conversionStatus:fantasyName?'needs_effect_review':'needs_name_and_effect_review',reviewFlags:[...unresolved]};
  if(!fantasyName)unresolved.add('fantasy_name_not_written');
  item.reviewFlags=[...unresolved];
  if(curated){
   item.name=curated.name;
-  item.playerDescription=curated.playerDescription;
-  item.mechanics=curated.mechanics;
-  item.converted={...item.converted,description:curated.playerDescription,effect:curated.playerDescription};
+  item.playerDescription=playerDescription;
+  item.mechanics=resolvedMechanics;
+  item.converted={...item.converted,description:playerDescription,effect:playerDescription};
   item.conversionStatus='complete';
   item.reviewFlags=[];
   item.manualConversion=true;
@@ -74,10 +109,14 @@ function convertRecord(record,id,kind,meta={}){
 }
 const frameSpecs=[]; const coreSystems=[]; const deployables=[];
 for(const frame of frames){
- (frame.traits??[]).forEach((trait,index)=>{const id=`${frame.id}::trait:${index+1}`;frameSpecs.push(convertRecord(trait,id,'frame-spec',{sourceFrameId:frame.id,originalName:trait.name,source:frame._source}));for(const d of trait.deployables??[])deployables.push({id:`${id}::${d.id??d.name}`,kind:'deployable',name:null,originalName:d.name??d.id??id,sourceOwnerId:id,original:d,converted:visitDeployable(d),spCost:0,reviewFlags:['fantasy_name_not_written',...(visitDeployable(d).reviewFlags??[])]})});
- if(frame.core_system){const id=`${frame.id}::core`;coreSystems.push(convertRecord(frame.core_system,id,'core-system',{sourceFrameId:frame.id,originalName:frame.core_system.name??frame.core_system.active_name,source:frame._source}));for(const d of frame.core_system.deployables??[])deployables.push({id:`${id}::${d.id??d.name}`,kind:'deployable',name:null,originalName:d.name??d.id??id,sourceOwnerId:id,original:d,converted:visitDeployable(d),spCost:0,reviewFlags:['fantasy_name_not_written',...(visitDeployable(d).reviewFlags??[])]})}
+ (frame.traits??[]).forEach((trait,index)=>{const id=`${frame.id}::trait:${index+1}`;frameSpecs.push(convertRecord(trait,id,'frame-spec',{sourceFrameId:frame.id,originalName:trait.name,source:frame._source}));for(const d of trait.deployables??[]){const deployableId=`${id}::${d.id??d.name}`;deployables.push(makeDeployable(d,deployableId,id))}});
+ if(frame.core_system){const id=`${frame.id}::core`;coreSystems.push(convertRecord(frame.core_system,id,'core-system',{sourceFrameId:frame.id,originalName:frame.core_system.name??frame.core_system.active_name,source:frame._source}));for(const d of frame.core_system.deployables??[]){const deployableId=`${id}::${d.id??d.name}`;deployables.push(makeDeployable(d,deployableId,id))}}
 }
-function visitDeployable(d){
+function makeDeployable(d,id,sourceOwnerId){
+ const converted=visitDeployable(d,id);
+ return {id,kind:'deployable',name:converted.name??null,originalName:d.name??d.id??id,sourceOwnerId,original:d,converted,playerDescription:converted.playerDescription??null,mechanics:converted.mechanics??null,damage:converted.damage??[],damageTypeWheelAssignments:converted.damageTypeWheelAssignments??{},conversionStatus:converted.conversionStatus??'needs_review',reviewFlags:converted.reviewFlags??[]};
+}
+function visitDeployable(d,id){
  const converted=JSON.parse(JSON.stringify(d)); const reviewFlags=[];
  for(const key of ['detail','description','name']) if(typeof converted[key]==='string') converted[key]=convertText(converted[key]);
  for(const key of ['range','recall','redeploy','activation']) if(typeof converted[key]==='string'){
@@ -93,10 +132,17 @@ function visitDeployable(d){
  if(converted.evasion!=null||converted.edef!=null) reviewFlags.push('deployable_defense_statistics_have_no_approved_conversion');
  if(converted.speed!=null) reviewFlags.push('deployable_movement_stat_has_no_approved_conversion');
  if(converted.size!=null) reviewFlags.push('deployable_size_to_huge_grid_conversion_needs_review');
- if(/\b(?:Heat|Burn|Core Point|Jammed|Silenced|Limited|Quick Action|Full Action|Lock On|Exposed)\b/i.test(JSON.stringify(converted))) reviewFlags.push('deployable_source_mechanic_needs_contextual_conversion');
- return {...converted,reviewFlags:[...new Set(reviewFlags)]};
+ const manual=manualDeployables[id];
+ if(/\b(?:Heat|Burn|Core Point|Jammed|Silenced|Limited|Quick Action|Full Action|Lock On|Exposed)\b/i.test(JSON.stringify(converted))&&!manual) reviewFlags.push('deployable_source_mechanic_needs_contextual_conversion');
+ if(!manual)return {...converted,reviewFlags:[...new Set(reviewFlags)]};
+ const assignments={...(previous[id]?.damageTypeWheelAssignments??{}),...(manual.wheelAssignments??{})}; const damage=[];
+ const mechanics=resolveManualDamage(manual.mechanics,assignments,damage,id);
+ const resolvedMechanics=resolveManualTemplates(mechanics,mechanics,assignments);
+ const playerDescription=resolveDamageText(manual.playerDescription,resolvedMechanics,assignments);
+ const flags=[...new Set([...reviewFlags,...(manual.reviewStatus==='blocked'?[`decision:${manual.decision}`]:[])])];
+ return {...converted,name:manual.name??converted.name,detail:playerDescription,description:playerDescription,playerDescription,mechanics:resolvedMechanics,damage,damageTypeWheelAssignments:assignments,conversionStatus:manual.reviewStatus==='mechanically_validated'?'complete':'blocked',reviewFlags:flags,...(manual.decision?{decision:manual.decision,reviewReason:manual.reason}: {})};
 }
-const standard=systems.map((item)=>{const result=convertRecord(item,item.id,'standard-system');for(const d of item.deployables??[])deployables.push({id:`${item.id}::${d.id??d.name}`,kind:'deployable',name:null,originalName:d.name??d.id??item.id,sourceOwnerId:item.id,original:d,converted:visitDeployable(d),spCost:0,reviewFlags:['fantasy_name_not_written',...(visitDeployable(d).reviewFlags??[])]});return result});
+const standard=systems.map((item)=>{const result=convertRecord(item,item.id,'standard-system');for(const d of item.deployables??[]){const id=`${item.id}::${d.id??d.name}`;deployables.push(makeDeployable(d,id,item.id))}return result});
 for(const [file,rows] of [['converted-frame-specs.json',frameSpecs],['converted-standard-systems.json',standard],['converted-core-systems.json',coreSystems],['converted-deployables.json',deployables]])fs.writeFileSync(path.join(root,'data',file),JSON.stringify(rows,null,2)+'\n');
 wheelState.equipmentCounters=counters;fs.writeFileSync(statePath,JSON.stringify(wheelState,null,2)+'\n');
 console.log(JSON.stringify({frameSpecs:frameSpecs.length,standardSystems:standard.length,coreSystems:coreSystems.length,deployables:deployables.length,completedNames:[...frameSpecs,...standard,...coreSystems].filter(x=>x.name).length,recordsNeedingReview:[...frameSpecs,...standard,...coreSystems].filter(x=>x.reviewFlags.length).length,wheelCounters:counters},null,2));

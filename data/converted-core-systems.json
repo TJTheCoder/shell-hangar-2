@@ -438,7 +438,7 @@
   {
     "id": "mf_blackbeard::core",
     "kind": "core-system",
-    "name": null,
+    "name": "The Kraken's Grasp",
     "logicalId": "mf_blackbeard::core",
     "originalName": "Assault Grapples",
     "source": {
@@ -494,7 +494,7 @@
     },
     "converted": {
       "name": "Assault Grapples",
-      "description": "The IPS-N-branded Assault Grappling System is a class-leading technology rated for hauling, supporting, and securing chassis of sizes up to Schedule 4. Grapple heads are interchangeable and can be swapped for engagement with soft or hard targets – either electrified or loaded with codespike systems for long-distance incapacitation.",
+      "description": "On the first time the Core is Exposed while this activation is available, harpoon any number of creatures within 50 feet and line of sight. Each target makes a Strength save against your Shell save DC. On a failure, it takes 4d6 Bludgeoning damage, falls Prone, is pulled adjacent to you (or as close as possible), and has its movement reduced to 0 until the end of its next turn. On a success, it takes half damage and suffers no other effect.",
       "active_name": "Omni-harpoon",
       "active_effect": "This system fires grappling harpoons at any number of targets within Range 5 and line of sight. Affected characters must succeed on a Hull save or take 2d6 Kinetic damage and be knocked Prone, then pulled adjacent to you, or as close as possible. They become movement speed 0 until the end of their next turn. On a success, they take half damage and are otherwise unaffected.",
       "sourceActivation": "Quick",
@@ -554,7 +554,8 @@
             }
           ]
         }
-      ]
+      ],
+      "effect": "On the first time the Core is Exposed while this activation is available, harpoon any number of creatures within 50 feet and line of sight. Each target makes a Strength save against your Shell save DC. On a failure, it takes 4d6 Bludgeoning damage, falls Prone, is pulled adjacent to you (or as close as possible), and has its movement reduced to 0 until the end of its next turn. On a success, it takes half damage and suffers no other effect."
     },
     "damage": [
       {
@@ -585,10 +586,36 @@
       "Kinetic": "Bludgeoning"
     },
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "On the first time the Core is Exposed while this activation is available, harpoon any number of creatures within 50 feet and line of sight. Each target makes a Strength save against your Shell save DC. On a failure, it takes 4d6 Bludgeoning damage, falls Prone, is pulled adjacent to you (or as close as possible), and has its movement reduced to 0 until the end of its next turn. On a success, it takes half damage and suffers no other effect.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "first_activation_on_core_exposed",
+      "targeting": {
+        "count": "any_number",
+        "rangeFeet": 50,
+        "lineOfSight": true
+      },
+      "save": "Strength",
+      "saveDc": "shell_save_dc",
+      "damage": {
+        "sourceType": "Kinetic",
+        "sourceValue": "2d6",
+        "damageType": "Bludgeoning",
+        "saveHalf": true,
+        "damage": "4d6"
+      },
+      "failureEffects": [
+        "Prone",
+        "pull_adjacent_or_as_close_as_possible",
+        "movement_0_until_end_of_target_next_turn"
+      ],
+      "successEffects": [
+        "half_damage_only"
+      ]
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_caliban::core",
@@ -727,7 +754,7 @@
   {
     "id": "mf_deaths_head::core",
     "kind": "core-system",
-    "name": null,
+    "name": "Deathmark Focus",
     "logicalId": "mf_deaths_head::core",
     "originalName": "Precognitive Targeting",
     "source": {
@@ -787,7 +814,7 @@
     },
     "converted": {
       "name": "Precognitive Targeting",
-      "description": "Precognition is the next step in human/AI interaction. Using a neural bridge, SSC’s precognitive targeting system allows pilots to learn constantly and unconsciously from data gathered in the field, equipping them to read situations before they develop. Precognition is highly experimental and the precise mechanisms unknown even to the designers, so SSC recommends limited, monitored use of this system.",
+      "description": "While the Core is Exposed, gain Mark for Death. As a 2 AP action, choose one creature 50–300 feet away and focus on it; while focused, your movement is 0 and you cannot take Reactions. Your ranged critical hits against that target deal bonus damage of the same type as the weapon: 2d6 for Light, 4d6 for Medium, or 6d6 for Heavy or Super weapons, provided the target has no cover and is more than 50 feet away. Use a First Action to end the focus.",
       "active_name": "Neural Shunt",
       "active_effect": "For the rest of this scene, you gain the Mark for Death action.",
       "active_effects": [
@@ -850,7 +877,8 @@
         "type": "first_action",
         "ap": 0
       },
-      "activation": "Protocol"
+      "activation": "Protocol",
+      "effect": "While the Core is Exposed, gain Mark for Death. As a 2 AP action, choose one creature 50–300 feet away and focus on it; while focused, your movement is 0 and you cannot take Reactions. Your ranged critical hits against that target deal bonus damage of the same type as the weapon: 2d6 for Light, 4d6 for Medium, or 6d6 for Heavy or Super weapons, provided the target has no cover and is more than 50 feet away. Use a First Action to end the focus."
     },
     "damage": [],
     "ranges": [
@@ -866,10 +894,56 @@
     ],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "While the Core is Exposed, gain Mark for Death. As a 2 AP action, choose one creature 50–300 feet away and focus on it; while focused, your movement is 0 and you cannot take Reactions. Your ranged critical hits against that target deal bonus damage of the same type as the weapon: 2d6 for Light, 4d6 for Medium, or 6d6 for Heavy or Super weapons, provided the target has no cover and is more than 50 feet away. Use a First Action to end the focus.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "first_activation_on_core_exposed",
+      "grantedActions": [
+        {
+          "name": "Mark for Death",
+          "actionCost": {
+            "type": "ap",
+            "ap": 2
+          },
+          "targetRangeFeet": {
+            "min": 50,
+            "max": 300
+          },
+          "effect": {
+            "focusedTarget": 1,
+            "selfConditions": [
+              "movement_0",
+              "cannot_take_reactions"
+            ],
+            "bonusDamageOn": {
+              "attack": "ranged_critical_hit",
+              "damageType": "same_as_weapon",
+              "requiresTarget": [
+                "no_cover",
+                "more_than_50_feet"
+              ],
+              "byWeaponWeight": {
+                "Light": "2d6",
+                "Medium": "4d6",
+                "Heavy": "6d6",
+                "Super": "6d6"
+              }
+            }
+          }
+        },
+        {
+          "name": "Cease Focus",
+          "actionCost": {
+            "type": "first_action",
+            "ap": 0
+          },
+          "effect": "end_focus"
+        }
+      ]
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_drake::core",
@@ -1042,7 +1116,7 @@
   {
     "id": "mf_dusk_wing::core",
     "kind": "core-system",
-    "name": null,
+    "name": "Hall of Mirrors",
     "logicalId": "mf_dusk_wing::core",
     "originalName": "DHIYED Articulation",
     "source": {
@@ -1084,7 +1158,7 @@
     },
     "converted": {
       "name": "DHIYED Articulation",
-      "description": "“Belief in what we could see, what we could touch – in what our COMP/CONs assured us was there, in our own subjectivity and memory. Belief in reality became a weapon. We approached the metavault knowing that we would face an unknown enemy, but we approached with the advantage of numbers and machine strength.<br>“DHIYED taught us as it killed us: through garbled comms chatter, through the screams of the dying, through the cackling of our mirror-selves as they killed us. Every spoofed signature, every temporal skip, every memetic, every non-Euclid – these were lessons.<br>“Do you understand?<br>“DHIYED the Teacher. DHIYED the Monster. As we killed it, DHIYED taught us what to fear, and how to face it.<br>“What do I fear now? That's a good question. What does the pilot fear who cracked open DHIYED’s casket?<br>“I don’t think we killed it. I think it wants us to believe we killed it – and I cannot imagine what it has done while we think ourselves safe.”",
+      "description": "While the Core is Exposed, leave a harmless, damage-immune hologram of your Shell in each space you leave when you begin a distinct movement during your turn. When a hostile creature starts its turn in, moves through, or moves adjacent to a hologram, it must make a Dexterity save against your Shell save DC or take 2d6 Psychic damage, or half as much on a success; that hologram then vanishes. As a 1 AP action, teleport to one of your holograms within 500 feet. All remaining holograms then detonate in 10-foot-radius bursts, each dealing 2d6 Psychic damage (Dexterity save for half); you cannot create new holograms until the start of your next turn.",
       "active_name": "Hall of Mirrors",
       "active_effect": "For the rest of the scene, whenever you start a unique movement during your turn (e.g., a standard move, Boost, or movement granted by talents or systems), you leave a holographic imprint of yourself behind in the space from which you started. These are illusory objects the same Size as you that have Immunity to all damage and effects and aren’t obstructions.<br>When hostile characters start their turn in, move through, or move adjacent to the space occupied by a hologram, it detonates. They must succeed on an Agility save or take 1d6 energy damage. On a success, they take half damage.<br>You also gain the Hologram Teleport Quick Action.",
       "active_actions": [
@@ -1130,7 +1204,8 @@
         "type": "first_action",
         "ap": 0
       },
-      "activation": "Protocol"
+      "activation": "Protocol",
+      "effect": "While the Core is Exposed, leave a harmless, damage-immune hologram of your Shell in each space you leave when you begin a distinct movement during your turn. When a hostile creature starts its turn in, moves through, or moves adjacent to a hologram, it must make a Dexterity save against your Shell save DC or take 2d6 Psychic damage, or half as much on a success; that hologram then vanishes. As a 1 AP action, teleport to one of your holograms within 500 feet. All remaining holograms then detonate in 10-foot-radius bursts, each dealing 2d6 Psychic damage (Dexterity save for half); you cannot create new holograms until the start of your next turn."
     },
     "damage": [
       {
@@ -1161,11 +1236,59 @@
       "Energy": "Psychic"
     },
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "source_terminology_or_resource_needs_contextual_conversion",
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "While the Core is Exposed, leave a harmless, damage-immune hologram of your Shell in each space you leave when you begin a distinct movement during your turn. When a hostile creature starts its turn in, moves through, or moves adjacent to a hologram, it must make a Dexterity save against your Shell save DC or take 2d6 Psychic damage, or half as much on a success; that hologram then vanishes. As a 1 AP action, teleport to one of your holograms within 500 feet. All remaining holograms then detonate in 10-foot-radius bursts, each dealing 2d6 Psychic damage (Dexterity save for half); you cannot create new holograms until the start of your next turn.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "active_while_core_exposed",
+      "hologramCreation": {
+        "trigger": "each_unique_movement_started_during_own_turn",
+        "placement": "space_departed",
+        "size": "same_as_shell",
+        "obstruction": false,
+        "damageImmunity": "all",
+        "duration": "while_core_exposed"
+      },
+      "hologramTrigger": {
+        "target": "hostile_creature",
+        "when": [
+          "starts_turn_in",
+          "moves_through",
+          "moves_adjacent"
+        ],
+        "save": "Dexterity",
+        "saveDc": "shell_save_dc",
+        "damage": {
+          "sourceType": "Energy",
+          "sourceValue": "1d6",
+          "damageType": "Psychic",
+          "saveHalf": true,
+          "damage": "2d6"
+        },
+        "removeHologram": true
+      },
+      "teleport": {
+        "actionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "rangeFeet": 500,
+        "destination": "any_hologram",
+        "detonatesAllRemaining": true,
+        "burstRadiusFeet": 10,
+        "damage": {
+          "sourceType": "Energy",
+          "sourceValue": "1d6",
+          "damageType": "Psychic",
+          "save": "Dexterity",
+          "saveHalf": true,
+          "damage": "2d6"
+        },
+        "recreateBlockedUntil": "start_of_next_turn"
+      }
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_Empakaai_alt_blackbeard::core",
@@ -2735,7 +2858,7 @@
   {
     "id": "mf_metalmark::core",
     "kind": "core-system",
-    "name": null,
+    "name": "Gloaming Shroud",
     "logicalId": "mf_metalmark::core",
     "originalName": "Tactical Cloak",
     "source": {
@@ -2767,7 +2890,7 @@
     },
     "converted": {
       "name": "Tactical Cloak",
-      "description": "Tactical cloaks are tight-knit, tight-bind weaves of reactive fabric – high-license tech restricted to pilots of Metalmark Classification II or higher. The weave covers roughly 80% of a mech’s surface area, giving it a dull quality when viewed through optics or with the naked eye. Beyond their use as regular camouflage, activated tactical cloaks bend light in a way that makes their wearers nearly impossible to see.",
+      "description": "While your Core is Exposed and intact, you are Invisible for the duration of that state.",
       "active_name": "Tactical Cloak",
       "active_effect": "You are Invisible for the rest of the scene.",
       "active_effects": [
@@ -2788,21 +2911,28 @@
         "type": "first_action",
         "ap": 0
       },
-      "activation": "Protocol"
+      "activation": "Protocol",
+      "effect": "While your Core is Exposed and intact, you are Invisible for the duration of that state."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "While your Core is Exposed and intact, you are Invisible for the duration of that state.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "active_while_core_exposed",
+      "condition": "Invisible",
+      "endsWhen": "core_exposed_ends_or_core_destroyed"
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_micro_monarch::core",
     "kind": "core-system",
-    "name": null,
+    "name": "Heaven's Downpour",
     "logicalId": "mf_micro_monarch::core",
     "originalName": "SSC-41 Tengu-Assisted Missile Tubes",
     "source": {
@@ -2847,7 +2977,7 @@
     },
     "converted": {
       "name": "SSC-41 Tengu-Assisted Missile Tubes",
-      "description": "By redlining its integrated Vigilante launchers, the Viceroy can deliver a devastating saturation bombardment of its close surroundings. Weathering the onslaught thanks to its blast-resistant exterior, the Viceroy can utilize this salvo, when coupled with the miniaturized Tengu one-burst jump system, for a variety of advanced battlefield tactics. This allows it to either deliver a near-unstoppable alpha strike or make a dramatic exit. “Heaven’s downpour” is a technique that strikes fear in any that face a Viceroy pilot in combat.",
+      "description": "Core Exposed: as a 1 AP action, fire a missile swarm centered on yourself in a 30-foot-radius burst. Hostile creatures in the area make a Strength save against your Shell save DC, taking 2d6 + 3d4 Lightning damage and becoming Prone on a failure, or taking half damage and remaining standing on a success. You may consume a Mark on an affected creature to make it fail the save. Before or after this action, you may Fly up to your Speed, ignoring opportunity attacks; you must end in a space that supports you or fall.",
       "active_name": "Heaven’s Downpour",
       "active_effect": "Center a Burst 3 missile swarm on yourself. Hostile characters in the area must succeed on a Hull save or take 1d6+3 Explosive damage and be knocked Prone. On a successful save they take half damage and remain standing. You may consume an affected character’s advantage on its next applicable attack to make them automatically fail the save. <br>Before or after taking this action you may Fly up to your Speed, ignoring Engagement and Reactions. You must end this movement on solid ground or begin falling.",
       "use": "Encounter",
@@ -2896,7 +3026,8 @@
             }
           ]
         }
-      ]
+      ],
+      "effect": "Core Exposed: as a 1 AP action, fire a missile swarm centered on yourself in a 30-foot-radius burst. Hostile creatures in the area make a Strength save against your Shell save DC, taking 2d6 + 3d4 Lightning damage and becoming Prone on a failure, or taking half damage and remaining standing on a success. You may consume a Mark on an affected creature to make it fail the save. Before or after this action, you may Fly up to your Speed, ignoring opportunity attacks; you must end in a space that supports you or fall."
     },
     "damage": [
       {
@@ -2924,11 +3055,49 @@
       "Explosive": "Lightning"
     },
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "source_terminology_or_resource_needs_contextual_conversion",
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "Core Exposed: as a 1 AP action, fire a missile swarm centered on yourself in a 30-foot-radius burst. Hostile creatures in the area make a Strength save against your Shell save DC, taking 2d6 + 3d4 Lightning damage and becoming Prone on a failure, or taking half damage and remaining standing on a success. You may consume a Mark on an affected creature to make it fail the save. Before or after this action, you may Fly up to your Speed, ignoring opportunity attacks; you must end in a space that supports you or fall.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "active_while_core_exposed",
+      "actionCost": {
+        "type": "ap",
+        "ap": 1
+      },
+      "area": {
+        "shape": "radius",
+        "radiusFeet": 30,
+        "center": "self"
+      },
+      "target": "hostile_creatures_in_area",
+      "save": {
+        "ability": "Strength",
+        "dc": "Shell save DC",
+        "failure": "full_damage_and_Prone",
+        "success": "half_damage_and_remain_standing"
+      },
+      "damageComponents": [
+        {
+          "sourceType": "Explosive",
+          "sourceValue": "1d6+3",
+          "assignFromDamageWheel": true,
+          "damageType": "Lightning",
+          "damage": "2d6 + 3d4",
+          "advancesWheel": true
+        }
+      ],
+      "consumeMarkToFailSave": true,
+      "movement": {
+        "beforeOrAfter": true,
+        "type": "Fly",
+        "distance": "Speed",
+        "ignoresOpportunityAttacks": true,
+        "mustEndSupported": true
+      },
+      "integratedWeaponSource": "Vigilante launchers"
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_minotaur::core",
@@ -3051,7 +3220,7 @@
   {
     "id": "mf_minotaur_alt_wraith::core",
     "kind": "core-system",
-    "name": null,
+    "name": "Name-Breaker",
     "logicalId": "mf_minotaur_alt_wraith::core",
     "originalName": "Execration of the Names of the Unworthy Dead",
     "source": {
@@ -3119,7 +3288,7 @@
     },
     "converted": {
       "name": "Execration of the Names of the Unworthy Dead",
-      "description": "“I inscribe thy name, I threaten thee with the second death. I kill thy name, and this I kill thee again in the afterlife.“",
+      "description": "While the Core is intact, you gain Execrate: once per round as a 1 AP action, choose a creature within 30 feet of one of your Void Husks and line of sight. A willing ally may choose to be affected; a hostile creature may make an Intelligence save against your Shell save DC to resist. An affected creature becomes Ethereal until it moves adjacent to or starts its turn adjacent to a Void Husk, which returns it to physical space. Core Exposed: as a 1 AP action, choose one hostile creature and one allied creature within 50 feet and line of sight of you or a Void Husk; both become Ethereal until the end of your next turn. Both targets are required.",
       "active_name": "Weighing of Inequitable Hearts",
       "active_effect": "One hostile character and one allied character both within Range 5 and line of sight to you or a void husk, become Ethereal until the end of your next turn. Two characters must be chosen for this effect to occur. This ability is <b>Efficient</b> and will refund 1 Core Point at the end of any scene in which this ability was used.",
       "active_effects": [
@@ -3194,7 +3363,8 @@
             }
           ]
         }
-      ]
+      ],
+      "effect": "While the Core is intact, you gain Execrate: once per round as a 1 AP action, choose a creature within 30 feet of one of your Void Husks and line of sight. A willing ally may choose to be affected; a hostile creature may make an Intelligence save against your Shell save DC to resist. An affected creature becomes Ethereal until it moves adjacent to or starts its turn adjacent to a Void Husk, which returns it to physical space. Core Exposed: as a 1 AP action, choose one hostile creature and one allied creature within 50 feet and line of sight of you or a Void Husk; both become Ethereal until the end of your next turn. Both targets are required."
     },
     "damage": [],
     "ranges": [
@@ -3217,16 +3387,56 @@
     ],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "source_terminology_or_resource_needs_contextual_conversion",
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "While the Core is intact, you gain Execrate: once per round as a 1 AP action, choose a creature within 30 feet of one of your Void Husks and line of sight. A willing ally may choose to be affected; a hostile creature may make an Intelligence save against your Shell save DC to resist. An affected creature becomes Ethereal until it moves adjacent to or starts its turn adjacent to a Void Husk, which returns it to physical space. Core Exposed: as a 1 AP action, choose one hostile creature and one allied creature within 50 feet and line of sight of you or a Void Husk; both become Ethereal until the end of your next turn. Both targets are required.",
+    "mechanics": {
+      "activation": "passive_and_core_exposed",
+      "coreLifecycle": "passive_while_core_intact; active_while_core_exposed",
+      "passiveAction": {
+        "name": "Execrate",
+        "actionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "frequency": "once_per_round",
+        "rangeFeet": 30,
+        "lineOfSight": true,
+        "origin": "self_or_void_husk",
+        "allyMayDecline": true,
+        "hostileSave": {
+          "ability": "Intelligence",
+          "dc": "Shell save DC"
+        },
+        "condition": "Ethereal",
+        "endsWhen": [
+          "moves_adjacent_to_void_husk",
+          "starts_turn_adjacent_to_void_husk"
+        ]
+      },
+      "activeAction": {
+        "actionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "rangeFeet": 50,
+        "lineOfSight": true,
+        "origin": "self_or_void_husk",
+        "targets": [
+          "one_hostile_creature",
+          "one_allied_creature"
+        ],
+        "bothRequired": true,
+        "condition": "Ethereal",
+        "duration": "end_of_next_turn"
+      }
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_monarch::core",
     "kind": "core-system",
-    "name": null,
+    "name": "Divine Punishment",
     "logicalId": "mf_monarch::core",
     "originalName": "SSC-30 High-Penetration Missile System",
     "source": {
@@ -3267,7 +3477,7 @@
     },
     "converted": {
       "name": "SSC-30 High-Penetration Missile System",
-      "description": "The SSC-30 High-Penetration Missile System (SSC-30 HPMS) is a mech-mounted micro-missile delivery system capable of tremendous combat output. Using the SSC-30 HPMS, the Monarch can carry – and deliver – its payload of 60 or more deadly, miniaturized Avenger warheads in a single volley.",
+      "description": "Core Exposed: as a 2 AP action, choose any number of creatures within 500 feet that have an unobstructed path to you. Each makes a Dexterity save against your Shell save DC, taking 2d6 + 4d4 Acid damage on a failure or half on a success.",
       "active_name": "Divine Punishment",
       "active_effect": "Choose any number of characters within range 50: your targets must each succeed on an Agility save or take 1d6+4 explosive. On a success, they take half damage. These self-guiding missiles can reach any target as long as there is a path to do so.",
       "active_actions": [
@@ -3312,7 +3522,8 @@
         "type": "ap",
         "ap": 2
       },
-      "activation": "Full"
+      "activation": "Full",
+      "effect": "Core Exposed: as a 2 AP action, choose any number of creatures within 500 feet that have an unobstructed path to you. Each makes a Dexterity save against your Shell save DC, taking 2d6 + 4d4 Acid damage on a failure or half on a success."
     },
     "damage": [
       {
@@ -3343,10 +3554,38 @@
       "Explosive": "Acid"
     },
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "Core Exposed: as a 2 AP action, choose any number of creatures within 500 feet that have an unobstructed path to you. Each makes a Dexterity save against your Shell save DC, taking 2d6 + 4d4 Acid damage on a failure or half on a success.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "active_while_core_exposed",
+      "actionCost": {
+        "type": "ap",
+        "ap": 2
+      },
+      "rangeFeet": 500,
+      "requiresPath": true,
+      "target": "any_number_of_creatures",
+      "save": {
+        "ability": "Dexterity",
+        "dc": "Shell save DC",
+        "halfDamageOnSuccess": true
+      },
+      "damageComponents": [
+        {
+          "sourceType": "Explosive",
+          "sourceValue": "1d6+4",
+          "assignFromDamageWheel": true,
+          "damageType": "Acid",
+          "damage": "2d6 + 4d4",
+          "advancesWheel": true
+        }
+      ],
+      "area": "individual_targets_not_an_aoe",
+      "weaponSource": "SSC-30 High-Penetration Missile System"
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_mourning_cloak::core",
@@ -3490,7 +3729,7 @@
   {
     "id": "mf_nelson::core",
     "kind": "core-system",
-    "name": null,
+    "name": "Perpetual Momentum Drive",
     "logicalId": "mf_nelson::core",
     "originalName": "Perpetual Momentum Drive",
     "source": {
@@ -3518,7 +3757,7 @@
     },
     "converted": {
       "name": "Perpetual Momentum Drive",
-      "description": "IPS-N’s Perpetual Momentum Drive exploits fighter-tier nearlight spooling to capture and sustain a passive .000001 ls charge, able to be dumped into boost systems upon command. Chassis equipped with this drive require heavy reinforcement, including strengthened joints and limbs, and installation of a k-comp crash couch to protect the pilot from sudden g-force and shear.",
+      "description": "Core Exposed for the scene: after you make an attack, you may move up to 40 feet in any direction. This movement does not provoke opportunity attacks and cannot be used while Suppressed or while your Speed is 0.",
       "active_name": "Engage Drive",
       "active_effect": "For the rest of the scene, Skirmisher allows you to move 4 spaces at a time instead of 1 space.",
       "active_actions": [
@@ -3539,17 +3778,30 @@
         "type": "first_action",
         "ap": 0
       },
-      "activation": "Protocol"
+      "activation": "Protocol",
+      "effect": "Core Exposed for the scene: after you make an attack, you may move up to 40 feet in any direction. This movement does not provoke opportunity attacks and cannot be used while Suppressed or while your Speed is 0."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "source_terminology_or_resource_needs_contextual_conversion",
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "Core Exposed for the scene: after you make an attack, you may move up to 40 feet in any direction. This movement does not provoke opportunity attacks and cannot be used while Suppressed or while your Speed is 0.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "active_while_core_exposed",
+      "duration": "scene",
+      "trigger": "after_making_an_attack",
+      "movementFeet": 40,
+      "direction": "any",
+      "ignoresOpportunityAttacks": true,
+      "cannotUseWhile": [
+        "Suppressed",
+        "Speed_0"
+      ]
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_pegasus::core",
@@ -3900,7 +4152,7 @@
   {
     "id": "mf_standard_pattern_i_everest::core",
     "kind": "core-system",
-    "name": null,
+    "name": "Pilgrim's Surge",
     "logicalId": "mf_standard_pattern_i_everest::core",
     "originalName": "Hyperspec Fuel Injector",
     "source": {
@@ -3977,17 +4229,38 @@
           "id": "attack",
           "accuracy": 1
         }
-      ]
+      ],
+      "description": "Core Exposed: for the rest of the scene, gain +1 Accuracy on attacks, checks, and saves. Once per turn, you may Boost as a free action.",
+      "effect": "Core Exposed: for the rest of the scene, gain +1 Accuracy on attacks, checks, and saves. Once per turn, you may Boost as a free action."
     },
     "damage": [],
     "ranges": [],
     "damageTypeWheelAssignments": {},
     "spCost": 0,
-    "conversionStatus": "needs_name_and_effect_review",
-    "reviewFlags": [
-      "source_terminology_or_resource_needs_contextual_conversion",
-      "fantasy_name_not_written"
-    ]
+    "conversionStatus": "complete",
+    "reviewFlags": [],
+    "playerDescription": "Core Exposed: for the rest of the scene, gain +1 Accuracy on attacks, checks, and saves. Once per turn, you may Boost as a free action.",
+    "mechanics": {
+      "activation": "core_exposed",
+      "coreLifecycle": "active_while_core_exposed",
+      "duration": "scene",
+      "bonuses": {
+        "attackRolls": {
+          "accuracy": 1
+        },
+        "abilityChecks": {
+          "accuracy": 1
+        },
+        "savingThrows": {
+          "accuracy": 1
+        }
+      },
+      "freeAction": {
+        "name": "Boost",
+        "frequency": "once_per_turn"
+      }
+    },
+    "manualConversion": true
   },
   {
     "id": "mf_störtebeker::core",

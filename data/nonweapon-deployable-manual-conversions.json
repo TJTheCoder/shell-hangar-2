@@ -1,0 +1,2086 @@
+{
+  "mf_hydra::core::Guardian OROCHI Drone": {
+    "name": "Guardian OROCHI Drone",
+    "playerDescription": "Ranged attacks against allied creatures adjacent to this drone have disadvantage. You may recall or redeploy it as a 1 AP action.",
+    "mechanics": {
+      "effectProfile": {
+        "effect": "Ranged attacks against allied characters adjacent to the drone are made with disadvantage.",
+        "recallActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "redeployActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "sourceStatistics": {
+          "size": 0.5,
+          "hp": "5 + {grit}",
+          "evasion": "{evasion}",
+          "edef": "{edef}",
+          "speed": "{speed}"
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_durability_defense_movement_and_size",
+    "reason": "The protective effect and recall/redeploy costs are directly convertible. Its HP formula, Evasion, E-Defense, Speed, and Size still lack approved mappings, so the deployed entity is not fully specified."
+  },
+  "mf_hydra::core::Snare OROCHI Drone": {
+    "name": "Snare OROCHI Drone",
+    "playerDescription": "When a creature starts its turn adjacent to this drone or first moves adjacent during a round, it makes a Dexterity save. On a failure its Speed becomes 0 while it remains adjacent. This ends if the drone is destroyed, the creature leaves adjacency, or it succeeds on a Dexterity save as a 1 AP action. Recall and redeploy each cost 1 AP.",
+    "mechanics": {
+      "effectProfile": {
+        "trigger": "A creature starts its turn adjacent to the drone or first moves adjacent to it in a round.",
+        "save": "Dexterity",
+        "failure": "The creature's speed becomes 0 while it remains adjacent to the drone.",
+        "clearWhen": [
+          "drone is destroyed",
+          "creature is no longer adjacent",
+          "creature succeeds on a Dexterity save using a 1 AP action"
+        ],
+        "recallActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "redeployActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "sourceStatistics": {
+          "size": 0.5,
+          "hp": "5 + {grit}",
+          "evasion": "{evasion}",
+          "edef": "{edef}",
+          "speed": "{speed}"
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_durability_defense_movement_and_size",
+    "reason": "The trigger, save, Immobilized-to-speed-0 conversion, quick-action cost, and expiration conditions are convertible. The drone's size and creature statistics remain unmapped."
+  },
+  "mf_hydra::core::Shredder OROCHI Drone": {
+    "name": "Shredder OROCHI Drone",
+    "playerDescription": "When a creature starts its turn adjacent to this drone or first moves adjacent during a round, it makes a Strength save. On a failure it takes {{dice:Kinetic:1}} {{damage:Kinetic}} damage, and its AC is reduced by 2 and it loses damage resistances until the end of its next turn. Recall and redeploy each cost 1 AP.",
+    "mechanics": {
+      "effectProfile": {
+        "trigger": "A creature starts its turn adjacent to the drone or first moves adjacent to it in a round.",
+        "save": "Strength",
+        "failure": {
+          "damage": "{{dice:Kinetic:1}}",
+          "damageSourceType": "Kinetic",
+          "damageType": "{{damage:Kinetic}}",
+          "condition": "AC is reduced by 2 and the creature loses all damage resistances until the end of its next turn."
+        },
+        "recallActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "redeployActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "sourceStatistics": {
+          "size": 0.5,
+          "hp": "5 + {grit}",
+          "evasion": "{evasion}",
+          "edef": "{edef}",
+          "speed": "{speed}"
+        }
+      },
+      "damageComponents": [
+        {
+          "sourceType": "Kinetic",
+          "sourceValue": 1,
+          "assignFromDamageWheel": true
+        }
+      ]
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_stats_and_central_damage_wheel_integration",
+    "reason": "Hull save maps to Strength; 1 source damage maps to 1d4; Shredded maps to AC −2 and no damage resistances for the stated duration. Assign its Kinetic damage type through the central wheel without changing existing assignments. Drone statistics remain unresolved."
+  },
+  "mf_hydra::core::Hunter OROCHI Drone": {
+    "name": "Hunter OROCHI Drone",
+    "playerDescription": "When a creature starts its turn adjacent to this drone or first moves adjacent during a round, it makes an Intelligence save. On a failure, that creature becomes Marked; the next attack roll against it has advantage, then the Mark ends. Recall and redeploy each cost 1 AP.",
+    "mechanics": {
+      "effectProfile": {
+        "trigger": "A creature starts its turn adjacent to the drone or first moves adjacent to it in a round.",
+        "save": "Intelligence",
+        "failure": "The creature becomes Marked; the next attack roll against it has advantage, then the Mark ends.",
+        "recallActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "redeployActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "sourceStatistics": {
+          "size": 0.5,
+          "hp": "5 + {grit}",
+          "evasion": "{evasion}",
+          "edef": "{edef}",
+          "speed": "{speed}"
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_durability_defense_movement_and_size",
+    "reason": "Systems save maps to Intelligence and Lock On maps to the existing Marked-target advantage rule. Only the drone's unresolved size and statistics prevent a complete deployable record."
+  },
+  "mf_kobold::trait:2::Slag Spray": {
+    "name": "Slag Spray",
+    "playerDescription": "Once per round as a 1 AP action, place this terrain mound within 30 feet and line of sight. It grants three-quarters cover (+5 AC and Dexterity saves). Its object HP, AC, and footprint conversion remain unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "placement": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "rangeFeet": 30,
+          "lineOfSight": true,
+          "frequency": "once_per_round"
+        },
+        "effect": "Terrain mound grants three-quarters cover (+5 AC and Dexterity saves).",
+        "sourceStatistics": {
+          "size": 1,
+          "hp": 10,
+          "evasion": 5
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_object_durability_and_size",
+    "reason": "Range 3 converts to 30 feet; Quick converts to 1 AP; the approved cover conversion applies. The mound's object HP, Evasion-to-AC mapping, and Size-to-footprint conversion remain unresolved."
+  },
+  "mf_minotaur_alt_wraith::trait:1::Void Husk": {
+    "name": "Void Husk",
+    "playerDescription": "Once per round when you hit a creature with a Tech Attack, create a Void Husk in a free space within 30 feet of that target. It is a non-obstructing Ethereal object the same size as its target, immune to damage and effects, and lasts until the scene ends. It emits a 20-foot-radius aura affecting Ethereal and non-Ethereal creatures; hostile creatures in it have half Speed.",
+    "mechanics": {
+      "effectProfile": {
+        "placement": {
+          "trigger": "Calendula hits a creature with a Tech Attack",
+          "frequency": "once_per_round",
+          "rangeFeet": 30,
+          "targetReference": "the target of that Tech Attack"
+        },
+        "object": {
+          "obstruction": false,
+          "size": "same as target",
+          "damageImmunity": "all damage and effects",
+          "duration": "until end of scene"
+        },
+        "aura": {
+          "radiusFeet": 20,
+          "affects": "Ethereal and non-Ethereal creatures",
+          "hostileEffect": "movement speed is halved while at least partly in the aura"
+        }
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "mf_zheng::trait:1::Destructive Swing Cover": {
+    "name": "Destructive Swing Cover",
+    "playerDescription": "At the end of your turn, if you made a melee attack against a hostile creature, create this terrain cover in a free adjacent space. It grants three-quarters cover (+5 AC and Dexterity saves). Its object HP, AC, and footprint conversion remain unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "creationTrigger": "At the end of the Zheng's turn after it made at least one melee attack against a hostile creature.",
+        "placement": "A free adjacent space",
+        "effect": "Terrain grants three-quarters cover (+5 AC and Dexterity saves).",
+        "sourceStatistics": {
+          "size": 1,
+          "hp": 10,
+          "evasion": 5
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_object_durability_and_size",
+    "reason": "The creation trigger, location, and cover conversion are directly representable. Its object HP, Evasion-to-AC mapping, and Size-to-footprint conversion remain unresolved."
+  },
+  "ms_aegis_shield_generator::Aegis Shield Generator": {
+    "name": "Aegis Shield Generator",
+    "playerDescription": "As a 1 AP action, deploy this generator in a free adjacent space. It protects a 10-foot-radius area and has three power dice. As a Reaction when a creature or object in the area takes damage, roll one remaining d6 and reduce the damage by that amount. It lasts until the scene ends, the dice are depleted, or the generator is destroyed. Its object HP, AC, and footprint conversion remain unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "placement": "free adjacent space",
+          "area": "Burst 1 = 10-foot radius",
+          "limitedUses": 1
+        },
+        "shield": {
+          "trigger": "a chosen creature or object at least partly in the area takes damage",
+          "response": "reaction",
+          "reduction": "roll one remaining d6 and reduce the damage by that amount",
+          "uses": 3,
+          "duration": "rest of scene, until depleted, or until generator is destroyed"
+        },
+        "sourceStatistics": {
+          "size": 1,
+          "hp": 10,
+          "evasion": 5
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_stats_and_limited_system_uses",
+    "reason": "Burst 1, reaction timing, three d6 uses, and direct damage reduction are representable. The deployable's HP, Evasion, and Size still lack approved object mappings. The parent system's 2 SP and Limited 1 remain on the granting system, not on the deployable. The granting system also has Limited uses; refresh/availability after the converted use is unresolved."
+  },
+  "ms_assassin_drone::Assassin Drone": {
+    "name": "Assassin Drone",
+    "playerDescription": "Deploy within Sensors and line of sight; the drone attacks hostile creatures that start movement in or enter its 20-foot-radius area. It makes a ranged attack with your Grit bonus and deals {{dice:Kinetic:3}} {{damage:Kinetic}}; the Grit-to-attack conversion and drone statistics remain unresolved. Recall or redeploy costs 1 AP. It remains until recalled, destroyed, or scene end.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "range": "adjacent space",
+          "area": "Blast 2 = 20-foot radius",
+          "lineOfSight": true,
+          "withinSensors": true
+        },
+        "recallActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "redeployActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "duration": "until recalled, destroyed, or end of scene",
+        "attack": {
+          "trigger": "hostile creature starts movement in or enters the designated area",
+          "attackType": "ranged",
+          "attackBonusSource": "Grit bonus; mapping to Shell attack modifier unresolved",
+          "damage": "{{dice:Kinetic:3}}",
+          "damageSourceType": "Kinetic",
+          "damageType": "{{damage:Kinetic}}",
+          "frequency": "any number of times per round"
+        },
+        "sourceStatistics": {
+          "size": 0.5,
+          "hp": 5,
+          "evasion": 10,
+          "edef": 10
+        }
+      },
+      "damageComponents": [
+        {
+          "sourceType": "Kinetic",
+          "sourceValue": 3,
+          "assignFromDamageWheel": true
+        }
+      ]
+    },
+    "reviewStatus": "blocked",
+    "decision": "grit_to_attack_modifier_and_deployable_stats",
+    "reason": "Distances, action costs, trigger, ranged attack, and 3 source damage to 3d4 are captured. Grit lacks an approved attack-bonus conversion here; the Kinetic wheel type must be assigned centrally. HP, Evasion, E-Defense, and Size also need deployable mappings."
+  },
+  "ms_autoloader_drone::Autoloader Drone": {
+    "name": "Autoloader Drone",
+    "playerDescription": "Once per round, an adjacent creature may use a 1 AP action to reload a Loading weapon. The drone deactivates at scene end. The Shell catalog does not track reload state, and the drone statistics remain unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "benefit": "Once per round, one adjacent character can reload a Loading weapon as a 1 AP action.",
+        "duration": "until end of scene",
+        "sourceStatistics": {
+          "size": 0.5,
+          "hp": 5,
+          "evasion": 10,
+          "edef": 10
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "reload_state_and_deployable_stats",
+    "reason": "The benefit depends on magazine/reload state, which the Shell weapon model does not track; Loading is already represented as Complexity 4. The drone's HP, Evasion, E-Defense, and Size also have no approved mappings. Do not invent a free-use replacement. The granting system also has Limited uses; refresh/availability after the converted use is unresolved."
+  },
+  "ms_bb_breach_blast_charges::Breaching Charge": {
+    "name": "Breaching Charge",
+    "playerDescription": "Place this charge in an adjacent free space, on a wall, cover, or terrain. Detonate it as a 1 AP action. Creatures in a 10-foot-radius area make a Dexterity save, taking {{dice:Explosive:2d6}} {{damage:Explosive}} on a failure or half on a success. Objects and terrain are automatically hit for {{dice:Explosive:30}} {{damage:Explosive}}; object damage resolution remains unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "placement": "Adjacent free space, wall, cover, or terrain",
+        "detonationActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "area": "Burst 1 = 10-foot radius",
+        "creatures": {
+          "save": "Dexterity",
+          "failureDamage": {
+            "dice": "{{dice:Explosive:2d6}}",
+            "damageType": "{{damage:Explosive}}"
+          },
+          "successDamage": "half damage, rounded down",
+          "damageSourceType": "Explosive",
+          "damageType": "pending centralized Explosive wheel assignment"
+        },
+        "objectsAndTerrain": {
+          "automaticHit": true,
+          "damage": {
+            "dice": "{{dice:Explosive:30}}",
+            "damageType": "{{damage:Explosive}}"
+          },
+          "damageSourceType": "Explosive",
+          "damageType": "pending centralized Explosive wheel assignment"
+        }
+      },
+      "damageComponents": [
+        {
+          "sourceType": "Explosive",
+          "sourceValue": "2d6",
+          "assignFromDamageWheel": true
+        },
+        {
+          "sourceType": "Explosive",
+          "sourceValue": 30,
+          "assignFromDamageWheel": true
+        }
+      ]
+    },
+    "reviewStatus": "blocked",
+    "decision": "central_damage_wheel_assignment_and_object_damage_resolution",
+    "reason": "Quick maps to 1 AP, Burst 1 to 10 feet, Agility to Dexterity, and damage dice follow the established conversion (2d6 to 4d6; 30 to 30d4). AP has no separate armor interaction in the Shell rules. The Kinetic/Explosive wheel assignment must use the centralized counters, and object/terrain damage has no common AHP model. The granting system also has Limited uses; refresh/availability after the converted use is unresolved."
+  },
+  "ms_blink_charges::Blink Mine": {
+    "name": "Blink Mine",
+    "playerDescription": "When this mine detonates, the affected creature makes an Intelligence save. On a success, it teleports to a free valid space chosen within 50 feet of the mine. On a failure, it teleports the same way and becomes Suppressed until the end of its next turn. The source does not specify how to deploy or detonate this mine.",
+    "mechanics": {
+      "effectProfile": {
+        "onDetonation": {
+          "save": "Intelligence",
+          "saveSuccess": "teleport to a free, valid space chosen by the user within 50 feet of the mine; no condition",
+          "saveFailure": "same teleport, then Suppressed until the end of the target's next turn"
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "mine_trigger_and_deployment_resolution",
+    "reason": "Range 5 maps to 50 feet, Engineering to Intelligence, and Jammed to Suppressed. The deployable source only says 'once detonated' and omits how/when this mine is deployed or detonated, so its trigger and action costs cannot be completed from the source record. The parent system's separate Warp Grenade profile must remain independently converted. The granting system also has Limited uses; refresh/availability after the converted use is unresolved."
+  },
+  "ms_caltrop_launcher::Caltrop Field": {
+    "name": "Caltrop Field",
+    "playerDescription": "As a 1 AP action, cover a free 10-foot-radius area within 50 feet with caltrops. The ground is difficult terrain until scene end. A mech entering the area for the first time in a round or ending its turn there takes 1d6 Fire damage. The original Size 3 footprint conversion remains unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "placement": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "rangeFeet": 50,
+          "area": {
+            "shape": "radius",
+            "radiusFeet": 10
+          },
+          "requiresFreeSpace": true
+        },
+        "terrain": {
+          "difficult": true,
+          "duration": "scene"
+        },
+        "damage": {
+          "triggers": [
+            "mech_enters_area_first_time_each_round",
+            "mech_ends_turn_in_area"
+          ],
+          "dice": "1d6",
+          "sourceType": "Explosive",
+          "damageType": "Fire",
+          "armorPiercingSourceTag": true
+        },
+        "sourceSize": 3
+      },
+      "damageComponents": [
+        {
+          "sourceType": "Explosive",
+          "sourceValue": "1d3",
+          "damageType": "Fire",
+          "assignFromDamageWheel": false,
+          "advancesWheel": false
+        }
+      ]
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_size_to_footprint",
+    "reason": "The source gives the caltrop zone, area, scene duration, trigger timing, and 1d3-to-1d6 damage conversion. Its Size 3 footprint has no approved mapping. The Explosive wheel assignment is the next deterministic equipment assignment (counter 21); AP has no separate interaction because the Shell rules have no Armor mitigation statistic or attack roll here.",
+    "wheelAssignments": {
+      "Explosive": "Fire"
+    }
+  },
+  "ms_clamp_bombs::Clamp Bombs": {
+    "name": "Clamp Bombs",
+    "playerDescription": "Complexity 7; Quick Action (1 AP): fire bombs at a creature within your Sensors. It makes an Intelligence save against your Shell save DC or the bombs attach. At the end of its next turn, they detonate for 2d6 + 3d4 Cold damage; each adjacent creature takes half that damage. The target may disarm and remove them by voluntarily moving at least 40 feet before its turn ends.",
+    "mechanics": {
+      "effectProfile": {
+        "activation": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "complexity": 7
+        },
+        "target": {
+          "range": "Sensors",
+          "save": {
+            "ability": "Intelligence",
+            "dc": "Shell save DC"
+          }
+        },
+        "saveFailure": {
+          "condition": "bombs_attached",
+          "detonation": "end_of_target_next_turn",
+          "damage": {
+            "dice": "2d6 + 3d4",
+            "sourceType": "Explosive",
+            "damageType": "Cold"
+          },
+          "adjacentCreatureDamage": "half_target_damage"
+        },
+        "escape": {
+          "trigger": "target_voluntarily_moves",
+          "distanceFeet": 40,
+          "deadline": "end_of_target_turn",
+          "effect": "disarm_and_remove_bombs"
+        }
+      },
+      "damageComponents": [
+        {
+          "sourceType": "Explosive",
+          "sourceValue": "1d6+3",
+          "damageType": "Cold",
+          "assignFromDamageWheel": false,
+          "advancesWheel": false
+        }
+      ]
+    },
+    "reviewStatus": "mechanically_validated",
+    "wheelAssignments": {
+      "Explosive": "Cold"
+    }
+  },
+  "ms_exo_markeys_fusebox::Markey’s Fusebox": {
+    "name": "Markey’s Fusebox",
+    "playerDescription": "Complexity 9. As a 1 AP action, expend a use to place this mine in a free adjacent space. It arms at round end and detonates if damaged. The source also detonates it if it takes Heat, which remains unresolved. Creatures in a 30-foot-radius area make a Dexterity save, taking 4d6 Lightning damage on a failure or half on a success; they are pushed out of the area as far as possible. Mine statistics and footprint remain unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "complexity": 9,
+          "placement": "free_adjacent_space"
+        },
+        "arming": "end_of_round",
+        "triggers": [
+          "mine_takes_damage",
+          {
+            "source": "mine_takes_Heat",
+            "unresolved": true
+          }
+        ],
+        "area": {
+          "shape": "radius",
+          "radiusFeet": 30
+        },
+        "save": {
+          "ability": "Dexterity",
+          "dc": "Shell save DC",
+          "failureDamage": {
+            "dice": "4d6",
+            "sourceType": "Explosive",
+            "damageType": "Lightning"
+          },
+          "successDamage": "half_damage"
+        },
+        "forcedMovement": "push_out_of_area_as_far_as_possible",
+        "sourceStatistics": {
+          "size": 0.5,
+          "hp": 10,
+          "evasion": 5,
+          "edef": 5,
+          "heatcap": 10
+        }
+      },
+      "damageComponents": [
+        {
+          "sourceType": "Explosive",
+          "sourceValue": "2d6",
+          "assignFromDamageWheel": true,
+          "advancesWheel": true,
+          "sourceCounter": 22
+        }
+      ]
+    },
+    "reviewStatus": "blocked",
+    "decision": "heat_trigger_and_deployable_statistics",
+    "reason": "The 2d6 Explosive damage becomes 4d6 Thunder using the next wheel value. Range, save, scene-independent round arming, and damage trigger are captured. The Heat trigger has no approved conversion after removal of Heat, and HP/Evasion/E-Defense/Size remain unresolved. Limited 2 converts to Complexity 9; use availability follows the unresolved Limited system-use rule."
+  },
+  "ms_ferrospike_barrier::Ferrospike Barrier": {
+    "name": "Ferrospike Barrier",
+    "playerDescription": "As a 1 AP action, spray the barrier into a free adjacent space. Until the start of your next turn it does not obstruct movement. It then becomes a solid object that grants hard cover. The first time each round a creature would enter its space, it takes 2d6 Slashing damage. You can have only one active barrier; creating another dissolves the first. Its Size 2 footprint, 20 HP, and Evasion 5 need object-stat conversion.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "placement": "free_adjacent_space"
+        },
+        "obstructionBegins": "start_of_owner_next_turn",
+        "cover": "hard_cover",
+        "entryDamage": {
+          "trigger": "first_creature_enters_space_each_round",
+          "dice": "2d6",
+          "sourceType": "Kinetic",
+          "damageType": "Slashing",
+          "armorPiercingSourceTag": true
+        },
+        "uniqueInstance": true,
+        "replacement": "new_barrier_dissolves_previous",
+        "sourceStatistics": {
+          "size": 2,
+          "hp": 20,
+          "evasion": 5
+        }
+      },
+      "damageComponents": [
+        {
+          "sourceType": "Kinetic",
+          "sourceValue": "1d6",
+          "damageType": "Slashing",
+          "assignFromDamageWheel": false,
+          "advancesWheel": false
+        }
+      ]
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_object_durability_defense_and_size",
+    "reason": "Quick maps to 1 AP, adjacent placement and the delayed obstruction/cover/entry trigger are represented, and the 1d6 Kinetic damage becomes 2d6 Piercing. The object's Size 2 footprint, HP and Evasion remain unmapped. AP has no separate Armor mitigation in this ruleset.",
+    "wheelAssignments": {
+      "Kinetic": "Slashing"
+    }
+  },
+  "ms_flash_charges::Flash Mine": {
+    "name": "Flash Mine",
+    "playerDescription": "When a creature moves adjacent to or over the mine, it detonates in a 10-foot-radius area. Creatures in the area make a Dexterity save; on a failure, they can draw line of sight only to adjacent spaces until the end of their next turn. The source does not specify mine placement or its action cost. The granting system is Complexity 9, converted from Limited 2.",
+    "mechanics": {
+      "effectProfile": {
+        "trigger": "creature_moves_adjacent_to_or_over_mine",
+        "area": {
+          "shape": "radius",
+          "radiusFeet": 10
+        },
+        "save": {
+          "ability": "Dexterity",
+          "dc": "Shell save DC",
+          "failure": "line_of_sight_limited_to_adjacent_spaces"
+        },
+        "duration": "end_of_target_next_turn",
+        "sourceActivationAndPlacement": "unspecified",
+        "ownerComplexity": 9
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "mine_placement_action_and_limited_replenishment",
+    "reason": "The Burst area, trigger, save, and custom line-of-sight restriction can be retained directly. Unlike the separate Flash Grenade profile, the mine record gives no placement action, range, or deployment rule. Its owner Limited 2 maps to Complexity 9, but no separate finite use/refresh tracking is approved."
+  },
+  "ms_forge_2_subaltern_squad::Emplacement": {
+    "name": "Emplacement",
+    "playerDescription": "Complexity 5. As a 1 AP action, start this project in a free space within 50 feet and line of sight. It completes at the start of your next turn with 15 HP, if not destroyed first. It is immovable. The Size 1 structure is 30 feet high; its upper platform accommodates a combined Size 1 and grants hard cover in all directions through firing slits. Creatures may enter or exit from an adjacent space as a 1 AP action. Creatures and deployables may stand on its roof without gaining cover. Grid footprint, occupancy, and object durability rules remain unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "complexity": 5,
+          "rangeFeet": 50,
+          "lineOfSight": true,
+          "placement": "free_space"
+        },
+        "construction": {
+          "finishes": "start_of_owner_next_turn",
+          "initialHp": 5,
+          "completionHpIncrease": 10,
+          "maximumAndCurrentHpAfterCompletion": 15,
+          "canceledIfDestroyed": true
+        },
+        "structure": {
+          "immovable": true,
+          "sourceSize": 1,
+          "heightFeet": 30,
+          "platform": {
+            "heightFraction": "1/3",
+            "sourceCombinedOccupantSize": 1,
+            "hardCover": "all_directions",
+            "firingSlitsBlockLineOfSight": false
+          },
+          "entryExit": {
+            "from": "adjacent_space",
+            "actionCost": {
+              "type": "ap",
+              "ap": 1
+            },
+            "destination": "shielded_platform"
+          },
+          "roofAllows": [
+            "creatures",
+            "deployables"
+          ],
+          "roofCover": false
+        },
+        "ownerLimit": {
+          "sourceLimited": 6,
+          "convertedComplexity": 5,
+          "usesUnresolved": true
+        },
+        "subalternsTargetable": false,
+        "subalternsReturnWhen": [
+          "project_destroyed",
+          "project_canceled",
+          "project_finished"
+        ]
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_size_occupancy_and_forge_overcharge",
+    "reason": "The 1 AP project activation, Range 5, delayed completion, +10 HP on finish, immovability, cover, entry/exit, roof, and subaltern return triggers are converted. Size-based occupancy and the structure's footprint/durability lack approved mappings. Forge-2 can also Overcharge to bypass its per-round limit, but the converted Surge rule does not establish this system-specific repeat interaction; do not invent it. Limited 6 maps to Complexity 5; the status of repeated uses awaits the shared Limited-use rule."
+  },
+  "ms_forge_2_subaltern_squad::Snare Foam": {
+    "name": "Snare Foam",
+    "playerDescription": "Complexity 5. As a 1 AP action, start the project in a free space within 50 feet and line of sight. It finishes at the start of your next turn with 15 HP and creates a 20-foot-radius area of difficult terrain. Destroying it ends the effect. Its Size 1 footprint and HP model remain unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "complexity": 5,
+          "rangeFeet": 50,
+          "lineOfSight": true,
+          "placement": "free_space"
+        },
+        "construction": {
+          "finishes": "start_of_owner_next_turn",
+          "initialHp": 5,
+          "completionHpIncrease": 10,
+          "maximumAndCurrentHpAfterCompletion": 15,
+          "canceledIfDestroyed": true
+        },
+        "area": {
+          "shape": "radius",
+          "radiusFeet": 20,
+          "terrain": "difficult"
+        },
+        "removedWhen": "project_destroyed",
+        "ownerLimit": {
+          "sourceLimited": 6,
+          "convertedComplexity": 5,
+          "usesUnresolved": true
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_size_occupancy_and_forge_overcharge",
+    "reason": "Range, line of sight, project timing, 15 HP completion, Burst 2, difficult terrain, and destruction cleanup are represented. Size 1 footprint and deployable HP conversion remain unresolved; Forge-2's Overcharge repeat clause also needs a system-specific approved interaction. Limited 6 maps to Complexity 5, with use tracking still awaiting the shared rule."
+  },
+  "ms_forge_2_subaltern_squad::Damping Station": {
+    "name": "Damping Station",
+    "playerDescription": "Complexity 5. As a 1 AP action, start this project in a free space within 50 feet and line of sight. It completes at the start of your next turn with 15 HP and creates a 10-foot-radius field. The source says the field grants immunity to Burn and clears existing Burn; those effects have no approved equivalent after Burn became immediate Force damage. Its Size 1 footprint and object HP mapping remain unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "complexity": 5,
+          "rangeFeet": 50,
+          "lineOfSight": true,
+          "placement": "free_space"
+        },
+        "construction": {
+          "finishes": "start_of_owner_next_turn",
+          "initialHp": 5,
+          "completionHpIncrease": 10,
+          "maximumAndCurrentHpAfterCompletion": 15,
+          "canceledIfDestroyed": true
+        },
+        "area": {
+          "shape": "radius",
+          "radiusFeet": 10
+        },
+        "sourceEffect": {
+          "beneficiaries": "allied_characters_in_area",
+          "burnImmunity": "unresolved_after_burn_to_force_conversion",
+          "clearBurn": "unresolved_burn_tracking_is_not_used"
+        },
+        "ownerLimit": {
+          "sourceLimited": 6,
+          "convertedComplexity": 5,
+          "usesUnresolved": true
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "burn_immunity_and_clearing_after_burn_conversion",
+    "reason": "Project placement, timing, radius, and completed HP are converted. Burn immunity and clearing cannot be translated without either tracking the deleted Burn keyword or broadly granting Force immunity; neither is authorized. Size/HP and Forge-2 Overcharge/use interactions also remain unresolved."
+  },
+  "ms_forge_2_subaltern_squad::Armor Pack": {
+    "name": "Armor Pack",
+    "playerDescription": "Complexity 5. As a 1 AP action, start the project in a free space within 50 feet and line of sight. Once finished at the start of your next turn, it latches to the next allied creature to move adjacent, destroys the project, and grants +1 Armor until scene end. Armor has no approved mapping to AC or damage mitigation, so that bonus remains unresolved. The project's Size 1 footprint and 15 HP are also unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "complexity": 5,
+          "rangeFeet": 50,
+          "lineOfSight": true,
+          "placement": "free_space"
+        },
+        "construction": {
+          "finishes": "start_of_owner_next_turn",
+          "initialHp": 5,
+          "completionHpIncrease": 10,
+          "maximumAndCurrentHpAfterCompletion": 15,
+          "canceledIfDestroyed": true
+        },
+        "latchTrigger": "first_ally_moves_adjacent_after_project_finished",
+        "projectDestroyedOnLatch": true,
+        "armorBonus": {
+          "sourceValue": 1,
+          "duration": "scene",
+          "conversion": "unresolved_armor_to_ac_or_damage_reduction"
+        },
+        "ownerLimit": {
+          "sourceLimited": 6,
+          "convertedComplexity": 5,
+          "usesUnresolved": true
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "armor_to_ac_or_damage_reduction_and_project_stats",
+    "reason": "Deployment and latch timing are captured, including the source's +10 HP on project completion. Lancer Armor is not equivalent to D&D AC or a defined damage reduction in Shell Hangar; do not choose an interpretation. Size/HP and Forge-2 Overcharge/use interactions also remain unresolved."
+  },
+  "ms_grounding_charges::Grounding Mine": {
+    "name": "Grounding Mine",
+    "playerDescription": "Complexity 9. After the mine has been placed, detonate it remotely as a 1 AP action. Choose one creature within 50 feet of it; it makes a Strength save against your Shell save DC or is pulled toward the mine as far as possible and knocked Prone. A flying creature that fails is also forced to land without falling damage. The source does not specify how the mine is placed or its action cost.",
+    "mechanics": {
+      "effectProfile": {
+        "ownerComplexity": 9,
+        "detonation": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "targetRangeFeetFromMine": 50,
+          "targetCount": 1,
+          "save": {
+            "ability": "Strength",
+            "dc": "Shell save DC"
+          },
+          "failure": [
+            "pulled_toward_mine_as_far_as_possible",
+            "Prone"
+          ],
+          "flyingTargetFailure": [
+            "forced_to_land",
+            "no_fall_damage"
+          ]
+        },
+        "placement": "unspecified_in_source",
+        "sourceLimit": 2
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "mine_placement_and_limited_use_tracking",
+    "reason": "The remote 1 AP detonation, 50-foot range, Hull-to-Strength save, pull, Prone, and forced landing without falling damage are converted. The source never defines how/where the mine is initially placed. Limited 2 maps to Complexity 9 but finite use tracking/refresh remains a shared unresolved question."
+  },
+  "ms_h0r_os_system_upgrade_ii::Construct Other: Ideal Image": {
+    "name": "Construct Other: Ideal Image",
+    "playerDescription": "Quick Tech (1 AP): create a construct in a free adjacent space. It grants three-quarters cover (+5 AC and Dexterity saves), blocks line of sight, and is immune to damage. It lasts until scene end. A creature cannot willingly enter it; if a creature tries to stand on it or is pushed into it, the construct dissipates. An adjacent creature can spend 2 AP to remove it with a successful Intelligence ability check. Its Size 2 footprint has no approved conversion.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "placement": "free_adjacent_space"
+        },
+        "object": {
+          "sourceSize": 2,
+          "cover": "three_quarters",
+          "coverBonus": 5,
+          "blocksLineOfSight": true,
+          "damageImmunity": "all_damage",
+          "blocksVoluntaryEntry": true,
+          "dissipatesWhen": [
+            "creature_attempts_to_stand_on_it",
+            "creature_is_involuntarily_moved_into_it"
+          ],
+          "duration": "scene"
+        },
+        "removal": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 2
+          },
+          "adjacent": true,
+          "check": "Intelligence ability check",
+          "success": "destroy_construct"
+        },
+        "createsReplacement": "previous_construct_disappears"
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "size_footprint_conversion",
+    "reason": "Cover, obstruction/line-of-sight, damage immunity, placement, full action removal, and replacement behavior are represented. Size 2 footprint has no approved Shell Hangar mapping; preserving it as a sourceSize does not fully specify grid occupancy. The Systems check maps to Intelligence under the standard ability conversion."
+  },
+  "ms_h0r_os_system_upgrade_ii::Construct Other: False Idol": {
+    "name": "Construct Other: False Idol",
+    "playerDescription": "Quick Tech (1 AP): create a decoy within Sensors that resembles you or an allied creature also within Sensors. Before a hostile creature with line of sight to the decoy acts against the original target, it makes an Intelligence save against your Shell save DC. On a failure it cannot target the original and believes the decoy is real until the end of its next turn; it does not lose its action. Damage destroys the decoy. Its Size, HP, AC, and E-Defense conversions remain unresolved; the source also says Heat destroys it, but Shell Hangar has no Heat resource.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "range": "Sensors",
+          "target": "self_or_ally_within_Sensors",
+          "placement": "free_space_within_Sensors"
+        },
+        "decoy": {
+          "sameAppearanceAs": "selected_target",
+          "sourceSize": "same_as_target",
+          "hp": 1,
+          "evasion": 10,
+          "edef": 10,
+          "canBenefitFromCover": true,
+          "expires": [
+            "takes_damage",
+            "end_of_scene",
+            "second_idol_created"
+          ],
+          "heatTrigger": "unresolved_after_heat_resource_removal"
+        },
+        "trigger": "hostile_creature_with_line_of_sight_to_decoy_attempts_hostile_action_against_original",
+        "save": {
+          "ability": "Intelligence",
+          "dc": "Shell save DC"
+        },
+        "failure": {
+          "actionNotLost": true,
+          "cannotTargetOriginal": true,
+          "believesDecoyIsReal": true,
+          "duration": "end_of_target_next_turn"
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_defense_size_and_heat_destruction_trigger",
+    "reason": "Range, target selection, line-of-sight trigger, Systems-to-Intelligence save, failure effect, duration, and replacement are represented. The decoy's source HP/Evasion/E-Defense/Size lack approved mappings, and its Heat destruction trigger depends on a removed resource."
+  },
+  "ms_h0r_os_system_upgrade_iii::Dimensional Emblems": {
+    "name": "Dimensional Emblems",
+    "playerDescription": "Quick Tech (1 AP): create three Size 1 constructs in free spaces adjacent to your target; no two are adjacent. A creature that passes through one takes 2 Heat and the construct disappears. The constructs last until scene end, you create them again, or you delete one as a free action. An adjacent creature can destroy one with an Intelligence check as a 1 AP action. The enemy Heat effect and construct size/occupancy still need conversion decisions.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "placement": "three_free_spaces_adjacent_to_target",
+          "spacesNotAdjacent": true
+        },
+        "sourceSize": 1,
+        "instances": 3,
+        "trigger": "creature_passes_through_construct",
+        "damage": {
+          "sourceType": "Heat",
+          "sourceValue": 2,
+          "damageType": "unresolved_enemy_heat_effect"
+        },
+        "removal": {
+          "constructDisappears": true
+        },
+        "duration": "until_scene_end_or_recreated_or_deleted",
+        "deleteAction": {
+          "type": "free"
+        },
+        "destroyCheck": {
+          "actor": "adjacent_creature",
+          "ability": "Intelligence",
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "success": "destroy_construct"
+        },
+        "sourceStatistics": {
+          "size": 1
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "enemy_heat_conversion_and_construct_footprint",
+    "reason": "The Quick Tech cost, three nonadjacent placements, duration, free deletion, and Intelligence check are represented. Passing through applies 2 Heat, which has no approved enemy-Heat conversion. The Size 1 construct footprint also lacks a Shell grid mapping."
+  },
+  "ms_havok_charges::HAVOK Mine": {
+    "name": "HAVOK Mine",
+    "playerDescription": "A creature moving over or adjacent to this mine triggers a 50-foot line in the direction it was moving. Creatures in the line make a Dexterity save against your Shell save DC, taking 4d6 Force damage on a failure or 2d6 Force damage on a success. The source does not specify how the mine is placed or whether placing it consumes a HAVOK charge.",
+    "mechanics": {
+      "effectProfile": {
+        "trigger": "creature_moves_over_or_adjacent_to_mine",
+        "area": {
+          "shape": "line",
+          "lengthFeet": 50,
+          "direction": "triggering_creature_movement"
+        },
+        "save": {
+          "ability": "Dexterity",
+          "dc": "Shell save DC",
+          "failureDamage": {
+            "dice": "4d6",
+            "sourceType": "Burn",
+            "damageType": "Force"
+          },
+          "successDamage": {
+            "dice": "2d6",
+            "sourceType": "Burn",
+            "damageType": "Force"
+          }
+        },
+        "burnConversion": "each original Burn becomes 1d6 immediate Force damage",
+        "placement": "unspecified_in_source",
+        "parentSystemLimited": 2
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "mine_placement_and_limited_use_availability",
+    "reason": "Burn 4/2 converts directly to 4d6/2d6 Force, and Line 5 to 50 feet. The record does not define mine placement or whether it spends one of the parent system’s Limited 2 uses; use/refresh behavior for those uses is also unresolved."
+  },
+  "ms_hive_drone::Hive Drone": {
+    "name": "Hive Drone",
+    "playerDescription": "Deploy within Sensors and line of sight. Its 20-foot-radius field grants soft cover to allied creatures and the drone. Hostile creatures take the parent system’s 1d4 Bludgeoning damage when they start their turn in the field or first enter it in a round; overlapping Hive Drone fields do not stack. Recall or redeploy as a 1 AP action. The source calls this damage AP, but it has no attack roll to modify; that interaction and drone statistics remain unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "placement": "free_space_within_Sensors_and_line_of_sight",
+          "area": {
+            "shape": "radius",
+            "radiusFeet": 20
+          }
+        },
+        "cover": {
+          "allies": "soft_cover",
+          "drone": "soft_cover"
+        },
+        "hostileDamage": {
+          "trigger": [
+            "starts_turn_in_area",
+            "enters_area_first_time_each_round"
+          ],
+          "damage": "{{dice:Kinetic:1}} {{damage:Kinetic}}",
+          "armorPiercingSourceTag": true,
+          "overlappingAreas": "do_not_stack"
+        },
+        "recallActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "redeployActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "sourceStatistics": {
+          "size": 0.5,
+          "hp": 5,
+          "evasion": 10,
+          "edef": 10
+        },
+        "parentDamageWheelAssignment": {
+          "sourceType": "Kinetic",
+          "damageType": "Bludgeoning",
+          "reused": true
+        }
+      },
+      "damageComponents": [
+        {
+          "sourceType": "Kinetic",
+          "sourceValue": 1,
+          "damageType": "Bludgeoning",
+          "assignFromDamageWheel": false,
+          "advancesWheel": false
+        }
+      ]
+    },
+    "wheelAssignments": {
+      "Kinetic": "Bludgeoning"
+    },
+    "reviewStatus": "blocked",
+    "decision": "automatic_damage_ap_and_drone_statistics",
+    "reason": "Burst 2 is 20 feet; cover, once-per-round entry timing, nonstacking, and 1 AP recall/redeployment are represented. The damage is automatic and has no attack roll for the approved AP modifier. Size, HP, Evasion, and E-Defense still lack deployable mappings. Reuses the granting system’s existing Bludgeoning assignment without advancing the wheel."
+  },
+  "ms_iceout_drone::ICEOUT Drone": {
+    "name": "ICEOUT Drone",
+    "playerDescription": "Quick Action (1 AP): deploy this drone within Sensors and line of sight. Creatures in its 10-foot-radius field cannot take Tech actions and are immune to Tech actions and their existing effects while inside; those effects are not cleared and may still be saved against normally. As a 1 AP action, move the drone to any point within Sensors. It cannot be recalled and expires at scene end. Tech-action equivalence and the drone’s statistics remain unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "placement": "free_space_within_Sensors_and_line_of_sight",
+          "area": {
+            "shape": "radius",
+            "radiusFeet": 10
+          }
+        },
+        "immunity": {
+          "target": "creatures_partly_in_area",
+          "sourceEffect": "all_Tech_actions_and_existing_Tech_effects",
+          "canTakeTechActions": false,
+          "existingEffectsCleared": false,
+          "existingEffectsCanBeSavedAgainst": true,
+          "conversion": "unresolved_tech_action_mapping"
+        },
+        "movement": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "range": "any_point_within_Sensors"
+        },
+        "recall": false,
+        "duration": "until_scene_end",
+        "sourceStatistics": {
+          "size": 0.5,
+          "hp": 5,
+          "evasion": 10,
+          "edef": 10
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "tech_action_effect_mapping_and_drone_statistics",
+    "reason": "Quick activation, Burst 1 (10 feet), Sensor-range movement, and scene duration are represented. Shell Hangar has no approved mapping for universal immunity to Tech actions and their effects. Size, HP, Evasion, and E-Defense also remain unmapped."
+  },
+  "ms_javelin_rockets::Javelin Rocket": {
+    "name": "Javelin Rocket",
+    "playerDescription": "Quick Action (1 AP): mark three free, nonadjacent spaces within 150 feet and line of sight; each space is known to everyone. Until the start of your next turn, a creature that moves into or passes above one of those spaces (up to 100 feet high) is automatically hit for 3d4 Piercing damage. Each marked space triggers once, then disappears.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "instances": 3,
+          "placement": "three_free_nonadjacent_spaces",
+          "rangeFeet": 150,
+          "lineOfSight": true,
+          "visibleToAll": true
+        },
+        "trigger": "creature_enters_or_passes_above_marked_space",
+        "maxHeightFeet": 100,
+        "automaticHit": true,
+        "damage": "{{dice:Kinetic:3}} {{damage:Kinetic}}",
+        "eachSpaceTriggersOnce": true,
+        "expires": "start_of_owner_next_turn",
+        "sourceParentProfile": "Javelin Rockets"
+      },
+      "damageComponents": [
+        {
+          "sourceType": "Kinetic",
+          "sourceValue": 3,
+          "damageType": "Piercing",
+          "assignFromDamageWheel": false,
+          "advancesWheel": false
+        }
+      ]
+    },
+    "wheelAssignments": {
+      "Kinetic": "Piercing"
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_lotus_projector::Lotus Projector": {
+    "name": "Lotus Projector",
+    "playerDescription": "Deploy within Sensors and line of sight; it creates a 20-foot-radius field. You learn the location and current HP of creatures in the field. Hostile creatures cannot Hide there and lose Hidden if they end their turn there; they cannot benefit from Invisible while inside. The source also reveals Evasion, E-Defense, and Heat, whose conversion remains unresolved. Recall or redeploy as a 1 AP action.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "placement": "free_space_within_Sensors_and_line_of_sight",
+          "area": {
+            "shape": "radius",
+            "radiusFeet": 20
+          }
+        },
+        "information": {
+          "reveals": [
+            "location",
+            "current_HP"
+          ],
+          "unmapped": [
+            "Evasion",
+            "E-Defense",
+            "Heat"
+          ]
+        },
+        "hostileCreatures": {
+          "canHideInArea": false,
+          "hiddenEndsWhen": "ends_turn_in_area",
+          "invisibleBenefitWhileInArea": false
+        },
+        "recallActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "redeployActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "sourceStatistics": {
+          "size": 0.5,
+          "hp": 5,
+          "evasion": 10,
+          "edef": 10
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "enemy_statistics_and_heat_inspection_and_drone_statistics",
+    "reason": "Burst 2, Sensor/line-of-sight deployment, hiding and Invisible effects, and 1 AP recall/redeployment are represented. The source reveals Evasion, E-Defense, and Heat, which have no approved character-sheet equivalents. Drone Size, HP, Evasion, and E-Defense also need mappings."
+  },
+  "ms_mesmer_charges::Mesmer Mine": {
+    "name": "Mesmer Mine",
+    "playerDescription": "Creatures in a 20-foot-radius area make an Intelligence save against your Shell save DC. On a failure, their Speed becomes 0 until the end of their next turn. The source does not specify how this mine is placed or triggered.",
+    "mechanics": {
+      "effectProfile": {
+        "area": {
+          "shape": "radius",
+          "radiusFeet": 20
+        },
+        "save": {
+          "ability": "Intelligence",
+          "dc": "Shell save DC"
+        },
+        "failure": {
+          "condition": "Speed becomes 0",
+          "duration": "until_end_of_target_next_turn"
+        },
+        "placementAndTrigger": "unspecified_in_source",
+        "parentSystemLimited": 2
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "mine_placement_trigger_and_limited_use_availability",
+    "reason": "Burst 2 maps to a 20-foot radius, Systems to Intelligence, and Immobilized to Speed 0 through the listed duration. The mine has no placement or trigger instruction; parent charge use and refresh are also unresolved."
+  },
+  "ms_omnibus_plate::Omnibus Plate": {
+    "name": "Omnibus Plate",
+    "playerDescription": "Quick Action (1 AP): deploy this immovable, flat plate within 50 feet. It does not block movement. It can hold one Drone or Deployable up to source Size 1; the held unit gains resistance to all damage, increases its Burst/Blast radius by 10 feet, and can use effects that require adjacency from within 20 feet. Plate statistics, its Size capacity mapping, and Limited-use availability remain unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "rangeFeet": 50,
+          "placement": "space_within_range"
+        },
+        "plate": {
+          "immovable": true,
+          "flat": true,
+          "blocksMovement": false,
+          "sourceSize": 1,
+          "hp": 10,
+          "evasion": 5
+        },
+        "capacity": {
+          "maxUnits": 1,
+          "unitTypes": [
+            "Drone",
+            "Deployable"
+          ],
+          "sourceMaxSize": 1,
+          "convertedSizeThreshold": "unresolved"
+        },
+        "carriedUnitBenefits": {
+          "resistance": "all_damage",
+          "burstBlastRadiusIncreaseFeet": 10,
+          "adjacencyEffectsRangeFeet": 20
+        },
+        "parentSystemLimited": 2
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_object_statistics_size_capacity_and_limited_use_availability",
+    "reason": "Range 5, 1 AP deployment, immovability, movement, resistance, +1 Burst/Blast size (10 feet), and adjacency range (20 feet) are represented. The source Size 1 capacity has no 5e size mapping, and plate HP/Evasion require object-stat conversions. Parent Limited 2 use availability/refresh remains unresolved."
+  },
+  "ms_pattern_a_jericho_deployable_cover::Jericho Deployable Cover": {
+    "name": "Jericho Deployable Cover",
+    "playerDescription": "Deploy two Size 1 sections in free spaces adjacent to you and one another. Each grants three-quarters cover (+5 AC and Dexterity saves) and can be targeted and destroyed individually. As a 2 AP action, pick up both sections; repairing the system restores them. The source object HP, Evasion, and Size footprint still need mappings.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "instances": 2,
+          "placement": "free_spaces_adjacent_to_owner_and_each_other"
+        },
+        "cover": {
+          "type": "three_quarters",
+          "acBonus": 5,
+          "dexteritySaveBonus": 5
+        },
+        "sourceStatistics": {
+          "size": 1,
+          "hp": 10,
+          "evasion": 5
+        },
+        "individuallyTargetable": true,
+        "individuallyDestructible": true,
+        "pickupActionCost": {
+          "type": "ap",
+          "ap": 2
+        },
+        "repairEffect": "system_repair_restores_both_sections",
+        "sourceRecall": "Full",
+        "sourceRedeploy": "Quick"
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_object_durability_and_size_footprint",
+    "reason": "Placement, individual destruction, the approved hard-cover conversion, and Full Action (2 AP) pickup are represented. Object HP, Evasion-to-AC, and Size-to-footprint mappings are not approved, so the cover objects are not fully specified."
+  },
+  "ms_pattern_a_smoke_charges::Smoke Mine": {
+    "name": "Smoke Mine",
+    "playerDescription": "When an allied creature moves over or adjacent to the mine, it detonates. Creatures and objects within a 30-foot-radius area gain soft cover until the end of the triggering creature’s next turn, when the smoke disperses. The source does not define mine placement or charge use.",
+    "mechanics": {
+      "effectProfile": {
+        "trigger": "allied_creature_moves_over_or_adjacent_to_mine",
+        "area": {
+          "shape": "radius",
+          "radiusFeet": 30
+        },
+        "effect": "creatures_and_objects_gain_soft_cover",
+        "duration": "until_end_of_triggering_creature_next_turn",
+        "placement": "unspecified_in_source",
+        "parentSystemLimited": 3
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "mine_placement_and_limited_use_availability",
+    "reason": "Burst 3 maps to 30 feet, and the trigger, cover, and duration are directly represented. The deployable record gives no way to place the mine or state whether it consumes parent Limited uses; those uses’ availability/refresh are unresolved."
+  },
+  "ms_pattern_b_hex_charges::Explosive Mine": {
+    "name": "Explosive Mine",
+    "playerDescription": "The source gives a 10-foot-radius mine but conflicts on its damage: the structured field says 3d6 Explosive damage, while the description says 2d6. Both values convert differently, so the damage cannot be finalized. The mine placement and parent Limited-use relationship are also unspecified.",
+    "mechanics": {
+      "effectProfile": {
+        "area": {
+          "shape": "radius",
+          "radiusFeet": 10
+        },
+        "save": {
+          "ability": "Dexterity",
+          "dc": "Shell save DC",
+          "successDamage": "half_damage"
+        },
+        "conflictingSourceDamage": [
+          {
+            "sourceField": "structured damage",
+            "sourceType": "Explosive",
+            "sourceValue": "3d6",
+            "convertedDice": "6d6"
+          },
+          {
+            "sourceField": "detail text",
+            "sourceType": "Explosive",
+            "sourceValue": "2d6",
+            "convertedDice": "4d6"
+          }
+        ],
+        "parentDamageWheelAssignment": {
+          "sourceType": "Explosive",
+          "damageType": "Cold",
+          "reused": true
+        },
+        "placement": "unspecified_in_source",
+        "parentSystemLimited": 3
+      }
+    },
+    "wheelAssignments": {
+      "Explosive": "Cold"
+    },
+    "reviewStatus": "blocked",
+    "decision": "conflicting_explosive_mine_damage_and_deployment",
+    "reason": "Burst 1, Dexterity save, half damage on success, and the parent system’s existing Cold assignment are retained without advancing the wheel. The child data conflicts between 3d6 in its structured damage and 2d6 in its description; placement/charge use is also unspecified, so neither damage value is selected."
+  },
+  "ms_pattern_c_advanced_charges::Lurker Mine": {
+    "name": "Lurker Mine",
+    "playerDescription": "When a creature enters the mine’s space or an adjacent space, or starts its turn there, you may use your Reaction to detonate it. Creatures in the 10-foot-radius area make a Dexterity save, taking 4d6 Lightning damage on a failure or half on a success. Each deployed mine grants one such reaction. The source does not specify how or when to place the mine; parent Limited-use availability remains unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "trigger": [
+          "creature_enters_mine_or_adjacent_space",
+          "creature_starts_turn_in_mine_or_adjacent_space"
+        ],
+        "detonationActionCost": {
+          "type": "reaction"
+        },
+        "frequency": "once_per_deployed_mine",
+        "area": {
+          "shape": "radius",
+          "radiusFeet": 10
+        },
+        "save": {
+          "ability": "Dexterity",
+          "dc": "Shell save DC"
+        },
+        "failureDamage": {
+          "dice": "4d6",
+          "sourceType": "Explosive",
+          "damageType": "Lightning"
+        },
+        "successDamage": "half_damage",
+        "placement": "unspecified_in_source",
+        "parentSystemLimited": 3
+      },
+      "damageComponents": [
+        {
+          "sourceType": "Explosive",
+          "sourceValue": "2d6",
+          "damageType": "Lightning",
+          "assignFromDamageWheel": false,
+          "advancesWheel": false
+        }
+      ]
+    },
+    "wheelAssignments": {
+      "Explosive": "Lightning"
+    },
+    "reviewStatus": "blocked",
+    "decision": "mine_placement_and_limited_use_availability",
+    "reason": "The stated selective-detonation trigger, one reaction per deployed mine, Burst 1 area, Dexterity save, and half damage on success are represented. The parent’s existing Explosive-to-Lightning assignment is reused. Placement and Limited-use availability/refresh are not specified."
+  },
+  "ms_perimeter_command_plate::Perimeter Command Plate": {
+    "name": "Perimeter Command Plate",
+    "playerDescription": "Deploy a 20-by-20-foot plate (the source does not state an action cost) in a free space within 50 feet; it lasts until the scene ends, and creating another removes the old one. Each creature triggers it on its first entry each round or when it ends its turn there. Choose Repulse or Attract when deployed. Repulse: hostile creatures make a Strength save or are pushed up to 30 feet in a direction you choose; if they strike an obstruction, they fall Prone. Allied creatures may instead fly up to 30 feet as a free action. Attract: creatures make a Strength save or their Speed becomes 0 until they succeed on a Strength save as a 1 AP action or the plate is destroyed. Plate HP, AC, and source Size still need conversion.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "actionCost": "unspecified_in_source",
+          "placement": "free_20_by_20_foot_area_within_range",
+          "rangeFeet": 50,
+          "replacement": "creating_a_new_plate_destroys_the_previous",
+          "duration": "until_end_of_scene"
+        },
+        "trigger": {
+          "frequency": "each_creature_once_per_round",
+          "events": [
+            "first_enters_plate_space_during_round",
+            "ends_turn_in_plate_space"
+          ]
+        },
+        "settingChosenOnDeployment": true,
+        "repulse": {
+          "target": "hostile_creature",
+          "save": {
+            "ability": "Strength",
+            "dc": "Shell save DC"
+          },
+          "failure": {
+            "forcedMovementFeet": 30,
+            "direction": "chosen_by_deploying_character",
+            "collisionWithObstruction": "Prone"
+          },
+          "alliedEffect": {
+            "target": "allied_creature_entering_plate",
+            "flightMovementFeet": 30,
+            "actionCost": {
+              "type": "free"
+            }
+          }
+        },
+        "attract": {
+          "target": "creature_entering_plate",
+          "save": {
+            "ability": "Strength",
+            "dc": "Shell save DC"
+          },
+          "failure": {
+            "condition": "Speed becomes 0",
+            "endsWhen": [
+              "target_succeeds_on_strength_save_as_1_ap_action",
+              "plate_is_destroyed"
+            ]
+          }
+        },
+        "sourceStatistics": {
+          "size": 2,
+          "footprint": "2 by 2 spaces (20 by 20 feet)",
+          "hp": 20,
+          "evasion": 5
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_action_cost_and_object_statistics_and_plate_footprint",
+    "reason": "Both settings, entry/end-turn triggers, 50-foot deployment range, 30-foot movement, saves, and the movement-speed-zero condition are converted. The source does not state the deployment action cost. The plate’s 20 HP, Evasion 5, and Lancer Size 2 have no approved object durability/AC/footprint conversion; the 20-by-20-foot placement area is preserved without assigning D&D Size."
+  },
+  "ms_portable_bunker::Portable Bunker": {
+    "name": "Portable Bunker",
+    "playerDescription": "Quick Action (1 AP): expend the system's charge to place a 40-by-40-foot open-topped bunker in a free adjacent area. It unfolds at the start of your next turn, cannot move or be deactivated, The source does not specify an expiration; it cannot be moved or deactivated. Creatures fully inside gain three-quarters cover (+5 AC and Dexterity saves) against attacks from outside and resistance to damage from Burst, Line, Blast, or Cone effects originating outside. The source HP, AC, and footprint conversion remain unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "placement": "free_area_adjacent_to_owner",
+          "footprint": "4 by 4 spaces (40 by 40 feet)",
+          "sourceLimitedUses": 1,
+          "unfolds": "start_of_owner_next_turn"
+        },
+        "bunker": {
+          "openTopped": true,
+          "canEnterOrExitAtWill": true,
+          "canMove": false,
+          "canDeactivate": false,
+          "duration": "source_does_not_specify_expiration"
+        },
+        "cover": {
+          "beneficiary": "creatures_completely_inside",
+          "incomingAttacksFrom": "outside_bunker",
+          "type": "three_quarters",
+          "acBonus": 5,
+          "dexteritySaveBonus": 5
+        },
+        "resistance": {
+          "damageOrigin": "outside_bunker",
+          "areaShapes": [
+            "Blast",
+            "Line",
+            "Burst",
+            "Cone"
+          ]
+        },
+        "sourceStatistics": {
+          "size": 4,
+          "hp": 40,
+          "evasion": 5
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_object_durability_defense_and_size",
+    "reason": "The 1 AP cost, 40-by-40-foot area, one-turn unfolding, cover, resistance, and immovable/open-topped properties are converted. The source's 40 HP, Evasion 5, and Lancer Size 4 lack approved D&D object durability, AC, and footprint mappings; the parent Limited-use refresh is preserved for its system conversion."
+  },
+  "ms_quickfoam_charges::Sealant Mine": {
+    "name": "Sealant Mine",
+    "playerDescription": "The source does not specify the mine's placement or arming action. When a creature moves over or adjacent to it, the 10-foot-radius area detonates: allied creatures there gain temporary HP equal to your Grit + 4. Hostile creatures there have Speed 0 while the hardened foam remains intact. The mine's original effect also clears Burn, which has no persistent state after Burn converts to immediate Force damage. The foam object's HP, AC, and structure need conversion.",
+    "mechanics": {
+      "effectProfile": {
+        "parentSystemId": "ms_quickfoam_charges",
+        "area": {
+          "shape": "radius",
+          "radiusFeet": 10
+        },
+        "trigger": "creature_moves_adjacent_to_or_over_mine",
+        "placement": "unspecified_in_source",
+        "alliedEffect": {
+          "temporaryHp": "Shell Grit + 4",
+          "includesSelf": true,
+          "sharedTemporaryHpRulesApply": true,
+          "sourceClearBurn": "unresolved_after_Burn_to_immediate_Force_conversion"
+        },
+        "hostileEffect": {
+          "condition": "Speed becomes 0",
+          "endsWhen": "hardened_foam_object_is_destroyed"
+        },
+        "foamObject": {
+          "sourceHp": 10,
+          "sourceEvasion": 5,
+          "sourceSize": "not_specified"
+        },
+        "sourceStatistics": {
+          "mineHp": 10,
+          "mineEvasion": 5
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "burn_clear_semantics_mine_placement_and_object_durability",
+    "reason": "Burst 1 converts to a 10-foot radius; Overshield converts to temporary HP (Grit + 4); Immobilized converts to Speed 0. The source says the effect clears Burn, but Burn is now immediate damage with no persistent condition. The source omits mine placement/arming instructions and gives an object 10 HP/Evasion 5 with no approved durability/AC conversion."
+  },
+  "ms_restock_drone::Restock Drone": {
+    "name": "Restock Drone",
+    "playerDescription": "Expend a system use to deploy this drone in a free adjacent space; it primes at the end of your turn. An adjacent ally may spend 1 AP to activate it. Activation clears one condition and consumes the drone. The source's 1d6 Heat reduction and reloading of a Loading weapon have no approved Shell resource or tracked reload state. Drone statistics remain unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "parentSystemId": "ms_restock_drone",
+        "deployment": {
+          "actionCost": "unspecified_in_source",
+          "placement": "free_adjacent_space",
+          "primes": "end_of_owner_turn",
+          "sourceLimitedUses": 2
+        },
+        "activation": {
+          "target": "allied_creature_adjacent_to_drone",
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "effects": [
+            "clear_one_condition",
+            "reload_one_Loading_weapon"
+          ],
+          "reloadState": "unrepresented_in_Shell_Hangar"
+        },
+        "heatClear": {
+          "sourceExpression": "1d6 Heat",
+          "conversion": "unresolved_no_Heat_resource"
+        },
+        "consumedAfterActivation": true,
+        "sourceStatistics": {
+          "size": 0.5,
+          "hp": 5,
+          "evasion": 10,
+          "edef": 10
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "heat_reduction_reload_state_and_drone_statistics",
+    "reason": "The source says to expend a charge and place it in a free adjacent space but gives no deployment action cost; activation by an adjacent ally costs 1 AP, clears one condition, and consumes the drone. The 1d6 Heat clear and Loading-weapon reload require unapproved resources/state, and HP 5, Evasion 10, E-Defense 10, and Size 0.5 have no deployable mapping."
+  },
+  "ms_roller_directed_payload_charges::Bouncing Mine": {
+    "name": "Bouncing Mine",
+    "playerDescription": "When a flying creature passes over or adjacent to this mine, up to 100 feet high, it launches and detonates. Creatures in the 10-foot-radius area make a Strength save against your Shell save DC. On a failure they take 4d6 Acid damage, are grounded without falling damage, and cannot fly until the end of their next turn; on a success they take half damage and suffer no other effect. The source does not explain how this mine is placed or how its use relates to the granting system's charges.",
+    "mechanics": {
+      "effectProfile": {
+        "parentSystemId": "ms_roller_directed_payload_charges",
+        "trigger": "flying_creature_passes_over_or_adjacent_to_mine",
+        "maxTriggerHeightFeet": 100,
+        "area": {
+          "shape": "radius",
+          "radiusFeet": 10
+        },
+        "save": {
+          "ability": "Strength",
+          "dc": "Shell save DC"
+        },
+        "failure": {
+          "damage": "4d6",
+          "damageSourceType": "Explosive",
+          "damageType": "Acid",
+          "groundedWithoutFallDamage": true,
+          "flyingSpeed": "0",
+          "duration": "until_end_of_target_next_turn"
+        },
+        "success": {
+          "damage": "half_damage",
+          "otherEffects": false
+        },
+        "placement": "unspecified_for_this_deployable",
+        "parentSystemLimitedUses": 2,
+        "damageComponents": [
+          {
+            "sourceType": "Explosive",
+            "sourceValue": "2d6",
+            "damage": "4d6",
+            "damageType": "Acid",
+            "assignFromDamageWheel": false,
+            "advancesWheel": false,
+            "reusesParentAssignment": true
+          }
+        ]
+      }
+    },
+    "wheelAssignments": {
+      "Explosive": "Acid"
+    },
+    "reviewStatus": "blocked",
+    "decision": "mine_placement_and_flying_condition_resolution",
+    "reason": "The Burst, Systems save, 4d6 converted damage, and existing parent Explosive-to-Acid assignment are represented without advancing the wheel. The source does not define how this mine is placed or relate deployment to the parent Limited charges, and 'immediately land' lacks an approved representation for creatures that are flying without a conventional flying speed."
+  },
+  "ms_sentinel_drone::Sentinel Drone": {
+    "name": "Sentinel Drone",
+    "playerDescription": "Deploy within Sensors and line of sight. Its 20-foot-radius perimeter deals 3d4 Piercing damage to hostile creatures inside before they make an attack. Recall or redeploy it as a 1 AP action. Its source HP, AC, and Size remain unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "deployment": {
+          "placement": "free_space_within_Sensors_and_line_of_sight",
+          "area": {
+            "shape": "radius",
+            "radiusFeet": 20
+          }
+        },
+        "damageTrigger": {
+          "target": "hostile_creature_in_area",
+          "trigger": "before_target_makes_an_attack",
+          "damage": "3d4",
+          "damageSourceType": "Kinetic",
+          "damageType": "Piercing",
+          "frequency": "source_does_not_specify_per_attack_or_once_per_turn"
+        },
+        "recallActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "redeployActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "sourceStatistics": {
+          "size": 0.5,
+          "hp": 5,
+          "evasion": 10,
+          "edef": 10
+        }
+      },
+      "damageComponents": [
+        {
+          "sourceType": "Kinetic",
+          "sourceValue": 3,
+          "damage": "3d4",
+          "damageType": "Piercing",
+          "assignFromDamageWheel": true,
+          "sourceCounter": 74
+        }
+      ]
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_drone_statistics_and_sentinel_damage_frequency",
+    "reason": "Burst 2 converts to a 20-foot radius; the source's 3 Kinetic damage is represented as 3d4 Piercing using the next Kinetic wheel position (counter 74). Recall/redeploy cost 1 AP. The drone's HP/Evasion/E-Defense/Size are unmapped and the damage text does not say whether it triggers once per round or before each attack."
+  },
+  "ms_smokestack_heatsink::SMOKESTACK Heat Sink": {
+    "name": "SMOKESTACK Heat Sink",
+    "playerDescription": "Quick Action (1 AP): expend a system use to deploy one pylon with a 20-foot-radius absorption field. Its Heat Capacity of 6, Heat absorption and overflow, and explosion trigger cannot be represented without a Shell Heat resource. When it explodes, creatures in the area make a Dexterity save or take 2d6 + 3d4 Psychic damage (half on success); objects and deployables are hit automatically. AP has no attack roll to modify in this saving-throw effect. The pylon's statistics and remaining Heat mechanics are unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "parentSystemId": "ms_smokestack_heatsink",
+        "deployment": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "instances": 1,
+          "area": {
+            "shape": "radius",
+            "radiusFeet": 20
+          },
+          "sourceLimitedUses": 2
+        },
+        "sourceHeatCapacity": 6,
+        "heatAbsorption": {
+          "trigger": "any_Heat_dealt_to_character_in_area_before_reductions_including_resistance",
+          "capacity": "6",
+          "overflowFromSameEffect": "disperses"
+        },
+        "explosion": {
+          "trigger": "pylon_absorbs_6_Heat",
+          "save": {
+            "ability": "Dexterity",
+            "dc": "Shell save DC"
+          },
+          "failureDamage": "2d6 + 3d4",
+          "successDamage": "half_damage",
+          "damageSourceType": "Energy",
+          "damageType": "Psychic",
+          "objectsAndDeployables": "hit_automatically",
+          "sourceAP": 1,
+          "attackRollExists": false
+        },
+        "sourceStatistics": {
+          "size": 0.5,
+          "hp": 5,
+          "evasion": 10,
+          "edef": 10
+        }
+      },
+      "damageComponents": [
+        {
+          "sourceType": "Energy",
+          "sourceValue": "1d6+3",
+          "damage": "2d6 + 3d4",
+          "damageType": "Psychic",
+          "assignFromDamageWheel": true,
+          "sourceCounter": 48
+        }
+      ]
+    },
+    "reviewStatus": "blocked",
+    "decision": "heat_capacity_absorption_and_ap_without_attack_roll",
+    "reason": "Burst 2 converts to a 20-foot radius; Energy 1d6+3 converts to 2d6+3d4 and receives Psychic at the next Energy wheel position (counter 48). The source ties pylon destruction and explosion to Heat accumulation/Capacity, which Shell Hangar does not model. Its damage is save-based/automatic, so AP has no attack roll to modify. Pylon statistics also remain unmapped."
+  },
+  "ms_spear_charges::Loitering Payload": {
+    "name": "Loitering Payload",
+    "playerDescription": "Deploy (the source does not state an action cost) within 30 feet, in a 20-foot-radius area that contains no hostile creature. A hostile creature that voluntarily moves more than 10 feet inside the area, up to 100 feet above it, triggers the payload. It launches at that creature; the target makes a Dexterity save against your Shell save DC. On a failure, it takes 4d6 Fire damage and its movement stops; on a success, it takes half damage only. Each creature can trigger only one payload per turn. The source says a failed disarm also detonates it but does not define the disarm action. AP has no attack roll to modify in this saving-throw effect.",
+    "mechanics": {
+      "effectProfile": {
+        "parentSystemId": "ms_spear_charges",
+        "deployment": {
+          "placement": "free_space_within_range",
+          "rangeFeet": 30,
+          "area": {
+            "shape": "radius",
+            "radiusFeet": 20
+          },
+          "cannotOverlapHostileCreatures": true,
+          "parentSystemLimitedUses": 2,
+          "actionCost": "unspecified_in_source"
+        },
+        "trigger": {
+          "target": "hostile_creature",
+          "voluntaryMovementFeetGreaterThan": 10,
+          "withinArea": true,
+          "maxHeightFeet": 100,
+          "frequency": "at_most_once_per_target_per_turn"
+        },
+        "save": {
+          "ability": "Dexterity",
+          "dc": "Shell save DC"
+        },
+        "failure": {
+          "damage": "4d6",
+          "damageSourceType": "Explosive",
+          "damageType": "Fire",
+          "movement": "stops_and_loses_remaining_movement"
+        },
+        "success": {
+          "damage": "half_damage",
+          "otherEffects": false
+        },
+        "failedDisarmEffect": "detonates_against_disarming_character",
+        "disarmAction": "unspecified_in_source",
+        "sourceAP": 1,
+        "attackRollExists": false,
+        "damageComponents": [
+          {
+            "sourceType": "Explosive",
+            "sourceValue": "2d6",
+            "damage": "4d6",
+            "damageType": "Fire",
+            "assignFromDamageWheel": false,
+            "advancesWheel": false,
+            "reusesParentAssignment": true
+          }
+        ]
+      }
+    },
+    "wheelAssignments": {
+      "Explosive": "Fire"
+    },
+    "reviewStatus": "blocked",
+    "decision": "disarm_action_and_ap_without_attack_roll",
+    "reason": "The 30-foot placement range, 20-foot radius, 10-foot voluntary-movement trigger, 100-foot height, save, duration, and existing parent Explosive-to-Fire assignment are represented without advancing the wheel. The source gives no deployment action cost, AP is on a save-based effect with no attack roll, and the failed-disarm trigger has no specified action. Parent Limited-use handling is recorded on the granting system."
+  },
+  "ms_spike_charges::Spike Mine": {
+    "name": "Spike Mine",
+    "playerDescription": "Quick Action (1 AP): activate the mine over a 20-foot-radius area. Creatures there make a Dexterity save against your Shell save DC; on a failure, the linked Spike Charges effect attaches a grenade to them. The mine's activation, attachment, detonation, damage, knockback, detachment, and end-of-scene removal remain governed by the granting system's profile and its unresolved use availability.",
+    "mechanics": {
+      "effectProfile": {
+        "parentSystemId": "ms_spike_charges",
+        "activationActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "area": {
+          "shape": "radius",
+          "radiusFeet": 20
+        },
+        "save": {
+          "ability": "Dexterity",
+          "dc": "Shell save DC"
+        },
+        "failure": "attach_linked_Spike_Charges_grenade_to_target",
+        "parentProfileReference": "ms_spike_charges::Spike Grenade",
+        "sourceStatistics": "not_provided_for_this_deployable",
+        "parentSystemLimitedUses": 2
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "linked_spike_grenade_profile_and_limited_use_availability",
+    "reason": "The 1 AP activation, 20-foot-radius area, Dexterity save, and attachment effect are converted. The attachment, detonation, damage, knockback, removal, and duration are defined only by the linked parent Spike Grenade profile, which is not yet converted; the parent system's Limited uses also await refresh resolution."
+  },
+  "ms_stasis_barrier::Stasis Barrier": {
+    "name": "Stasis Barrier",
+    "playerDescription": "Quick Action (1 AP): create a 40-foot-long, 40-foot-high barrier in free spaces, with at least one space adjacent to you. It is an obstruction that grants soft cover but does not block line of sight. Whenever an attack targets a creature benefiting from its soft cover, roll 1d6; on 4–6, the barrier consumes the attack and it has no effect. The barrier lasts until the scene ends or you dismiss it with a 1 AP action. This does not stack with Invisible.",
+    "mechanics": {
+      "effectProfile": {
+        "parentSystemId": "ms_stasis_barrier",
+        "deployment": {
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "geometry": {
+            "shape": "line",
+            "lengthFeet": 40,
+            "heightFeet": 40
+          },
+          "placement": "free_spaces_with_at_least_one_space_adjacent_to_owner"
+        },
+        "obstruction": true,
+        "grants": "soft_cover",
+        "blocksLineOfSight": false,
+        "attackInterception": {
+          "trigger": "attack_targets_creature_benefiting_from_barrier_soft_cover",
+          "die": "1d6",
+          "successThreshold": 4,
+          "successRange": [
+            4,
+            6
+          ],
+          "effect": "attack_is_consumed_with_no_effect"
+        },
+        "duration": "until_end_of_scene",
+        "deactivationActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "nonStackingWith": "Invisible",
+        "sourceTags": [
+          "invulnerable"
+        ]
+      }
+    },
+    "reviewStatus": "mechanically_validated"
+  },
+  "ms_tempest_drone::Tempest Drone": {
+    "name": "Tempest Drone",
+    "playerDescription": "Deploy within Sensors and line of sight. When a creature starts its turn adjacent to this drone or first moves adjacent during a round, it makes a Strength save against your Shell save DC. On a failure, it takes 4d4 Necrotic damage and is pushed up to 30 feet directly away. Recall or redeploy as a 1 AP action; the drone lasts until recalled, destroyed, or the scene ends. The source drone statistics and all-damage resistance remain unresolved.",
+    "mechanics": {
+      "effectProfile": {
+        "parentSystemId": "ms_tempest_drone",
+        "deployment": {
+          "placement": "free_space_within_Sensors_and_line_of_sight"
+        },
+        "trigger": [
+          "starts_turn_adjacent_to_drone",
+          "moves_adjacent_to_drone_first_time_this_round"
+        ],
+        "save": {
+          "ability": "Strength",
+          "dc": "Shell save DC"
+        },
+        "failure": {
+          "damage": "4d4",
+          "damageSourceType": "Energy",
+          "damageType": "Necrotic",
+          "forcedMovementFeet": 30,
+          "direction": "directly_away_from_drone"
+        },
+        "recallActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "redeployActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "duration": "until_recalled_destroyed_or_end_of_scene",
+        "sourceResistance": "all_damage",
+        "sourceStatistics": {
+          "size": 0.5,
+          "hp": 5,
+          "evasion": 10,
+          "edef": 10
+        },
+        "damageComponents": [
+          {
+            "sourceType": "Energy",
+            "sourceValue": 4,
+            "damage": "4d4",
+            "damageType": "Necrotic",
+            "assignFromDamageWheel": false,
+            "advancesWheel": false,
+            "reusesParentAssignment": true
+          }
+        ]
+      }
+    },
+    "wheelAssignments": {
+      "Energy": "Necrotic"
+    },
+    "reviewStatus": "blocked",
+    "decision": "drone_statistics_and_all_damage_resistance_conversion",
+    "reason": "Hull save maps to Strength, 4 Energy to 4d4 Necrotic reuses the parent assignment, and 3 spaces maps to 30 feet. The source's all-damage resistance, HP 5, Evasion 10, E-Defense 10, and Size 0.5 lack approved deployable conversions."
+  },
+  "ms_turret_drones::Turret Drone": {
+    "name": "Turret Drone",
+    "playerDescription": "Deploy (the source does not state an action cost) by attaching it to an object or surface within Sensors and line of sight; it lasts until scene end and cannot be recalled. When an ally within 100 feet hits a target with an attack and the turret has line of sight, you may use a Reaction for the turret to deal 3d4 Bludgeoning damage to that target. The source grants one such reaction per deployed turret, but its interaction with the one-reaction-per-round rule and its HP, AC, and Size need resolution.",
+    "mechanics": {
+      "effectProfile": {
+        "parentSystemId": "ms_turret_drones",
+        "deployment": {
+          "actionCost": "unspecified_in_source",
+          "attachment": "object_or_surface_within_Sensors_and_line_of_sight",
+          "sourceLimitedUses": 3,
+          "duration": "until_end_of_scene",
+          "recallable": false
+        },
+        "reaction": {
+          "actionCost": {
+            "type": "reaction"
+          },
+          "trigger": "allied_creature_within_100_feet_hits_target_with_attack",
+          "requiresLineOfSightToTarget": true,
+          "frequency": "once_per_round_per_turret",
+          "damage": "3d4",
+          "damageSourceType": "Kinetic",
+          "damageType": "Bludgeoning"
+        },
+        "sourceStatistics": {
+          "size": 0.5,
+          "hp": 5,
+          "evasion": 10,
+          "edef": 10
+        },
+        "damageComponents": [
+          {
+            "sourceType": "Kinetic",
+            "sourceValue": 3,
+            "damage": "3d4",
+            "damageType": "Bludgeoning",
+            "assignFromDamageWheel": false,
+            "advancesWheel": false,
+            "reusesParentAssignment": true
+          }
+        ]
+      }
+    },
+    "wheelAssignments": {
+      "Kinetic": "Bludgeoning"
+    },
+    "reviewStatus": "blocked",
+    "decision": "turret_statistics_and_multiple_reaction_rule",
+    "reason": "Range 10 converts to 100 feet; the parent Kinetic-to-Bludgeoning assignment is reused. The source gives no deployment action cost, gives one reaction for each turret and a 1/round firing frequency that may exceed the universal reaction limit with multiple turrets, and HP 5, Evasion 10, E-Defense 10, Size 0.5 lack approved mappings."
+  },
+  "ms_utility_drone::Utility Drone": {
+    "name": "Argos Ward",
+    "playerDescription": "Deploy one or two Argos Wards in free spaces within Sensors as a 1 AP action. Each projects a 20-foot-radius aura: hostile creatures have disadvantage on ability checks and saving throws, while allies have advantage on both. Multiple Wards do not stack. Move a deployed Ward to another space within Sensors as a 1 AP action. It cannot be recalled and disappears at the end of the scene.",
+    "mechanics": {
+      "effectProfile": {
+        "sourceOwnerId": "ms_utility_drone",
+        "deployment": {
+          "placement": "free_space_within_Sensors",
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "sourceLimitedUses": 2,
+          "sourceUseCountToComplexity": 9,
+          "dronesPerDeployment": {
+            "minimum": 1,
+            "maximum": 2
+          }
+        },
+        "area": {
+          "shape": "radius",
+          "radiusFeet": 20
+        },
+        "hostileEffects": {
+          "abilityChecksDisadvantage": true,
+          "savingThrowsDisadvantage": true
+        },
+        "alliedEffects": {
+          "abilityChecksAdvantage": true,
+          "savingThrowsAdvantage": true
+        },
+        "doesNotStackWithOtherUtilityDrones": true,
+        "redeployActionCost": {
+          "type": "ap",
+          "ap": 1
+        },
+        "redeployRange": "within_Sensors",
+        "recall": false,
+        "duration": "until_end_of_scene",
+        "sourceStatistics": {
+          "size": 0.5,
+          "hp": 5,
+          "evasion": 10,
+          "edef": 10
+        }
+      }
+    },
+    "reviewStatus": "blocked",
+    "decision": "deployable_drone_statistics_and_limited_use_refresh",
+    "reason": "The 20-foot aura, advantage/disadvantage effects, nonstacking rule, 1 AP deployment and redeployment, and scene duration convert directly. Its source Limited 2 use count converts to Complexity 9, but the refresh rule for the deployment uses has not been approved. The drone's HP 5, Evasion 10, E-Defense 10, and Size 0.5 also lack approved deployable-stat and size mappings."
+  },
+  "ms_webjaw_snare::Webjaw Snare": {
+    "name": "Webjaw Snare",
+    "playerDescription": "Deploy in an adjacent free space as a 1 AP action; it arms at the end of your turn. It does not obstruct movement and cannot be attacked before it triggers. When any character moves over it, that creature makes a Strength save against your Shell save DC. On a failure, it takes 2d6 Poison damage and its Speed becomes 0 until the snare is destroyed. The source does not say whether the snare triggers once or each time a character crosses it.",
+    "mechanics": {
+      "effectProfile": {
+        "sourceOwnerId": "ms_webjaw_snare",
+        "deployment": {
+          "placement": "free_adjacent_space",
+          "actionCost": {
+            "type": "ap",
+            "ap": 1
+          },
+          "arms": "at_end_of_deploying_turn",
+          "sourceLimitedUses": 2,
+          "sourceUseCountToComplexity": 9
+        },
+        "sourceStatistics": {
+          "size": 1,
+          "hp": 10,
+          "evasion": 5
+        },
+        "obstructsMovement": false,
+        "canBeAttackedBeforeTrigger": false,
+        "trigger": "any_character_moves_over_snare",
+        "triggerFrequency": "unspecified_in_source",
+        "save": {
+          "ability": "Strength",
+          "dc": "Shell save DC"
+        },
+        "failure": {
+          "damage": "2d6",
+          "damageSourceType": "Kinetic",
+          "damageType": "Poison",
+          "sourceArmorPiercing": true,
+          "armorPiercingResolution": "unresolved_no_attack_roll_exists",
+          "condition": "Speed becomes 0 until the snare is destroyed"
+        },
+        "sourceStatisticsMapping": "unresolved",
+        "limitedUseRefresh": "unresolved"
+      },
+      "damageComponents": [
+        {
+          "sourceType": "Kinetic",
+          "sourceValue": "1d6",
+          "assignFromDamageWheel": true,
+          "sourceCounter": 75
+        }
+      ]
+    },
+    "reviewStatus": "blocked",
+    "decision": "webjaw_ap_without_attack_trigger_frequency_and_deployable_stats",
+    "reason": "The adjacent placement, end-of-turn arming, movement trigger, Strength save, Immobilized-to-Speed-0 effect, persistence until destruction, and 1 AP deployment convert directly. The 1d6 Kinetic damage converts to 2d6 and receives Poison at the next Kinetic wheel position (counter 75). AP cannot become an attack modifier because this damage follows a saving throw and has no attack roll; the source also leaves trigger frequency unclear. HP 10, Evasion 5, and Size 1 lack approved deployable-object mappings, and the parent Limited 2 refresh rule is unresolved."
+  }
+}

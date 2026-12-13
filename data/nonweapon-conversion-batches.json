@@ -81,5 +81,1206 @@
     "blockedIds": [
       "ms___scorpion_v70.1"
     ]
+  },
+  "batch_004": {
+    "category": "standard-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [],
+    "reviewedIds": [
+      "ms_accelerate",
+      "ms_aceso_stabilizer",
+      "ms_adjutant_class_compcon",
+      "ms_aegis_shield_generator",
+      "ms_agni_class_nhp",
+      "ms_argonaut_shield",
+      "ms_armament_redundancy",
+      "ms_assassin_drone",
+      "ms_asura_class_nhp",
+      "ms_athena_class_nhp",
+      "ms_auto_cooler",
+      "ms_autoloader_drone"
+    ],
+    "blockedIds": [
+      "ms_accelerate",
+      "ms_aceso_stabilizer",
+      "ms_adjutant_class_compcon",
+      "ms_aegis_shield_generator",
+      "ms_agni_class_nhp",
+      "ms_argonaut_shield",
+      "ms_armament_redundancy",
+      "ms_assassin_drone",
+      "ms_asura_class_nhp",
+      "ms_athena_class_nhp",
+      "ms_auto_cooler",
+      "ms_autoloader_drone"
+    ],
+    "reviewNotes": [
+      "12 source records individually inspected; 0 curated records mechanically validated and 12 remain blocked by specific conversion decisions."
+    ]
+  },
+  "batch_005": {
+    "category": "frame-spec",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "mf_blackbeard::trait:2",
+      "mf_caliban::trait:3"
+    ],
+    "reviewedIds": [
+      "mf_balor::trait:2",
+      "mf_balor::trait:3",
+      "mf_blackbeard::trait:2",
+      "mf_caliban::trait:1",
+      "mf_caliban::trait:3",
+      "mf_chomolungma::trait:3",
+      "mf_Empakaai_alt_blackbeard::trait:1",
+      "mf_Empakaai_alt_blackbeard::trait:2",
+      "mf_emperor::trait:1",
+      "mf_emperor::trait:2",
+      "mf_genghis::trait:1",
+      "mf_genghis::trait:2"
+    ],
+    "blockedIds": [
+      "mf_balor::trait:2",
+      "mf_balor::trait:3",
+      "mf_caliban::trait:1",
+      "mf_chomolungma::trait:3",
+      "mf_Empakaai_alt_blackbeard::trait:1",
+      "mf_Empakaai_alt_blackbeard::trait:2",
+      "mf_emperor::trait:1",
+      "mf_emperor::trait:2",
+      "mf_genghis::trait:1",
+      "mf_genghis::trait:2"
+    ],
+    "reviewNotes": [
+      "12 source records individually inspected; 2 curated records mechanically validated and 10 remain blocked by specific conversion decisions."
+    ]
+  },
+  "batch_006": {
+    "category": "core-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "mf_blackbeard::core",
+      "mf_deaths_head::core",
+      "mf_dusk_wing::core"
+    ],
+    "reviewedIds": [
+      "mf_amber_phantom::core",
+      "mf_balor::core",
+      "mf_barbarossa::core",
+      "mf_black_witch::core",
+      "mf_black_witch_alt_orchidea::core",
+      "mf_blackbeard::core",
+      "mf_caliban::core",
+      "mf_chomolungma::core",
+      "mf_deaths_head::core",
+      "mf_drake::core",
+      "mf_dusk_wing::core",
+      "mf_Empakaai_alt_blackbeard::core"
+    ],
+    "blockedIds": [
+      "mf_amber_phantom::core",
+      "mf_balor::core",
+      "mf_barbarossa::core",
+      "mf_black_witch::core",
+      "mf_black_witch_alt_orchidea::core",
+      "mf_caliban::core",
+      "mf_chomolungma::core",
+      "mf_drake::core",
+      "mf_Empakaai_alt_blackbeard::core"
+    ],
+    "reviewNotes": [
+      "12 source records individually inspected; 3 curated records mechanically validated and 9 remain blocked by specific conversion decisions."
+    ]
+  },
+  "batch_007": {
+    "category": "standard-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "ms_ayah_of_the_syzygy",
+      "ms_beckoner",
+      "ms_blink_charges",
+      "ms_blinkspace_tunneler",
+      "ms_camuss_razor",
+      "ms_charged_stake",
+      "ms_clamp_bombs"
+    ],
+    "reviewedIds": [
+      "ms_ayah_of_the_syzygy",
+      "ms_bb_breach_blast_charges",
+      "ms_beckoner",
+      "ms_black_ice_module",
+      "ms_blink_charges",
+      "ms_blinkshield",
+      "ms_blinkspace_tunneler",
+      "ms_cable_winch_system",
+      "ms_caltrop_launcher",
+      "ms_camuss_razor",
+      "ms_charged_stake",
+      "ms_clamp_bombs"
+    ],
+    "blockedIds": [
+      "ms_bb_breach_blast_charges",
+      "ms_black_ice_module",
+      "ms_blinkshield",
+      "ms_cable_winch_system",
+      "ms_caltrop_launcher"
+    ],
+    "reviewNotes": [
+      "12 source records inspected; 7 curated records mechanically validated and 5 blocked by specific decisions."
+    ]
+  },
+  "batch_008": {
+    "category": "frame-spec",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "mf_gorgon::trait:2"
+    ],
+    "reviewedIds": [
+      "mf_genghis_alt_worldkiller_genghis_mk_i::trait:1",
+      "mf_genghis_alt_worldkiller_genghis_mk_i::trait:2",
+      "mf_gilgamesh::trait:1",
+      "mf_gilgamesh::trait:2",
+      "mf_goblin::trait:2",
+      "mf_gorgon::trait:2",
+      "mf_hydra::trait:1",
+      "mf_hydra::trait:2",
+      "mf_iskander::trait:2",
+      "mf_iskander::trait:3",
+      "mf_kidd::trait:1",
+      "mf_kidd::trait:2"
+    ],
+    "blockedIds": [
+      "mf_genghis_alt_worldkiller_genghis_mk_i::trait:1",
+      "mf_genghis_alt_worldkiller_genghis_mk_i::trait:2",
+      "mf_gilgamesh::trait:1",
+      "mf_gilgamesh::trait:2",
+      "mf_goblin::trait:2",
+      "mf_hydra::trait:1",
+      "mf_hydra::trait:2",
+      "mf_iskander::trait:2",
+      "mf_iskander::trait:3",
+      "mf_kidd::trait:1",
+      "mf_kidd::trait:2"
+    ],
+    "reviewNotes": [
+      "12 source records inspected; 1 curated records mechanically validated and 11 blocked by specific decisions."
+    ]
+  },
+  "batch_009": {
+    "category": "core-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [],
+    "reviewedIds": [
+      "mf_emperor::core",
+      "mf_genghis_alt_worldkiller_genghis_mk_i::core",
+      "mf_gilgamesh::core",
+      "mf_goblin::core",
+      "mf_gorgon::core",
+      "mf_hydra::core",
+      "mf_iskander::core",
+      "mf_kidd::core",
+      "mf_kobold::core",
+      "mf_kutuzov::core",
+      "mf_lancaster::core",
+      "mf_lich::core"
+    ],
+    "blockedIds": [
+      "mf_emperor::core",
+      "mf_genghis_alt_worldkiller_genghis_mk_i::core",
+      "mf_gilgamesh::core",
+      "mf_goblin::core",
+      "mf_gorgon::core",
+      "mf_hydra::core",
+      "mf_iskander::core",
+      "mf_kidd::core",
+      "mf_kobold::core",
+      "mf_kutuzov::core",
+      "mf_lancaster::core",
+      "mf_lich::core"
+    ],
+    "reviewNotes": [
+      "12 source records inspected; 0 curated records mechanically validated and 12 blocked by specific decisions."
+    ]
+  },
+  "batch_010": {
+    "category": "deployable",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "mf_minotaur_alt_wraith::trait:1::Void Husk"
+    ],
+    "reviewedIds": [
+      "mf_hydra::core::Guardian OROCHI Drone",
+      "mf_hydra::core::Snare OROCHI Drone",
+      "mf_hydra::core::Shredder OROCHI Drone",
+      "mf_hydra::core::Hunter OROCHI Drone",
+      "mf_kobold::trait:2::Slag Spray",
+      "mf_minotaur_alt_wraith::trait:1::Void Husk",
+      "mf_zheng::trait:1::Destructive Swing Cover",
+      "ms_aegis_shield_generator::Aegis Shield Generator",
+      "ms_assassin_drone::Assassin Drone",
+      "ms_autoloader_drone::Autoloader Drone",
+      "ms_bb_breach_blast_charges::Breaching Charge",
+      "ms_blink_charges::Blink Mine"
+    ],
+    "blockedIds": [
+      "mf_hydra::core::Guardian OROCHI Drone",
+      "mf_hydra::core::Snare OROCHI Drone",
+      "mf_hydra::core::Shredder OROCHI Drone",
+      "mf_hydra::core::Hunter OROCHI Drone",
+      "mf_kobold::trait:2::Slag Spray",
+      "mf_zheng::trait:1::Destructive Swing Cover",
+      "ms_aegis_shield_generator::Aegis Shield Generator",
+      "ms_assassin_drone::Assassin Drone",
+      "ms_autoloader_drone::Autoloader Drone",
+      "ms_bb_breach_blast_charges::Breaching Charge",
+      "ms_blink_charges::Blink Mine"
+    ],
+    "reviewNotes": [
+      "12 deployables inspected; independently resolvable effects and triggers were converted. One record is fully validated; 11 have item-specific mechanical dependencies."
+    ]
+  },
+  "batch_011": {
+    "category": "standard-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "ms_core_siphon",
+      "ms_dominions_breadth"
+    ],
+    "reviewedIds": [
+      "ms_cockpit_integrated_stim_pump",
+      "ms_comp_con_class_assistant_unit",
+      "ms_core_siphon",
+      "ms_custom_paint_job",
+      "ms_deep_well_heat_sink",
+      "ms_didymos_class_nhp",
+      "ms_distort",
+      "ms_dominions_breadth",
+      "ms_emergency_repair_module",
+      "ms_emp_pulse",
+      "ms_exo_carapace_cladding",
+      "ms_exo_cynosure"
+    ],
+    "blockedIds": [
+      "ms_cockpit_integrated_stim_pump",
+      "ms_comp_con_class_assistant_unit",
+      "ms_custom_paint_job",
+      "ms_deep_well_heat_sink",
+      "ms_didymos_class_nhp",
+      "ms_distort",
+      "ms_emergency_repair_module",
+      "ms_emp_pulse",
+      "ms_exo_carapace_cladding",
+      "ms_exo_cynosure"
+    ],
+    "reviewNotes": [
+      "12 source records individually inspected; 2 mechanically validated and 10 held for specific decisions."
+    ]
+  },
+  "batch_012": {
+    "category": "frame-spec",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "mf_kobold::trait:3",
+      "mf_kutuzov::trait:1",
+      "mf_kutuzov::trait:2",
+      "mf_lancaster::trait:3"
+    ],
+    "reviewedIds": [
+      "mf_kidd::trait:3",
+      "mf_kobold::trait:1",
+      "mf_kobold::trait:2",
+      "mf_kobold::trait:3",
+      "mf_kutuzov::trait:1",
+      "mf_kutuzov::trait:2",
+      "mf_lancaster::trait:1",
+      "mf_lancaster::trait:2",
+      "mf_lancaster::trait:3",
+      "mf_lich::trait:1",
+      "mf_lich::trait:2",
+      "mf_lycan::trait:1"
+    ],
+    "blockedIds": [
+      "mf_kidd::trait:3",
+      "mf_kobold::trait:1",
+      "mf_kobold::trait:2",
+      "mf_lancaster::trait:1",
+      "mf_lancaster::trait:2",
+      "mf_lich::trait:1",
+      "mf_lich::trait:2",
+      "mf_lycan::trait:1"
+    ],
+    "reviewNotes": [
+      "12 source records individually inspected; 4 mechanically validated and 8 held for specific decisions."
+    ]
+  },
+  "batch_013": {
+    "category": "core-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "mf_metalmark::core",
+      "mf_micro_monarch::core",
+      "mf_minotaur_alt_wraith::core",
+      "mf_monarch::core",
+      "mf_nelson::core"
+    ],
+    "reviewedIds": [
+      "mf_lycan::core",
+      "mf_manticore::core",
+      "mf_metalmark::core",
+      "mf_micro_monarch::core",
+      "mf_minotaur::core",
+      "mf_minotaur_alt_wraith::core",
+      "mf_monarch::core",
+      "mf_mourning_cloak::core",
+      "mf_napoleon::core",
+      "mf_nelson::core",
+      "mf_pegasus::core",
+      "mf_raleigh::core"
+    ],
+    "blockedIds": [
+      "mf_lycan::core",
+      "mf_manticore::core",
+      "mf_minotaur::core",
+      "mf_mourning_cloak::core",
+      "mf_napoleon::core",
+      "mf_pegasus::core",
+      "mf_raleigh::core"
+    ],
+    "reviewNotes": [
+      "12 source records individually inspected; 5 mechanically validated and 7 held for specific decisions."
+    ]
+  },
+  "batch_014": {
+    "category": "deployable",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "ms_clamp_bombs::Clamp Bombs"
+    ],
+    "reviewedIds": [
+      "ms_caltrop_launcher::Caltrop Field",
+      "ms_clamp_bombs::Clamp Bombs",
+      "ms_exo_markeys_fusebox::Markey’s Fusebox",
+      "ms_ferrospike_barrier::Ferrospike Barrier",
+      "ms_flash_charges::Flash Mine",
+      "ms_forge_2_subaltern_squad::Emplacement",
+      "ms_forge_2_subaltern_squad::Snare Foam",
+      "ms_forge_2_subaltern_squad::Damping Station",
+      "ms_forge_2_subaltern_squad::Armor Pack",
+      "ms_grounding_charges::Grounding Mine",
+      "ms_h0r_os_system_upgrade_ii::Construct Other: Ideal Image",
+      "ms_h0r_os_system_upgrade_ii::Construct Other: False Idol"
+    ],
+    "blockedIds": [
+      "ms_caltrop_launcher::Caltrop Field",
+      "ms_exo_markeys_fusebox::Markey’s Fusebox",
+      "ms_ferrospike_barrier::Ferrospike Barrier",
+      "ms_flash_charges::Flash Mine",
+      "ms_forge_2_subaltern_squad::Emplacement",
+      "ms_forge_2_subaltern_squad::Snare Foam",
+      "ms_forge_2_subaltern_squad::Damping Station",
+      "ms_forge_2_subaltern_squad::Armor Pack",
+      "ms_grounding_charges::Grounding Mine",
+      "ms_h0r_os_system_upgrade_ii::Construct Other: Ideal Image",
+      "ms_h0r_os_system_upgrade_ii::Construct Other: False Idol"
+    ],
+    "reviewNotes": [
+      "12 deployables inspected; one is mechanically validated and 11 preserve converted effects with specific unresolved dependencies. Reused existing granting-system damage assignments where the deployable repeats that same attack profile."
+    ]
+  },
+  "batch_015": {
+    "category": "standard-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "ms_exo_kinesthetic_suit_upgrade",
+      "ms_exo_snapdragon_launcher",
+      "ms_exo_upgraded_network_array",
+      "ms_fade_cloak"
+    ],
+    "reviewedIds": [
+      "ms_exo_emi_theater",
+      "ms_exo_fragment_beggar_one",
+      "ms_exo_kinesthetic_suit_upgrade",
+      "ms_exo_markeys_fusebox",
+      "ms_exo_mist_feathers",
+      "ms_exo_opportunity",
+      "ms_exo_snapdragon_launcher",
+      "ms_exo_upgraded_network_array",
+      "ms_external_ammo_feed",
+      "ms_external_batteries",
+      "ms_eye_of_horus",
+      "ms_fade_cloak"
+    ],
+    "blockedIds": [
+      "ms_exo_emi_theater",
+      "ms_exo_fragment_beggar_one",
+      "ms_exo_markeys_fusebox",
+      "ms_exo_mist_feathers",
+      "ms_exo_opportunity",
+      "ms_external_ammo_feed",
+      "ms_external_batteries",
+      "ms_eye_of_horus"
+    ],
+    "reviewNotes": [
+      "12 standard-system source records individually inspected; 4 mechanically validated and 8 held for specific decisions."
+    ]
+  },
+  "batch_016": {
+    "category": "frame-spec",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "mf_lycan::trait:2",
+      "mf_manticore::trait:2",
+      "mf_metalmark::trait:1",
+      "mf_micro_monarch::trait:1",
+      "mf_micro_monarch::trait:2",
+      "mf_micro_monarch::trait:3",
+      "mf_minotaur::trait:1",
+      "mf_minotaur::trait:2"
+    ],
+    "reviewedIds": [
+      "mf_lycan::trait:2",
+      "mf_lycan::trait:3",
+      "mf_manticore::trait:1",
+      "mf_manticore::trait:2",
+      "mf_manticore::trait:3",
+      "mf_metalmark::trait:1",
+      "mf_metalmark::trait:2",
+      "mf_micro_monarch::trait:1",
+      "mf_micro_monarch::trait:2",
+      "mf_micro_monarch::trait:3",
+      "mf_minotaur::trait:1",
+      "mf_minotaur::trait:2"
+    ],
+    "blockedIds": [
+      "mf_lycan::trait:3",
+      "mf_manticore::trait:1",
+      "mf_manticore::trait:3",
+      "mf_metalmark::trait:2"
+    ],
+    "reviewNotes": [
+      "12 frame-spec source records individually inspected; 8 mechanically validated and 4 held for specific decisions."
+    ]
+  },
+  "batch_017": {
+    "category": "core-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "mf_standard_pattern_i_everest::core"
+    ],
+    "reviewedIds": [
+      "mf_sagarmatha::core",
+      "mf_saladin::core",
+      "mf_sherman::core",
+      "mf_standard_pattern_i_everest::core",
+      "mf_störtebeker::core",
+      "mf_sunzi::core",
+      "mf_swallowtail::core",
+      "mf_swallowtail_alt_swallowtail_ranger_variant::core",
+      "mf_tokugawa::core",
+      "mf_tokugawa_alt_enkidu::core",
+      "mf_tortuga::core",
+      "mf_vlad::core",
+      "mf_white_witch::core",
+      "mf_zheng::core"
+    ],
+    "blockedIds": [
+      "mf_sagarmatha::core",
+      "mf_saladin::core",
+      "mf_sherman::core",
+      "mf_störtebeker::core",
+      "mf_sunzi::core",
+      "mf_swallowtail::core",
+      "mf_swallowtail_alt_swallowtail_ranger_variant::core",
+      "mf_tokugawa::core",
+      "mf_tokugawa_alt_enkidu::core",
+      "mf_tortuga::core",
+      "mf_vlad::core",
+      "mf_white_witch::core",
+      "mf_zheng::core"
+    ],
+    "reviewNotes": [
+      "14 core-system source records individually inspected; 1 mechanically validated and 13 held for specific decisions."
+    ]
+  },
+  "batch_018": {
+    "category": "deployable",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "ms_javelin_rockets::Javelin Rocket"
+    ],
+    "reviewedIds": [
+      "ms_h0r_os_system_upgrade_iii::Dimensional Emblems",
+      "ms_havok_charges::HAVOK Mine",
+      "ms_hive_drone::Hive Drone",
+      "ms_iceout_drone::ICEOUT Drone",
+      "ms_javelin_rockets::Javelin Rocket",
+      "ms_lotus_projector::Lotus Projector",
+      "ms_mesmer_charges::Mesmer Mine",
+      "ms_omnibus_plate::Omnibus Plate",
+      "ms_pattern_a_jericho_deployable_cover::Jericho Deployable Cover",
+      "ms_pattern_a_smoke_charges::Smoke Mine",
+      "ms_pattern_b_hex_charges::Explosive Mine",
+      "ms_pattern_c_advanced_charges::Lurker Mine"
+    ],
+    "blockedIds": [
+      "ms_h0r_os_system_upgrade_iii::Dimensional Emblems",
+      "ms_havok_charges::HAVOK Mine",
+      "ms_hive_drone::Hive Drone",
+      "ms_iceout_drone::ICEOUT Drone",
+      "ms_lotus_projector::Lotus Projector",
+      "ms_mesmer_charges::Mesmer Mine",
+      "ms_omnibus_plate::Omnibus Plate",
+      "ms_pattern_a_jericho_deployable_cover::Jericho Deployable Cover",
+      "ms_pattern_a_smoke_charges::Smoke Mine",
+      "ms_pattern_b_hex_charges::Explosive Mine",
+      "ms_pattern_c_advanced_charges::Lurker Mine"
+    ],
+    "reviewNotes": [
+      "12 deployables individually reviewed; 1 mechanically validated and 11 retain specific unresolved decisions. Existing linked parent damage-wheel assignments were reused where applicable."
+    ]
+  },
+  "batch_019": {
+    "category": "frame-spec",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "mf_minotaur::trait:3",
+      "mf_minotaur_alt_wraith::trait:1",
+      "mf_minotaur_alt_wraith::trait:2",
+      "mf_minotaur_alt_wraith::trait:3",
+      "mf_monarch::trait:1",
+      "mf_monarch::trait:2",
+      "mf_mourning_cloak::trait:1",
+      "mf_napoleon::trait:1",
+      "mf_napoleon::trait:2",
+      "mf_nelson::trait:1",
+      "mf_nelson::trait:2"
+    ],
+    "reviewedIds": [
+      "mf_minotaur::trait:3",
+      "mf_minotaur_alt_wraith::trait:1",
+      "mf_minotaur_alt_wraith::trait:2",
+      "mf_minotaur_alt_wraith::trait:3",
+      "mf_monarch::trait:1",
+      "mf_monarch::trait:2",
+      "mf_mourning_cloak::trait:1",
+      "mf_napoleon::trait:1",
+      "mf_napoleon::trait:2",
+      "mf_nelson::trait:1",
+      "mf_nelson::trait:2",
+      "mf_pegasus::trait:1"
+    ],
+    "blockedIds": [
+      "mf_pegasus::trait:1"
+    ],
+    "reviewNotes": [
+      "12 Frame Spec source records individually inspected; 11 mechanically validated and 1 held for specific decisions. Existing logical identities were preserved and new wheel use recorded deterministically."
+    ]
+  },
+  "batch_020": {
+    "category": "standard-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "ms_flak_launcher",
+      "ms_flash_anchor",
+      "ms_flicker_field_projector"
+    ],
+    "reviewedIds": [
+      "ms_ferrospike_barrier",
+      "ms_ferrous_lash",
+      "ms_field_approved_brass_ignorant_modifications",
+      "ms_flak_launcher",
+      "ms_flash_anchor",
+      "ms_flash_charges",
+      "ms_flicker_field_projector",
+      "ms_forge_2_subaltern_squad",
+      "ms_forge_clamps",
+      "ms_grounding_charges",
+      "ms_h0r_os_system_upgrade_i",
+      "ms_h0r_os_system_upgrade_ii"
+    ],
+    "blockedIds": [
+      "ms_ferrospike_barrier",
+      "ms_ferrous_lash",
+      "ms_field_approved_brass_ignorant_modifications",
+      "ms_flash_charges",
+      "ms_forge_2_subaltern_squad",
+      "ms_forge_clamps",
+      "ms_grounding_charges",
+      "ms_h0r_os_system_upgrade_i",
+      "ms_h0r_os_system_upgrade_ii"
+    ],
+    "reviewNotes": [
+      "12 Standard Systems individually reviewed; 3 mechanically validated and 9 retained for specific decisions. Existing approved linked damage-wheel assignments were preserved."
+    ]
+  },
+  "batch_021": {
+    "category": "standard-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "ms_hardpoint_reinforcement",
+      "ms_high_stress_mag_clamps",
+      "ms_hunter_lock",
+      "ms_interdiction_field"
+    ],
+    "reviewedIds": [
+      "ms_hardlight_defense_system",
+      "ms_hardpoint_reinforcement",
+      "ms_havok_charges",
+      "ms_high_stress_mag_clamps",
+      "ms_hive_drone",
+      "ms_hunter_lock",
+      "ms_hunter_logic_suite",
+      "ms_hyperdense_armor",
+      "ms_iceout_drone",
+      "ms_iconoclast",
+      "ms_immolate",
+      "ms_interdiction_field"
+    ],
+    "blockedIds": [
+      "ms_hardlight_defense_system",
+      "ms_havok_charges",
+      "ms_hive_drone",
+      "ms_hunter_logic_suite",
+      "ms_hyperdense_armor",
+      "ms_iceout_drone",
+      "ms_iconoclast",
+      "ms_immolate"
+    ],
+    "reviewNotes": [
+      "12 Standard Systems individually reviewed; 4 mechanically validated and 8 retained for specific decisions. Burn and Instability self-damage were converted to Force without advancing damage wheels."
+    ]
+  },
+  "batch_022": {
+    "category": "frame-spec",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "mf_pegasus::trait:2",
+      "mf_raleigh::trait:2",
+      "mf_sagarmatha::trait:1",
+      "mf_sagarmatha::trait:2",
+      "mf_saladin::trait:1",
+      "mf_saladin::trait:2",
+      "mf_sherman::trait:1"
+    ],
+    "reviewedIds": [
+      "mf_pegasus::trait:2",
+      "mf_raleigh::trait:1",
+      "mf_raleigh::trait:2",
+      "mf_sagarmatha::trait:1",
+      "mf_sagarmatha::trait:2",
+      "mf_sagarmatha::trait:3",
+      "mf_saladin::trait:1",
+      "mf_saladin::trait:2",
+      "mf_saladin::trait:3",
+      "mf_sherman::trait:1",
+      "mf_sherman::trait:2",
+      "mf_sherman::trait:3"
+    ],
+    "blockedIds": [
+      "mf_raleigh::trait:1",
+      "mf_sagarmatha::trait:3",
+      "mf_saladin::trait:3",
+      "mf_sherman::trait:2",
+      "mf_sherman::trait:3"
+    ],
+    "reviewNotes": [
+      "12 Frame Spec source records individually inspected; 7 mechanically validated and 5 held for specific decisions. Existing logical aliases were preserved; no new wheel assignments were introduced."
+    ]
+  },
+  "batch_023": {
+    "category": "deployable",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "ms_stasis_barrier::Stasis Barrier"
+    ],
+    "reviewedIds": [
+      "ms_perimeter_command_plate::Perimeter Command Plate",
+      "ms_portable_bunker::Portable Bunker",
+      "ms_quickfoam_charges::Sealant Mine",
+      "ms_restock_drone::Restock Drone",
+      "ms_roller_directed_payload_charges::Bouncing Mine",
+      "ms_sentinel_drone::Sentinel Drone",
+      "ms_smokestack_heatsink::SMOKESTACK Heat Sink",
+      "ms_spear_charges::Loitering Payload",
+      "ms_spike_charges::Spike Mine",
+      "ms_stasis_barrier::Stasis Barrier",
+      "ms_tempest_drone::Tempest Drone",
+      "ms_turret_drones::Turret Drone"
+    ],
+    "blockedIds": [
+      "ms_perimeter_command_plate::Perimeter Command Plate",
+      "ms_portable_bunker::Portable Bunker",
+      "ms_quickfoam_charges::Sealant Mine",
+      "ms_restock_drone::Restock Drone",
+      "ms_roller_directed_payload_charges::Bouncing Mine",
+      "ms_sentinel_drone::Sentinel Drone",
+      "ms_smokestack_heatsink::SMOKESTACK Heat Sink",
+      "ms_spear_charges::Loitering Payload",
+      "ms_spike_charges::Spike Mine",
+      "ms_tempest_drone::Tempest Drone",
+      "ms_turret_drones::Turret Drone"
+    ],
+    "reviewNotes": [
+      "12 deployables individually reviewed; 1 mechanically validated and 11 retained for specific decisions. Four linked parent damage-wheel assignments were reused; new Kinetic and Energy damage components used the recorded next wheel positions."
+    ]
+  },
+  "batch_024": {
+    "category": "deployable",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "finalRemainder": true,
+    "sourceIds": [],
+    "reviewedIds": [
+      "ms_utility_drone::Utility Drone",
+      "ms_webjaw_snare::Webjaw Snare"
+    ],
+    "blockedIds": [
+      "ms_utility_drone::Utility Drone",
+      "ms_webjaw_snare::Webjaw Snare"
+    ],
+    "reviewNotes": [
+      "Final two source deployables individually reviewed. Both have converted effects and source-specific decisions for their remaining blockers; the final deployable damage component uses Kinetic wheel counter 75."
+    ]
+  },
+  "batch_025": {
+    "category": "frame-spec",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "mf_standard_pattern_i_everest::trait:1",
+      "mf_sunzi::trait:2",
+      "mf_swallowtail::trait:1",
+      "mf_swallowtail::trait:2",
+      "mf_swallowtail_alt_swallowtail_ranger_variant::trait:2",
+      "mf_swallowtail_alt_swallowtail_ranger_variant::trait:3"
+    ],
+    "reviewedIds": [
+      "mf_standard_pattern_i_everest::trait:1",
+      "mf_standard_pattern_i_everest::trait:2",
+      "mf_störtebeker::trait:1",
+      "mf_störtebeker::trait:2",
+      "mf_sunzi::trait:1",
+      "mf_sunzi::trait:2",
+      "mf_sunzi::trait:3",
+      "mf_swallowtail::trait:1",
+      "mf_swallowtail::trait:2",
+      "mf_swallowtail_alt_swallowtail_ranger_variant::trait:1",
+      "mf_swallowtail_alt_swallowtail_ranger_variant::trait:2",
+      "mf_swallowtail_alt_swallowtail_ranger_variant::trait:3"
+    ],
+    "blockedIds": [
+      "mf_standard_pattern_i_everest::trait:2",
+      "mf_störtebeker::trait:1",
+      "mf_störtebeker::trait:2",
+      "mf_sunzi::trait:1",
+      "mf_sunzi::trait:3",
+      "mf_swallowtail_alt_swallowtail_ranger_variant::trait:1"
+    ],
+    "reviewNotes": [
+      "12 Frame Spec source records individually inspected; 6 mechanically validated and 6 retained for specific decisions. Existing Replaceable Parts logical identity and approved condition/action conversions were reused."
+    ]
+  },
+  "batch_026": {
+    "category": "standard-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "ms_jäger_kunst_i",
+      "ms_javelin_rockets",
+      "ms_magnetic_shield",
+      "ms_manipulators"
+    ],
+    "reviewedIds": [
+      "ms_jäger_kunst_i",
+      "ms_jäger_kunst_ii",
+      "ms_javelin_rockets",
+      "ms_kinetic_compensator",
+      "ms_law_of_blades",
+      "ms_lb_oc_cloaking_field",
+      "ms_lotus_projector",
+      "ms_lucifer_class_nhp",
+      "ms_magnetic_shield",
+      "ms_manipulators",
+      "ms_mesmer_charges",
+      "ms_mesmertrance_dampener"
+    ],
+    "blockedIds": [
+      "ms_jäger_kunst_ii",
+      "ms_kinetic_compensator",
+      "ms_law_of_blades",
+      "ms_lb_oc_cloaking_field",
+      "ms_lotus_projector",
+      "ms_lucifer_class_nhp",
+      "ms_mesmer_charges",
+      "ms_mesmertrance_dampener"
+    ],
+    "reviewNotes": [
+      "12 Standard Systems individually reviewed; 4 mechanically validated and 8 held for specific decisions. Javelin Rockets reuses its linked rocket damage assignment."
+    ]
+  },
+  "batch_027": {
+    "category": "standard-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "ms_mimic_mesh"
+    ],
+    "reviewedIds": [
+      "ms_metafold_carver",
+      "ms_metahook",
+      "ms_mimic_mesh",
+      "ms_miniaturized_linac_coherent_beam_cannon",
+      "ms_monitor_module",
+      "ms_mule_harness",
+      "ms_multi_gear_maneuver_system",
+      "ms_neurospike",
+      "ms_noah_class_nhp",
+      "ms_oasis_wall",
+      "ms_omnibus_plate",
+      "ms_pattern_a_jericho_deployable_cover"
+    ],
+    "blockedIds": [
+      "ms_metafold_carver",
+      "ms_metahook",
+      "ms_miniaturized_linac_coherent_beam_cannon",
+      "ms_monitor_module",
+      "ms_mule_harness",
+      "ms_multi_gear_maneuver_system",
+      "ms_neurospike",
+      "ms_noah_class_nhp",
+      "ms_oasis_wall",
+      "ms_omnibus_plate",
+      "ms_pattern_a_jericho_deployable_cover"
+    ],
+    "reviewNotes": [
+      "12 Standard Systems individually reviewed; 1 mechanically validated and 11 retained with specific unresolved decisions."
+    ]
+  },
+  "batch_028": {
+    "category": "standard-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "ms_puppetmaster"
+    ],
+    "reviewedIds": [
+      "ms_pattern_a_smoke_charges",
+      "ms_pattern_b_hex_charges",
+      "ms_pattern_c_advanced_charges",
+      "ms_pebcac",
+      "ms_perimeter_command_plate",
+      "ms_personalizations",
+      "ms_pinning_spire",
+      "ms_plasma_gauntlet",
+      "ms_portable_bunker",
+      "ms_puppetmaster",
+      "ms_purifying_code",
+      "ms_quickfoam_charges"
+    ],
+    "blockedIds": [
+      "ms_pattern_a_smoke_charges",
+      "ms_pattern_b_hex_charges",
+      "ms_pattern_c_advanced_charges",
+      "ms_pebcac",
+      "ms_perimeter_command_plate",
+      "ms_personalizations",
+      "ms_pinning_spire",
+      "ms_plasma_gauntlet",
+      "ms_portable_bunker",
+      "ms_purifying_code",
+      "ms_quickfoam_charges"
+    ],
+    "reviewNotes": [
+      "12 Standard Systems individually reviewed; 1 mechanically validated and 11 retained with specific unresolved decisions."
+    ]
+  },
+  "batch_029": {
+    "category": "frame-spec",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "mf_tokugawa_alt_enkidu::trait:3",
+      "mf_tokugawa_alt_enkidu::trait:4",
+      "mf_tortuga::trait:1",
+      "mf_tortuga::trait:2",
+      "mf_vlad::trait:1",
+      "mf_white_witch::trait:1",
+      "mf_white_witch::trait:2"
+    ],
+    "reviewedIds": [
+      "mf_tokugawa::trait:1",
+      "mf_tokugawa::trait:2",
+      "mf_tokugawa_alt_enkidu::trait:1",
+      "mf_tokugawa_alt_enkidu::trait:2",
+      "mf_tokugawa_alt_enkidu::trait:3",
+      "mf_tokugawa_alt_enkidu::trait:4",
+      "mf_tortuga::trait:1",
+      "mf_tortuga::trait:2",
+      "mf_vlad::trait:1",
+      "mf_vlad::trait:2",
+      "mf_white_witch::trait:1",
+      "mf_white_witch::trait:2"
+    ],
+    "blockedIds": [
+      "mf_tokugawa::trait:1",
+      "mf_tokugawa::trait:2",
+      "mf_tokugawa_alt_enkidu::trait:1",
+      "mf_tokugawa_alt_enkidu::trait:2",
+      "mf_vlad::trait:2"
+    ],
+    "reviewNotes": [
+      "12 Frame Spec source records individually reviewed; 7 mechanically validated and 5 retained with specific decisions. Existing logical identity and approved condition/action conversions were preserved."
+    ]
+  },
+  "batch_030": {
+    "category": "frame-spec",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "finalRemainder": true,
+    "sourceIds": [
+      "mf_white_witch::trait:4",
+      "mf_zheng::trait:2"
+    ],
+    "reviewedIds": [
+      "mf_white_witch::trait:3",
+      "mf_white_witch::trait:4",
+      "mf_zheng::trait:1",
+      "mf_zheng::trait:2"
+    ],
+    "blockedIds": [
+      "mf_white_witch::trait:3",
+      "mf_zheng::trait:1"
+    ],
+    "reviewNotes": [
+      "4 Frame Spec source records individually reviewed; 2 mechanically validated and 2 retained with specific decisions. Existing logical identity and approved condition/action conversions were preserved."
+    ]
+  },
+  "batch_031": {
+    "category": "standard-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "ms_ramjet",
+      "ms_rapid_burst_jump_jet_system",
+      "ms_rapid_maneuver_jets",
+      "ms_reactive_weave",
+      "ms_reinforced_cabling",
+      "ms_repulser_field",
+      "ms_retractable_profile"
+    ],
+    "reviewedIds": [
+      "ms_ramjet",
+      "ms_rapid_burst_jump_jet_system",
+      "ms_rapid_maneuver_jets",
+      "ms_reactive_weave",
+      "ms_reactor_stabilizer",
+      "ms_redundant_systems_upgrade",
+      "ms_reinforced_cabling",
+      "ms_repulser_field",
+      "ms_restock_drone",
+      "ms_retractable_profile",
+      "ms_rewrite",
+      "ms_ricochet_blades"
+    ],
+    "blockedIds": [
+      "ms_reactor_stabilizer",
+      "ms_redundant_systems_upgrade",
+      "ms_restock_drone",
+      "ms_rewrite",
+      "ms_ricochet_blades"
+    ],
+    "reviewNotes": [
+      "12 Standard Systems individually reviewed; 7 mechanically validated and 5 retained with specific decisions. Ricochet Blades shares one Kinetic damage assignment across both profiles."
+    ]
+  },
+  "batch_032": {
+    "category": "standard-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "ms_scanner_swarm",
+      "ms_siege_stabilizers"
+    ],
+    "reviewedIds": [
+      "ms_roland_chamber",
+      "ms_roller_directed_payload_charges",
+      "ms_scanner_swarm",
+      "ms_scylla_class_nhp",
+      "ms_seismic_pulse",
+      "ms_sekhmet_class_nhp",
+      "ms_sentinel_drone",
+      "ms_shahnameh",
+      "ms_siege_ram",
+      "ms_siege_stabilizers",
+      "ms_singularity_motivator",
+      "ms_sisyphus_class_nhp"
+    ],
+    "blockedIds": [
+      "ms_roland_chamber",
+      "ms_roller_directed_payload_charges",
+      "ms_scylla_class_nhp",
+      "ms_seismic_pulse",
+      "ms_sekhmet_class_nhp",
+      "ms_sentinel_drone",
+      "ms_shahnameh",
+      "ms_siege_ram",
+      "ms_singularity_motivator",
+      "ms_sisyphus_class_nhp"
+    ],
+    "reviewNotes": [
+      "12 Standard Systems individually reviewed; 2 mechanically validated and 10 retained with specific decisions. Existing linked damage assignments were reused; unassigned components remain pending until conversion is possible."
+    ]
+  },
+  "batch_033": {
+    "category": "standard-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "ms_stable_structure",
+      "ms_stasis_barrier",
+      "ms_stasis_generator",
+      "ms_stay_of_execution",
+      "ms_stuncrown",
+      "ms_swarm_body"
+    ],
+    "reviewedIds": [
+      "ms_smokestack_heatsink",
+      "ms_spaceborn_1",
+      "ms_spear_charges",
+      "ms_spike_charges",
+      "ms_stable_structure",
+      "ms_stasis_barrier",
+      "ms_stasis_bolt",
+      "ms_stasis_generator",
+      "ms_stay_of_execution",
+      "ms_stuncrown",
+      "ms_swarm_body",
+      "ms_sympathetic_shield"
+    ],
+    "blockedIds": [
+      "ms_smokestack_heatsink",
+      "ms_spaceborn_1",
+      "ms_spear_charges",
+      "ms_spike_charges",
+      "ms_stasis_bolt",
+      "ms_sympathetic_shield"
+    ],
+    "reviewNotes": [
+      "12 Standard Systems individually reviewed; 6 mechanically validated and 6 retained with specific decisions. Existing linked damage assignments were reused; unassigned components remain pending until conversion is possible."
+    ]
+  },
+  "batch_034": {
+    "category": "standard-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "ms_tlaloc_class_nhp",
+      "ms_total_strength_suite_ii"
+    ],
+    "reviewedIds": [
+      "ms_synthetic_muscle_netting",
+      "ms_tear_firmament",
+      "ms_technophile_1",
+      "ms_technophile_2",
+      "ms_technophile_3",
+      "ms_tempest_drone",
+      "ms_tesseract",
+      "ms_the_imperial_eye",
+      "ms_the_walk_of_kings",
+      "ms_tlaloc_class_nhp",
+      "ms_total_strength_suite_i",
+      "ms_total_strength_suite_ii"
+    ],
+    "blockedIds": [
+      "ms_synthetic_muscle_netting",
+      "ms_tear_firmament",
+      "ms_technophile_1",
+      "ms_technophile_2",
+      "ms_technophile_3",
+      "ms_tempest_drone",
+      "ms_tesseract",
+      "ms_the_imperial_eye",
+      "ms_the_walk_of_kings",
+      "ms_total_strength_suite_i"
+    ],
+    "reviewNotes": [
+      "12 Standard Systems individually reviewed; 2 mechanically validated and 10 retained with specific decisions. Existing linked deployable assignments were reused; unresolved new damage types remain pending."
+    ]
+  },
+  "batch_035": {
+    "category": "standard-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "sourceIds": [
+      "ms_total_strength_suite_iii",
+      "ms_tracking_bug"
+    ],
+    "reviewedIds": [
+      "ms_total_strength_suite_iii",
+      "ms_tracking_bug",
+      "ms_turret_drones",
+      "ms_type_3_projected_shield",
+      "ms_type_i_flight_system",
+      "ms_unhinge_chronoflow",
+      "ms_unravel",
+      "ms_utility_drone",
+      "ms_viral_logic_suite",
+      "ms_walking_armory_1",
+      "ms_walking_armory_2",
+      "ms_walking_armory_3"
+    ],
+    "blockedIds": [
+      "ms_turret_drones",
+      "ms_type_3_projected_shield",
+      "ms_type_i_flight_system",
+      "ms_unhinge_chronoflow",
+      "ms_unravel",
+      "ms_utility_drone",
+      "ms_viral_logic_suite",
+      "ms_walking_armory_1",
+      "ms_walking_armory_2",
+      "ms_walking_armory_3"
+    ],
+    "reviewNotes": [
+      "12 Standard Systems individually reviewed; 2 mechanically validated and 10 retained with source-specific conversion decisions."
+    ]
+  },
+  "batch_036": {
+    "category": "standard-system",
+    "status": "partial",
+    "completedAt": "2026-12-12",
+    "finalRemainder": true,
+    "sourceIds": [],
+    "reviewedIds": [
+      "ms_webjaw_snare",
+      "ms_whitewash_sealant_spray"
+    ],
+    "blockedIds": [
+      "ms_webjaw_snare",
+      "ms_whitewash_sealant_spray"
+    ],
+    "reviewNotes": [
+      "2 Standard Systems individually reviewed; 0 mechanically validated and 2 retained with source-specific conversion decisions."
+    ]
   }
 }

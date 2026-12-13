@@ -128,5 +128,11 @@
     "mw_xc_br_battle_rifle",
     "mw_xc_dpm_predator_nexus",
     "mw_xiaoli_combat_sheathe"
-  ]
+  ],
+  "equipmentCounters": {
+    "Kinetic": 76,
+    "Explosive": 24,
+    "Energy": 49,
+    "Heat": 4
+  }
 }

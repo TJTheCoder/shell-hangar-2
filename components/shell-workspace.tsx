@@ -15,7 +15,7 @@ type Equipped = { id: string; structure: StructureId; shell_weapon_catalog: { fa
 type Panel = "armory" | "structure" | "rules" | "actions" | "customize" | null;
 type Customization = { standardSystems: { id: string; structure: StructureId }[]; frameSpecs: string[]; coreSystemId: string | null };
 type NonweaponCatalogRow = { id: string; kind: string; name: string | null; spCost: number; playerDescription?: string; mechanics?: Record<string, unknown> };
-const LailahViewer = dynamic(() => import("@/components/lailah-viewer").then((module) => module.LailahViewer), { ssr: false, loading: () => <div className="workspace-loading">Preparing local 3D viewer…</div> });
+const Shell3DViewer = dynamic(() => import("@/components/shell-3d-viewer").then((module) => module.Shell3DViewer), { ssr: false, loading: () => <div className="workspace-loading">Preparing 3D schematic…</div> });
 const statsLabels = [
   ["AC", "ac"], ["AHP", "ahp"], ["Attack", "attackBonus"], ["Tech", "techAttackBonus"],
   ["Save", "savingThrow"], ["DC", "saveDc"], ["Speed", "walkingSpeedFeet"], ["Sensors", "sensors"],
@@ -49,7 +49,7 @@ export function ShellWorkspace() {
   const [saving, setSaving] = useState(false);
   const [saveState, setSaveState] = useState<"saved" | "dirty" | "error">("saved");
   const [error, setError] = useState("");
-  const [renderMode, setRenderMode] = useState<"construct" | "faces" | "lailah">("construct");
+  const [renderMode, setRenderMode] = useState<"construct" | "faces" | "lailah">("lailah");
   const closeButtonRef = useRef<HTMLButtonElement>(null);
 
   const refreshEquipment = useCallback(async () => {
@@ -172,12 +172,12 @@ export function ShellWorkspace() {
         </aside>
 
         <section className="schematic-stage" aria-label="Interactive Shell schematic">
-          <div className="stage-topline"><div><span className="instrument-kicker">CHASSIS / {generation}</span><h1>{name || "Unnamed Shell"}</h1></div><div className="view-switch" role="group" aria-label="Schematic view"><button type="button" aria-pressed={renderMode === "construct"} onClick={() => setRenderMode("construct")}>Construct</button><button type="button" aria-pressed={renderMode === "faces"} onClick={() => setRenderMode("faces")}>Faces</button><button type="button" aria-pressed={renderMode === "lailah"} onClick={() => setRenderMode("lailah")}>Lailah 3D</button></div></div>
+          <div className="stage-topline"><div><span className="instrument-kicker">CHASSIS / {generation}</span><h1>{name || "Unnamed Shell"}</h1></div><div className="view-switch" role="group" aria-label="Schematic view"><button type="button" aria-pressed={renderMode === "lailah"} onClick={() => setRenderMode("lailah")}>3D Schematic</button><button type="button" aria-pressed={renderMode === "construct"} onClick={() => setRenderMode("construct")}>Construct</button><button type="button" aria-pressed={renderMode === "faces"} onClick={() => setRenderMode("faces")}>Faces</button></div></div>
           <div className="schematic-wrap">
             <div className="schematic-crosshair" aria-hidden="true"><span/><i/><b/></div>
             {renderMode === "construct" ? <ConstructSchematic selected={selected} onSelect={setSelected} structural={structural}/>
               : renderMode === "faces" ? <FaceSchematic selected={selected} onSelect={setSelected} structural={structural}/>
-                : <LailahViewer selected={selected} onSelect={setSelected} structural={structural}/>}
+                : <Shell3DViewer selected={selected} onSelect={setSelected} structural={structural} coreExposed={Boolean(derived?.coreExposed && !derived.coreDestroyed)} onFallback={() => setRenderMode("construct")}/>}
             {renderMode !== "lailah" && <div className="diagram-caption"><span><i className="legend-brass"/>Selected</span><span><i className="legend-red"/>Destroyed</span><span><i className="legend-line"/>Shared pool</span></div>}
           </div>
           <div className="selected-readout"><div><span>Selected structure</span><strong>{selectedStructure.name}</strong></div><div><span>Integrity</span><strong className={selectedAHP && selectedAHP.ahp <= 0 ? "integrity-dead" : ""}>{selectedAHP ? `${selectedAHP.ahp} / ${selectedAHP.maxAHP} AHP` : "Loading"}</strong></div><div><span>Mounted</span><strong>{selectedItems.length} {selectedItems.length === 1 ? "item" : "items"}</strong></div><button type="button" onClick={() => setPanel("structure")}>Inspect <span aria-hidden="true">↗</span></button></div>

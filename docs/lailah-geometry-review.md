@@ -33,3 +33,9 @@ The mapping is a practical visual grouping based on skeleton weights, not a clai
 The single-page Shell workspace lazily loads a user-selected GLB with `GLTFLoader.parseAsync` from a browser `File`. The selected file is not uploaded. Construct, Faces, and Lailah 3D remain in the existing workspace; Faces retains its rules-accurate Shell face model. Lailah 3D supports orthographic three-quarter/front/rear/left/right/top presets, drag rotation, wheel zoom, reset, mesh selection, synchronized structure selection, highlight, damage/destruction appearance, a Core marker, and hide-weapons. Ordinary users retain the existing SVG/Construct view and do not need a model file.
 
 No game-derived GLB, texture, screenshot, or temporary extraction output is present in the repository or included in the public deployment. The clean postprocessor is source code only.
+
+## Release-preparation status (2026-12-13)
+
+A targeted search of `/tmp`, the XCX tools workspace, and this repository found no remaining `.glb`/`.gltf` for `Lailah_30` or `dl039100`; only the earlier audit report remains. The reported neutralized ~1.10 MB GLB has therefore not been deleted from the project (it was never committed), but it is not currently available in these workspaces to integrate or capture. The only model available to the public app is the original project-authored Foundry Shell at `public/models/arcane-foundry-shell.obj`, which loads automatically.
+
+The public redistribution right for the extracted Lailah geometry has not been established. Keep the Foundry model as the automatic public asset until both the optimized model is available again and public redistribution is authorized. If later supplied or re-extracted, it can be evaluated in the existing viewer; no local-file picker or viewer rewrite is needed.

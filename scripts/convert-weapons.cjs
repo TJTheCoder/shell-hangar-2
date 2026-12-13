@@ -287,5 +287,5 @@ const result = ordered.map((weapon, ordinal) => {
   };
 });
 fs.writeFileSync(outPath, JSON.stringify(result, null, 2) + "\n");
-fs.writeFileSync(statePath, `${JSON.stringify({ counters, processedIds: result.map((weapon) => weapon.originalId) }, null, 2)}\n`);
+fs.writeFileSync(statePath, `${JSON.stringify({ counters, processedIds: result.map((weapon) => weapon.originalId), ...(savedState?.equipmentCounters ? { equipmentCounters: savedState.equipmentCounters } : {}) }, null, 2)}\n`);
 console.log(`Converted ${result.length} weapons. Unique names: ${names.size}. Wheel state: ${JSON.stringify(counters)}`);

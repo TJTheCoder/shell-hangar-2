@@ -7,10 +7,9 @@
     "deployable": 50
   },
   "statuses": {
-    "blocked": 10,
-    "unreviewed": 370,
+    "blocked": 274,
     "available": 31,
-    "mechanically_validated": 14
+    "mechanically_validated": 120
   },
   "entries": {
     "ms___scorpion_v70.1": {
@@ -21,11 +20,15 @@
     },
     "ms_accelerate": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_size_conversion",
+      "reason": "The effect also pushes deployed objects and deployables of source Size 1 or smaller; no approved mapping from Lancer Size to D&D creature/object size preserves this threshold."
     },
     "ms_aceso_stabilizer": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "limited_use_replenishment",
+      "reason": "The system has Limited 3 charges. The approved Shell rules do not define how those uses refresh after a Full Repair or rest."
     },
     "ms_active_camouflage": {
       "category": "standard-system",
@@ -33,11 +36,15 @@
     },
     "ms_adjutant_class_compcon": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "lancer_talent_rank_to_5e_conversion",
+      "reason": "The added talent rank is Lancer-specific and has no approved 5e equivalent. Active Assist is independently convertible, but the complete system cannot be made available until the talent-rank benefit receives a decision. Existing records also identify Full Repair refresh semantics for review."
     },
     "ms_aegis_shield_generator": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_statistics_and_damage_reduction",
+      "reason": "Deployable HP, AC, and size have no approved conversions, so the generator's survivability and footprint are unresolved. The reaction damage reduction also needs confirmation as a 5e reduction rather than resistance."
     },
     "ms_aggressive_system_sync": {
       "category": "standard-system",
@@ -47,15 +54,21 @@
     },
     "ms_agni_class_nhp": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "cooling_and_heat_clear_conversion",
+      "reason": "The source also automatically clears all accumulated Heat. Shell Hangar has no Heat resource, and the shared cooling conversion is unresolved. The Burn component is converted here to 2d6 immediate Force damage, but omitting the Heat-clear benefit would alter the source effect."
     },
     "ms_argonaut_shield": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "damage_transfer_order_and_target_structure",
+      "reason": "The original specifies the protecting mech takes half the ally's damage before Armor and Resistance, but Shell Hangar has no Armor mitigation statistic and the exact destination structure for transferred damage is not defined. The damage-order rule only defines temporary HP and structural mitigation for damage targeting a structure."
     },
     "ms_armament_redundancy": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "structure_trauma_and_full_repair_refresh",
+      "reason": "Shell Hangar has no Structure Trauma result and no approved conversion for weapon-specific destruction. Full Repair refresh rules are also unresolved."
     },
     "ms_armor_lock_plating": {
       "category": "standard-system",
@@ -63,51 +76,67 @@
     },
     "ms_assassin_drone": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_statistics_and_attack_resolution",
+      "reason": "The drone's source HP, Evasion, E-Defense, and size have no approved D&D conversions. Its 3 Kinetic attack is not assigned a fantasy damage type here because it must be integrated with the centralized deterministic damage wheel without creating a conflicting assignment."
     },
     "ms_asura_class_nhp": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "ai_control_and_cascade",
+      "reason": "The NHP grants the AI tag, which permits the installed intelligence to take control of the Shell. No approved conversion defines independent AI control or its turn/action relationship."
     },
     "ms_athena_class_nhp": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "ai_control_and_cascade",
+      "reason": "The NHP grants the AI tag, which permits the installed intelligence to take control of the Shell. No approved conversion defines independent AI control or its turn/action relationship."
     },
     "ms_auto_cooler": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "cooling_and_heat_clear_conversion",
+      "reason": "This effect only clears the nonexistent Heat resource. Shared cooling and Heat Capacity conversion are unresolved."
     },
     "ms_autoloader_drone": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "reload_state_and_deployable_statistics",
+      "reason": "Shell Hangar does not track ammunition or reload state, and the drone's HP, Evasion, E-Defense, and size lack approved conversions."
     },
     "ms_ayah_of_the_syzygy": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_bb_breach_blast_charges": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "object_terrain_damage_conversion",
+      "reason": "The source automatically deals 10 AP Energy damage with the grenade and 30 AP Explosive damage with the planted charge to objects and terrain. No approved conversion defines AP or damage to non-creature objects/terrain in these effects; preserve these clauses pending that decision. The charge's mine placement and detonation state also need a deployable-state representation."
     },
     "ms_beckoner": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_black_ice_module": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "tech_attack_difficulty_conversion",
+      "reason": "The source's escalating +1 to +3 Tech-attack difficulty has no approved 5e mapping. It is not equivalent to stacking disadvantage, and adding a penalty to a 5e attack roll would require a specific approved rule for Tech attacks."
     },
     "ms_blink_charges": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_blinkshield": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "cross_boundary_effect_resolution",
+      "reason": "This effect requires spatially resolving every effect that would cross a temporary spherical boundary, applying universal damage/effect immunity across that boundary, and relocating creatures partly within the sphere. Tactical geometry and cross-boundary effect resolution are not yet represented as approved rules."
     },
     "ms_blinkspace_tunneler": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_bulwark_mods": {
       "category": "standard-system",
@@ -115,63 +144,83 @@
     },
     "ms_cable_winch_system": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "combined_size_capacity",
+      "reason": "The source cable supports a combined Size 6 before breaking. No approved conversion maps Lancer Size or this combined load limit to a 5e carrying/footprint limit, so the cable's break capacity cannot be finalized."
     },
     "ms_caltrop_launcher": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "caltrop_deployable_footprint",
+      "reason": "The source record identifies the Caltrop Field deployable as Size 3, but deployable footprint/Size has no approved conversion. The combat zone and damage can be described, but the full deployable record cannot be validated without resolving what that Size means in Shell Hangar."
     },
     "ms_camuss_razor": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_charged_stake": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_clamp_bombs": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_cockpit_integrated_stim_pump": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "stim_stat_and_condition_conversions",
+      "reason": "The dice and duplicate-result consequence are preserved, but the selectable stim benefits require Armor, attack damage, Knockback, source-condition immunity, and movement/Reactions decisions. Limited 2 maps to Complexity 9; that does not resolve the stim effects."
     },
     "ms_comp_con_class_assistant_unit": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "independent_ai_control_and_actions",
+      "reason": "The source transfers Shell control and grants it independent actions on the pilot's turn. Shell Hangar has no approved rules for an AI-controlled action set, how those actions coexist with the pilot's AP, or how a player issues its commands."
     },
     "ms_core_siphon": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_custom_paint_job": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "structure_destruction_trigger_and_full_repair_refresh",
+      "reason": "The source triggers on mech Structure damage and returns the mech to 1 HP; Shell Hangar has structure AHP and no matching Lancer Structure-damage event. The effect also refreshes only after Full Repair, which is not a defined action."
     },
     "ms_deep_well_heat_sink": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "heat_resistance_conversion",
+      "reason": "Danger Zone correctly becomes the attached structure's Failing state, but the actual benefit resists Heat, which has no approved Shell damage or resource mapping."
     },
     "ms_didymos_class_nhp": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "ai_control_heat_and_deployable_statistics",
+      "reason": "Limited 3 maps to Complexity 8 and the Quick Tech timing/save are convertible. The ability creates two independently controlled bodies with unresolved deployable durability/size, gives them turns, and removes them at a Heat Capacity threshold that Shell Hangar does not track."
     },
     "ms_distort": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "space_zone_and_attack_redirection_resolution",
+      "reason": "The distances, creation cost, entry teleport, and duration can be expressed. The effect also makes the zone a non-occupiable target that absorbs and redirects arbitrary weapon attacks, which requires spatial interception and attack-target resolution not represented by the creator."
     },
     "ms_dominions_breadth": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_emergency_repair_module": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "shell_hp_scope_structure_check_and_limited_activation",
+      "reason": "Shell Hangar has per-structure AHP rather than a single HP total, and it has no Structure check. The source's Limited charge also needs to use the approved Complexity activation rule rather than an invented charge pool."
     },
     "ms_emp_pulse": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "biological_target_filter",
+      "reason": "Distances, action cost, and Stunned timing are convertible. The source excludes characters with the Biological tag, which has no approved mapping to 5e creature types or Shell records."
     },
     "ms_enclave_pattern_support_shield": {
       "category": "standard-system",
@@ -185,43 +234,57 @@
     },
     "ms_exo_carapace_cladding": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "burn_clear_and_immunity_after_burn_conversion",
+      "reason": "Burn is converted to immediate Force damage without ongoing stacks. The system's clearing effect and Guard-triggered prevention need a source-aware way to distinguish Burn-origin Force damage from other Force damage."
     },
     "ms_exo_cynosure": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "mesmerized_condition_and_forced_movement",
+      "reason": "The global forced movement is expressible, but Unblinking Pursuit's Mesmerized condition constrains any voluntary movement using tactical routing, without a matching approved Shell condition. The system's full conversion remains blocked pending that interaction."
     },
     "ms_exo_emi_theater": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "npc_grunt_control_and_enemy_heat_conversion",
+      "reason": "The restored mech requires unapproved Grunt statistics and an independent NPC turn/action economy. The source also applies its accumulated Heat as energy damage, but Shell Hangar has no Heat pool or conversion for accumulated Heat. The summon timing and 5 temporary HP are represented independently."
     },
     "ms_exo_fragment_beggar_one": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "forced_hostile_turn_and_targeting_behavior",
+      "reason": "Suppressed and the reaction attack option are expressed, but the other mode dictates a hostile creature's tactical movement and valid attack targets. There is no approved rule for resolving this compelled AI behavior, so no substitute behavior is invented."
     },
     "ms_exo_kinesthetic_suit_upgrade": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_exo_markeys_fusebox": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "heat_trigger_and_deployable_statistics",
+      "reason": "The existing deployable review assigned the Explosive wheel counter 23 to Thunder and converted the blast, range, save, timing, and forced movement. The mine's Heat trigger has no approved conversion; its HP, Evasion, E-Defense, Size, and Heat Capacity lack approved deployable mappings. Limited 2 maps to Complexity 9, but replenishment/use availability remains unresolved."
     },
     "ms_exo_mist_feathers": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "hovering_movement_rules",
+      "reason": "The duration, free Boost, and conditional Hidden effect are captured. Hovering can affect movement and terrain interactions, but Shell Hangar has no approved hover/flight movement rule; no movement benefit is assumed."
     },
     "ms_exo_opportunity": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "heat_immunity_conversion",
+      "reason": "The Systems accuracy and incoming Tech attack difficulty modifiers map to advantage and disadvantage. Immunity to Heat from other characters has no approved meaning because Shell Hangar has no Heat resource or damage type. The AI tag grants no additional action in this source effect."
     },
     "ms_exo_snapdragon_launcher": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_exo_upgraded_network_array": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_expanded_compartment": {
       "category": "standard-system",
@@ -235,67 +298,91 @@
     },
     "ms_external_ammo_feed": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "loading_weapon_reload_state",
+      "reason": "Instability 1d3 + 1 on activation is represented as Force self-damage to the mounted structure. The benefit reloads a Loading weapon, but Shell Hangar does not track weapon ammunition or reload state, so the action has no defined effect."
     },
     "ms_external_batteries": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "structure_damage_trigger_conversion",
+      "reason": "The range and reach bonuses convert directly from 5 and 1 spaces to 50 and 10 feet. The system explodes when the mech takes Structure damage, a Lancer event distinct from ordinary Shell AHP loss; the trigger is not silently changed to AHP damage."
     },
     "ms_eye_of_horus": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "heat_and_defense_stat_inspection_mapping",
+      "reason": "Hidden/Invisible interaction and HP inspection can be retained, but current Heat, Evasion, and E-Defense have no approved Shell statistic/resource mappings. The converted effect remains blocked until those inspected values have equivalents."
     },
     "ms_fade_cloak": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_ferrospike_barrier": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_object_durability_defense_and_size",
+      "reason": "The previously assigned Kinetic-to-Slashing result is reused without advancing the wheel, and deployment, hard cover, delay, and entry damage are represented. The Size 2 footprint, 20 HP, and Evasion 5 still lack approved object-stat conversions. The AP source tag has no attack roll to modify in this automatic damage trigger."
     },
     "ms_ferrous_lash": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "forced_movement_and_collision_resolution",
+      "reason": "Range, action cost, save, 50-foot movement, reaction/engagement exceptions, and Prone outcome are converted. The approved action-economy rules leave forced movement and spatial collision behavior unresolved, so no alternate movement result is invented."
     },
     "ms_field_approved_brass_ignorant_modifications": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "damage_reduction_vs_resistance_and_immunity",
+      "reason": "The attack timing, 10-foot recoil, Strength save, and Prone result are captured. 'Damage cannot be reduced in any way' does not specify whether it bypasses resistance only or also immunity, so the core damage interaction needs a ruling before the complete effect is available."
     },
     "ms_flak_launcher": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_flash_anchor": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_flash_charges": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "limited_use_refresh_and_mine_deployment",
+      "reason": "The grenade's action, range, field, and duration are expressed and Limited 2 maps to Complexity 9. The source does not state when its two uses refresh, and the linked Flash Mine gives a trigger but no instruction for placing it. Both prevent a complete system profile."
     },
     "ms_flicker_field_projector": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_forge_2_subaltern_squad": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "limited_refresh_deployable_stats_armor_and_overcharge",
+      "reason": "The 1 AP project creation, range, line of sight, one-project cadence, completion timing, HP increase, and all four project effects are represented. The six Limited charges have no approved refresh rule; the deployables need size/durability mappings; Armor has no approved 5e equivalent; and the Overcharge exception needs a defined action-economy interaction. Damping Station's Burn-clearing effect no longer has a direct meaning after Burn became immediate Force damage."
     },
     "ms_forge_clamps": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "source_size_threshold_mapping",
+      "reason": "Quick and Protocol map to 1 AP and a First Action. Immobilized becomes Speed 0; Knockback and Prone immunity are retained. The requirement that the object or terrain have source Size 1 or larger has no approved 5e size/footprint mapping."
     },
     "ms_grounding_charges": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "limited_refresh_mine_placement_and_forced_movement",
+      "reason": "The grenade save, duration, range, and Limited-to-Complexity value are represented. Limited-use refresh is not defined. The mine has no deployment instruction, and its 'as far as possible' pull depends on unresolved spatial forced-movement rules."
     },
     "ms_h0r_os_system_upgrade_i": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "forced_hostile_movement_and_pathing",
+      "reason": "Eject Power Cores' Suppressed condition, duration, once-per-character frequency, and two-point Energy damage are convertible. Puppet System commands a hostile creature to move its full speed along a chosen direction while provoking normal reactions; the approved action rules leave forced movement and tactical pathing unresolved."
     },
     "ms_h0r_os_system_upgrade_ii": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_size_defense_and_heat_trigger_mapping",
+      "reason": "Both Quick Tech actions, their placement and illusion/cover rules, and the Intelligence save are represented. Source Size has no approved footprint mapping; the idol's HP, Evasion, and E-Defense are unmapped; and its destruction on Heat has no Shell Heat event. These construct statistics and the Heat trigger remain unresolved."
     },
     "ms_h0r_os_system_upgrade_iii": {
       "category": "standard-system",
@@ -305,75 +392,99 @@
     },
     "ms_hardlight_defense_system": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "hardlight_field_boundary_geometry",
+      "reason": "The Burn, Instability, range, timing, action costs, and blocking behavior are converted directly. The source describes a Burst field and a crossing perimeter but does not define the boundary's shape/placement precisely enough to resolve line-of-sight and overlap interactions without inventing geometry."
     },
     "ms_hardpoint_reinforcement": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_havok_charges": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "grenade_action_cost_and_mine_placement",
+      "reason": "The damage, save, line length, range, and Limited-to-Complexity conversion are expressible. The source omits the grenade's action cost and gives no deployment/placement action for the linked mine, so the complete system cannot be made actionable without adding source rules."
     },
     "ms_high_stress_mag_clamps": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_hive_drone": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "automatic_damage_ap_and_drone_statistics",
+      "reason": "The field, timing, cover, nonstacking rule, and action costs are converted. AP grants attack-roll accuracy, but this zone damage has no attack roll to modify; no substitute is approved. The drone's HP, Evasion, E-Defense, and size also lack approved conversions."
     },
     "ms_hunter_lock": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_hunter_logic_suite": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "tech_action_targeting_and_resolution_for_invades",
+      "reason": "Both effects, 1 AP cost, and durations are translatable, but the source uses Invade/Tech Actions and specifies no target range or saving throw. Shell Hangar has no approved targeting/hit-resolution rule; adding a range, save, or automatic success would invent resolution."
     },
     "ms_hyperdense_armor": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "enemy_heat_conversion_for_hyperdense_armor",
+      "reason": "The 30-foot thresholds, resistance, Slowed state, half damage (including Burn already converted to damage), and deactivation cost are represented. Heat inflicted on distant enemies and Heat resistance cannot be expressed under the approved conversion; deleting those riders would weaken the source effect."
     },
     "ms_iceout_drone": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "tech_action_effect_mapping_and_drone_statistics",
+      "reason": "The range, field, action costs, Limited-to-Complexity rule, movement, and duration are represented. Shell Hangar has no approved list/definition of Tech Actions to determine what the field prevents or grants immunity to, and drone durability/defense/size remain unmapped."
     },
     "ms_iconoclast": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "nhp_control_cascade_and_automatic_ap_damage",
+      "reason": "The once-per-round frequency, range, and action cost convert, but AP is an attack-roll modifier and this damage effect has no attack roll. The extra damage depends on a defined set of undestroyed NHPs; the AI-control and Cascade rules are also unconverted. No attack or NHP resource is invented."
     },
     "ms_immolate": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "enemy_heat_conversion_and_invade_resolution",
+      "reason": "Both Burn effects convert to immediate Force damage and range/area/timing are recorded. Eject Slag also inflicts 2 Heat on the target, for which no enemy-Heat conversion is approved; both abilities are Invades with no converted hit-resolution rule."
     },
     "ms_interdiction_field": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_jäger_kunst_i": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_jäger_kunst_ii": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "armor_piercing_direct_damage_and_structure_trigger",
+      "reason": "The opposed Strength/Dexterity checks, once-per-round Reaction, Prone condition, 30-foot forced movement, and reroll choice are represented. The loser can spend an Armor-Piercing damage amount to reroll despite there being no attack roll to modify, and the loop can end when a participant would take Lancer Structure damage. Neither mechanic has an approved equivalent in the Shell structure/damage rules, so the effect cannot be finalized."
     },
     "ms_javelin_rockets": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_kinetic_compensator": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "lancer_weapon_type_synergy_mapping",
+      "reason": "The +1 next-ranged-attack modifier converts directly, but the source restricts it to five Lancer weapon types. The fantasy weapon catalog does not expose a corresponding type field, so applying it to all ranged weapons would broaden the effect and selecting the correct weapons cannot be done from current catalog data."
     },
     "ms_law_of_blades": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "tech_attack_resolution_and_forced_hostile_actions",
+      "reason": "The 2 AP costs, Sensors range, and two effect branches are preserved, and the listed actions have not been replaced with invented effects. Shell Hangar has no approved conversion for resolving a Lancer Tech Attack against a 5e target, nor for forcing a hostile creature to take one of these actions as its Reaction with a controlled target/weapon."
     },
     "ms_lb_oc_cloaking_field": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "instability_self_damage_triggers_cloak_termination",
+      "reason": "The field, Slowed/Invisible effects, duration, deactivation action, and Instability 2 self-damage are all represented. However, the source ends the field when you take damage. The approved Instability conversion deals Force damage to the mounted structure on activation, and the source does not specify whether that damage resolves before the field becomes active or immediately terminates it. Choosing either order changes whether the field functions."
     },
     "ms_lightning_generator": {
       "category": "standard-system",
@@ -383,19 +494,23 @@
     },
     "ms_lotus_projector": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "enemy_stat_and_heat_inspection_conversion",
+      "reason": "The field, Sensors/line-of-sight placement, concealment rules, and recall/redeploy costs convert directly. The source additionally reveals Evasion and E-Defense (which have no approved 5e readout mapping) and Heat (which Shell Hangar does not track); these benefits cannot be represented without an approved conversion. Its linked drone statistics remain separately unresolved in the deployable record."
     },
     "ms_lucifer_class_nhp": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "current_heat_dependent_bonus_damage",
+      "reason": "The Protocol's First Action cost, Limited 2→Complexity 9 conversion, Energy-weapon condition, and variable Instability self-damage are retained. Its bonus damage equals the user's current Heat after activation, but no Heat resource exists and replacing that amount with Instability, Force damage, or another value would invent a mechanic."
     },
     "ms_magnetic_shield": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_manipulators": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_markerlight": {
       "category": "standard-system",
@@ -405,55 +520,79 @@
     },
     "ms_mesmer_charges": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "mine_placement_and_limited_use_availability",
+      "reason": "The Mesmer Beacon's 1 AP cost, 50-foot range, Intelligence save, forced voluntary-movement restriction, and duration convert directly. Its linked mine has a converted 20-foot area and Speed-0 effect, but there is no placement/trigger rule, so it cannot be used as described. The parent Limited 2 use/Complexity 9 also cannot be apportioned between the beacon and the mine until the mine's activation is defined."
     },
     "ms_mesmertrance_dampener": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "tech_attack_difficulty_conversion",
+      "reason": "The once-per-scene Reaction timing and hazard immunity are preserved. The effect adds one Lancer Difficulty to a Tech Attack; no approved conversion exists between Difficulty and D&D advantage/disadvantage or another Shell attack modifier, so that defensive benefit remains unresolved."
     },
     "ms_metafold_carver": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "invade_targeting_and_teleport_resolution",
+      "reason": "Both Invade abilities cost 1 AP and their distances/timing are represented. The original gives neither a target range nor a defense or hit-resolution rule, and Shell Hangar has no approved destination/teleport procedure. Do not invent a range, save, or attack roll."
     },
     "ms_metahook": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "linked_condition_and_heat_state",
+      "reason": "The link action, Sensors/line-of-sight limits, shared Sensors, and Systems checks convert directly. The source also mirrors Heat and all conditions between two creatures; Heat is not tracked, and the Shell state store cannot mirror condition changes to an external ally. No Heat pool or ally condition tracker is invented."
     },
     "ms_mimic_mesh": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_miniaturized_linac_coherent_beam_cannon": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "additional_core_system_size_threshold_and_unmitigable_destruction",
+      "reason": "The Line 30, Full Action, 14 Energy damage, save, and Stunned consequence are converted; the source record already assigns Energy to Radiant, which is reused without advancing a wheel. Shell Hangar has one Core selection, no mission counter, and no conversion for Lancer Size 5/Structure. Its unconditional damage override and instant-destruction condition therefore remain unresolved."
     },
     "ms_monitor_module": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "charge_tracking_skirmish_profile_and_heat_rider",
+      "reason": "The 1 AP activation, adjacent target, duration, trigger, Reaction cost, and half-damage rule are recorded. The source uses a random charge pool, invokes Skirmish without specifying a weapon/profile, and leaves the Heat-or-Burn rider's amount undefined. Heat and independent charge counters are not tracked. Do not create a new resource or choose a damage profile."
     },
     "ms_mule_harness": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "lancer_size_to_dnd_rider_capacity_and_occupancy",
+      "reason": "Mounting, shared movement, half cover (+2 AC and Dexterity saves), dismount triggers, and prone landing convert directly. The capacity formula uses Lancer Size and requires multiple creatures to occupy the Shell's space; no approved D&D size/capacity or shared-space rule preserves it."
     },
     "ms_multi_gear_maneuver_system": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "lancer_size_thresholds_line_occupancy_and_object_defense",
+      "reason": "The 1 AP activation, 80-foot line, endpoint placement, timing, Dexterity save, Prone effect, and removal options are represented. The traverser/trip thresholds use Lancer Size and the line's Evasion/HP need a conversion to object AC/durability; exact line occupancy is also unspecified."
     },
     "ms_neurospike": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "invade_targeting_and_enemy_heat_conversion",
+      "reason": "Both options cost 1 AP, and Mirage's Invisible duration is represented. Shrike Code applies enemy Heat, which has no approved conversion; neither Invade lists target range or defense/hit resolution. Do not invent damage, range, or a saving throw."
     },
     "ms_noah_class_nhp": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "heat_reaction_attack_interruption_and_nhp_resolution",
+      "reason": "The 1 AP duration, Slowed condition, adjacent protection, and miss rider are recorded. Heat is not tracked, and the source reaction can cancel an attack before its roll without an approved interruption rule. NOAH's AI/NHP tag also has no converted control effect. Its 4 Kinetic rider maps to 4d4 Bludgeoning using source counter 77, after the earlier Jäger Kunst II assignment."
     },
     "ms_oasis_wall": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "energy_resistance_source_provenance",
+      "reason": "The 0 AP Protocol, straight-line movement restriction, hard-cover trail, traversal rules, immunity, duration, and Instability 2 (2d4 Force to the mounted structure) convert directly. Energy maps to Psychic, Necrotic, or Radiant, but the catalog cannot restrict resistance to Energy-derived instances of those types without also granting resistance to unrelated damage of the same types; source-provenance filtering remains unresolved."
     },
     "ms_omnibus_plate": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_object_statistics_size_capacity_and_limited_use_availability",
+      "reason": "The 1 AP deployment, 50-foot range, fixed/flat nonblocking plate, resistance, and effect-range benefits convert directly and are linked to the reviewed Omnibus Plate deployable. Its HP/Evasion/Size and Size-based occupancy thresholds lack approved object mappings; two Limited uses also have no refresh rule."
     },
     "ms_osiris_class_nhp": {
       "category": "standard-system",
@@ -463,151 +602,205 @@
     },
     "ms_pattern_a_jericho_deployable_cover": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_object_durability_and_size_footprint",
+      "reason": "Two-section placement, hard cover, individual targeting, 2 AP pickup, and restoration through system repair are represented and linked to the reviewed Jericho Deployable Cover. Size 1 footprint, HP 10, and Evasion 5 have no approved mapping to object size, HP, and AC."
     },
     "ms_pattern_a_smoke_charges": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "smoke_mine_placement_and_limited_use_availability",
+      "reason": "The grenade action and mine trigger, area, cover, and duration are preserved. The source does not say how to place the mine or whether placement consumes one of the three Limited uses, so availability/refresh and the mine deployment action remain unresolved."
     },
     "ms_pattern_b_hex_charges": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "explosive_mine_damage_conflict_and_deployment",
+      "reason": "The grenade retains the parent’s existing Explosive-to-Cold assignment without advancing its wheel again. The mine’s structured damage says 3d6 while its prose says 2d6; placement and Limited-use availability are also unspecified, so the mine’s damage and deployment cannot be finalized."
     },
     "ms_pattern_c_advanced_charges": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "lurker_mine_placement_and_limited_use_availability",
+      "reason": "The grenade’s save outcomes and both preassigned damage types are retained without advancing either wheel. The Lurker Mine’s placement and how its use consumes/refreshes the system’s three Limited charges are not stated, so that linked deployable remains unresolved."
     },
     "ms_pebcac": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "tech_effect_scope_nhp_and_unmapped_side_effect_procedures",
+      "reason": "The direct Kinetic damage conversion is 2d4 and must take the next Kinetic wheel value when integrated. The product has no approved rules for ending arbitrary Tech effects/NHP Cascades, involuntary GM-directed movement, improvised attacks caused mid-resolution, Heat vent/cooling and its dependent damage, or performing Stabilize as a rolled side effect. These are source-specific behaviors, so the complete system cannot yet be represented without new rules."
     },
     "ms_perimeter_command_plate": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "plate_action_cost_and_object_statistics_mapping",
+      "reason": "The source gives no deployment action cost. The associated plate’s 20 HP, Evasion 5, and Size 2 lack approved Shell Hangar mappings to object durability, AC, and occupied footprint; the source footprint and effects are preserved without inventing those mappings."
     },
     "ms_personalizations": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "distribution_of_bonus_hp_across_shell_structures",
+      "reason": "Shell Hangar has separate AHP pools for the Core, Hull, and each equipment-bearing structure, while the source grants +2 to one mech-wide HP pool. Applying +2 to every structure would multiply the bonus; choosing one structure or a shared pool is not specified. The contextual +1 Accuracy remains clear, but the AHP allocation needs a rules decision."
     },
     "ms_pinning_spire": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "melee_range_override_representation",
+      "reason": "The source’s effect makes the target treat the owner as within melee range, regardless of ordinary reach. Shell Hangar has not established whether this permits any melee weapon to attack at any distance or how it interacts with each weapon’s listed reach; preserve the effect pending that range ruling."
     },
     "ms_plasma_gauntlet": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "ap_on_save_damage_and_self_heat_conversion",
+      "reason": "The source damage requires a Dexterity save and has no attack roll for the approved AP-to-attack-bonus conversion. Its user-facing self-effect is Heat equal to half the damage dealt, but Shell Hangar has no Heat resource or approved conversion for this amount. The existing Energy-to-Necrotic wheel assignment is retained without advancing it again."
     },
     "ms_portable_bunker": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "bunker_object_durability_defense_and_size_mapping",
+      "reason": "The bunker’s 40 HP, Evasion 5, and Size 4 have no approved mappings to Shell Hangar object durability, AC, and occupied footprint. Placement, timing, cover, resistance, immovability, and its one-use Limited rule are preserved."
     },
     "ms_puppetmaster": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_purifying_code": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "invade_targeting_and_ap_without_attack_roll",
+      "reason": "Both delayed damage options have the same source profile, so they must share one Explosive wheel assignment rather than advance it twice; the type must be selected at integration from the then-current wheel. The supplied source does not define Invade’s targeting/attack resolution in Shell Hangar, and AP applies no attack-roll modifier to the delayed damage event. Those rules need resolution before this option is complete."
     },
     "ms_quickfoam_charges": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "obsolete_burn_clearing_and_mine_deployment_object_mapping",
+      "reason": "The grenade’s Bolster and hostile effects are preserved, but the linked mine’s instruction to clear Burn is invalid now that Burn converts to immediate damage and is not a persistent condition. Mine placement/arming is unspecified, and its 10 HP/Evasion 5 lack approved object durability/AC mappings. Keep those specific mine decisions open."
     },
     "ms_ramjet": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_rapid_burst_jump_jet_system": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_rapid_maneuver_jets": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_reactive_weave": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_reactor_stabilizer": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "overheating_check_uses_unconverted_heat_resource",
+      "reason": "The reroll applies specifically to an overheating check, but Shell Hangar has no Heat resource, Heat Capacity, or overheating procedure. Do not replace it with a saving throw, check, or damage effect."
     },
     "ms_redundant_systems_upgrade": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "stabilize_action_and_limited_refresh",
+      "reason": "Limited 1 converts to Complexity 10 and the Quick Action cost is 1 AP. The source effect depends on Stabilize, which has no approved conversion in Shell Hangar, and Limited-use refresh is unresolved. Do not invent Stabilize benefits or a recovery rule."
     },
     "ms_reinforced_cabling": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_repulser_field": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_restock_drone": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "heat_loading_reload_deployable_statistics_and_limited_refresh",
+      "reason": "Limited 2 converts to Complexity 9, and both adjacent deployment and activation cost 1 AP. The drone’s Size/HP/Evasion/E-Defense have no approved deployable mapping; clearing Heat and reloading Loading weapons are unconverted; Limited-use refresh is unresolved. Keep the one-condition removal and disintegration behavior recorded without inventing the blocked effects."
     },
     "ms_retractable_profile": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_rewrite": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "condition_self_infliction_source_tracking",
+      "reason": "The 1 AP Tech effect, Sensors/line-of-sight target, Stunned exception, and transfer duration are preserved. Its filter depends on knowing which conditions were self-inflicted; condition provenance is not represented in the approved data model. Do not clear all conditions or transfer conditions indiscriminately."
     },
     "ms_ricochet_blades": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "line_geometry_size_threshold_and_limited_refresh",
+      "reason": "Limited 3 converts to Complexity 8, both Kinetic expressions convert with one shared Piercing assignment (counter 78), and Quick Action costs 1 AP. The Size 1 object/terrain trigger and ricochet line geometry need Lancer-specific size and path interpretation not defined by the Shell rules; Limited-use refresh is also unresolved. No second wheel advance is assigned for the damage rider."
     },
     "ms_roland_chamber": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "weapon_reload_state",
+      "reason": "The +1d6 damage, Hull-to-Strength save, and Prone condition convert directly; the existing Explosive-to-Thunder assignment is reused. The trigger requires knowing that a weapon was reloaded and that the next Loading weapon attack has not yet occurred, but weapon reload state is not tracked."
     },
     "ms_roller_directed_payload_charges": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "grenade_action_cost_size_geometry_limited_refresh_and_mine_deployment",
+      "reason": "Limited 2 converts to Complexity 9; 1d6+3 Explosive becomes 2d6+3d4 and reuses the source record’s existing Explosive-to-Acid assignment. Agility maps to Dexterity, 3 spaces to 30 feet, and the line path to 100 feet. The source omits the grenade activation cost, Size-to-path conversion, and Limited refresh. Its linked Bouncing Mine has no placement instruction and “immediately land” has no approved flying-creature resolution."
     },
     "ms_scanner_swarm": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_scylla_class_nhp": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "ai_control_special_reaction_limit_and_attack_damage_effects",
+      "reason": "The Quick Action, 30-foot range, Instability 2 Force self-damage, and target selection are captured. Shell Hangar does not define independent AI control, the source grants two reactions despite the one-Reaction-per-turn rule, and it modifies the selected weapon attack to half damage plus Heat/Burn effects that are not fully converted."
     },
     "ms_seismic_pulse": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "object_terrain_durability_and_AP_damage",
+      "reason": "The 2 AP cost, line/Burst distances, Strength and Dexterity saves, Prone, half damage, and one-overlap cap are expressible. Automatic 10 AP Energy damage to objects/terrain requires unapproved object durability and AP-without-attack-roll rules. The resulting explosion damage has a pending single Explosive wheel assignment but cannot be triggered consistently until object destruction is defined."
     },
     "ms_sekhmet_class_nhp": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "ai_control_and_autonomous_targeting",
+      "reason": "The melee critical bonus, free once-per-round melee attack, Protocol transitions, and Stunned duration can be represented. The central effect gives an NHP control of the full Shell, choosing targets and spending movement/actions; the approved rules do not define an independent AI controller turn."
     },
     "ms_sentinel_drone": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_action_cost_statistics_and_damage_frequency",
+      "reason": "The 3 Kinetic damage reuses the already assigned Piercing type at Kinetic counter 74; Burst 2 is a 20-foot radius and recall/redeploy is 1 AP. Deployment has no source action cost, trigger frequency is ambiguous, and HP/Evasion/E-Defense/Size lack approved deployable mappings."
     },
     "ms_shahnameh": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "enemy_heat_and_heat_clear_conversion",
+      "reason": "Overshield maps to temporary HP; Limited 3 maps to Complexity 8 and the Quick Tech cost is 1 AP. Resistance to enemy-inflicted Heat and clearing accumulated Heat require mechanics Shell Hangar does not have, so those clauses cannot be converted without a user decision."
     },
     "ms_siege_ram": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "object_terrain_durability_and_AP_damage",
+      "reason": "The 2 Kinetic bonus becomes 2d4 and reuses the existing Kinetic-to-Poison assignment. The separate 10 AP damage is automatic on objects/terrain, which have no approved durability conversion and no attack roll to receive the approved AP modifier."
     },
     "ms_siege_stabilizers": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_singularity_motivator": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "spatial_teleport_resolution",
+      "reason": "The Reaction trigger and frequency are clear and one Lancer space converts to 10 feet. The Shell rules do not establish teleportation destination legality or positional resolution, so the free-space displacement cannot be finalized."
     },
     "ms_sisyphus_class_nhp": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "ai_control_and_reaction_limit",
+      "reason": "The Full Tech cost and d20 storage/replacement can be stated directly. The AI tag’s control behavior is not approved, and the source allows two reactions before the user’s next turn despite the universal one-Reaction-per-turn limit."
     },
     "ms_smite": {
       "category": "standard-system",
@@ -617,155 +810,211 @@
     },
     "ms_smokestack_heatsink": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "heat_capacity_absorption_and_ap_without_attack_roll",
+      "reason": "The radius, damage, save, half-damage result, and existing Energy-to-Psychic assignment are represented; the assignment is reused without advancing the wheel. The pylon's absorption, capacity, and trigger require an unmodeled Heat resource, its object statistics remain unresolved, and AP has no attack roll to modify in the save-based explosion."
     },
     "ms_spaceborn_1": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "shell_size_mapping_for_instability",
+      "reason": "The environmental protection and 30-foot flight convert directly. The self-Heat converts to Instability, but the source's Shell Size + 1 has no approved Shell Size mapping from which to calculate Force damage to the mounted structure."
     },
     "ms_spear_charges": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "disarm_action_and_ap_without_attack_roll",
+      "reason": "The range, save damage, movement stop, target trigger limit, and existing Explosive-to-Fire assignment are represented, with no second wheel advancement for the linked payload. Both AP tags are on save-based damage with no attack roll. The payload's deployment action and failed-disarm action are unspecified, so its second firing mode is incomplete."
     },
     "ms_spike_charges": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "ap_without_attack_roll_and_linked_spike_mine_profile",
+      "reason": "The grenade's range, attachment, timing, save, converted damage expression, knockback distance, detachment, and the mine's area/save are represented. The Kinetic wheel assignment is left for deterministic batch-order integration. AP has no attack roll to modify in the save-triggered damage; the mine's parent-use relation also needs the Limited-use availability decision."
     },
     "ms_stable_structure": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_stasis_barrier": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_stasis_bolt": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "contested_ranged_attack_roll_conversion",
+      "reason": "Range, charge, scene duration, trigger, and reaction timing are represented. The result depends on a contested ranged attack roll, for which Shell Hangar has no approved 5e resolution."
     },
     "ms_stasis_generator": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_stay_of_execution": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_stuncrown": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_swarm_body": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_sympathetic_shield": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "transferred_damage_structure_target_and_variable_expression",
+      "reason": "The range, action, temporary HP, before-reduction trigger, and non-inheritance rule are represented. The amount transferred is a variable damage event tied to damage absorbed by another Shell's temporary HP, and the source does not specify which structure takes it. No assignment is advanced here; resolve the Kinetic type only when integration order is fixed."
     },
     "ms_synthetic_muscle_netting": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "lancer_size_to_dnd_creature_size_mapping",
+      "reason": "The Ram/Grapple size thresholds use Lancer Size and alter the opposed size rules; there is no approved conversion to D&D creature-size categories. Doubling lifting and dragging capacity is recorded directly. Do not invent a Lancer Size-to-D&D size table."
     },
     "ms_tear_firmament": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "enemy_heat_conversion",
+      "reason": "The Full Tech cost, area, duration, Reaction restriction, Systems-save trigger, and Slowed conversion are preserved. Failure also inflicts 2 Heat, which has no approved conversion. Do not replace Heat with damage or another condition."
     },
     "ms_technophile_1": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "independent_nhp_actions_and_limited_initiative",
+      "reason": "The AI tag, speech, and personality are recorded. The effect assigns an NHP independent actions and unspecified limited initiative when acting alone; Shell Hangar has no NHP actor or initiative rules. Do not invent an initiative score, turn, or action list."
     },
     "ms_technophile_2": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "independent_nhp_actor_and_decision_rules",
+      "reason": "The once-per-round reroll of an ability check or saving throw, keeping the new result, is converted directly. The NHP’s new independent thought and ability to act without instruction have no actor or action rules in Shell Hangar; no independent turn or action list is invented."
     },
     "ms_technophile_3": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "ai_limit_pilot_talent_and_external_nhp_representation",
+      "reason": "The reroll is converted as an ability-check or saving-throw reroll once per round. The source also exempts this NHP from an AI installation limit, grants pilot talents to it, and defines ways to carry it outside the mech; those AI-slot, talent, and external-character rules are not represented in Shell Hangar. No substitute AI limit or talent behavior is invented."
     },
     "ms_tempest_drone": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "linked_tempest_drone_object_statistics_and_resistance",
+      "reason": "The existing linked child `ms_tempest_drone::Tempest Drone` assigns Energy damage as 4d4 Necrotic and converts the Hull save and 3-space push to Strength and 30 feet. Reuse that assignment without advancing the wheel. Preserve the linked child's unresolved Size 0.5, HP 5, Evasion 10, E-Defense 10, and all-damage Resistance decisions; do not duplicate or replace those mappings."
     },
     "ms_tesseract": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "zero_gravity_vertical_movement_and_sinking_rules",
+      "reason": "The two Quick Tech options, 30-foot Blast, 60-foot height/vertical displacement, target restrictions, save, Immobilized/Flying state, duration, and once-per-scene hostile limit are recorded. Shell Hangar has no approved zero-gravity movement or harmless sinking/landing rules, so no flight speed, fall distance, or forced-descent behavior is invented."
     },
     "ms_the_imperial_eye": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "AP_on_save_triggered_damage_without_attack_roll",
+      "reason": "The charge, 1 AP Tech action, Sensors target, entry trigger, 30-foot radius, 2d4 converted damage expression, Engineering-to-Intelligence save, 20-foot knockback, Prone, and Shredded effects convert. Energy damage type remains pending for ordered wheel integration. The source AP damage has no attack roll; its approved +1 attack-roll conversion cannot apply, and no alternate AP effect is invented."
     },
     "ms_the_walk_of_kings": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "AP_on_save_free_blast_damage_and_limited_refresh",
+      "reason": "Overshield converts to temporary HP, and melee AP becomes +1 to the ally’s melee attack rolls. The 10-foot Burst and first-trigger-per-turn condition are represented; Energy damage type is pending for ordered wheel integration. The burst’s 1 AP Energy damage has no attack roll for AP’s approved modifier, and Limited 3 refresh is unresolved. Do not add a save or attack roll."
     },
     "ms_tlaloc_class_nhp": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_total_strength_suite_i": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "lancer_size_threshold_and_terrain_object_statistics_mapping",
+      "reason": "The 1 AP cost, range, save, 1d6 Kinetic-to-2d6 conversion, 1-space push-to-10-feet conversion, and hard-cover effect are preserved; the damage type is pending for ordered wheel integration. The created terrain’s Lancer Size 1, 10 HP, and Evasion 5, as well as the Size 1 source-object threshold have no approved D&D object footprint/durability/AC mapping. Keep the terrain and source Size thresholds unresolved."
     },
     "ms_total_strength_suite_ii": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_total_strength_suite_iii": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_tracking_bug": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_turret_drones": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployment_cost_limited_refresh_deployable_statistics_and_multiple_reactions",
+      "reason": "The 3 Kinetic damage reuses the parent deployable's Kinetic-to-Bludgeoning assignment, and Range 10 converts to 100 feet. Deployment has no stated action cost, Limited-use refresh is unresolved, drone HP/Evasion/E-Defense/Size lack approved mappings, and each turret grants a separate Reaction beyond the one-Reaction-per-turn rule."
     },
     "ms_type_3_projected_shield": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "stacked_difficulty_to_attack_roll_conversion",
+      "reason": "The Protocol cost maps to First Action and Heat (Self) 1 maps to Instability 1. A source penalty of +2 Difficulty cannot be represented by one disadvantage without losing the stacking magnitude; no approved conversion defines that modifier."
     },
     "ms_type_i_flight_system": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "Shell_size_conversion_for_instability_value",
+      "reason": "The flight mode and timing convert directly. Heat (Self) maps to Instability, but its value is Size + 1 and Shell Hangar has no approved Lancer Size-to-Shell Size mapping to determine the Force self-damage."
     },
     "ms_unhinge_chronoflow": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "enemy_heat_conversion",
+      "reason": "The Haste mode's free once-per-round Dash and both Quick Tech costs are represented. The Slow mode's 2 Heat inflicted on the target has no approved conversion; no substitute effect is invented."
     },
     "ms_unravel": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "spatial_teleport_resolution",
+      "reason": "Action cost, target, duration, and Engineering-to-Intelligence save conversion are represented. Four spaces converts to 40 feet, but no approved rule defines legal teleport destinations or positional resolution."
     },
     "ms_utility_drone": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_statistics_and_limited_use_refresh",
+      "reason": "The granting system and linked Utility Drone are already individually reviewed. Area, action costs, effect modifiers, nonstacking, and duration are retained. Deployable HP/Evasion/E-Defense/Size and Limited-use refresh remain unapproved, so the complete system cannot be available."
     },
     "ms_viral_logic_suite": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "enemy_heat_conversion",
+      "reason": "Logic Bomb's 20-foot area, Intelligence save, Slowed-to-half-Speed conversion, and adjacency-based ending condition are represented. Banish's 2 Heat per 10 feet of voluntary movement (maximum 6) has no approved enemy-Heat conversion."
     },
     "ms_walking_armory_1": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "talent_rank_and_limited_charge_tracking",
+      "reason": "The three attack modes are preserved, with Knockback, Arcing, type assignments, and shock splash represented. The talent item is granted by Lancer Walking Armory rank 1, which has no approved Shell Hangar prerequisite, and six charges with per-mode costs/refresh are not tracked. Shock's AP applies +1 to the underlying ranged weapon attack roll once; its adjacent-foe damage can still occur on a miss. New damage wheel assignments are intentionally pending; the same Explosive, Energy, and Kinetic assignments must be reused across ranks."
     },
     "ms_walking_armory_2": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "talent_rank_limited_charge_tracking_and_AP_splash",
+      "reason": "All six ammunition profiles are individually represented, and Burn becomes immediate Force damage without advancing a wheel; Sabot's AP adds +1 once to the weapon attack roll. The source talent prerequisite and Limited charge accounting/refresh are unresolved, AP on Shock's weapon attack applies +1 to the underlying attack roll once, even though its adjacent-foe damage can occur on a miss. Damage assignments remain pending and are shared with ranks I and III."
     },
     "ms_walking_armory_3": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "talent_rank_limited_charge_tracking_and_AP_splash",
+      "reason": "Rank III's critical-hit charge refund and first-roll-only multi-target rule are preserved. The talent prerequisite, charge counter and refresh semantics remain unsupported; Shock's AP modifier applies once to the underlying weapon attack roll. All new Kinetic, Explosive, and Energy assignments remain pending and are shared across ranks I–III."
     },
     "ms_webjaw_snare": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "webjaw_ap_without_attack_trigger_frequency_and_deployable_stats",
+      "reason": "The use cost, 1 AP deployment, adjacent placement, arming time, movement trigger, Strength save, Speed 0 effect, duration, and existing Kinetic-to-Poison assignment are represented; the assignment is reused without advancing the wheel. AP has no attack roll to modify in the save-based effect, trigger frequency is unspecified, and the source HP, Evasion, and Size lack approved object mappings. Limited-use refresh also remains unresolved."
     },
     "ms_whitewash_sealant_spray": {
       "category": "standard-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "obsolete_burn_clearing_effect",
+      "reason": "The action, range, line of sight, Dexterity save, Slowed-to-half-Speed conversion, fire suppression, area, and scene-long difficult terrain are represented. The two creature modes also clear all Burn, but Burn now converts to immediate damage and has no persistent condition or clearing check. No replacement benefit is invented; this source clause needs a decision under the exceptional-mechanics review."
     },
     "mf_amber_phantom::trait:1": {
       "category": "frame-spec",
@@ -797,11 +1046,15 @@
     },
     "mf_balor::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "structure_regeneration_target",
+      "reason": "The source heals one quarter of total HP, but Shell Hangar has separate AHP pools per structure. It is unresolved which structures regain AHP and how the quarter is apportioned; Stress is also not a tracked state."
     },
     "mf_balor::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "rest_and_full_repair_integration",
+      "reason": "The app does not represent a rest event or an all-structure restoration action, so the trigger cannot currently be applied or tested."
     },
     "mf_barbarossa::trait:1": {
       "category": "frame-spec",
@@ -845,7 +1098,7 @@
     },
     "mf_blackbeard::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_blackbeard::trait:3": {
       "category": "frame-spec",
@@ -853,7 +1106,9 @@
     },
     "mf_caliban::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "lancer_size_to_5e_knockback_conversion",
+      "reason": "The source Size 3 is a Lancer grid footprint. Shell Hangar has no approved mapping from that footprint to a D&D size or knockback value; the source phrase cannot be mechanically represented without deciding that mapping."
     },
     "mf_caliban::trait:2": {
       "category": "frame-spec",
@@ -861,7 +1116,7 @@
     },
     "mf_caliban::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_caliban::trait:4": {
       "category": "frame-spec",
@@ -877,7 +1132,9 @@
     },
     "mf_chomolungma::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "repair_resource_cost_modifiers",
+      "reason": "The source changes how many Repairs are spent per structure damage, while Shell Hangar charges fixed Spare costs to restore an AHP structure. Mapping the benefit would alter the approved 1/2/4 Spare repair costs or require a separate Repair resource."
     },
     "mf_deaths_head::trait:1": {
       "category": "frame-spec",
@@ -917,19 +1174,27 @@
     },
     "mf_Empakaai_alt_blackbeard::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "untenable_power_trigger_and_target",
+      "reason": "The source says it may increase the difficulty of a Hull check or save but does not identify whose check/save, what triggers it, or when the choice is made. Strength plus disadvantage is a plausible conversion, but target and timing need a source-faithful interpretation."
     },
     "mf_Empakaai_alt_blackbeard::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "grappled_source_heat_effect",
+      "reason": "The damage-resistance clause can be represented, but the source separately grants resistance to Heat from grappled characters. Shell Hangar has no Heat resource; converting that clause to Force resistance would be broader than the source and is not approved."
     },
     "mf_emperor::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "storm_shield_ahp_and_refresh_triggers",
+      "reason": "This affects per-structure AHP distribution and shared temporary HP, requires a represented scene-start refresh, and distinguishes HP from structural damage. Current state does not calculate this trait's AHP exception or automate the refresh trigger."
     },
     "mf_emperor::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "temporary_hp_stacking_and_external_targets",
+      "reason": "The app tracks a shared Shell temporary-HP barrier, not temporary HP granted to external creatures. D&D temporary HP normally do not stack; this trait overrides that rule and also depends on Storm Shield's unresolved cap."
     },
     "mf_emperor::trait:3": {
       "category": "frame-spec",
@@ -937,19 +1202,27 @@
     },
     "mf_genghis::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "burn_immunity_after_burn_to_force_conversion",
+      "reason": "Burn is converted to immediate Force damage and removed as a keyword. Immunity to Burn could mean immunity to Force damage from Burn sources, while converting it to general Force immunity would be much broader. No source-specific Burn damage type remains in the approved catalog model."
     },
     "mf_genghis::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "cooling_conversion",
+      "reason": "Shell Hangar has no Heat pool to clear. A cooling conversion may affect later Instability or another outcome, but no such universal replacement has been approved."
     },
     "mf_genghis_alt_worldkiller_genghis_mk_i::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "burn_immunity_after_burn_to_force_conversion",
+      "reason": "Burn is converted to immediate Force damage and removed as a keyword. This source immunity could protect only against Force damage originating from Burn effects, while general Force immunity would be broader. The approved catalog has no source-specific Burn damage identity. This is the same Insulated logical trait as the Genghis and Lancaster entries."
     },
     "mf_genghis_alt_worldkiller_genghis_mk_i::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "burn_and_heat_resistance_penetration",
+      "reason": "Burn is represented as immediate Force damage, so retaining a distinct Burn resistance bypass would require source-specific damage provenance that is not present. Heat is not a Shell Hangar damage type or resource, and mapping it to Force resistance bypass would change the effect."
     },
     "mf_genghis_alt_worldkiller_genghis_mk_i::trait:3": {
       "category": "frame-spec",
@@ -957,11 +1230,15 @@
     },
     "mf_gilgamesh::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "limited_charge_removed_by_complexity_conversion",
+      "reason": "Limited is converted to Complexity, so the source bonus of one additional charge has no remaining charge pool to increase. A conversion from this benefit to a Complexity adjustment needs a design decision."
     },
     "mf_gilgamesh::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "gilgamesh_arsenal_die_full_repair_reset",
+      "reason": "The accumulating counter and optional one-for-one reroll can be represented, but the source requires a Full Repair event to reset the die. The approved Shell repair system has no Full Repair action or equivalent trigger, so its reset timing cannot be implemented without inventing a refresh rule."
     },
     "mf_goblin::trait:1": {
       "category": "frame-spec",
@@ -969,7 +1246,9 @@
     },
     "mf_goblin::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "quick_tech_options_conversion",
+      "reason": "Quick Tech options are a source-specific set of actions, and there is no approved mapping for those options or a supported tech-action catalog. Replacing them with a generic spell, attack, or ability would invent an effect."
     },
     "mf_goblin::trait:3": {
       "category": "frame-spec",
@@ -981,7 +1260,7 @@
     },
     "mf_gorgon::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_gorgon::trait:3": {
       "category": "frame-spec",
@@ -989,11 +1268,15 @@
     },
     "mf_hydra::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_hp_model_and_entity_application",
+      "reason": "The source grants HP to Drones and Deployables, but the catalog has no approved common deployable durability model or runtime entity state on which this bonus can operate. Assigning 5 to another statistic or health pool would invent a conversion."
     },
     "mf_hydra::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_and_object_resistance_targeting",
+      "reason": "Although resistance to all damage is directly expressible, the app does not model adjacent objects or deployed entities as runtime targets, so it cannot apply or resolve this defensive effect for its specified targets."
     },
     "mf_iskander::trait:1": {
       "category": "frame-spec",
@@ -1001,143 +1284,175 @@
     },
     "mf_iskander::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "mine_placement_and_space_occupancy",
+      "reason": "This depends on Mine planting, a tactical space grid, and tracking occupied spaces and the once-per-round trigger. Shell Hangar has no approved Mine deployment or spatial occupancy model; abstracting the placements would remove their source-defined location constraints."
     },
     "mf_iskander::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "proximity_trigger_detection",
+      "reason": "The exception is clear, but the application has no tactical movement or proximity-trigger detection for Mines and systems. Without representing those triggers, this trait cannot be enforced or tested."
     },
     "mf_kidd::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "system_activation_and_deployable_action_catalog",
+      "reason": "The first-turn trigger and zero-action permission are clear, but the app has no complete systems catalog with Drone/Deployable activation behavior to which this permission can apply."
     },
     "mf_kidd::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "reroute_power_target_state_temp_hp_and_ap_damage",
+      "reason": "The converted 1 AP cost and Energy damage expression are clear, but the effect requires tracked deployed-system destruction and repair state, temporary HP on allied targets outside the Shell's shared barrier, and a conversion for AP on non-weapon damage (the approved AP rule covers weapon attack rolls). The source Energy damage also needs a wheel assignment once the complete effect can be represented. No substitute behavior or wheel assignment is invented here."
     },
     "mf_kidd::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "limited_charge_removed_by_complexity_conversion",
+      "reason": "Limited uses become Complexity, so a conversion that restores a use is not defined. This mirrors Gilgamesh's additional-charge Frame Spec; do not create a charge pool or treat it as Complexity recovery."
     },
     "mf_kobold::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "lancer_size_to_5e_object_scale",
+      "reason": "Invisible and its end triggers are convertible, but the qualifying Size 1 terrain/cover threshold has no approved conversion to 5e object size or footprint."
     },
     "mf_kobold::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_object_durability_defense_and_size",
+      "reason": "The action, range, placement, frequency, and hard-cover conversion are representable. The mound's 10 HP, Evasion 5, and Size 1 need an approved object/deployable mapping. Its linked deployable is reviewed under the same decision."
     },
     "mf_kobold::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_kutuzov::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_kutuzov::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_lancaster::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "burn_immunity_after_burn_to_force_conversion",
+      "reason": "This is the existing Insulated logical identity. Burn damage is converted to immediate Force damage and Burn is not a player-facing keyword; the source-specific immunity cannot be expressed consistently as Force immunity without also negating unrelated Force damage. Keep this source record blocked with its aliases."
     },
     "mf_lancaster::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "external_shell_revival_structure_and_stress_mapping",
+      "reason": "Shell Hangar has no Stress value, the source's Structure/HP revival differs from approved AHP repair-to-maximum, and this action repairs another destroyed mech. External Shell repair eligibility and death/explosion state are not defined."
     },
     "mf_lancaster::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_lich::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "heat_damage_event_and_spatial_reaction_resolution",
+      "reason": "The source triggers on taking Heat, which has no Shell representation; it also needs prior-position state, event interception before damage/effects resolve, and tactical-space teleportation. These are not represented by this character creator."
     },
     "mf_lich::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "shell_death_stress_and_pilot_revival_state",
+      "reason": "Shell Hangar does not track Stress, pilot death, return from death, or the prior location marker; setting one Lancer Structure point and HP also has no approved mapping to Shell AHP."
     },
     "mf_lycan::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "damage_resistance_source_provenance_after_type_conversion",
+      "reason": "Energy damage is converted to Psychic, Necrotic, or Radiant and Burn to Force. Representing resistance to those sources without granting resistance to every instance of those D&D damage types requires source-provenance filtering beyond an approved rule; the same issue blocks the existing Slag Carapace and Insulated identity members."
     },
     "mf_lycan::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_lycan::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "heat_trigger_conversion",
+      "reason": "The Systems save, 30-foot range, Impaired and Slowed conditions, and duration convert directly. The triggering event is taking Heat, and Shell Hangar has no Heat resource or approved Heat event to define when this trait can activate. Do not substitute damage or another trigger."
     },
     "mf_manticore::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "damage_resistance_source_provenance_after_type_conversion",
+      "reason": "This is the existing Slag Carapace identity shared with Lycan. Energy converts to Psychic, Necrotic, or Radiant, and Burn converts to Force. The source-only resistance cannot be applied to those converted damage types without also resisting unrelated instances of the same types; the catalog does not track that provenance."
     },
     "mf_manticore::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_manticore::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "rest_full_repair_state_and_pilot_death_resolution",
+      "reason": "The 20-foot area, Dexterity save, half-damage success, and 8d6-to-16d6 damage conversion are representable; the Explosive damage type still needs a wheel assignment. The source's rest/Full Repair toggle has no defined state-management conversion, and the pilot/passenger instant-death and vaporization consequences have no entities or resolution in Shell Hangar. Keep these source consequences explicit pending a decision; do not substitute the standard delayed Core explosion."
     },
     "mf_metalmark::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_metalmark::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "stacked_attack_difficulty_conversion",
+      "reason": "The source adds one Difficulty beyond the ordinary soft-cover benefit. D&D 5e disadvantage does not stack, and no approved conversion maps additional Difficulty to a further attack penalty or cover tier. Preserve the baseline soft-cover rules and do not invent an extra modifier."
     },
     "mf_micro_monarch::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_micro_monarch::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_micro_monarch::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_minotaur::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_minotaur::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_minotaur::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_minotaur_alt_wraith::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_minotaur_alt_wraith::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_minotaur_alt_wraith::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_monarch::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_monarch::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_mourning_cloak::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_mourning_cloak::trait:2": {
       "category": "frame-spec",
@@ -1145,187 +1460,227 @@
     },
     "mf_napoleon::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_napoleon::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_nelson::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_nelson::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_pegasus::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "incomplete_source_effect",
+      "reason": "The pinned source description contains only “GUN: GUN.” It identifies no attack type, action, range, damage, or other effect, so a rules conversion cannot be made without inventing the missing mechanic."
     },
     "mf_pegasus::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_raleigh::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "loading_weapon_reload_state",
+      "reason": "Loading is converted to Complexity, and weapon records do not track magazine or reload state. The source's reload benefit cannot be represented without adding an unapproved weapon resource."
     },
     "mf_raleigh::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_sagarmatha::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_sagarmatha::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_sagarmatha::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "repair_resource_cost_modifiers",
+      "reason": "The source changes Repairs spent per structure damage, while Shell Hangar uses fixed Spare costs to restore an AHP structure. Mapping it would alter the approved 1/2/4 Spare repair costs or require a separate Repair resource."
     },
     "mf_saladin::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_saladin::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_saladin::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "attack_difficulty_conversion",
+      "reason": "The source adds one Lancer Difficulty die to an attack roll. No approved mapping equates this modifier to D&D disadvantage or a flat attack penalty, so this source effect cannot yet be converted."
     },
     "mf_sherman::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_sherman::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "heat_resource_and_capacity_conversion",
+      "reason": "The effect depends on both clearing accumulated Heat and a Heat Capacity threshold. Shell Hangar has no Heat resource, Heat Capacity, or Danger Zone state, so no replacement trigger or benefit is chosen."
     },
     "mf_sherman::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "heat_resource_and_stabilize_action_conversion",
+      "reason": "Neither the Stabilize action nor a Heat Capacity threshold is represented in the approved Shell rules. Retaining only one of the two triggers would incompletely convert the source effect."
     },
     "mf_standard_pattern_i_everest::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_standard_pattern_i_everest::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "repair_resource_cost_modifiers",
+      "reason": "The source reduces the Repair resource spent per structure damage while resting. Shell Hangar restores a structure to maximum AHP at fixed costs of 1, 2, or 4 Spares; changing those costs would contradict the approved Repair rules or require a new Repair resource. This alias shares the existing Replaceable Parts logical identity."
     },
     "mf_störtebeker::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "loading_weapon_reload_state",
+      "reason": "Both effects require reloading particular weapons based on attacks made during the turn. The Shell weapon catalog has no ammunition or reload-state tracking, so this trait cannot be made actionable without adding that system."
     },
     "mf_störtebeker::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "critical_hit_rules_and_unmitigable_damage",
+      "reason": "For non-Loading weapons, the source calls the hit Critical but explicitly forbids rolling damage twice; the approved Shell rule doubles critical-hit damage dice. For Loading weapons, it says damage cannot be reduced, but Shell Hangar has no approved precedence rule for bypassing damage reduction, resistance, or other mitigation. Neither branch is silently changed."
     },
     "mf_sunzi::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "spatial_teleport_resolution",
+      "reason": "The 50-space range converts to 500 feet, but the effect depends on choosing legal teleport destinations and checking occupied spaces. No approved Shell teleport-resolution rule defines those interactions."
     },
     "mf_sunzi::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_sunzi::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "spatial_teleport_resolution",
+      "reason": "The source distance and frequency convert directly, but this effect requires rules for teleporting to and validating an unoccupied destination. The current Shell movement rules do not define teleportation."
     },
     "mf_swallowtail::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_swallowtail::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_swallowtail_alt_swallowtail_ranger_variant::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "lancer_size_to_5e_object_scale",
+      "reason": "The two 2-by-2 zones convert to 20-foot squares; half cover and difficult terrain are represented directly. The third option requires mapping a Size 1 hard-cover object to a 5e footprint and cover geometry, which has no approved conversion."
     },
     "mf_swallowtail_alt_swallowtail_ranger_variant::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_swallowtail_alt_swallowtail_ranger_variant::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_tokugawa::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "dynamic_weapon_damage_type_override_and_source_exposed_state",
+      "reason": "The Core Exposed trigger and 50-foot range / 5-foot reach bonuses convert directly, and +3 Energy damage converts to 3d4 with one pending Energy wheel assignment. The source additionally overrides every Kinetic or Explosive weapon to Energy, which conflicts with the approved stable per-weapon type assignments and cannot be applied without a rule for dynamic overrides."
     },
     "mf_tokugawa::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "Failing_scope_for_unmounted_Frame_Spec",
+      "reason": "Burn-to-immediate-Force conversion is clear and does not advance a damage wheel. The source trigger is Danger Zone, which converts to Failing only for equipment attached to an appendage; this Frame Spec has no attached structure whose AHP can determine Failing."
     },
     "mf_tokugawa_alt_enkidu::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "Failing_scope_and_unlimited_special_reactions",
+      "reason": "Immobilized converts to Speed 0 and the 1-space trigger converts to 10 feet. The Failing trigger has no attached-structure scope for an unmounted Frame Spec, and the source authorizes repeated special reactions beyond the established reaction limit."
     },
     "mf_tokugawa_alt_enkidu::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "Failing_scope_for_unmounted_Frame_Spec",
+      "reason": "The 6-space Speed and attack restrictions convert directly. Danger Zone maps to Failing for attached equipment, but this Frame Spec is not mounted to a structure and has no defined AHP pool for that trigger."
     },
     "mf_tokugawa_alt_enkidu::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_tokugawa_alt_enkidu::trait:4": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_tortuga::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_tortuga::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_vlad::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_vlad::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "AP_on_automatic_retaliatory_damage",
+      "reason": "The 1 Kinetic damage can be expressed as 1d4 and assigned at the next Kinetic wheel position. AP converts to an attack-roll bonus, but this automatic pre-attack damage has no attack roll; dropping or replacing the AP property would change the source mechanic."
     },
     "mf_white_witch::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_white_witch::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_white_witch::trait:3": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "self_damage_structure_target_and_ap_without_attack_roll",
+      "reason": "The 2-space trigger range converts to 20 feet, the ally's damage reduction is represented, and the original Kinetic-to-Bludgeoning assignment is reused without advancing the wheel. AP has no attack roll to modify, and Shell Hangar does not specify which structure receives this frame-wide self-damage."
     },
     "mf_white_witch::trait:4": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_zheng::trait:1": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_object_durability_and_size",
+      "reason": "The end-of-turn trigger, melee condition, free adjacent placement, and approved hard-cover-to-three-quarters-cover conversion are represented. The granted terrain's HP, Evasion-to-AC, and Size-to-footprint still need the shared deployable-object decision."
     },
     "mf_zheng::trait:2": {
       "category": "frame-spec",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_amber_phantom::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "enemy_heat_conversion_and_core_point_resource",
+      "reason": "Taking 1d6 Heat to gain the passive bonus when acting at another turn-order position has no approved conversion. Efficient refunds 1 Core Point after a scene; Core Points are not represented in Shell Hangar."
     },
     "mf_atlas::core": {
       "category": "core-system",
@@ -1333,51 +1688,68 @@
     },
     "mf_balor::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "shredded_condition_and_frame_feature_dependencies",
+      "reason": "Shredded has no approved Shell condition conversion. The source regeneration and Scouring Swarm dependencies need their converted records to be integrated consistently."
     },
     "mf_barbarossa::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "integrated_weapon_record_and_core_point_resource",
+      "reason": "The referenced integrated Apocalypse Rail profile is absent from the current weapon catalog. The one-time scene-end Core Point refund is not represented."
     },
     "mf_black_witch::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "stored_projectile_attack_tracking",
+      "reason": "Recording incoming attacks and replaying each attack against every creature in the field requires tactical event tracking not represented by the application."
     },
     "mf_black_witch_alt_orchidea::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "core_point_resource",
+      "reason": "The source's Efficient refund of 1 Core Power has no represented Shell resource."
     },
     "mf_blackbeard::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_caliban::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "integrated_weapon_profile_linkage",
+      "reason": "Check that the integrated Flayer's converted profile ID and this auto-choke profile are represented together without replacing its ordinary firing modes."
     },
     "mf_chomolungma::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "enemy_heat_conversion_and_invade_resolution",
+      "reason": "Enemy Heat and its Heat-Capacity trigger have no approved conversion. The resulting 4 Burn's immediate Force damage is clear, but its Heat threshold trigger depends on that unresolved Heat conversion. The Shell's 5e Invade attack resolution and selectable default Invade effects need a defined player-facing mapping."
     },
     "mf_deaths_head::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_drake::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "blast_plating_beneficiary_scope",
+      "reason": "Fortress also grants Blast Plating benefits to every creature gaining cover from the Shell or its sections; a character-sheet Frame Spec effect cannot automatically apply this effect to other creatures."
     },
     "mf_dusk_wing::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_Empakaai_alt_blackbeard::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "self_heat_resource_and_damage_conversion",
+      "reason": "Current Heat is not represented by Shell Hangar; the damage amount cannot be calculated under the approved rules."
     },
     "mf_emperor::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "integrated_weapon_profile_link"
     },
     "mf_genghis::core": {
       "category": "core-system",
@@ -1387,351 +1759,487 @@
     },
     "mf_genghis_alt_worldkiller_genghis_mk_i::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "danger_zone_heat_and_energy_damage_conversion"
     },
     "mf_gilgamesh::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "limited_resource_hp_recovery_and_equipment_repair_mapping"
     },
     "mf_goblin::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "multi_shell_hosting_action_control_and_shared_damage_state"
     },
     "mf_gorgon::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "systems_save_dc_and_trigger_area"
     },
     "mf_hydra::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "drone_deployable_links_and_companion_vs_full_deployment"
     },
     "mf_iskander::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "explosive_ap_damage_and_movement_trigger_conversion"
     },
     "mf_kidd::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "counter_cap_beam_geometry_and_energy_ap_damage"
     },
     "mf_kobold::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "terrain_cube_health_duration_and_geometry"
     },
     "mf_kutuzov::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "action_cost_condition_clearing_and_core_point_resource"
     },
     "mf_lancaster::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "self_heat_latch_drone_link_and_accuracy_immunity_rules"
     },
     "mf_lich::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "pre_resolution_interruption_target_range_and_forced_movement"
     },
     "mf_lycan::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "lycan_integrated_weapon_and_structure_state"
     },
     "mf_manticore::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "heat_trigger_and_object_damage"
     },
     "mf_metalmark::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_micro_monarch::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_minotaur::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "repeated_save_accuracy_progression"
     },
     "mf_minotaur_alt_wraith::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_monarch::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_mourning_cloak::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "rest_and_disappearance_state"
     },
     "mf_napoleon::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "damage_mitigation_order_and_action_restrictions"
     },
     "mf_nelson::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_pegasus::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "unmitigable_damage_precedence"
     },
     "mf_raleigh::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "integrated_weapon_and_ammunition_tracking"
     },
     "mf_sagarmatha::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "heat_resistance_and_spatial_targeting",
+      "reason": "The rally grants Resistance to Heat, which has no approved Shell conversion. Its all-allies line-of-sight targeting also needs spatial resolution."
     },
     "mf_saladin::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "attack_redirection_resolution",
+      "reason": "The source rerolls a missed attack against a new target using the protected ally as origin and original area constraints; the app has no attack redirection/line-of-sight resolver."
     },
     "mf_sherman::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "integrated_weapon_charge_state_and_object_damage",
+      "reason": "The Core modifies an integrated ZF4 SOLIDCORE weapon whose complete profile is absent; charges/reloads and AP damage to terrain, objects, and deployables are not modeled."
     },
     "mf_standard_pattern_i_everest::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_störtebeker::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "linked_trait_and_reload_state",
+      "reason": "The Core grants uses to Truesilver and its linked Skirmish/reload actions; the trait’s attack effect and weapon reload state are not represented."
     },
     "mf_sunzi::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_and_spatial_teleport_resolution",
+      "reason": "The passive depends on a Limited 3 deployable with unresolved size/footprint, and both effects require spatial interception and teleport destination validation."
     },
     "mf_swallowtail::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "reaction_damage_prevention_and_spatial_teleport",
+      "reason": "The reaction depends on resolving incoming damage and teleporting an ally to a valid true location; neither timing nor tactical spaces are tracked."
     },
     "mf_swallowtail_alt_swallowtail_ranger_variant::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "smoke_area_geometry",
+      "reason": "The Core creates three persistent smoke Burst areas that grant cover; tactical area placement and cover geometry are not modeled."
     },
     "mf_tokugawa::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "source_feature_dependency_and_energy_weapon_tag",
+      "reason": "The source feature requires an exact Limit Break link and an Energy weapon tag/damage classification; those dependencies are not established for this converted Core effect."
     },
     "mf_tokugawa_alt_enkidu::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "instant_destruction_and_integrated_weapon",
+      "reason": "Bifurcate requires target HP and remaining Structure thresholds plus an absent integrated weapon profile; these instant-destruction conditions cannot be evaluated."
     },
     "mf_tortuga::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "overwatch_action_and_weapon_threat_mapping",
+      "reason": "Hyper-Reflex requires an Overwatch action/reaction and weapon threat statistic that have no approved Shell Hangar equivalents."
     },
     "mf_vlad::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "armor_piercing_and_damage_origin_resolution",
+      "reason": "AP is attached to automatic retaliatory damage without an attack roll for the approved +1 modifier; applying its close-range damage-origin Resistance also requires spatial range resolution."
     },
     "mf_white_witch::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "armor_and_condition_conversion",
+      "reason": "The effect raises Armor, which has no approved conversion, and applies Shredded; burst damage timing and area resolution are not available."
     },
     "mf_zheng::core": {
       "category": "core-system",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "object_damage_and_counter_tracking",
+      "reason": "The Core relies on tracking unique targets and charges, while its AP damage targets objects/terrain and its explosion knockback needs unsupported object damage and spatial resolution."
     },
     "mf_hydra::core::Guardian OROCHI Drone": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_durability_defense_movement_and_size",
+      "reason": "The protective effect and recall/redeploy costs are directly convertible. Its HP formula, Evasion, E-Defense, Speed, and Size still lack approved mappings, so the deployed entity is not fully specified."
     },
     "mf_hydra::core::Snare OROCHI Drone": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_durability_defense_movement_and_size",
+      "reason": "The trigger, save, Immobilized-to-speed-0 conversion, quick-action cost, and expiration conditions are convertible. The drone's size and creature statistics remain unmapped."
     },
     "mf_hydra::core::Shredder OROCHI Drone": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_stats_and_central_damage_wheel_integration",
+      "reason": "Hull save maps to Strength; 1 source damage maps to 1d4; Shredded maps to AC −2 and no damage resistances for the stated duration. Assign its Kinetic damage type through the central wheel without changing existing assignments. Drone statistics remain unresolved."
     },
     "mf_hydra::core::Hunter OROCHI Drone": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_durability_defense_movement_and_size",
+      "reason": "Systems save maps to Intelligence and Lock On maps to the existing Marked-target advantage rule. Only the drone's unresolved size and statistics prevent a complete deployable record."
     },
     "mf_kobold::trait:2::Slag Spray": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_object_durability_and_size",
+      "reason": "Range 3 converts to 30 feet; Quick converts to 1 AP; the approved cover conversion applies. The mound's object HP, Evasion-to-AC mapping, and Size-to-footprint conversion remain unresolved."
     },
     "mf_minotaur_alt_wraith::trait:1::Void Husk": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "mf_zheng::trait:1::Destructive Swing Cover": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_object_durability_and_size",
+      "reason": "The creation trigger, location, and cover conversion are directly representable. Its object HP, Evasion-to-AC mapping, and Size-to-footprint conversion remain unresolved."
     },
     "ms_aegis_shield_generator::Aegis Shield Generator": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_stats_and_limited_system_uses",
+      "reason": "Burst 1, reaction timing, three d6 uses, and direct damage reduction are representable. The deployable's HP, Evasion, and Size still lack approved object mappings. The parent system's 2 SP and Limited 1 remain on the granting system, not on the deployable. The granting system also has Limited uses; refresh/availability after the converted use is unresolved."
     },
     "ms_assassin_drone::Assassin Drone": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "grit_to_attack_modifier_and_deployable_stats",
+      "reason": "Distances, action costs, trigger, ranged attack, and 3 source damage to 3d4 are captured. Grit lacks an approved attack-bonus conversion here; the Kinetic wheel type must be assigned centrally. HP, Evasion, E-Defense, and Size also need deployable mappings."
     },
     "ms_autoloader_drone::Autoloader Drone": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "reload_state_and_deployable_stats",
+      "reason": "The benefit depends on magazine/reload state, which the Shell weapon model does not track; Loading is already represented as Complexity 4. The drone's HP, Evasion, E-Defense, and Size also have no approved mappings. Do not invent a free-use replacement. The granting system also has Limited uses; refresh/availability after the converted use is unresolved."
     },
     "ms_bb_breach_blast_charges::Breaching Charge": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "central_damage_wheel_assignment_and_object_damage_resolution",
+      "reason": "Quick maps to 1 AP, Burst 1 to 10 feet, Agility to Dexterity, and damage dice follow the established conversion (2d6 to 4d6; 30 to 30d4). AP has no separate armor interaction in the Shell rules. The Kinetic/Explosive wheel assignment must use the centralized counters, and object/terrain damage has no common AHP model. The granting system also has Limited uses; refresh/availability after the converted use is unresolved."
     },
     "ms_blink_charges::Blink Mine": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "mine_trigger_and_deployment_resolution",
+      "reason": "Range 5 maps to 50 feet, Engineering to Intelligence, and Jammed to Suppressed. The deployable source only says 'once detonated' and omits how/when this mine is deployed or detonated, so its trigger and action costs cannot be completed from the source record. The parent system's separate Warp Grenade profile must remain independently converted. The granting system also has Limited uses; refresh/availability after the converted use is unresolved."
     },
     "ms_caltrop_launcher::Caltrop Field": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_size_to_footprint",
+      "reason": "The source gives the caltrop zone, area, scene duration, trigger timing, and 1d3-to-1d6 damage conversion. Its Size 3 footprint has no approved mapping. The Explosive wheel assignment is the next deterministic equipment assignment (counter 21); AP has no separate interaction because the Shell rules have no Armor mitigation statistic or attack roll here."
     },
     "ms_clamp_bombs::Clamp Bombs": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_exo_markeys_fusebox::Markey’s Fusebox": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "heat_trigger_and_deployable_statistics",
+      "reason": "The 2d6 Explosive damage becomes 4d6 Thunder using the next wheel value. Range, save, scene-independent round arming, and damage trigger are captured. The Heat trigger has no approved conversion after removal of Heat, and HP/Evasion/E-Defense/Size remain unresolved. Limited 2 converts to Complexity 9; use availability follows the unresolved Limited system-use rule."
     },
     "ms_ferrospike_barrier::Ferrospike Barrier": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_object_durability_defense_and_size",
+      "reason": "Quick maps to 1 AP, adjacent placement and the delayed obstruction/cover/entry trigger are represented, and the 1d6 Kinetic damage becomes 2d6 Piercing. The object's Size 2 footprint, HP and Evasion remain unmapped. AP has no separate Armor mitigation in this ruleset."
     },
     "ms_flash_charges::Flash Mine": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "mine_placement_action_and_limited_replenishment",
+      "reason": "The Burst area, trigger, save, and custom line-of-sight restriction can be retained directly. Unlike the separate Flash Grenade profile, the mine record gives no placement action, range, or deployment rule. Its owner Limited 2 maps to Complexity 9, but no separate finite use/refresh tracking is approved."
     },
     "ms_forge_2_subaltern_squad::Emplacement": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_size_occupancy_and_forge_overcharge",
+      "reason": "The 1 AP project activation, Range 5, delayed completion, +10 HP on finish, immovability, cover, entry/exit, roof, and subaltern return triggers are converted. Size-based occupancy and the structure's footprint/durability lack approved mappings. Forge-2 can also Overcharge to bypass its per-round limit, but the converted Surge rule does not establish this system-specific repeat interaction; do not invent it. Limited 6 maps to Complexity 5; the status of repeated uses awaits the shared Limited-use rule."
     },
     "ms_forge_2_subaltern_squad::Snare Foam": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_size_occupancy_and_forge_overcharge",
+      "reason": "Range, line of sight, project timing, 15 HP completion, Burst 2, difficult terrain, and destruction cleanup are represented. Size 1 footprint and deployable HP conversion remain unresolved; Forge-2's Overcharge repeat clause also needs a system-specific approved interaction. Limited 6 maps to Complexity 5, with use tracking still awaiting the shared rule."
     },
     "ms_forge_2_subaltern_squad::Damping Station": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "burn_immunity_and_clearing_after_burn_conversion",
+      "reason": "Project placement, timing, radius, and completed HP are converted. Burn immunity and clearing cannot be translated without either tracking the deleted Burn keyword or broadly granting Force immunity; neither is authorized. Size/HP and Forge-2 Overcharge/use interactions also remain unresolved."
     },
     "ms_forge_2_subaltern_squad::Armor Pack": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "armor_to_ac_or_damage_reduction_and_project_stats",
+      "reason": "Deployment and latch timing are captured, including the source's +10 HP on project completion. Lancer Armor is not equivalent to D&D AC or a defined damage reduction in Shell Hangar; do not choose an interpretation. Size/HP and Forge-2 Overcharge/use interactions also remain unresolved."
     },
     "ms_grounding_charges::Grounding Mine": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "mine_placement_and_limited_use_tracking",
+      "reason": "The remote 1 AP detonation, 50-foot range, Hull-to-Strength save, pull, Prone, and forced landing without falling damage are converted. The source never defines how/where the mine is initially placed. Limited 2 maps to Complexity 9 but finite use tracking/refresh remains a shared unresolved question."
     },
     "ms_h0r_os_system_upgrade_ii::Construct Other: Ideal Image": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "size_footprint_conversion",
+      "reason": "Cover, obstruction/line-of-sight, damage immunity, placement, full action removal, and replacement behavior are represented. Size 2 footprint has no approved Shell Hangar mapping; preserving it as a sourceSize does not fully specify grid occupancy. The Systems check maps to Intelligence under the standard ability conversion."
     },
     "ms_h0r_os_system_upgrade_ii::Construct Other: False Idol": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_defense_size_and_heat_destruction_trigger",
+      "reason": "Range, target selection, line-of-sight trigger, Systems-to-Intelligence save, failure effect, duration, and replacement are represented. The decoy's source HP/Evasion/E-Defense/Size lack approved mappings, and its Heat destruction trigger depends on a removed resource."
     },
     "ms_h0r_os_system_upgrade_iii::Dimensional Emblems": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "enemy_heat_conversion_and_construct_footprint",
+      "reason": "The Quick Tech cost, three nonadjacent placements, duration, free deletion, and Intelligence check are represented. Passing through applies 2 Heat, which has no approved enemy-Heat conversion. The Size 1 construct footprint also lacks a Shell grid mapping."
     },
     "ms_havok_charges::HAVOK Mine": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "mine_placement_and_limited_use_availability",
+      "reason": "Burn 4/2 converts directly to 4d6/2d6 Force, and Line 5 to 50 feet. The record does not define mine placement or whether it spends one of the parent system’s Limited 2 uses; use/refresh behavior for those uses is also unresolved."
     },
     "ms_hive_drone::Hive Drone": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "automatic_damage_ap_and_drone_statistics",
+      "reason": "Burst 2 is 20 feet; cover, once-per-round entry timing, nonstacking, and 1 AP recall/redeployment are represented. The damage is automatic and has no attack roll for the approved AP modifier. Size, HP, Evasion, and E-Defense still lack deployable mappings. Reuses the granting system’s existing Bludgeoning assignment without advancing the wheel."
     },
     "ms_iceout_drone::ICEOUT Drone": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "tech_action_effect_mapping_and_drone_statistics",
+      "reason": "Quick activation, Burst 1 (10 feet), Sensor-range movement, and scene duration are represented. Shell Hangar has no approved mapping for universal immunity to Tech actions and their effects. Size, HP, Evasion, and E-Defense also remain unmapped."
     },
     "ms_javelin_rockets::Javelin Rocket": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_lotus_projector::Lotus Projector": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "enemy_statistics_and_heat_inspection_and_drone_statistics",
+      "reason": "Burst 2, Sensor/line-of-sight deployment, hiding and Invisible effects, and 1 AP recall/redeployment are represented. The source reveals Evasion, E-Defense, and Heat, which have no approved character-sheet equivalents. Drone Size, HP, Evasion, and E-Defense also need mappings."
     },
     "ms_mesmer_charges::Mesmer Mine": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "mine_placement_trigger_and_limited_use_availability",
+      "reason": "Burst 2 maps to a 20-foot radius, Systems to Intelligence, and Immobilized to Speed 0 through the listed duration. The mine has no placement or trigger instruction; parent charge use and refresh are also unresolved."
     },
     "ms_omnibus_plate::Omnibus Plate": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_object_statistics_size_capacity_and_limited_use_availability",
+      "reason": "Range 5, 1 AP deployment, immovability, movement, resistance, +1 Burst/Blast size (10 feet), and adjacency range (20 feet) are represented. The source Size 1 capacity has no 5e size mapping, and plate HP/Evasion require object-stat conversions. Parent Limited 2 use availability/refresh remains unresolved."
     },
     "ms_pattern_a_jericho_deployable_cover::Jericho Deployable Cover": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_object_durability_and_size_footprint",
+      "reason": "Placement, individual destruction, the approved hard-cover conversion, and Full Action (2 AP) pickup are represented. Object HP, Evasion-to-AC, and Size-to-footprint mappings are not approved, so the cover objects are not fully specified."
     },
     "ms_pattern_a_smoke_charges::Smoke Mine": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "mine_placement_and_limited_use_availability",
+      "reason": "Burst 3 maps to 30 feet, and the trigger, cover, and duration are directly represented. The deployable record gives no way to place the mine or state whether it consumes parent Limited uses; those uses’ availability/refresh are unresolved."
     },
     "ms_pattern_b_hex_charges::Explosive Mine": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "conflicting_explosive_mine_damage_and_deployment",
+      "reason": "Burst 1, Dexterity save, half damage on success, and the parent system’s existing Cold assignment are retained without advancing the wheel. The child data conflicts between 3d6 in its structured damage and 2d6 in its description; placement/charge use is also unspecified, so neither damage value is selected."
     },
     "ms_pattern_c_advanced_charges::Lurker Mine": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "mine_placement_and_limited_use_availability",
+      "reason": "The stated selective-detonation trigger, one reaction per deployed mine, Burst 1 area, Dexterity save, and half damage on success are represented. The parent’s existing Explosive-to-Lightning assignment is reused. Placement and Limited-use availability/refresh are not specified."
     },
     "ms_perimeter_command_plate::Perimeter Command Plate": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_action_cost_and_object_statistics_and_plate_footprint",
+      "reason": "Both settings, entry/end-turn triggers, 50-foot deployment range, 30-foot movement, saves, and the movement-speed-zero condition are converted. The source does not state the deployment action cost. The plate’s 20 HP, Evasion 5, and Lancer Size 2 have no approved object durability/AC/footprint conversion; the 20-by-20-foot placement area is preserved without assigning D&D Size."
     },
     "ms_portable_bunker::Portable Bunker": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_object_durability_defense_and_size",
+      "reason": "The 1 AP cost, 40-by-40-foot area, one-turn unfolding, cover, resistance, and immovable/open-topped properties are converted. The source's 40 HP, Evasion 5, and Lancer Size 4 lack approved D&D object durability, AC, and footprint mappings; the parent Limited-use refresh is preserved for its system conversion."
     },
     "ms_quickfoam_charges::Sealant Mine": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "burn_clear_semantics_mine_placement_and_object_durability",
+      "reason": "Burst 1 converts to a 10-foot radius; Overshield converts to temporary HP (Grit + 4); Immobilized converts to Speed 0. The source says the effect clears Burn, but Burn is now immediate damage with no persistent condition. The source omits mine placement/arming instructions and gives an object 10 HP/Evasion 5 with no approved durability/AC conversion."
     },
     "ms_restock_drone::Restock Drone": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "heat_reduction_reload_state_and_drone_statistics",
+      "reason": "The source says to expend a charge and place it in a free adjacent space but gives no deployment action cost; activation by an adjacent ally costs 1 AP, clears one condition, and consumes the drone. The 1d6 Heat clear and Loading-weapon reload require unapproved resources/state, and HP 5, Evasion 10, E-Defense 10, and Size 0.5 have no deployable mapping."
     },
     "ms_roller_directed_payload_charges::Bouncing Mine": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "mine_placement_and_flying_condition_resolution",
+      "reason": "The Burst, Systems save, 4d6 converted damage, and existing parent Explosive-to-Acid assignment are represented without advancing the wheel. The source does not define how this mine is placed or relate deployment to the parent Limited charges, and 'immediately land' lacks an approved representation for creatures that are flying without a conventional flying speed."
     },
     "ms_sentinel_drone::Sentinel Drone": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_drone_statistics_and_sentinel_damage_frequency",
+      "reason": "Burst 2 converts to a 20-foot radius; the source's 3 Kinetic damage is represented as 3d4 Piercing using the next Kinetic wheel position (counter 74). Recall/redeploy cost 1 AP. The drone's HP/Evasion/E-Defense/Size are unmapped and the damage text does not say whether it triggers once per round or before each attack."
     },
     "ms_smokestack_heatsink::SMOKESTACK Heat Sink": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "heat_capacity_absorption_and_ap_without_attack_roll",
+      "reason": "Burst 2 converts to a 20-foot radius; Energy 1d6+3 converts to 2d6+3d4 and receives Psychic at the next Energy wheel position (counter 48). The source ties pylon destruction and explosion to Heat accumulation/Capacity, which Shell Hangar does not model. Its damage is save-based/automatic, so AP has no attack roll to modify. Pylon statistics also remain unmapped."
     },
     "ms_spear_charges::Loitering Payload": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "disarm_action_and_ap_without_attack_roll",
+      "reason": "The 30-foot placement range, 20-foot radius, 10-foot voluntary-movement trigger, 100-foot height, save, duration, and existing parent Explosive-to-Fire assignment are represented without advancing the wheel. The source gives no deployment action cost, AP is on a save-based effect with no attack roll, and the failed-disarm trigger has no specified action. Parent Limited-use handling is recorded on the granting system."
     },
     "ms_spike_charges::Spike Mine": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "linked_spike_grenade_profile_and_limited_use_availability",
+      "reason": "The 1 AP activation, 20-foot-radius area, Dexterity save, and attachment effect are converted. The attachment, detonation, damage, knockback, removal, and duration are defined only by the linked parent Spike Grenade profile, which is not yet converted; the parent system's Limited uses also await refresh resolution."
     },
     "ms_stasis_barrier::Stasis Barrier": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "mechanically_validated"
     },
     "ms_tempest_drone::Tempest Drone": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "drone_statistics_and_all_damage_resistance_conversion",
+      "reason": "Hull save maps to Strength, 4 Energy to 4d4 Necrotic reuses the parent assignment, and 3 spaces maps to 30 feet. The source's all-damage resistance, HP 5, Evasion 10, E-Defense 10, and Size 0.5 lack approved deployable conversions."
     },
     "ms_turret_drones::Turret Drone": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "turret_statistics_and_multiple_reaction_rule",
+      "reason": "Range 10 converts to 100 feet; the parent Kinetic-to-Bludgeoning assignment is reused. The source gives no deployment action cost, gives one reaction for each turret and a 1/round firing frequency that may exceed the universal reaction limit with multiple turrets, and HP 5, Evasion 10, E-Defense 10, Size 0.5 lack approved mappings."
     },
     "ms_utility_drone::Utility Drone": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "deployable_drone_statistics_and_limited_use_refresh",
+      "reason": "The 20-foot aura, advantage/disadvantage effects, nonstacking rule, 1 AP deployment and redeployment, and scene duration convert directly. Its source Limited 2 use count converts to Complexity 9, but the refresh rule for the deployment uses has not been approved. The drone's HP 5, Evasion 10, E-Defense 10, and Size 0.5 also lack approved deployable-stat and size mappings."
     },
     "ms_webjaw_snare::Webjaw Snare": {
       "category": "deployable",
-      "status": "unreviewed"
+      "status": "blocked",
+      "decision": "webjaw_ap_without_attack_trigger_frequency_and_deployable_stats",
+      "reason": "The adjacent placement, end-of-turn arming, movement trigger, Strength save, Immobilized-to-Speed-0 effect, persistence until destruction, and 1 AP deployment convert directly. The 1d6 Kinetic damage converts to 2d6 and receives Poison at the next Kinetic wheel position (counter 75). AP cannot become an attack modifier because this damage follows a saving throw and has no attack roll; the source also leaves trigger frequency unclear. HP 10, Evasion 5, and Size 1 lack approved deployable-object mappings, and the parent Limited 2 refresh rule is unresolved."
     }
   }
 }
